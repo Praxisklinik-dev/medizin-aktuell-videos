@@ -1288,5 +1288,29 @@
   "query": "dog walking park",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "filler_spritze",
+  "query": "syringe injection",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "filler_gesicht",
+  "query": "face skin closeup",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "filler_auge",
+  "query": "human eye closeup",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "filler_notfall",
+  "query": "emergency ambulance",
+  "kind": "photo",
+  "n": 12
  }
 ]
