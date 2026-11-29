@@ -1264,5 +1264,29 @@
   "query": "people jogging park",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "hundelang_seniorhund",
+  "query": "old dog",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "hundelang_tierarzt",
+  "query": "veterinarian examining dog",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "hundelang_tablette",
+  "query": "pills tablets",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "hundelang_hundspaziergang",
+  "query": "dog walking park",
+  "kind": "photo",
+  "n": 12
  }
 ]
