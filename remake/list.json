@@ -334,7 +334,7 @@
     {
       "art": "neu",
       "nr": 64,
-      "status": "in Arbeit",
+      "status": "erledigt",
       "old_id": "",
       "old_title": "Karpaltunnelsyndrom: Anzeichen, Ursachen, Schiene, Spritze oder Operation",
       "artikel_de": "https://medizin-aktuell.eu/karpaltunnelsyndrom/",
@@ -344,7 +344,8 @@
         19139
       ],
       "hinweis": "NEUER Short zu einem neuen Beitrag (keine alte Fassung, Vorrang auf Wunsch Dr. Atalay 29.11.): Inhalt aus Beitrag 19137 (DE) und 19139 (EN) inkl. dessen Quellen. Upload-Eintrag OHNE replaces. Schritt 7 stattdessen: Short im Muster von Beitrag 15399/15401 (figure.ma-short mit srcdoc, Untertitel mit KI-Stimmen-Hinweis DE bzw. EN) direkt vor <h3>Quellen</h3> in 19137 bzw. vor <h3>Sources</h3> in 19139 einfügen (wp_replace_in_post, expected_count 1). Niemals nach einer leeren old_id suchen oder ersetzen. Falls die Pipeline art 'neu' nicht verarbeiten kann: Eintrag überspringen und melden.",
-      "datum": "2026-11-29 08:09 (Berlin)"
+      "datum": "2026-11-29",
+      "new_key": "remake_64_karpaltunnel"
     },
     {
       "art": "öffentlich",
