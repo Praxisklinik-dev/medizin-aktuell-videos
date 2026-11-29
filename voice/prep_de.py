@@ -66,6 +66,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Kniearthrose": "Knie-Arthrose", "Bewegungstherapie": "Bewegungs-Therapie",
     # Neuauflage Nr. 35 Hunde-Langlebigkeit (29.11.2026)
     "Tierarztpraxen": "Tierarzt-Praxen", "Tierarztpraxis": "Tierarzt-Praxis", "Alterskrankheiten": "Alters-Krankheiten", "Lebensraum": "Lebens-Raum", "Prüfteilen": "Prüf-Teilen", "Zahnpflege": "Zahn-Pflege",
+    # Neuauflage Nr. 36 Filler-Notfall (29.11.2026)
+    "Gefäßverschluss": "Gefäß-Verschluss", "Schönheitsbehandlungen": "Schönheits-Behandlungen", "Augenlicht": "Augen-Licht", "Zornesfalte": "Zornes-Falte", "Augenschmerzen": "Augen-Schmerzen", "Füllstoffe": "Füll-Stoffe", "Notfallplan": "Notfall-Plan",
 }
 
 
