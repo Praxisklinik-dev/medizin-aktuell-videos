@@ -1,0 +1,114 @@
+{
+ "query": "veterinarian examining dog",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._%2851687314898%29.jpg/1920px-Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._%2851687314898%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Nenad Stojkovic",
+   "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_veterinarian_examining_a_maltese_dog_with_a_stethoscope._(51687314898).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Close-up_of_a_veterinarian_examining_a_maltese_dog.jpg/1920px-Close-up_of_a_veterinarian_examining_a_maltese_dog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Shixart1985",
+   "source": "https://commons.wikimedia.org/wiki/File:Close-up_of_a_veterinarian_examining_a_maltese_dog.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Examining_a_dog_%28WRAMC_DPW_09-3476-1%29%2C_National_Museum_of_Health_and_Medicine_%285178774984%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "National Museum of  Health and Medicine",
+   "source": "https://commons.wikimedia.org/wiki/File:Examining_a_dog_(WRAMC_DPW_09-3476-1),_National_Museum_of_Health_and_Medicine_(5178774984).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Examining_a_dog_%28WRAMC_DPW_09-3663-1%29%2C_National_Museum_of_Health_and_Medicine_%285178772036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "National Museum of  Health and Medicine",
+   "source": "https://commons.wikimedia.org/wiki/File:Examining_a_dog_(WRAMC_DPW_09-3663-1),_National_Museum_of_Health_and_Medicine_(5178772036).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/U.S._Army_Capt._Brooke_Henderson%2C_left%2C_a_veterinarian_with_the_993rd_Medical_Detachment%2C_U.S._Army_Reserve%2C_examines_a_Maltese_mix_puppy_while_Sgt._Andrew_King%2C_with_the_949th_Medical_Detachment%2C_holds_the_dog_120418-F-ZH346-001.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Maj Guy Hayes",
+   "source": "https://commons.wikimedia.org/wiki/File:U.S._Army_Capt._Brooke_Henderson,_left,_a_veterinarian_with_the_993rd_Medical_Detachment,_U.S._Army_Reserve,_examines_a_Maltese_mix_puppy_while_Sgt._Andrew_King,_with_the_949th_Medical_Detachment,_holds_the_dog_120418-F-ZH346-001.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/A_member_of_a_Department_of_Health_and_Human_Services_National_Veterinary_Response_Team_examines_a_dog.jpg/1920px-A_member_of_a_Department_of_Health_and_Human_Services_National_Veterinary_Response_Team_examines_a_dog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Department of Defense Current Photos",
+   "source": "https://commons.wikimedia.org/wiki/File:A_member_of_a_Department_of_Health_and_Human_Services_National_Veterinary_Response_Team_examines_a_dog.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Stethoscope_examination_of_a_white_dog_in_Newark%2C_New_Jersey.jpg/1920px-Stethoscope_examination_of_a_white_dog_in_Newark%2C_New_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Veterinarian Pet Alliance",
+   "source": "https://commons.wikimedia.org/wiki/File:Stethoscope_examination_of_a_white_dog_in_Newark,_New_Jersey.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Ear_examination_of_a_white_dog_in_Newark%2C_New_Jersey.jpg/1920px-Ear_examination_of_a_white_dog_in_Newark%2C_New_Jersey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Veterinarian Pet Alliance",
+   "source": "https://commons.wikimedia.org/wiki/File:Ear_examination_of_a_white_dog_in_Newark,_New_Jersey.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/U.S._Army_Capt._Brooke_Henderson%2C_a_veterinarian_with_the_993rd_Medical_Detachment%2C_U.S._Army_Reserve%2C_examines_a_Maltese_mix_puppy_April_18%2C_2012%2C_in_Nome%2C_Alaska%2C_before_the_dog%27s_scheduled_neutering_120418-F-ZH346-002.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Maj Guy Hayes",
+   "source": "https://commons.wikimedia.org/wiki/File:U.S._Army_Capt._Brooke_Henderson,_a_veterinarian_with_the_993rd_Medical_Detachment,_U.S._Army_Reserve,_examines_a_Maltese_mix_puppy_April_18,_2012,_in_Nome,_Alaska,_before_the_dog%27s_scheduled_neutering_120418-F-ZH346-002.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Defense.gov_photo_essay_110605-N-NY820-401.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Petty Officer 2nd Class Eric C. Tretter",
+   "source": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110605-N-NY820-401.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "10.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/379th_EMDS_perform_root_canal_procedure_on_military_working_dog_%288940851%29.jpg/1920px-379th_EMDS_perform_root_canal_procedure_on_military_working_dog_%288940851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Air Force photo by Senior Airman Violette Hosack",
+   "source": "https://commons.wikimedia.org/wiki/File:379th_EMDS_perform_root_canal_procedure_on_military_working_dog_(8940851).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "11.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Dog_care_after_the_2009_Yukon_Quest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "JKBrooks85",
+   "source": "https://commons.wikimedia.org/wiki/File:Dog_care_after_the_2009_Yukon_Quest.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "12.jpg"
+  }
+ ]
+}
