@@ -14,6 +14,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "USA": "U-S-A", "US-": "U-S-", "ALS": "A-L-S", "Angioödem": "Angio-ödem", "Bradykinin": "Brady-kinin",
     "Locked-in-Syndrom": "Lockt-inn-Sündrom", "Seoul": "Se-ul", "Seattle": "Siättl", "Smartphone": "Smartfon",
     "Lymphdrüsenkrebs": "Lümf-drüsenkrebs", "Mammographien": "Mammografien",
+    # Neuauflage Nr. 34 Medizin 2031 (29.11.2026)
+    "Patientenakte": "Patienten-Akte", "Ersteinschätzung": "Erst-Einschätzung", "Bewegungsmangel": "Bewegungs-Mangel", "vorformulieren": "vor-formulieren",
     # Neuauflage Nr. 2 Laser-Geschichte (21.11.2026)
     "Maiman": "Mei-män", "Maser": "Meiser",
     # Neuauflage Nr. 3 EKG mit KI (21.11.2026)
