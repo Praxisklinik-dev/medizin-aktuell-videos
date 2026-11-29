@@ -1,0 +1,87 @@
+{
+ "query": "doctor tablet patient",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Doctor_reviews_patient_information_on_tablet_in_an_office_setting.jpg/1920px-Doctor_reviews_patient_information_on_tablet_in_an_office_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Shixart1985",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_reviews_patient_information_on_tablet_in_an_office_setting.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Doctor_stands_in_clinic_holding_tablet_and_discussing_with_patient.jpg/1920px-Doctor_stands_in_clinic_holding_tablet_and_discussing_with_patient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Shixart1985",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_stands_in_clinic_holding_tablet_and_discussing_with_patient.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/A_doctor_presenting_a_patient_with_a_large_pill%3B_satirizing_Wellcome_V0011308.jpg/1920px-A_doctor_presenting_a_patient_with_a_large_pill%3B_satirizing_Wellcome_V0011308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_doctor_presenting_a_patient_with_a_large_pill;_satirizing_Wellcome_V0011308.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/A_doctor_visiting_a_patient_whose_wife_queries_the_dose._Woo_Wellcome_V0011463.jpg/1920px-A_doctor_visiting_a_patient_whose_wife_queries_the_dose._Woo_Wellcome_V0011463.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_doctor_visiting_a_patient_whose_wife_queries_the_dose._Woo_Wellcome_V0011463.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/A_doctor_asking_his_patient%27s_wife_if_she_can_possibly_give_Wellcome_V0011513.jpg/1920px-A_doctor_asking_his_patient%27s_wife_if_she_can_possibly_give_Wellcome_V0011513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_doctor_asking_his_patient%27s_wife_if_she_can_possibly_give_Wellcome_V0011513.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Lenovo_ThinkPad2_Windows_8_Tablet.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Intel Free Press",
+   "source": "https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad2_Windows_8_Tablet.png",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Healthcare_Apps_for_Android_Tablets.jpg/1920px-Healthcare_Apps_for_Android_Tablets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Intel Free Press",
+   "source": "https://commons.wikimedia.org/wiki/File:Healthcare_Apps_for_Android_Tablets.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Health_Applications_for_Android_Tablets.jpg/1920px-Health_Applications_for_Android_Tablets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Intel Free Press",
+   "source": "https://commons.wikimedia.org/wiki/File:Health_Applications_for_Android_Tablets.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Hoxsey_Cancer_Clinic_Bottle_%2833304994272%29.jpg/1920px-Hoxsey_Cancer_Clinic_Bottle_%2833304994272%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "The U.S. Food and Drug Administration",
+   "source": "https://commons.wikimedia.org/wiki/File:Hoxsey_Cancer_Clinic_Bottle_(33304994272).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "09.jpg"
+  }
+ ]
+}
