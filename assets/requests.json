@@ -1234,5 +1234,35 @@
   "query": "hand surgery operating room",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "zukunft2031_tablet",
+  "query": "doctor tablet patient",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "zukunft2031_senioren",
+  "query": "elderly couple walking",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "zukunft2031_labor",
+  "query": "clinical research laboratory",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "zukunft2031_telemedizin",
+  "query": "video call smartphone doctor",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "zukunft2031_sport",
+  "query": "people jogging park",
+  "kind": "photo",
+  "n": 12
  }
 ]
