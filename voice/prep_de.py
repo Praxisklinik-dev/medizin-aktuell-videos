@@ -64,6 +64,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Yale-Universität": "Jeil-Universität", "Gehgeschwindigkeit": "Geh-Geschwindigkeit", "Ausgangswerten": "Ausgangs-Werten", "Älterwerden": "Älter-werden",
     # Neuauflage Nr. 32 Retatrutid bei Kniearthrose (28.11.2026)
     "Kniearthrose": "Knie-Arthrose", "Bewegungstherapie": "Bewegungs-Therapie",
+    # Neuauflage Nr. 35 Hunde-Langlebigkeit (29.11.2026)
+    "Tierarztpraxen": "Tierarzt-Praxen", "Tierarztpraxis": "Tierarzt-Praxis", "Alterskrankheiten": "Alters-Krankheiten", "Lebensraum": "Lebens-Raum", "Prüfteilen": "Prüf-Teilen", "Zahnpflege": "Zahn-Pflege",
 }
 
 
