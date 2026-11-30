@@ -1,0 +1,24 @@
+{
+ "query": "mole skin close up",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Map_of_Taprobana_%281574%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Sebastian Münster",
+   "source": "https://commons.wikimedia.org/wiki/File:Map_of_Taprobana_(1574).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Group_of_animals_group_of_animals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Sebastian Münster",
+   "source": "https://commons.wikimedia.org/wiki/File:Group_of_animals_group_of_animals.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}
