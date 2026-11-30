@@ -1,0 +1,42 @@
+{
+ "query": "nurse caring elderly patient",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Nurse_caring_for_elderly_patient_LCCN2003665237.tif/lossy-page1-960px-Nurse_caring_for_elderly_patient_LCCN2003665237.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "source": "https://commons.wikimedia.org/wiki/File:Nurse_caring_for_elderly_patient_LCCN2003665237.tif",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Nurse_caring_for_elderly_patient_LCCN2003665237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+   "source": "https://commons.wikimedia.org/wiki/File:Nurse_caring_for_elderly_patient_LCCN2003665237.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Birmingham%3B_Hospitals_Centre%3B_an_elderly_patient._Wellcome_L0002291EA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:Birmingham;_Hospitals_Centre;_an_elderly_patient._Wellcome_L0002291EA.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/4_of_the_earliest_Junior_Doctors_outside_Norfolk_and_Norwich_University_Hospital_NNUH_A3_%2826649205806%29.jpg/1920px-4_of_the_earliest_Junior_Doctors_outside_Norfolk_and_Norwich_University_Hospital_NNUH_A3_%2826649205806%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Roger Blackwell from Norwich, UK",
+   "source": "https://commons.wikimedia.org/wiki/File:4_of_the_earliest_Junior_Doctors_outside_Norfolk_and_Norwich_University_Hospital_NNUH_A3_(26649205806).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  }
+ ]
+}

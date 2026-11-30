@@ -1,0 +1,42 @@
+{
+ "query": "elderly couple walking park",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Frailties_of_fashion_%28BM_1868%2C0808.6292_1%29.jpg/1920px-Frailties_of_fashion_%28BM_1868%2C0808.6292_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Print made by: Isaac Cruikshank\n\nPublished by: S W Fores",
+   "source": "https://commons.wikimedia.org/wiki/File:Frailties_of_fashion_(BM_1868,0808.6292_1).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Frailties_of_fashion_%28BM_1868%2C0808.6292%29.jpg/1920px-Frailties_of_fashion_%28BM_1868%2C0808.6292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Print made by: Isaac Cruikshank\n\nPublished by: S W Fores",
+   "source": "https://commons.wikimedia.org/wiki/File:Frailties_of_fashion_(BM_1868,0808.6292).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Frailties_of_fashion_%28BM_1868%2C0808.6292_2%29.jpg/1920px-Frailties_of_fashion_%28BM_1868%2C0808.6292_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Print made by: Isaac Cruikshank\n\nPublished by: S W Fores",
+   "source": "https://commons.wikimedia.org/wiki/File:Frailties_of_fashion_(BM_1868,0808.6292_2).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tottenham_Hale_Station_-_6_November_2014_-_2.jpg/1920px-Tottenham_Hale_Station_-_6_November_2014_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Alan Stanton",
+   "source": "https://commons.wikimedia.org/wiki/File:Tottenham_Hale_Station_-_6_November_2014_-_2.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  }
+ ]
+}

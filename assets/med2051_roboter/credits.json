@@ -1,0 +1,42 @@
+{
+ "query": "care robot elderly",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/General_integration_scheme_of_the_multirobot_system_with_the_home_automation_system_and_user_control_bracelet_%28ADAM_elderly_care_robot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Authors of the study: Alicia Mora, Adrian Prados, Alberto Mendez, Gonzalo Espinoza, Pavel Gonzalez, Blanca Lopez, Victor Muñoz, Luis Moreno, Santiago Garrido, Ramon Barber",
+   "source": "https://commons.wikimedia.org/wiki/File:General_integration_scheme_of_the_multirobot_system_with_the_home_automation_system_and_user_control_bracelet_(ADAM_elderly_care_robot).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Visual_description_of_the_ADAM_service_robotic_platform_and_its_four_main_capabilities_for_the_development_of_elderly_care_tasks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Authors of the study: Alicia Mora, Adrian Prados, Alberto Mendez, Gonzalo Espinoza, Pavel Gonzalez, Blanca Lopez, Victor Muñoz, Luis Moreno, Santiago Garrido, Ramon Barber",
+   "source": "https://commons.wikimedia.org/wiki/File:Visual_description_of_the_ADAM_service_robotic_platform_and_its_four_main_capabilities_for_the_development_of_elderly_care_tasks.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Visualization_of_the_ADAM_robot_model_in_simulation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Authors of the study: Alicia Mora, Adrian Prados, Alberto Mendez, Gonzalo Espinoza, Pavel Gonzalez, Blanca Lopez, Victor Muñoz, Luis Moreno, Santiago Garrido, Ramon Barber",
+   "source": "https://commons.wikimedia.org/wiki/File:Visualization_of_the_ADAM_robot_model_in_simulation.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Fast_Marching_Learning_%28FML%29_in_ADAM_robot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Authors of the study: Alicia Mora, Adrian Prados, Alberto Mendez, Gonzalo Espinoza, Pavel Gonzalez, Blanca Lopez, Victor Muñoz, Luis Moreno, Santiago Garrido, Ramon Barber",
+   "source": "https://commons.wikimedia.org/wiki/File:Fast_Marching_Learning_(FML)_in_ADAM_robot.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  }
+ ]
+}
