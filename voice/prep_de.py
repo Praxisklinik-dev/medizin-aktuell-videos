@@ -70,6 +70,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Gefäßverschluss": "Gefäß-Verschluss", "Schönheitsbehandlungen": "Schönheits-Behandlungen", "Augenlicht": "Augen-Licht", "Zornesfalte": "Zornes-Falte", "Augenschmerzen": "Augen-Schmerzen", "Füllstoffe": "Füll-Stoffe", "Notfallplan": "Notfall-Plan",
     # Neuauflage Nr. 38 KI im Mammographie-Screening (30.11.2026)
     "Screening": "Skrining", "Brustkrebs": "Brust-Krebs", "Mammographie": "Mammografie", "Fehlalarme": "Fehl-Alarme", "Lesearbeit": "Lese-Arbeit", "Krebsfälle": "Krebs-Fälle", "Auswertung": "Aus-Wertung",
+    # Neuauflage Nr. 39 Medizin 2051 (30.11.2026)
+    "Erwerbsalter": "Erwerbs-Alter", "Pflegebedarf": "Pflege-Bedarf", "Hausärztin": "Haus-Ärztin", "Lebensjahre": "Lebens-Jahre",
 }
 
 
