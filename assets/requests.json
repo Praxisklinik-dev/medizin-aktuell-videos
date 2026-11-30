@@ -1312,5 +1312,29 @@
   "query": "emergency ambulance",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "handgelenk_schmerz",
+  "query": "wrist pain",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "handgelenk_roentgen",
+  "query": "wrist x-ray",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "handgelenk_nerv",
+  "query": "nerve anatomy illustration",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "handgelenk_chirurg",
+  "query": "surgeon hands operating",
+  "kind": "photo",
+  "n": 12
  }
 ]
