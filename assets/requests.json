@@ -1360,5 +1360,29 @@
   "query": "artificial intelligence computer medical",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "med2051_senioren",
+  "query": "elderly couple walking park",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "med2051_pflege",
+  "query": "nurse caring elderly patient",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "med2051_roboter",
+  "query": "care robot elderly",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "med2051_hausarzt",
+  "query": "general practitioner computer consultation",
+  "kind": "photo",
+  "n": 12
  }
 ]
