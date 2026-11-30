@@ -1336,5 +1336,29 @@
   "query": "surgeon hands operating",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mammo_geraet",
+  "query": "mammography machine",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mammo_aufnahme",
+  "query": "mammogram image",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mammo_radiologin",
+  "query": "radiologist reading screen",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mammo_ki",
+  "query": "artificial intelligence computer medical",
+  "kind": "photo",
+  "n": 12
  }
 ]
