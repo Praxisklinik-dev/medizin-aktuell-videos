@@ -72,6 +72,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Screening": "Skrining", "Brustkrebs": "Brust-Krebs", "Mammographie": "Mammografie", "Fehlalarme": "Fehl-Alarme", "Lesearbeit": "Lese-Arbeit", "Krebsfälle": "Krebs-Fälle", "Auswertung": "Aus-Wertung",
     # Neuauflage Nr. 39 Medizin 2051 (30.11.2026)
     "Erwerbsalter": "Erwerbs-Alter", "Pflegebedarf": "Pflege-Bedarf", "Hausärztin": "Haus-Ärztin", "Lebensjahre": "Lebens-Jahre",
+    # Neuauflage Nr. 40 Fleck weglasern / KI (30.11.2026)
+    "Hautkrebsfälle": "Hautkrebs-Fälle", "Hautkrebs": "Haut-Krebs", "Pigmentfleck": "Pigment-Fleck", "Kosmetikstudio": "Kosmetik-Studio", "Krebszellen": "Krebs-Zellen", "Praxisalltag": "Praxis-Alltag", "Bildtests": "Bild-Tests", "Frühform": "Früh-Form",
 }
 
 
