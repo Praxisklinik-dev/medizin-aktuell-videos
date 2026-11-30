@@ -1,0 +1,69 @@
+{
+ "query": "artificial intelligence computer medical",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Computer_definition_of_extra_hot.png/1920px-Computer_definition_of_extra_hot.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D., using source images by various creators (see above)",
+   "source": "https://commons.wikimedia.org/wiki/File:Computer_definition_of_extra_hot.png",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/807th_Theater_Medical_Command_shoulder_sleeve_insignia_-_AI-assisted_redraw.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "OpenAI image generation via ChatGPT; prompted by Jabronese69",
+   "source": "https://commons.wikimedia.org/wiki/File:807th_Theater_Medical_Command_shoulder_sleeve_insignia_-_AI-assisted_redraw.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Brain_painting.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "اربابی دوم",
+   "source": "https://commons.wikimedia.org/wiki/File:Brain_painting.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Polymyalgia_rheumatica.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "openAi",
+   "source": "https://commons.wikimedia.org/wiki/File:Polymyalgia_rheumatica.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Anterior_commissure_advancement_surgery.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "chatgpt",
+   "source": "https://commons.wikimedia.org/wiki/File:Anterior_commissure_advancement_surgery.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Tensioning_glottoplasty.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "chatgpt",
+   "source": "https://commons.wikimedia.org/wiki/File:Tensioning_glottoplasty.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Human_developmental_stages_-_Blank_%28Deus-Gemini%2C_2025%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Author: Google Gemini; prompt: Bruce The Deus; edits: Bruce The Deus",
+   "source": "https://commons.wikimedia.org/wiki/File:Human_developmental_stages_-_Blank_(Deus-Gemini,_2025).png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  }
+ ]
+}

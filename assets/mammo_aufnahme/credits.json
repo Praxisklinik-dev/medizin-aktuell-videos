@@ -1,0 +1,114 @@
+{
+ "query": "mammogram image",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mammogram_images_of_clustered_calcifications_at_CC_view_and_MLO_view.png/1920px-Mammogram_images_of_clustered_calcifications_at_CC_view_and_MLO_view.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Cerevisae",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_images_of_clustered_calcifications_at_CC_view_and_MLO_view.png",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mammogram_vs._MRI.jpg/1920px-Mammogram_vs._MRI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Unknown authorUnknown author",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_vs._MRI.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Genius_3D_mammogram_machine.jpg/1920px-Genius_3D_mammogram_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Aboutmovies",
+   "source": "https://commons.wikimedia.org/wiki/File:Genius_3D_mammogram_machine.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Mammogram_microcalcifications_in_carcinoma_in_situ%2C_CC%2C_details.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Jmarchn",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_microcalcifications_in_carcinoma_in_situ,_CC,_details.png",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Mammogram_microcalcifications_in_carcinoma_in_situ%2C_MLO%2C_details.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Jmarchn",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_microcalcifications_in_carcinoma_in_situ,_MLO,_details.png",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mammogram_%28abnormal%29.jpg/1920px-Mammogram_%28abnormal%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Unknown photographer",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_(abnormal).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Mammogram_showing_small_lesion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Unknown photographer",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_showing_small_lesion.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Woman_receives_mammogram_%283%29.jpg/1920px-Woman_receives_mammogram_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Rhoda Baer (Photographer)",
+   "source": "https://commons.wikimedia.org/wiki/File:Woman_receives_mammogram_(3).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mammogram_showing_cancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Unknown photographer",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_showing_cancer.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Mammogram_with_subtle_cancer.jpg/1920px-Mammogram_with_subtle_cancer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Unknown photographer",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_with_subtle_cancer.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "10.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Mammogram_showing_normal_fatty_breast.jpg/1920px-Mammogram_showing_normal_fatty_breast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Unknown photographer",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_showing_normal_fatty_breast.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "11.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Mammogram_showing_fibrocystic_disease.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Unknown photographer",
+   "source": "https://commons.wikimedia.org/wiki/File:Mammogram_showing_fibrocystic_disease.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "12.jpg"
+  }
+ ]
+}
