@@ -1,0 +1,24 @@
+{
+ "query": "sunlight through magnifying glass",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Calcination_of_Antimony_by_the_Sun.jpg/1920px-Calcination_of_Antimony_by_the_Sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Nicaise LeFebure",
+   "source": "https://commons.wikimedia.org/wiki/File:Calcination_of_Antimony_by_the_Sun.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Retroreflective_Mesh_Signalling_Mirror_Reflex_Sight.jpg/1920px-Retroreflective_Mesh_Signalling_Mirror_Reflex_Sight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Unknown authorUnknown author",
+   "source": "https://commons.wikimedia.org/wiki/File:Retroreflective_Mesh_Signalling_Mirror_Reflex_Sight.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "query": "ruby laser",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Ruby_laser_rod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Artem.G",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruby_laser_rod.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ruby_laser_rod_2.jpg/1920px-Ruby_laser_rod_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Artem.G",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruby_laser_rod_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ruby_Laser_%285941077674%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "National Institute of Standards and Technology",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruby_Laser_(5941077674).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ruby_laser_pumping_cavity_assembled_and_disassembled.JPG/1920px-Ruby_laser_pumping_cavity_assembled_and_disassembled.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Zaereth (talk)",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruby_laser_pumping_cavity_assembled_and_disassembled.JPG",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Ruby_laser_main.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Mcgill Mcgill",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruby_laser_main.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Ruby_laser_beam.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Mcgill Mcgill",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruby_laser_beam.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  }
+ ]
+}
