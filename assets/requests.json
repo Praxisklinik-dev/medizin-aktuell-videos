@@ -1432,5 +1432,29 @@
   "query": "laboratory research pipette",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "hautki_muttermal",
+  "query": "melanocytic nevus skin",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "hautki_dermatoskop",
+  "query": "dermatoscope dermoscopy examination",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "hautki_arzt",
+  "query": "dermatologist examining patient skin",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "hautki_handy",
+  "query": "smartphone camera taking photo",
+  "kind": "photo",
+  "n": 12
  }
 ]
