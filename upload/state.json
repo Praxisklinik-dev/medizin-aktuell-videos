@@ -595,6 +595,10 @@
     "comment_done": true
   },
   "remake_41_senolytika": {
-    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca"
+    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca",
+    "video_id": "1twb0RzNmgU",
+    "uploaded_at": "2026-12-01T07:48:23+00:00",
+    "title": "„Zombiezellen“ entfernen gegen das Altern? Was Studien zeigen #Shorts",
+    "publish_at": "2026-12-01T09:30:00Z"
   }
 }
