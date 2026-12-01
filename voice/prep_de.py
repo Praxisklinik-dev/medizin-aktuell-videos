@@ -94,9 +94,17 @@ def num(m):
         return m.group(0)
 
 
+MONATE = "Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember"
+
+
+def datum(m):  # "am 22. November" -> "am zweiundzwanzigsten November" (Dativ nach am/vom/bis zum)
+    return m.group(1) + num2words(int(m.group(2)), lang="de", to="ordinal") + "n " + m.group(3)
+
+
 def prep(t):
     for k in sorted(LEX, key=len, reverse=True):
         t = t.replace(k, LEX[k])
+    t = re.sub(r"\b((?:am|vom|zum|Am|Vom) )(\d{1,2})\. (" + MONATE + r")", datum, t)
     t = re.sub(r"(\d)\s*%", r"\1 Prozent", t)
     t = re.sub(r"(\d)\s*×", r"\1 mal", t)
     t = re.sub(r"(?<![\d.,])1[1-9]\d\d(?![\d.,]\d)", year, t)  # Jahreszahlen 1100–1999: neunzehnhundert…
