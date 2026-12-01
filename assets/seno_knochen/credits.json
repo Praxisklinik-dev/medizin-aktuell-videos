@@ -1,0 +1,33 @@
+{
+ "query": "bone x-ray hip",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hip_replacement_Image_3684-PH.jpg/1920px-Hip_replacement_Image_3684-PH.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "X-ray Image ID: 3684. Photographer: Unknown.",
+   "source": "https://commons.wikimedia.org/wiki/File:Hip_replacement_Image_3684-PH.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/X-ray_of_Hansson_pins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Written informed consent was obtained from the individual, including online publication.",
+   "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_Hansson_pins.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Paget%27s_disease_of_Right_Hip_Bone.jpg/1920px-Paget%27s_disease_of_Right_Hip_Bone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jmarchn",
+   "source": "https://commons.wikimedia.org/wiki/File:Paget%27s_disease_of_Right_Hip_Bone.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}
