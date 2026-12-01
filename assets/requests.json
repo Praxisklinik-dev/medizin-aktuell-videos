@@ -1456,5 +1456,29 @@
   "query": "smartphone camera taking photo",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "laser1961_newyork",
+  "query": "New York City Manhattan skyline 1960s",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "laser1961_rubinlaser",
+  "query": "ruby laser",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "laser1961_klinik",
+  "query": "vintage hospital eye clinic 1960s",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "laser1961_sonne",
+  "query": "sunlight through magnifying glass",
+  "kind": "photo",
+  "n": 12
  }
 ]
