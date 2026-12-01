@@ -1480,5 +1480,29 @@
   "query": "sunlight through magnifying glass",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "plaque_ct",
+  "query": "cardiac CT scanner",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "plaque_herz",
+  "query": "human heart anatomy model",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "plaque_tabletten",
+  "query": "pills tablets white",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "plaque_arzt",
+  "query": "doctor patient consultation",
+  "kind": "photo",
+  "n": 12
  }
 ]
