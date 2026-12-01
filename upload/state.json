@@ -615,6 +615,14 @@
     "video_id": "9MfWAF1seOU",
     "uploaded_at": "2026-12-01T13:48:59+00:00",
     "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
-    "publish_at": "2026-12-01T15:30:00Z"
+    "publish_at": "2026-12-01T15:30:00Z",
+    "replaced_done": true,
+    "comment_done": true
+  },
+  "remake_44_plaque": {
+    "video_id": "E8b1ojpVZ3I",
+    "uploaded_at": "2026-12-01T17:15:01+00:00",
+    "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
+    "publish_at": "2026-12-01T18:30:00Z"
   }
 }
