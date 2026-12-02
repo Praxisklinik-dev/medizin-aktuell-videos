@@ -1,0 +1,8 @@
+{
+ "playlists": {},
+ "description_set": true,
+ "done": false,
+ "errors": [
+  "<HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLD9Kudn5Xx5o&maxResults=50&alt=json returned \"The playlist identified with the request's <code>playlistId</code> parameter cannot be found.\". Details: \"[{'message': \"The playlist id"
+ ]
+}
