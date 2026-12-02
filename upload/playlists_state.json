@@ -1,8 +1,111 @@
 {
- "playlists": {},
+ "playlists": {
+  "Mythos-Check": {
+   "id": "PLD9Kudn5Xx5o",
+   "videos": 3,
+   "added_now": [
+    "fl_CfCA9-NI",
+    "RZ3zCQzZwDE",
+    "KVwlYzEUJ4M"
+   ]
+  },
+  "Geschichte des Lasers": {
+   "id": "PLI8oi1tTKSnM",
+   "videos": 4,
+   "added_now": [
+    "9MfWAF1seOU",
+    "VlAWTK_F2NM",
+    "3rAK7ATHr7g",
+    "1Sw54r-KVI0"
+   ]
+  },
+  "Laser-Mythen": {
+   "id": "PLHP3oiz-CXVU",
+   "videos": 5,
+   "added_now": [
+    "V7BJTvhoVbQ",
+    "Ed-FgJ2rkyA",
+    "8Zi_7i-z4DM",
+    "4Oey1JvGgc4",
+    "CwgyZB6JXJ4"
+   ]
+  },
+  "KI in der Medizin": {
+   "id": "PLUS1zperyri4",
+   "videos": 12,
+   "added_now": [
+    "9ETFlnxaBiE",
+    "EwAzIVuYBHQ",
+    "Ul9nHSa-kro",
+    "Ycba2z7O9vM",
+    "aMFbTNCwxf8",
+    "zQo4XoxIOGQ",
+    "4Nukwn3XuUA",
+    "lPKaNqOdtmU",
+    "pUnuLpzMxvI",
+    "_f-npAawFf8",
+    "B9_s2Z8z4S8",
+    "dgiZXMRXwHk"
+   ]
+  },
+  "Zukunft der Medizin": {
+   "id": "PLV_xk_A0xERU",
+   "videos": 5,
+   "added_now": [
+    "J7RirqEnNaE",
+    "p0JaOuVv9hk",
+    "LFFoj5FSb6Q",
+    "ku1NKOMX8AI",
+    "lQs3hzp5OJo"
+   ]
+  },
+  "Länger gesund leben": {
+   "id": "PLK9fI6ndvs2Q",
+   "videos": 8,
+   "added_now": [
+    "1twb0RzNmgU",
+    "E75VnT62-qo",
+    "vaPjGQy5d1U",
+    "4jsI1Qryj88",
+    "hmb6PIMXIEI",
+    "QRBxawNKu9c",
+    "r-SqnsR4zGA",
+    "2KWlIXKsgMI"
+   ]
+  },
+  "Studien kurz erklärt": {
+   "id": "PLHQqWP5Byh74",
+   "videos": 8,
+   "added_now": [
+    "E8b1ojpVZ3I",
+    "soQgBKySNzw",
+    "2yVAtC8_8LE",
+    "IPd7zaj1AwU",
+    "qDkWvKV3SLg",
+    "BODIZySgPuQ",
+    "O4uUA9HzUps",
+    "lUkG7ZJ5Fos"
+   ]
+  },
+  "Hand und Notfall": {
+   "id": "PLKC4vdBe9uoY",
+   "videos": 4,
+   "added_now": [
+    "VhWFVGMUcIo",
+    "wCZRdxnu4Oo",
+    "fqZV7TlgTwQ",
+    "UTTA6f29qRE"
+   ]
+  }
+ },
  "description_set": true,
- "done": false,
+ "done": true,
  "errors": [
-  "<HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId=PLD9Kudn5Xx5o&maxResults=50&alt=json returned \"The playlist identified with the request's <code>playlistId</code> parameter cannot be found.\". Details: \"[{'message': \"The playlist id"
+  "Mythos-Check: ZPfencLG988: 503",
+  "Geschichte des Lasers: otOew-XiRHs: 409",
+  "Laser-Mythen: ZGSZCPvQBC4: 409",
+  "KI in der Medizin: GuXlh1Hf4MQ: 409",
+  "Zukunft der Medizin: klkqOQGULfQ: 409",
+  "Hand und Notfall: xGP_E4xUtB4: 409"
  ]
 }
