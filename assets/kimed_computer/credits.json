@@ -1,0 +1,33 @@
+{
+ "query": "computer data screen server",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1920px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Derrick Coetzee from Berkeley, CA, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Wooden_touchscreen_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Barney Livingston from Brighton, UK",
+   "source": "https://commons.wikimedia.org/wiki/File:Wooden_touchscreen_computer.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Ballmer_Ponders_Windows_7_%283952644038%29.jpg/1920px-Ballmer_Ponders_Windows_7_%283952644038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Steve Jurvetson from Los Altos, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Ballmer_Ponders_Windows_7_(3952644038).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}

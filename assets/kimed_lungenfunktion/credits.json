@@ -1,0 +1,42 @@
+{
+ "query": "spirometry lung function test",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Miner_spirometry_%289253624711%29.jpg/1920px-Miner_spirometry_%289253624711%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "National Institute for Occupational Safety and Health (NIOSH) from USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Miner_spirometry_(9253624711).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_%28page_1%29.jpg/1920px-Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Welsh Allyn",
+   "source": "https://commons.wikimedia.org/wiki/File:Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_(page_1).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_%28page_3%29.jpg/1920px-Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_%28page_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Welsh Allyn",
+   "source": "https://commons.wikimedia.org/wiki/File:Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_(page_3).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_%28page_2%29.jpg/1920px-Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Welsh Allyn",
+   "source": "https://commons.wikimedia.org/wiki/File:Pneumocheck_61000_Spirometer_%2B_76100_Charger_Printer_-_DPLA_-_019b3c7b575609f4b789ae2055b0be38_(page_2).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  }
+ ]
+}
