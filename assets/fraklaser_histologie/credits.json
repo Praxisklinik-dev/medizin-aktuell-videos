@@ -1,0 +1,15 @@
+{
+ "query": "skin histology microscope epidermis dermis",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Scalp_cross_section_%28negro%29.jpg/1920px-Scalp_cross_section_%28negro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Lazar.zenit",
+   "source": "https://commons.wikimedia.org/wiki/File:Scalp_cross_section_(negro).jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  }
+ ]
+}
