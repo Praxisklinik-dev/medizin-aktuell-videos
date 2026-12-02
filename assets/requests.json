@@ -1504,5 +1504,29 @@
   "query": "doctor patient consultation",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "laserkrebs_roentgen",
+  "query": "chest x-ray radiograph",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "laserkrebs_strahl",
+  "query": "red laser beam",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "laserkrebs_muttermal",
+  "query": "dermatoscope mole skin examination",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "laserkrebs_sonne",
+  "query": "sun ultraviolet sky",
+  "kind": "photo",
+  "n": 12
  }
 ]
