@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-01T08:33Z",
+ "stand": "2026-12-02T08:33Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 5,
- "aufrufe_gesamt": 2255,
+ "aufrufe_gesamt": 2401,
  "videos_gesamt": 67,
  "videos": [
   {
@@ -28,8 +28,17 @@
    "title": "Macht Fingerknacken Arthrose? Was Studien wirklich zeigen #Shorts",
    "published": "2026-11-23T18:30:22Z",
    "privacy": "public",
-   "views": 153,
+   "views": 155,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "E8b1ojpVZ3I",
+   "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
+   "published": "2026-12-01T18:30:07Z",
+   "privacy": "public",
+   "views": 145,
+   "likes": 4,
    "comments": 1
   },
   {
@@ -46,7 +55,7 @@
    "title": "Hyaluronsäure trinken für schönere Haut? Was die Placebo-Studie wirklich zeigt #Shorts",
    "published": "2026-11-26T12:30:05Z",
    "privacy": "public",
-   "views": 112,
+   "views": 113,
    "likes": 1,
    "comments": 1
   },
@@ -91,7 +100,7 @@
    "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
    "published": "2026-11-23T12:30:12Z",
    "privacy": "public",
-   "views": 84,
+   "views": 86,
    "likes": 0,
    "comments": 1
   },
@@ -112,6 +121,15 @@
    "views": 80,
    "likes": 0,
    "comments": 0
+  },
+  {
+   "id": "1twb0RzNmgU",
+   "title": "„Zombiezellen“ entfernen gegen das Altern? Was Studien zeigen #Shorts",
+   "published": "2026-12-01T09:30:16Z",
+   "privacy": "public",
+   "views": 74,
+   "likes": 1,
+   "comments": 1
   },
   {
    "id": "p0JaOuVv9hk",
@@ -141,11 +159,20 @@
    "comments": 0
   },
   {
+   "id": "VhWFVGMUcIo",
+   "title": "Handgelenk-Schmerz ausschalten, Beweglichkeit behalten? #Shorts",
+   "published": "2026-11-30T09:30:02Z",
+   "privacy": "public",
+   "views": 64,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "wCZRdxnu4Oo",
    "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
    "published": "2026-11-24T18:30:31Z",
    "privacy": "public",
-   "views": 61,
+   "views": 63,
    "likes": 0,
    "comments": 1
   },
@@ -168,6 +195,15 @@
    "comments": 1
   },
   {
+   "id": "soQgBKySNzw",
+   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
+   "published": "2026-11-19T21:53:33Z",
+   "privacy": "public",
+   "views": 56,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "JNxxc8zZxSU",
    "title": "Wie sieht die Medizin 2031 aus? #Shorts",
    "published": "2026-10-31T22:04:02Z",
@@ -183,15 +219,6 @@
    "privacy": "public",
    "views": 55,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "soQgBKySNzw",
-   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
-   "published": "2026-11-19T21:53:33Z",
-   "privacy": "public",
-   "views": 55,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -213,6 +240,24 @@
    "comments": 0
   },
   {
+   "id": "xGP_E4xUtB4",
+   "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
+   "published": "2026-11-29T09:30:13Z",
+   "privacy": "public",
+   "views": 53,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "E75VnT62-qo",
+   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
+   "published": "2026-11-25T12:30:11Z",
+   "privacy": "public",
+   "views": 53,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "IPd7zaj1AwU",
    "title": "Süßstoffe und Darmbakterien: Was 39 Süßstoffe im Labortest zeigten #Shorts",
    "published": "2026-11-24T09:30:34Z",
@@ -231,55 +276,19 @@
    "comments": 0
   },
   {
-   "id": "xGP_E4xUtB4",
-   "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
-   "published": "2026-11-29T09:30:13Z",
-   "privacy": "public",
-   "views": 51,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "E75VnT62-qo",
-   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
-   "published": "2026-11-25T12:30:11Z",
-   "privacy": "public",
-   "views": 51,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "XcGzufP_C5Y",
    "title": "Laser-Haarentfernung für immer? Laser-Mythen im Check #Shorts",
    "published": "2026-11-18T11:30:01Z",
    "privacy": "unlisted",
    "views": 50,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "XcGzufP_C5Y",
-   "title": "Laser-Haarentfernung für immer? Laser-Mythen im Check #Shorts",
-   "published": "2026-11-18T11:30:01Z",
-   "privacy": "unlisted",
-   "views": 50,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "VhWFVGMUcIo",
-   "title": "Handgelenk-Schmerz ausschalten, Beweglichkeit behalten? #Shorts",
-   "published": "2026-11-30T09:30:02Z",
-   "privacy": "public",
-   "views": 48,
-   "likes": 2,
    "comments": 1
   },
   {
    "id": "YlMH5Y6K9KI",
    "title": "Kann Plaque in den Herzgefäßen schrumpfen? Neue Studie #Shorts",
    "published": "2026-11-16T18:45:22Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 48,
    "likes": 0,
    "comments": 1
@@ -297,7 +306,7 @@
    "id": "miSHmAanHIw",
    "title": "„Zombiezellen“ entfernen? Wo die Senolytika-Forschung steht #Shorts",
    "published": "2026-11-16T02:10:52Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 47,
    "likes": 2,
    "comments": 1
@@ -393,6 +402,24 @@
    "comments": 0
   },
   {
+   "id": "lPKaNqOdtmU",
+   "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
+   "published": "2026-11-19T17:00:11Z",
+   "privacy": "public",
+   "views": 34,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "lPKaNqOdtmU",
+   "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
+   "published": "2026-11-19T17:00:11Z",
+   "privacy": "public",
+   "views": 34,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "4Nukwn3XuUA",
    "title": "Operiert bald ein Roboter allein? Was KI im OP heute kann #Shorts",
    "published": "2026-11-26T18:30:16Z",
@@ -411,39 +438,12 @@
    "comments": 1
   },
   {
-   "id": "lPKaNqOdtmU",
-   "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
-   "published": "2026-11-19T17:00:11Z",
-   "privacy": "public",
-   "views": 32,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "lPKaNqOdtmU",
-   "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
-   "published": "2026-11-19T17:00:11Z",
-   "privacy": "public",
-   "views": 32,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "pcgk5kRVvWM",
    "title": "Erkennt KI Hautkrebs? Studie, Gerät und Apps im Check #Shorts",
    "published": "2026-11-02T06:31:34Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 32,
    "likes": 3,
-   "comments": 0
-  },
-  {
-   "id": "JjxPYQ5GyqU",
-   "title": "Der erste Lasereingriff am Menschen – New York 1961 #Shorts",
-   "published": "2026-11-08T11:31:49Z",
-   "privacy": "public",
-   "views": 30,
-   "likes": 2,
    "comments": 0
   },
   {
@@ -451,9 +451,18 @@
    "title": "Abnehmspritze gegen Knieschmerzen? Was 2 große Studien zeigen #Shorts",
    "published": "2026-11-28T15:30:18Z",
    "privacy": "public",
-   "views": 29,
+   "views": 30,
    "likes": 1,
    "comments": 1
+  },
+  {
+   "id": "JjxPYQ5GyqU",
+   "title": "Der erste Lasereingriff am Menschen – New York 1961 #Shorts",
+   "published": "2026-11-08T11:31:49Z",
+   "privacy": "unlisted",
+   "views": 30,
+   "likes": 2,
+   "comments": 0
   },
   {
    "id": "EwAzIVuYBHQ",
@@ -469,7 +478,7 @@
    "title": "Arztbesuch 2031: Was sich in 5 Jahren ändert – und was nicht #Shorts",
    "published": "2026-11-29T12:30:01Z",
    "privacy": "public",
-   "views": 26,
+   "views": 27,
    "likes": 1,
    "comments": 1
   },
@@ -478,7 +487,7 @@
    "title": "Laser-Haarentfernung für immer? Was „dauerhaft“ wirklich heißt #Shorts",
    "published": "2026-11-26T15:30:10Z",
    "privacy": "public",
-   "views": 26,
+   "views": 25,
    "likes": 1,
    "comments": 1
   },
@@ -510,6 +519,15 @@
    "comments": 0
   },
   {
+   "id": "9ETFlnxaBiE",
+   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
+   "published": "2026-11-30T12:30:23Z",
+   "privacy": "public",
+   "views": 22,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "QRBxawNKu9c",
    "title": "Wie viel Krafttraining verlängert das Leben? 90 Minuten pro Woche #Shorts",
    "published": "2026-11-28T09:30:25Z",
@@ -528,6 +546,33 @@
    "comments": 1
   },
   {
+   "id": "B9_s2Z8z4S8",
+   "title": "Fleck weglasern? Warum KI die Hautärztin nicht ersetzt #Shorts",
+   "published": "2026-11-30T18:30:25Z",
+   "privacy": "public",
+   "views": 21,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
+   "privacy": "public",
+   "views": 21,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "r-SqnsR4zGA",
+   "title": "Älter werden = abbauen? Fast jeder Zweite über 65 legt zu #Shorts",
+   "published": "2026-11-28T12:30:32Z",
+   "privacy": "public",
+   "views": 21,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "iVfDYVimeVE",
    "title": "Was verrät ein EKG mit KI? #Shorts",
    "published": "2026-10-31T22:15:52Z",
@@ -537,11 +582,20 @@
    "comments": 0
   },
   {
-   "id": "r-SqnsR4zGA",
-   "title": "Älter werden = abbauen? Fast jeder Zweite über 65 legt zu #Shorts",
-   "published": "2026-11-28T12:30:32Z",
+   "id": "LFFoj5FSb6Q",
+   "title": "Medizin 2051: Wer pflegt die Hochbetagten? Zukunft der Medizin, Teil 4 #Shorts",
+   "published": "2026-11-30T15:30:34Z",
    "privacy": "public",
    "views": 20,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "Ycba2z7O9vM",
+   "title": "Erkennt KI Hautkrebs? Was Apps und Geräte wirklich können #Shorts",
+   "published": "2026-12-01T12:30:15Z",
+   "privacy": "public",
+   "views": 19,
    "likes": 1,
    "comments": 1
   },
@@ -591,24 +645,6 @@
    "comments": 0
   },
   {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 16,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "hHw6Z1Ar-YI",
-   "title": "Findet KI Brustkrebs früher? Zwei große Studien im Check #Shorts",
-   "published": "2026-11-17T17:00:13Z",
-   "privacy": "public",
-   "views": 16,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "hHw6Z1Ar-YI",
    "title": "Findet KI Brustkrebs früher? Zwei große Studien im Check #Shorts",
    "published": "2026-11-17T17:00:13Z",
@@ -645,15 +681,6 @@
    "comments": 1
   },
   {
-   "id": "wNSmHkzgLXw",
-   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
-   "published": "2026-11-17T18:45:30Z",
-   "privacy": "unlisted",
-   "views": 13,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "O4uUA9HzUps",
    "title": "Eine Infusion gegen hohes Cholesterin? Gen-Editierung VERVE-102 #Shorts",
    "published": "2026-11-04T17:06:46Z",
@@ -672,29 +699,20 @@
    "comments": 0
   },
   {
-   "id": "BODIZySgPuQ",
-   "title": "Grapefruit und Tabletten: Warum Abstand nicht hilft #Shorts",
-   "published": "2026-11-25T18:30:00Z",
+   "id": "hmb6PIMXIEI",
+   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
+   "published": "2026-11-29T15:30:04Z",
    "privacy": "public",
    "views": 12,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "9ETFlnxaBiE",
-   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
-   "published": "2026-11-30T12:30:23Z",
+   "id": "BODIZySgPuQ",
+   "title": "Grapefruit und Tabletten: Warum Abstand nicht hilft #Shorts",
+   "published": "2026-11-25T18:30:00Z",
    "privacy": "public",
-   "views": 11,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "hmb6PIMXIEI",
-   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
-   "published": "2026-11-29T15:30:04Z",
-   "privacy": "public",
-   "views": 11,
+   "views": 12,
    "likes": 1,
    "comments": 1
   },
@@ -715,6 +733,15 @@
    "views": 11,
    "likes": 0,
    "comments": 0
+  },
+  {
+   "id": "9MfWAF1seOU",
+   "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
+   "published": "2026-12-01T15:30:12Z",
+   "privacy": "public",
+   "views": 10,
+   "likes": 3,
+   "comments": 1
   },
   {
    "id": "dgiZXMRXwHk",
@@ -744,12 +771,12 @@
    "comments": 1
   },
   {
-   "id": "waTSYVtvsLI",
-   "title": "ChatGPT als Arzt? Was Chatbots bei Gesundheitsfragen können #Shorts",
-   "published": "2026-11-18T17:00:27Z",
+   "id": "vaPjGQy5d1U",
+   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
+   "published": "2026-11-26T09:30:11Z",
    "privacy": "public",
-   "views": 10,
-   "likes": 0,
+   "views": 9,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -780,24 +807,6 @@
    "comments": 0
   },
   {
-   "id": "vaPjGQy5d1U",
-   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
-   "published": "2026-11-26T09:30:11Z",
-   "privacy": "public",
-   "views": 8,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "B9_s2Z8z4S8",
-   "title": "Fleck weglasern? Warum KI die Hautärztin nicht ersetzt #Shorts",
-   "published": "2026-11-30T18:30:25Z",
-   "privacy": "public",
-   "views": 7,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "Eu7rPH-mZFQ",
    "title": "Die KI hört beim Arzt mit? #Shorts",
    "published": "2026-10-31T22:13:43Z",
@@ -805,15 +814,6 @@
    "views": 7,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "LFFoj5FSb6Q",
-   "title": "Medizin 2051: Wer pflegt die Hochbetagten? Zukunft der Medizin, Teil 4 #Shorts",
-   "published": "2026-11-30T15:30:34Z",
-   "privacy": "public",
-   "views": 6,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "VlAWTK_F2NM",
@@ -852,9 +852,45 @@
    "comments": 0
   },
   {
-   "id": "1twb0RzNmgU",
-   "title": "„Zombiezellen“ entfernen gegen das Altern? Was Studien zeigen #Shorts",
-   "published": "2026-12-01T07:48:20Z",
+   "id": "fOsxYEWW6R0",
+   "title": "Macht Laser Krebs? Was wirklich dahintersteckt #Shorts",
+   "published": "2026-12-02T08:09:45Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "9ZQV_ZDPkSc",
+   "title": "Hunde als Vorreiter: Kommt das erste Langlebigkeits-Medikament? #Shorts",
+   "published": "2026-11-16T15:16:35Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "oMo8bE1cPAo",
+   "title": "Wenn KI sich irrt: 4 belegte Risiken in der Medizin #Shorts",
+   "published": "2026-11-16T15:16:31Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "7O3i9bnEU3E",
+   "title": "Älter werden heißt nicht abbauen: Fast jeder Zweite über 65 legt zu #Shorts",
+   "published": "2026-11-16T15:16:28Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Uv_vZu7DBuw",
+   "title": "Faust gegen Zähne: Warum die Wunde gefährlich ist #Shorts",
+   "published": "2026-11-16T15:16:24Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
