@@ -628,6 +628,10 @@
     "comment_done": true
   },
   "remake_45_laserkrebs": {
-    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca"
+    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca",
+    "video_id": "fOsxYEWW6R0",
+    "uploaded_at": "2026-12-02T08:09:47+00:00",
+    "title": "Macht Laser Krebs? Was wirklich dahintersteckt #Shorts",
+    "publish_at": "2026-12-02T09:30:00Z"
   }
 }
