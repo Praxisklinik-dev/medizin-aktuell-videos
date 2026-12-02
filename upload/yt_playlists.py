@@ -43,8 +43,13 @@ def main():
                     "snippet": {"title": pl["title"], "description": pl["description"], "defaultLanguage": "de"},
                     "status": {"privacyStatus": "public"}}).execute()["id"]
             inside, tok = set(), None
-            while True:
-                r = yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50, pageToken=tok).execute()
+            while pl["title"] in have:  # neue Playlists sind sofort leer (Liste liefert anfangs 404)
+                try:
+                    r = yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50, pageToken=tok).execute()
+                except HttpError as e:
+                    if e.resp.status == 404:
+                        break
+                    raise
                 inside |= {i["contentDetails"]["videoId"] for i in r.get("items", [])}
                 tok = r.get("nextPageToken")
                 if not tok:
