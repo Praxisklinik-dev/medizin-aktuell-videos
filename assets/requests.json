@@ -1552,5 +1552,29 @@
   "query": "laser optics laboratory infrared",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "kimed_molekuel",
+  "query": "molecule model chemistry ball and stick",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "kimed_forschung",
+  "query": "scientist laboratory pipette research",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "kimed_computer",
+  "query": "computer data screen server",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "kimed_lungenfunktion",
+  "query": "spirometry lung function test",
+  "kind": "photo",
+  "n": 12
  }
 ]
