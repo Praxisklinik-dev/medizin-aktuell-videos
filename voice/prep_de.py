@@ -76,6 +76,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Hautkrebsfälle": "Hautkrebs-Fälle", "Hautkrebs": "Haut-Krebs", "Pigmentfleck": "Pigment-Fleck", "Kosmetikstudio": "Kosmetik-Studio", "Krebszellen": "Krebs-Zellen", "Praxisalltag": "Praxis-Alltag", "Bildtests": "Bild-Tests", "Frühform": "Früh-Form",
     # Neuauflage Nr. 41 Senolytika / Zombiezellen (01.12.2026)
     "Zombiezellen": "Zombie-Zellen", "Entzündungssignale": "Entzündungs-Signale", "Biomarker": "Bio-Marker", "Nahrungsergänzungsmitteln": "Nahrungs-Ergänzungs-Mitteln", "Selbstversuche": "Selbst-Versuche", "Knochenabbau": "Knochen-Abbau", "Knochenbildung": "Knochen-Bildung",
+    # Neuauflage Nr. 48 EKG mit KI (02.12.2026)
+    "Herzultraschall": "Herz-Ultraschall", "Pumpfunktion": "Pump-Funktion",
     # Neuauflage Nr. 45 Laser und Krebs (02.12.2026)
     "UV-Licht": "U-Vau-Licht", "Fallserie": "Fall-Serie", "krebserregend": "krebs-erregend", "Röntgenstrahlen": "Röntgen-Strahlen", "Laserlicht": "Laser-Licht", "Hautlaser": "Haut-Laser", "Infrarotlicht": "Infrarot-Licht",
     "Wärmesäulen": "Wärme-Säulen", "Oberhaut": "Ober-Haut", "lichtgeschädigter": "licht-geschädigter", "Hautschicht": "Haut-Schicht",
