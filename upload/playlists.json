@@ -1,0 +1,21 @@
+{
+ "channel_description": "Medizin verständlich erklärt: neue Studien kurz eingeordnet, Mythen im Check, Laser-Medizin, KI in der Medizin und die Zukunft der Medizin – jeden Tag neue Shorts, immer mit Quellen.\n\nMedical news made simple: new studies explained, myths checked, laser medicine, AI in medicine and the future of healthcare – new shorts every day, always with sources.\n\nWebsite: https://medizin-aktuell.eu/?utm_source=youtube&utm_medium=profil\nMedizin-Lexikon: https://medizin-aktuell.eu/medizin-lexikon/?utm_source=youtube&utm_medium=profil\nMedizin-Quiz: https://medizin-aktuell.eu/medizin-quiz/?utm_source=youtube&utm_medium=profil\nEnglish edition: https://medizin-aktuell.eu/en/?utm_source=youtube&utm_medium=profil\n\nAllgemeine Information, ersetzt keine ärztliche Beratung. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+ "playlists": [
+  {"title": "Mythos-Check", "description": "Verbreitete Gesundheitsmythen in einer Minute geprüft – was die Studien wirklich zeigen. Allgemeine Information, ersetzt keine ärztliche Beratung.",
+   "videos": ["fl_CfCA9-NI","RZ3zCQzZwDE","ZPfencLG988","KVwlYzEUJ4M"]},
+  {"title": "Geschichte des Lasers", "description": "Von Einstein bis zur Praxis: wie der Laser in die Medizin kam.",
+   "videos": ["otOew-XiRHs","9MfWAF1seOU","VlAWTK_F2NM","3rAK7ATHr7g","1Sw54r-KVI0"]},
+  {"title": "Laser-Mythen", "description": "Was Laser können und was nicht – häufige Fragen zu Haarentfernung, Pigment und Tattoo. Allgemeine Information, ersetzt keine ärztliche Beratung.",
+   "videos": ["ZGSZCPvQBC4","V7BJTvhoVbQ","Ed-FgJ2rkyA","8Zi_7i-z4DM","4Oey1JvGgc4","CwgyZB6JXJ4"]},
+  {"title": "KI in der Medizin", "description": "Was künstliche Intelligenz in Diagnose und Behandlung heute wirklich leistet – und wo sie irrt.",
+   "videos": ["GuXlh1Hf4MQ","9ETFlnxaBiE","EwAzIVuYBHQ","Ul9nHSa-kro","Ycba2z7O9vM","aMFbTNCwxf8","zQo4XoxIOGQ","4Nukwn3XuUA","lPKaNqOdtmU","pUnuLpzMxvI","_f-npAawFf8","B9_s2Z8z4S8","dgiZXMRXwHk"]},
+  {"title": "Zukunft der Medizin", "description": "Wie sich Medizin in 5, 10, 15 und 25 Jahren verändert – plus der wöchentliche Blick auf Gentherapie, KI und Langlebigkeit.",
+   "videos": ["klkqOQGULfQ","J7RirqEnNaE","p0JaOuVv9hk","LFFoj5FSb6Q","ku1NKOMX8AI","lQs3hzp5OJo"]},
+  {"title": "Länger gesund leben", "description": "Langlebigkeitsforschung nüchtern eingeordnet: was belegt ist und was (noch) nicht. Allgemeine Information, ersetzt keine ärztliche Beratung.",
+   "videos": ["1twb0RzNmgU","E75VnT62-qo","vaPjGQy5d1U","4jsI1Qryj88","hmb6PIMXIEI","QRBxawNKu9c","r-SqnsR4zGA","2KWlIXKsgMI"]},
+  {"title": "Studien kurz erklärt", "description": "Neue Studien zu Herz, Stoffwechsel und Haut in einer Minute – mit Quelle. Allgemeine Information, ersetzt keine ärztliche Beratung.",
+   "videos": ["E8b1ojpVZ3I","soQgBKySNzw","2yVAtC8_8LE","IPd7zaj1AwU","qDkWvKV3SLg","BODIZySgPuQ","O4uUA9HzUps","lUkG7ZJ5Fos"]},
+  {"title": "Hand und Notfall", "description": "Handchirurgie und Notfälle verständlich: wann es eilt und was hilft. Allgemeine Information, ersetzt keine ärztliche Beratung.",
+   "videos": ["xGP_E4xUtB4","VhWFVGMUcIo","wCZRdxnu4Oo","fqZV7TlgTwQ","UTTA6f29qRE"]}
+ ]
+}
