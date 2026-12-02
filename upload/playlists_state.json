@@ -2,110 +2,56 @@
  "playlists": {
   "Mythos-Check": {
    "id": "PLD9Kudn5Xx5o",
-   "videos": 3,
-   "added_now": [
-    "fl_CfCA9-NI",
-    "RZ3zCQzZwDE",
-    "KVwlYzEUJ4M"
-   ]
+   "videos": 4,
+   "added_now": []
   },
   "Geschichte des Lasers": {
    "id": "PLI8oi1tTKSnM",
-   "videos": 4,
+   "videos": 5,
    "added_now": [
-    "9MfWAF1seOU",
-    "VlAWTK_F2NM",
-    "3rAK7ATHr7g",
-    "1Sw54r-KVI0"
+    "otOew-XiRHs"
    ]
   },
   "Laser-Mythen": {
    "id": "PLHP3oiz-CXVU",
-   "videos": 5,
+   "videos": 6,
    "added_now": [
-    "V7BJTvhoVbQ",
-    "Ed-FgJ2rkyA",
-    "8Zi_7i-z4DM",
-    "4Oey1JvGgc4",
-    "CwgyZB6JXJ4"
+    "ZGSZCPvQBC4"
    ]
   },
   "KI in der Medizin": {
    "id": "PLUS1zperyri4",
-   "videos": 12,
+   "videos": 13,
    "added_now": [
-    "9ETFlnxaBiE",
-    "EwAzIVuYBHQ",
-    "Ul9nHSa-kro",
-    "Ycba2z7O9vM",
-    "aMFbTNCwxf8",
-    "zQo4XoxIOGQ",
-    "4Nukwn3XuUA",
-    "lPKaNqOdtmU",
-    "pUnuLpzMxvI",
-    "_f-npAawFf8",
-    "B9_s2Z8z4S8",
-    "dgiZXMRXwHk"
+    "GuXlh1Hf4MQ"
    ]
   },
   "Zukunft der Medizin": {
    "id": "PLV_xk_A0xERU",
-   "videos": 5,
+   "videos": 6,
    "added_now": [
-    "J7RirqEnNaE",
-    "p0JaOuVv9hk",
-    "LFFoj5FSb6Q",
-    "ku1NKOMX8AI",
-    "lQs3hzp5OJo"
+    "klkqOQGULfQ"
    ]
   },
   "Länger gesund leben": {
    "id": "PLK9fI6ndvs2Q",
    "videos": 8,
-   "added_now": [
-    "1twb0RzNmgU",
-    "E75VnT62-qo",
-    "vaPjGQy5d1U",
-    "4jsI1Qryj88",
-    "hmb6PIMXIEI",
-    "QRBxawNKu9c",
-    "r-SqnsR4zGA",
-    "2KWlIXKsgMI"
-   ]
+   "added_now": []
   },
   "Studien kurz erklärt": {
    "id": "PLHQqWP5Byh74",
    "videos": 8,
-   "added_now": [
-    "E8b1ojpVZ3I",
-    "soQgBKySNzw",
-    "2yVAtC8_8LE",
-    "IPd7zaj1AwU",
-    "qDkWvKV3SLg",
-    "BODIZySgPuQ",
-    "O4uUA9HzUps",
-    "lUkG7ZJ5Fos"
-   ]
+   "added_now": []
   },
   "Hand und Notfall": {
    "id": "PLKC4vdBe9uoY",
-   "videos": 4,
+   "videos": 5,
    "added_now": [
-    "VhWFVGMUcIo",
-    "wCZRdxnu4Oo",
-    "fqZV7TlgTwQ",
-    "UTTA6f29qRE"
+    "xGP_E4xUtB4"
    ]
   }
  },
  "description_set": true,
  "done": true,
- "errors": [
-  "Mythos-Check: ZPfencLG988: 503",
-  "Geschichte des Lasers: otOew-XiRHs: 409",
-  "Laser-Mythen: ZGSZCPvQBC4: 409",
-  "KI in der Medizin: GuXlh1Hf4MQ: 409",
-  "Zukunft der Medizin: klkqOQGULfQ: 409",
-  "Hand und Notfall: xGP_E4xUtB4: 409"
- ]
+ "errors": []
 }
