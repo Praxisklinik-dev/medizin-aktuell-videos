@@ -1528,5 +1528,29 @@
   "query": "sun ultraviolet sky",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "fraklaser_behandlung",
+  "query": "fractional laser skin resurfacing treatment",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "fraklaser_histologie",
+  "query": "skin histology microscope epidermis dermis",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "fraklaser_narbe",
+  "query": "acne scars skin closeup",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "fraklaser_labor",
+  "query": "laser optics laboratory infrared",
+  "kind": "photo",
+  "n": 12
  }
 ]
