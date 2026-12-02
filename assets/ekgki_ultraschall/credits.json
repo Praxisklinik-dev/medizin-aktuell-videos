@@ -1,0 +1,33 @@
+{
+ "query": "echocardiography heart ultrasound examination",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Echocardiography_%28Ultrasound_of_the_Heart%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Joseph Caballero, U.S. Navy",
+   "source": "https://commons.wikimedia.org/wiki/File:Echocardiography_(Ultrasound_of_the_Heart).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Sonographer_doing_pediatric_echocardiography.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:Sonographer_doing_pediatric_echocardiography.JPG",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/US_Army_51682_090917-A-4142B-002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "U.S. Army photo by Spc. Jazz Burney, 3rd Infantry Brigade Combat Team, 25th Infantry Division Public Affairs",
+   "source": "https://commons.wikimedia.org/wiki/File:US_Army_51682_090917-A-4142B-002.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}
