@@ -78,6 +78,7 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Zombiezellen": "Zombie-Zellen", "Entzündungssignale": "Entzündungs-Signale", "Biomarker": "Bio-Marker", "Nahrungsergänzungsmitteln": "Nahrungs-Ergänzungs-Mitteln", "Selbstversuche": "Selbst-Versuche", "Knochenabbau": "Knochen-Abbau", "Knochenbildung": "Knochen-Bildung",
     # Neuauflage Nr. 45 Laser und Krebs (02.12.2026)
     "UV-Licht": "U-Vau-Licht", "Fallserie": "Fall-Serie", "krebserregend": "krebs-erregend", "Röntgenstrahlen": "Röntgen-Strahlen", "Laserlicht": "Laser-Licht", "Hautlaser": "Haut-Laser", "Infrarotlicht": "Infrarot-Licht",
+    "Wärmesäulen": "Wärme-Säulen", "Oberhaut": "Ober-Haut", "lichtgeschädigter": "licht-geschädigter", "Hautschicht": "Haut-Schicht",
 }
 
 def year(m):
