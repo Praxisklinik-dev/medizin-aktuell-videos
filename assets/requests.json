@@ -1666,5 +1666,29 @@
   "query": "ureteroscopy",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "augtrut_truthahn",
+  "query": "wild turkey bird",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "augtrut_lasik",
+  "query": "LASIK eye surgery",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "augtrut_mikroskop",
+  "query": "laboratory microscope",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "augtrut_laserlabor",
+  "query": "excimer laser",
+  "kind": "photo",
+  "n": 10
  }
 ]
