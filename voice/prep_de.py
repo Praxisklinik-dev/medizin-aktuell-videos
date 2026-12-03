@@ -85,6 +85,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     # Neuauflage Nr. 48 EKG mit KI (02.12.2026)
     "Herzultraschall": "Herz-Ultraschall", "Pumpfunktion": "Pump-Funktion",
     # Neuauflage Nr. 45 Laser und Krebs (02.12.2026)
+    # Neuauflage Nr. 52 KI-Notizen (03.12.2026)
+    "Los Angeles": "Loss Ändschelis", "Burnout-Werte": "Börn-aut-Werte", "Burnout": "Börn-aut", "Sprachmodell": "Sprach-Modell", "Patientenkontakten": "Patienten-Kontakten",
     "UV-Licht": "U-Vau-Licht", "Fallserie": "Fall-Serie", "krebserregend": "krebs-erregend", "Röntgenstrahlen": "Röntgen-Strahlen", "Laserlicht": "Laser-Licht", "Hautlaser": "Haut-Laser", "Infrarotlicht": "Infrarot-Licht",
     "Wärmesäulen": "Wärme-Säulen", "Oberhaut": "Ober-Haut", "lichtgeschädigter": "licht-geschädigter", "Hautschicht": "Haut-Schicht",
 }
