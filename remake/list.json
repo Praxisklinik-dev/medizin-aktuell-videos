@@ -617,6 +617,22 @@
       "views_at_plan": 2,
       "nr": 63,
       "status": "offen"
+    },
+    {
+      "art": "neu",
+      "nr": 65,
+      "status": "offen",
+      "old_id": "",
+      "old_title": "Obanyaki, Imagawayaki, Taiyaki: Japans runder Bohnenkuchen und seine Verwandten in Ostasien",
+      "artikel_de": "https://medizin-aktuell.eu/obanyaki-imagawayaki/",
+      "artikel_en": "https://medizin-aktuell.eu/en/obanyaki-imagawayaki/",
+      "post_ids": [
+        20589,
+        20591
+      ],
+      "hinweis": "NEUER Short zu neuem Beitrag (Auftrag Dr. Atalay 03.12.): Inhalt nur aus 20589 (DE) / 20591 (EN) inkl. Quellen; neutral, keine Firmen- oder Markenwerbung, keine Gesundheitsversprechen. Fotos NUR aus assets/oban_imagawayaki, oban_taiyaki, oban_bungeoppang, oban_streetfood mit Lizenz CC0, Public domain oder CC BY (KEIN CC BY-SA); Urheber in die Beschreibung. Upload erst, wenn 20589/20591 veröffentlicht sind (geplant ab 04.12.2026 nach Prüfung obanyaki.de). Upload-Eintrag OHNE replaces. Danach Short im Muster von 15399/15401 (figure.ma-short mit srcdoc, Untertitel mit KI-Stimmen-Hinweis DE bzw. EN) direkt vor <h3>Quellen</h3> in 20589 bzw. vor <h3>Sources</h3> in 20591 einfügen (wp_replace_in_post, expected_count 1). Niemals nach einer leeren old_id suchen oder ersetzen.",
+      "datum": "2026-12-03",
+      "new_key": "remake_65_obanyaki"
     }
   ]
 }
