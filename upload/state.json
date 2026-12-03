@@ -686,6 +686,10 @@
     "comment_done": true
   },
   "remake_52_ki_notizen": {
-    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca"
+    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca",
+    "video_id": "oQ5BHHTvJAE",
+    "uploaded_at": "2026-12-03T16:53:49+00:00",
+    "title": "KI schreibt beim Arzt mit: Was bringt das wirklich? #Shorts",
+    "publish_at": "2026-12-03T18:30:00Z"
   }
 }
