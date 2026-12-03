@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-02T08:33Z",
+ "stand": "2026-12-03T08:40Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 5,
- "aufrufe_gesamt": 2401,
+ "aufrufe_gesamt": 2495,
  "videos_gesamt": 67,
  "videos": [
   {
@@ -13,6 +13,15 @@
    "views": 315,
    "likes": 3,
    "comments": 0
+  },
+  {
+   "id": "E8b1ojpVZ3I",
+   "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
+   "published": "2026-12-01T18:30:07Z",
+   "privacy": "public",
+   "views": 219,
+   "likes": 4,
+   "comments": 1
   },
   {
    "id": "fl_CfCA9-NI",
@@ -33,20 +42,11 @@
    "comments": 1
   },
   {
-   "id": "E8b1ojpVZ3I",
-   "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
-   "published": "2026-12-01T18:30:07Z",
-   "privacy": "public",
-   "views": 145,
-   "likes": 4,
-   "comments": 1
-  },
-  {
    "id": "GuXlh1Hf4MQ",
    "title": "Was verrät ein EKG mit KI? Herzschwäche & Vorhofflimmern #Shorts",
    "published": "2026-11-21T12:30:02Z",
    "privacy": "public",
-   "views": 119,
+   "views": 121,
    "likes": 1,
    "comments": 1
   },
@@ -55,7 +55,7 @@
    "title": "Hyaluronsäure trinken für schönere Haut? Was die Placebo-Studie wirklich zeigt #Shorts",
    "published": "2026-11-26T12:30:05Z",
    "privacy": "public",
-   "views": 113,
+   "views": 114,
    "likes": 1,
    "comments": 1
   },
@@ -87,6 +87,15 @@
    "comments": 1
   },
   {
+   "id": "Ul9nHSa-kro",
+   "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
+   "published": "2026-11-23T12:30:12Z",
+   "privacy": "public",
+   "views": 87,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "QWOaZuI1oe8",
    "title": "Kann KI Krebs im Gewebe erkennen? KI in der Pathologie #Shorts",
    "published": "2026-11-08T17:07:18Z",
@@ -94,15 +103,6 @@
    "views": 87,
    "likes": 0,
    "comments": 0
-  },
-  {
-   "id": "Ul9nHSa-kro",
-   "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
-   "published": "2026-11-23T12:30:12Z",
-   "privacy": "public",
-   "views": 86,
-   "likes": 0,
-   "comments": 1
   },
   {
    "id": "fqZV7TlgTwQ",
@@ -127,8 +127,17 @@
    "title": "„Zombiezellen“ entfernen gegen das Altern? Was Studien zeigen #Shorts",
    "published": "2026-12-01T09:30:16Z",
    "privacy": "public",
-   "views": 74,
+   "views": 78,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "VhWFVGMUcIo",
+   "title": "Handgelenk-Schmerz ausschalten, Beweglichkeit behalten? #Shorts",
+   "published": "2026-11-30T09:30:02Z",
+   "privacy": "public",
+   "views": 71,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -138,6 +147,15 @@
    "privacy": "public",
    "views": 71,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "wCZRdxnu4Oo",
+   "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
+   "published": "2026-11-24T18:30:31Z",
+   "privacy": "public",
+   "views": 67,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -159,29 +177,11 @@
    "comments": 0
   },
   {
-   "id": "VhWFVGMUcIo",
-   "title": "Handgelenk-Schmerz ausschalten, Beweglichkeit behalten? #Shorts",
-   "published": "2026-11-30T09:30:02Z",
-   "privacy": "public",
-   "views": 64,
-   "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "wCZRdxnu4Oo",
-   "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
-   "published": "2026-11-24T18:30:31Z",
-   "privacy": "public",
-   "views": 63,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "8Zi_7i-z4DM",
    "title": "Tattoo komplett weglasern? Was wirklich möglich ist #Shorts",
    "published": "2026-11-22T18:30:14Z",
    "privacy": "public",
-   "views": 59,
+   "views": 60,
    "likes": 1,
    "comments": 1
   },
@@ -222,6 +222,15 @@
    "comments": 1
   },
   {
+   "id": "E75VnT62-qo",
+   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
+   "published": "2026-11-25T12:30:11Z",
+   "privacy": "public",
+   "views": 54,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "5tKJOMuN_lc",
    "title": "Plasmaaustausch gegen das Altern? Die erste Placebo-Studie #Shorts",
    "published": "2026-11-16T00:35:44Z",
@@ -243,15 +252,6 @@
    "id": "xGP_E4xUtB4",
    "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
    "published": "2026-11-29T09:30:13Z",
-   "privacy": "public",
-   "views": 53,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "E75VnT62-qo",
-   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
-   "published": "2026-11-25T12:30:11Z",
    "privacy": "public",
    "views": 53,
    "likes": 1,
@@ -315,17 +315,8 @@
    "id": "4Oey1JvGgc4",
    "title": "Verursacht Laser Krebs? Laser-Mythen im Check #Shorts",
    "published": "2026-11-19T11:30:39Z",
-   "privacy": "public",
-   "views": 43,
-   "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "4Oey1JvGgc4",
-   "title": "Verursacht Laser Krebs? Laser-Mythen im Check #Shorts",
-   "published": "2026-11-19T11:30:39Z",
-   "privacy": "public",
-   "views": 43,
+   "privacy": "unlisted",
+   "views": 44,
    "likes": 2,
    "comments": 1
   },
@@ -411,15 +402,6 @@
    "comments": 1
   },
   {
-   "id": "lPKaNqOdtmU",
-   "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
-   "published": "2026-11-19T17:00:11Z",
-   "privacy": "public",
-   "views": 34,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "4Nukwn3XuUA",
    "title": "Operiert bald ein Roboter allein? Was KI im OP heute kann #Shorts",
    "published": "2026-11-26T18:30:16Z",
@@ -483,11 +465,47 @@
    "comments": 1
   },
   {
+   "id": "2KWlIXKsgMI",
+   "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
+   "published": "2026-11-27T12:30:08Z",
+   "privacy": "public",
+   "views": 25,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "ZGSZCPvQBC4",
    "title": "Laser-Haarentfernung für immer? Was „dauerhaft“ wirklich heißt #Shorts",
    "published": "2026-11-26T15:30:10Z",
    "privacy": "public",
    "views": 25,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "Ycba2z7O9vM",
+   "title": "Erkennt KI Hautkrebs? Was Apps und Geräte wirklich können #Shorts",
+   "published": "2026-12-01T12:30:15Z",
+   "privacy": "public",
+   "views": 24,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "B9_s2Z8z4S8",
+   "title": "Fleck weglasern? Warum KI die Hautärztin nicht ersetzt #Shorts",
+   "published": "2026-11-30T18:30:25Z",
+   "privacy": "public",
+   "views": 24,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
+   "privacy": "public",
+   "views": 24,
    "likes": 1,
    "comments": 1
   },
@@ -504,17 +522,8 @@
    "id": "1Sw54r-KVI0",
    "title": "Nur winzige Punkte behandeln – fraktionierte Laser und die Gegenwart #Shorts",
    "published": "2026-11-11T11:32:05Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 24,
-   "likes": 2,
-   "comments": 0
-  },
-  {
-   "id": "00yXBBJCV18",
-   "title": "Erfindet KI neue Medikamente? #Shorts",
-   "published": "2026-10-31T22:17:39Z",
-   "privacy": "public",
-   "views": 23,
    "likes": 2,
    "comments": 0
   },
@@ -523,9 +532,18 @@
    "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
    "published": "2026-11-30T12:30:23Z",
    "privacy": "public",
-   "views": 22,
+   "views": 23,
    "likes": 1,
    "comments": 1
+  },
+  {
+   "id": "00yXBBJCV18",
+   "title": "Erfindet KI neue Medikamente? #Shorts",
+   "published": "2026-10-31T22:17:39Z",
+   "privacy": "unlisted",
+   "views": 23,
+   "likes": 2,
+   "comments": 0
   },
   {
    "id": "QRBxawNKu9c",
@@ -533,33 +551,6 @@
    "published": "2026-11-28T09:30:25Z",
    "privacy": "public",
    "views": 22,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "2KWlIXKsgMI",
-   "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
-   "published": "2026-11-27T12:30:08Z",
-   "privacy": "public",
-   "views": 22,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "B9_s2Z8z4S8",
-   "title": "Fleck weglasern? Warum KI die Hautärztin nicht ersetzt #Shorts",
-   "published": "2026-11-30T18:30:25Z",
-   "privacy": "public",
-   "views": 21,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 21,
    "likes": 1,
    "comments": 1
   },
@@ -576,7 +567,7 @@
    "id": "iVfDYVimeVE",
    "title": "Was verrät ein EKG mit KI? #Shorts",
    "published": "2026-10-31T22:15:52Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 21,
    "likes": 1,
    "comments": 0
@@ -587,15 +578,6 @@
    "published": "2026-11-30T15:30:34Z",
    "privacy": "public",
    "views": 20,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "Ycba2z7O9vM",
-   "title": "Erkennt KI Hautkrebs? Was Apps und Geräte wirklich können #Shorts",
-   "published": "2026-12-01T12:30:15Z",
-   "privacy": "public",
-   "views": 19,
    "likes": 1,
    "comments": 1
   },
@@ -681,6 +663,15 @@
    "comments": 1
   },
   {
+   "id": "ku1NKOMX8AI",
+   "title": "Zukunft der Medizin, Folge 1: Gen-Editing, KI-Krebsdiagnostik & Exoskelett",
+   "published": "2026-11-14T09:52:05Z",
+   "privacy": "public",
+   "views": 13,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "O4uUA9HzUps",
    "title": "Eine Infusion gegen hohes Cholesterin? Gen-Editierung VERVE-102 #Shorts",
    "published": "2026-11-04T17:06:46Z",
@@ -697,6 +688,24 @@
    "views": 13,
    "likes": 4,
    "comments": 0
+  },
+  {
+   "id": "hgEkAIFhqaQ",
+   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
+   "published": "2026-12-02T18:30:07Z",
+   "privacy": "public",
+   "views": 12,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "9MfWAF1seOU",
+   "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
+   "published": "2026-12-01T15:30:12Z",
+   "privacy": "public",
+   "views": 12,
+   "likes": 3,
+   "comments": 1
   },
   {
    "id": "hmb6PIMXIEI",
@@ -717,15 +726,6 @@
    "comments": 1
   },
   {
-   "id": "ku1NKOMX8AI",
-   "title": "Zukunft der Medizin, Folge 1: Gen-Editing, KI-Krebsdiagnostik & Exoskelett",
-   "published": "2026-11-14T09:52:05Z",
-   "privacy": "public",
-   "views": 11,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "J7RirqEnNaE",
    "title": "Krankheiten erkennen, bevor sie ausbrechen? Medizin 2036 #Shorts",
    "published": "2026-11-05T17:01:47Z",
@@ -733,15 +733,6 @@
    "views": 11,
    "likes": 0,
    "comments": 0
-  },
-  {
-   "id": "9MfWAF1seOU",
-   "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
-   "published": "2026-12-01T15:30:12Z",
-   "privacy": "public",
-   "views": 10,
-   "likes": 3,
-   "comments": 1
   },
   {
    "id": "dgiZXMRXwHk",
@@ -762,6 +753,15 @@
    "comments": 1
   },
   {
+   "id": "vaPjGQy5d1U",
+   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
+   "published": "2026-11-26T09:30:11Z",
+   "privacy": "public",
+   "views": 10,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "waTSYVtvsLI",
    "title": "ChatGPT als Arzt? Was Chatbots bei Gesundheitsfragen können #Shorts",
    "published": "2026-11-18T17:00:27Z",
@@ -771,12 +771,12 @@
    "comments": 1
   },
   {
-   "id": "vaPjGQy5d1U",
-   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
-   "published": "2026-11-26T09:30:11Z",
+   "id": "QxwEa9k9jvg",
+   "title": "Nur winzige Punkte lasern? So wirkt der fraktionierte Laser #Shorts",
+   "published": "2026-12-02T12:30:07Z",
    "privacy": "public",
    "views": 9,
-   "likes": 1,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -814,6 +814,15 @@
    "views": 7,
    "likes": 2,
    "comments": 0
+  },
+  {
+   "id": "3cvyIXJp6HM",
+   "title": "Medikament aus der KI? Wie weit es wirklich ist #Shorts",
+   "published": "2026-12-02T15:30:38Z",
+   "privacy": "public",
+   "views": 5,
+   "likes": 0,
+   "comments": 1
   },
   {
    "id": "VlAWTK_F2NM",
@@ -854,7 +863,34 @@
   {
    "id": "fOsxYEWW6R0",
    "title": "Macht Laser Krebs? Was wirklich dahintersteckt #Shorts",
-   "published": "2026-12-02T08:09:45Z",
+   "published": "2026-12-02T09:30:10Z",
+   "privacy": "public",
+   "views": 1,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "yAX0K9zuwvU",
+   "title": "Vermeidbar: Masern, Ebola, Cholera – was Ärzte ohne Grenzen meldet #Shorts",
+   "published": "2026-12-03T08:39:41Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "U1vJ6WeRjpA",
+   "title": "Medizin 2051: Versorgung für Hochbetagte – Zukunft der Medizin, Teil 4 #Shorts",
+   "published": "2026-11-16T15:16:42Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "4g71iBxDb5g",
+   "title": "Handgelenk-Schmerz ausschalten, Gelenk behalten? #Shorts",
+   "published": "2026-11-16T15:16:38Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
