@@ -1594,5 +1594,29 @@
     "query": "general practitioner patient consultation",
     "kind": "photo",
     "n": 12
+  },
+  {
+    "key": "oban_imagawayaki",
+    "query": "Imagawayaki",
+    "kind": "photo",
+    "n": 10
+  },
+  {
+    "key": "oban_taiyaki",
+    "query": "Taiyaki",
+    "kind": "photo",
+    "n": 10
+  },
+  {
+    "key": "oban_bungeoppang",
+    "query": "Bungeoppang",
+    "kind": "photo",
+    "n": 10
+  },
+  {
+    "key": "oban_streetfood",
+    "query": "Japanese street food stall",
+    "kind": "photo",
+    "n": 10
   }
 ]
