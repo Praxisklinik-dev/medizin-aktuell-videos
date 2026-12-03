@@ -1,0 +1,96 @@
+{
+ "query": "Taiyaki",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Taiyaki_005.jpg/1920px-Taiyaki_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ocdp",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiyaki_005.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Taiyaki_tomoean.jpg/1920px-Taiyaki_tomoean.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "lazy fri13th",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiyaki_tomoean.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Taiyaki_-_sweet_beanpaste_filled_fish_waffle.jpg/1920px-Taiyaki_-_sweet_beanpaste_filled_fish_waffle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jon Åslund",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiyaki_-_sweet_beanpaste_filled_fish_waffle.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Taiyaki_%40_Kichijoji.jpg/1920px-Taiyaki_%40_Kichijoji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Guilhem Vellut",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiyaki_@_Kichijoji.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Fresh_taiyaki_from_the_oven.jpg/1920px-Fresh_taiyaki_from_the_oven.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "mikezu",
+   "source": "https://commons.wikimedia.org/wiki/File:Fresh_taiyaki_from_the_oven.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Taiyaki_ingredients.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "GeoO",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiyaki_ingredients.png",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Taiyaki_Japanese_Fish-shaped_Cake_-_Kitokito_2025-09-23.jpg/1920px-Taiyaki_Japanese_Fish-shaped_Cake_-_Kitokito_2025-09-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Andy Li",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiyaki_Japanese_Fish-shaped_Cake_-_Kitokito_2025-09-23.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Half-eaten_Taiyaki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Hajime NAKANO",
+   "source": "https://commons.wikimedia.org/wiki/File:Half-eaten_Taiyaki.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Taiyaki_Japanese_Fish-shaped_Cake_%28cut_in_half%29_-_Kitokito_2025-09-23.jpg/1920px-Taiyaki_Japanese_Fish-shaped_Cake_%28cut_in_half%29_-_Kitokito_2025-09-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Andy Li",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiyaki_Japanese_Fish-shaped_Cake_(cut_in_half)_-_Kitokito_2025-09-23.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Taiyaki_003.jpg/1920px-Taiyaki_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ocdp",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiyaki_003.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}

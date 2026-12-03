@@ -1,0 +1,96 @@
+{
+ "query": "Imagawayaki",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Imagawayaki_001.jpg/1920px-Imagawayaki_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ocdp",
+   "source": "https://commons.wikimedia.org/wiki/File:Imagawayaki_001.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Imagawayaki_002.jpg/1920px-Imagawayaki_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ocdp",
+   "source": "https://commons.wikimedia.org/wiki/File:Imagawayaki_002.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Imagawayaki_003.jpg/1920px-Imagawayaki_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ocdp",
+   "source": "https://commons.wikimedia.org/wiki/File:Imagawayaki_003.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/2016-12-18_a_street_vendor_making_Imagawayaki%2C_in_Taiwan.jpg/1920px-2016-12-18_a_street_vendor_making_Imagawayaki%2C_in_Taiwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "測鏡者",
+   "source": "https://commons.wikimedia.org/wiki/File:2016-12-18_a_street_vendor_making_Imagawayaki,_in_Taiwan.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2010-02-18_Imagawayaki_vendor_in_Tainan%2C_Taiwan.jpg/1920px-2010-02-18_Imagawayaki_vendor_in_Tainan%2C_Taiwan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "eazytraveler",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-02-18_Imagawayaki_vendor_in_Tainan,_Taiwan.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/2010-02-18_Imagawayaki_vendor_in_Tainan%2C_Taiwan_01.jpg/1920px-2010-02-18_Imagawayaki_vendor_in_Tainan%2C_Taiwan_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "eazytraveler",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-02-18_Imagawayaki_vendor_in_Tainan,_Taiwan_01.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Higiriyaki_20240511.jpg/1920px-Higiriyaki_20240511.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "CT-May",
+   "source": "https://commons.wikimedia.org/wiki/File:Higiriyaki_20240511.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/%E4%BB%8A%E5%B7%9D%E7%84%BC%E3%81%8D3%E5%80%8B%E3%83%91%E3%83%83%E3%82%AF_-_2.jpg/1920px-%E4%BB%8A%E5%B7%9D%E7%84%BC%E3%81%8D3%E5%80%8B%E3%83%91%E3%83%83%E3%82%AF_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Kyu3a",
+   "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%8A%E5%B7%9D%E7%84%BC%E3%81%8D3%E5%80%8B%E3%83%91%E3%83%83%E3%82%AF_-_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Dorayaki_Jakarta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Taman Renyah",
+   "source": "https://commons.wikimedia.org/wiki/File:Dorayaki_Jakarta.jpg",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Gozasoro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Tomomarusan",
+   "source": "https://commons.wikimedia.org/wiki/File:Gozasoro.JPG",
+   "license": "CC BY 2.5",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "query": "Japanese street food stall",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Street_stall_in_Japan_11.jpg/1920px-Street_stall_in_Japan_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Corpse Reviver",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_stall_in_Japan_11.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Street_stall_in_Japan_13.jpg/1920px-Street_stall_in_Japan_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Corpse Reviver",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_stall_in_Japan_13.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Street_stall_in_Japan_10.jpg/1920px-Street_stall_in_Japan_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Corpse Reviver",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_stall_in_Japan_10.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Street_stall_in_Japan_12.jpg/1920px-Street_stall_in_Japan_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Corpse Reviver",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_stall_in_Japan_12.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Street_stall_in_Japan_09.jpg/1920px-Street_stall_in_Japan_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Corpse Reviver",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_stall_in_Japan_09.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2008-07-01_Food_stall_in_Tokyo.jpg/1920px-2008-07-01_Food_stall_in_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Maksym Kozlenko",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-07-01_Food_stall_in_Tokyo.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Asakusa_street_stall_in_1946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Kōji Morooka",
+   "source": "https://commons.wikimedia.org/wiki/File:Asakusa_street_stall_in_1946.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Street_tea-stall_in_Varanasi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Yusuke Kawasaki from Tokyo, Japan",
+   "source": "https://commons.wikimedia.org/wiki/File:Street_tea-stall_in_Varanasi.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Unmanned_vegetable_stall_in_Fujikawaguchiko%2C_Japan.jpg/1920px-Unmanned_vegetable_stall_in_Fujikawaguchiko%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "GiveMeMollusks",
+   "source": "https://commons.wikimedia.org/wiki/File:Unmanned_vegetable_stall_in_Fujikawaguchiko,_Japan.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Gu_Choki_Pan%27s_stall_at_SH%C5%8CTENGAI_Pan-Asian_Market%2C_Lower_Stable_Street%2C_London_2025-09-18.jpg/1920px-Gu_Choki_Pan%27s_stall_at_SH%C5%8CTENGAI_Pan-Asian_Market%2C_Lower_Stable_Street%2C_London_2025-09-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Andy Li",
+   "source": "https://commons.wikimedia.org/wiki/File:Gu_Choki_Pan%27s_stall_at_SH%C5%8CTENGAI_Pan-Asian_Market,_Lower_Stable_Street,_London_2025-09-18.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
