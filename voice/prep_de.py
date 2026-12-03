@@ -18,6 +18,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Patientenakte": "Patienten-Akte", "Ersteinschätzung": "Erst-Einschätzung", "Bewegungsmangel": "Bewegungs-Mangel", "vorformulieren": "vor-formulieren",
     # Neuauflage Nr. 49 Ärzte ohne Grenzen (03.12.2026)
     "Darfur": "Dar-fur", "Dnipro": "Dni-pro", "Masernfälle": "Masern-Fälle", "Kühlkette": "Kühl-Kette", "Gesundheitseinrichtungen": "Gesundheits-Einrichtungen", "Südsudan": "Süd-Sudan", "Cholera": "Kolera", "Gesundheitswesen": "Gesundheits-Wesen",
+    # Neuauflage Nr. 50 Augenlaser & Steinlaser (03.12.2026)
+    "Augenlasern": "Augen-Lasern", "Kamerabildern": "Kamera-Bildern", "Nierenstein": "Nieren-Stein", "Steinart": "Stein-Art",
     # Neuauflage Nr. 2 Laser-Geschichte (21.11.2026)
     "Maiman": "Mei-män", "Maser": "Meiser",
     # Neuauflage Nr. 3 EKG mit KI (21.11.2026)
