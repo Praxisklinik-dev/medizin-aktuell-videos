@@ -1642,5 +1642,29 @@
   "query": "hospital ward Africa",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "augstein_iris",
+  "query": "human eye iris close-up",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "augstein_spaltlampe",
+  "query": "slit lamp eye examination",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "augstein_nierenstein",
+  "query": "kidney stone",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "augstein_endoskop",
+  "query": "ureteroscopy",
+  "kind": "photo",
+  "n": 10
  }
 ]
