@@ -1690,5 +1690,29 @@
   "query": "excimer laser",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "kinotiz_sprechstunde",
+  "query": "doctor patient consultation",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kinotiz_tastatur",
+  "query": "doctor typing computer",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kinotiz_mikrofon",
+  "query": "smartphone voice recording",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kinotiz_akte",
+  "query": "medical records paperwork",
+  "kind": "photo",
+  "n": 10
  }
 ]
