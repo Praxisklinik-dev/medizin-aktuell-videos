@@ -1,0 +1,96 @@
+{
+ "query": "doctor typing computer",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Doctor_working_at_a_desk_using_a_computer_mouse_and_keyboard_in_a_medical_office_setting.jpg/1920px-Doctor_working_at_a_desk_using_a_computer_mouse_and_keyboard_in_a_medical_office_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Shixart1985",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_working_at_a_desk_using_a_computer_mouse_and_keyboard_in_a_medical_office_setting.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Doctor_Who_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "leandro mazzochi",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_Who_(13).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Doctor_and_librarian_working_with_PDQ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Bill Branson (Photographer)",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_and_librarian_working_with_PDQ.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/BamanPiderman-DoctorWho%28pumkin%29.jpg/1920px-BamanPiderman-DoctorWho%28pumkin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "ViSobari",
+   "source": "https://commons.wikimedia.org/wiki/File:BamanPiderman-DoctorWho(pumkin).jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Doctor_Lilian_Cooper_and_Josephine_Bedford%2C_Ostrovo%2C_Serbian_Macedonia._c.1916_or_1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Agnes Elizabeth Lloyd Bennett, (1872-1960)",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_Lilian_Cooper_and_Josephine_Bedford,_Ostrovo,_Serbian_Macedonia._c.1916_or_1917.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Doctor_reviewing_pdq.jpg/1920px-Doctor_reviewing_pdq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ernie Branson (Photographer)",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_reviewing_pdq.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/The_Doctor%2C_Alfred_Newman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Parliamentary_character_sketches,_1896.jpg: Albert Vyvyan Hunt (1854-1929)\nderivative work: Schwede66",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Doctor,_Alfred_Newman.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/A_bush_saw_doctor_sharpening_a_cross-cut_saw_for_use_in_logging%2C_near_Piha._ATLIB_283182.png/1920px-A_bush_saw_doctor_sharpening_a_cross-cut_saw_for_use_in_logging%2C_near_Piha._ATLIB_283182.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Godber, Albert Percy, 1875-1949",
+   "source": "https://commons.wikimedia.org/wiki/File:A_bush_saw_doctor_sharpening_a_cross-cut_saw_for_use_in_logging,_near_Piha._ATLIB_283182.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/A_Word_of_Comfort2.jpg/1920px-A_Word_of_Comfort2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dent William, fl. 1783-1793, publisher.",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Word_of_Comfort2.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg/1920px-Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Rembrandt",
+   "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
