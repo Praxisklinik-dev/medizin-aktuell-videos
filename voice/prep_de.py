@@ -20,6 +20,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Darfur": "Dar-fur", "Dnipro": "Dni-pro", "Masernfälle": "Masern-Fälle", "Kühlkette": "Kühl-Kette", "Gesundheitseinrichtungen": "Gesundheits-Einrichtungen", "Südsudan": "Süd-Sudan", "Cholera": "Kolera", "Gesundheitswesen": "Gesundheits-Wesen",
     # Neuauflage Nr. 50 Augenlaser & Steinlaser (03.12.2026)
     "Augenlasern": "Augen-Lasern", "Kamerabildern": "Kamera-Bildern", "Nierenstein": "Nieren-Stein", "Steinart": "Stein-Art",
+    # Neuauflage Nr. 51 Augenlasern & Truthahn (03.12.2026)
+    "IBM": "I-B-M", "LASIK": "Lasik", "Thanksgiving": "Sänks-giving", "Truthahnknorpel": "Truthahn-Knorpel", "Femtosekundenlaser": "Femto-Sekunden-Laser", "SMILE": "Smail", "Laborunfall": "Labor-Unfall", "Gewebelinse": "Gewebe-Linse", "Laserlicht": "Laser-Licht",
     # Neuauflage Nr. 2 Laser-Geschichte (21.11.2026)
     "Maiman": "Mei-män", "Maser": "Meiser",
     # Neuauflage Nr. 3 EKG mit KI (21.11.2026)
