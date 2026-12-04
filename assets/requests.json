@@ -1762,5 +1762,23 @@
   "query": "colon polyp",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mammoki_radiologie",
+  "query": "radiologist reading images monitor",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "mammoki_monitor",
+  "query": "medical imaging workstation computer screen",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "mammoki_frauen",
+  "query": "middle-aged women walking together outdoors",
+  "kind": "photo",
+  "n": 8
  }
 ]
