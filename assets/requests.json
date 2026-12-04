@@ -1780,5 +1780,23 @@
   "query": "women walking",
   "kind": "photo",
   "n": 8
+ },
+ {
+  "key": "mammoki2_radiologe",
+  "query": "radiologist",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "mammoki2_arbeitsplatz",
+  "query": "radiology workstation",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "mammoki2_frauen",
+  "query": "women walking",
+  "kind": "photo",
+  "n": 8
  }
 ]
