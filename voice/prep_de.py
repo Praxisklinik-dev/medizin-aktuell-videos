@@ -89,6 +89,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Los Angeles": "Loss Ändschelis", "Burnout-Werte": "Börn-aut-Werte", "Burnout": "Börn-aut", "Sprachmodell": "Sprach-Modell", "Patientenkontakten": "Patienten-Kontakten",
     "UV-Licht": "U-Vau-Licht", "Fallserie": "Fall-Serie", "krebserregend": "krebs-erregend", "Röntgenstrahlen": "Röntgen-Strahlen", "Laserlicht": "Laser-Licht", "Hautlaser": "Haut-Laser", "Infrarotlicht": "Infrarot-Licht",
     "Wärmesäulen": "Wärme-Säulen", "Oberhaut": "Ober-Haut", "lichtgeschädigter": "licht-geschädigter", "Hautschicht": "Haut-Schicht",
+    # Neuauflage Nr. 53 Gen-Editierung gegen Cholesterin (04.12.2026)
+    "DNA-Baustein": "De-En-A-Baustein", "DNA": "De-En-A", "Basen-Editor": "Basen-Editor", "Gen-Editierung": "Gen-Editierung", "Infusionsreaktionen": "Infusions-Reaktionen", "Kontrollgruppe": "Kontroll-Gruppe", "Cholesterinsenker": "Cholesterin-Senker",
 }
 
 def year(m):
