@@ -1798,5 +1798,29 @@
   "query": "women walking",
   "kind": "photo",
   "n": 8
+ },
+ {
+  "key": "m2036_bluttest",
+  "query": "blood test tubes",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "m2036_bakterien",
+  "query": "bacteria petri dish",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "m2036_impfstoff",
+  "query": "vaccine research laboratory",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "m2036_vorsorge",
+  "query": "doctor patient consultation",
+  "kind": "photo",
+  "n": 8
  }
 ]
