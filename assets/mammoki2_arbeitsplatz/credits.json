@@ -1,0 +1,33 @@
+{
+ "query": "radiology workstation",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/PACS_server_in_a_radiology_department.png/1920px-PACS_server_in_a_radiology_department.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ratib, O., Roduit, N., Nidup, D. et al.",
+   "source": "https://commons.wikimedia.org/wiki/File:PACS_server_in_a_radiology_department.png",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/CT_Brain_Scan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Goleisureintl",
+   "source": "https://commons.wikimedia.org/wiki/File:CT_Brain_Scan.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/MALS-12_Marines_train_in_MOPP_gear_%289708424%29.jpg/1920px-MALS-12_Marines_train_in_MOPP_gear_%289708424%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Marine Corps photo by Cpl. Dahkareo Pritchett",
+   "source": "https://commons.wikimedia.org/wiki/File:MALS-12_Marines_train_in_MOPP_gear_(9708424).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}
