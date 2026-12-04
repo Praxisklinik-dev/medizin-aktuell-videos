@@ -698,7 +698,8 @@
     "video_id": "BqJK_JADKGA",
     "uploaded_at": "2026-12-04T03:23:25+00:00",
     "title": "Obanyaki: Japans runder Bohnenkuchen erklärt #Shorts",
-    "publish_at": "2026-12-04T10:30:00Z"
+    "publish_at": "2026-12-04T10:30:00Z",
+    "comment_done": true
   },
   "remake_53_gen_editierung_cholesterin": {
     "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca",
@@ -708,5 +709,11 @@
     "publish_at": "2026-12-04T09:30:00Z",
     "replaced_done": true,
     "comment_done": true
+  },
+  "remake_54_ki_darmspiegelung": {
+    "video_id": "kZAH1l_UHTk",
+    "uploaded_at": "2026-12-04T10:58:06+00:00",
+    "title": "Findet KI bei der Darmspiegelung mehr Polypen? Die überraschende Kehrseite #Shorts",
+    "publish_at": "2026-12-04T12:30:00Z"
   }
 }
