@@ -1,0 +1,51 @@
+{
+ "query": "colonoscopy procedure",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/CSIRO_ScienceImage_11130_CSIROs_colonoscopy_simulator_developed_using_the_latest_computer_gaming_technology.jpg/1920px-CSIRO_ScienceImage_11130_CSIROs_colonoscopy_simulator_developed_using_the_latest_computer_gaming_technology.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "division, CSIRO",
+   "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_11130_CSIROs_colonoscopy_simulator_developed_using_the_latest_computer_gaming_technology.jpg",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Vegetable_Particle_from_Colonoscopy_%284685539290%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Ed Uthman from Houston, TX, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Particle_from_Colonoscopy_(4685539290).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Partnership_in_Practice-_U_S_%2C_Panamanian_Gastro_Teams_Tackle_Backlog_Together_%289335558%29.jpg/1920px-Partnership_in_Practice-_U_S_%2C_Panamanian_Gastro_Teams_Tackle_Backlog_Together_%289335558%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Air Force photo by Andrea Jenkins",
+   "source": "https://commons.wikimedia.org/wiki/File:Partnership_in_Practice-_U_S_,_Panamanian_Gastro_Teams_Tackle_Backlog_Together_(9335558).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Partnership_in_Practice-_U_S_%2C_Panamanian_Gastro_Teams_Tackle_Backlog_Together_%289335563%29.jpg/1920px-Partnership_in_Practice-_U_S_%2C_Panamanian_Gastro_Teams_Tackle_Backlog_Together_%289335563%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Air Force photo by Andrea Jenkins",
+   "source": "https://commons.wikimedia.org/wiki/File:Partnership_in_Practice-_U_S_,_Panamanian_Gastro_Teams_Tackle_Backlog_Together_(9335563).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Partnership_in_Practice-_U_S_%2C_Panamanian_Gastro_Teams_Tackle_Backlog_Together_%289335551%29.jpg/1920px-Partnership_in_Practice-_U_S_%2C_Panamanian_Gastro_Teams_Tackle_Backlog_Together_%289335551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Air Force photo by Andrea Jenkins",
+   "source": "https://commons.wikimedia.org/wiki/File:Partnership_in_Practice-_U_S_,_Panamanian_Gastro_Teams_Tackle_Backlog_Together_(9335551).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  }
+ ]
+}
