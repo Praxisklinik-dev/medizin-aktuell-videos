@@ -1738,5 +1738,29 @@
   "query": "blood sample tube laboratory",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "polyp_koloskopie",
+  "query": "colonoscopy procedure",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "polyp_monitor",
+  "query": "endoscopy monitor screen",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "polyp_ki",
+  "query": "artificial intelligence computer screen",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "polyp_darm",
+  "query": "colon polyp",
+  "kind": "photo",
+  "n": 10
  }
 ]
