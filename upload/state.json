@@ -719,6 +719,10 @@
     "comment_done": true
   },
   "remake_55_ki_mammographie_praim": {
-    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca"
+    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca",
+    "video_id": "ztB1sbm7HYo",
+    "uploaded_at": "2026-12-04T14:05:16+00:00",
+    "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
+    "publish_at": "2026-12-04T15:30:00Z"
   }
 }
