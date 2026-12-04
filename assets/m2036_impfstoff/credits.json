@@ -1,0 +1,24 @@
+{
+ "query": "vaccine research laboratory",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/COVID-19_vaccine_in_NIAID_lab_freezer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "National Institute of Allergy and Infectious Diseases (NIAID), NIH",
+   "source": "https://commons.wikimedia.org/wiki/File:COVID-19_vaccine_in_NIAID_lab_freezer.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Laboratory_technician_inoculates_eggs_in_the_process_of_producing_rabies_vaccine_-_Iran.jpg/1920px-Laboratory_technician_inoculates_eggs_in_the_process_of_producing_rabies_vaccine_-_Iran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "USAID, Historical Archive",
+   "source": "https://commons.wikimedia.org/wiki/File:Laboratory_technician_inoculates_eggs_in_the_process_of_producing_rabies_vaccine_-_Iran.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}
