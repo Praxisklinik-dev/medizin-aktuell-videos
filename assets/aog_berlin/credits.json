@@ -1,0 +1,96 @@
+{
+ "query": "Berlin Spree skyline",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Mitte_June_2023_01.jpg/1920px-Berlin_Mitte_June_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "ArildV",
+   "source": "https://commons.wikimedia.org/wiki/File:Berlin_Mitte_June_2023_01.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Die_Spree_und_Berlin_zwischen_Tag_und_Nacht.jpg/1920px-Die_Spree_und_Berlin_zwischen_Tag_und_Nacht.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "abbilder",
+   "source": "https://commons.wikimedia.org/wiki/File:Die_Spree_und_Berlin_zwischen_Tag_und_Nacht.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/River_Spree_Berlin_Germany.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Nemracc",
+   "source": "https://commons.wikimedia.org/wiki/File:River_Spree_Berlin_Germany.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Friedrichshain_by_night%2C_Berlin%2C_July_10th%2C_2025_-_1_Spree_River_and_TV_Tower.jpg/1920px-Friedrichshain_by_night%2C_Berlin%2C_July_10th%2C_2025_-_1_Spree_River_and_TV_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Plaksie",
+   "source": "https://commons.wikimedia.org/wiki/File:Friedrichshain_by_night,_Berlin,_July_10th,_2025_-_1_Spree_River_and_TV_Tower.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Berlin_skyline_from_Reichstag_dome.JPG/1920px-Berlin_skyline_from_Reichstag_dome.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Tanweer Morshed",
+   "source": "https://commons.wikimedia.org/wiki/File:Berlin_skyline_from_Reichstag_dome.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Berlin-Fernsehturm-24-Spree-Rotes_Rathaus-2016-gje.jpg/1920px-Berlin-Fernsehturm-24-Spree-Rotes_Rathaus-2016-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gerd Eichmann",
+   "source": "https://commons.wikimedia.org/wiki/File:Berlin-Fernsehturm-24-Spree-Rotes_Rathaus-2016-gje.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Berlin-Fernsehturm-26-Spree-Rotes_Rathaus-2016-gje.jpg/1920px-Berlin-Fernsehturm-26-Spree-Rotes_Rathaus-2016-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gerd Eichmann",
+   "source": "https://commons.wikimedia.org/wiki/File:Berlin-Fernsehturm-26-Spree-Rotes_Rathaus-2016-gje.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Berlin-Fernsehturm-22-Spree-Rotes_Rathaus-2016-gje.jpg/1920px-Berlin-Fernsehturm-22-Spree-Rotes_Rathaus-2016-gje.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gerd Eichmann",
+   "source": "https://commons.wikimedia.org/wiki/File:Berlin-Fernsehturm-22-Spree-Rotes_Rathaus-2016-gje.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sonnenuntergang_an_der_Spree%2C_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Ansgar Koreng",
+   "source": "https://commons.wikimedia.org/wiki/File:Sonnenuntergang_an_der_Spree,_Berlin.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Spree_am_Abend_20140626_7.jpg/1920px-Spree_am_Abend_20140626_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Sebastian Rittau",
+   "source": "https://commons.wikimedia.org/wiki/File:Spree_am_Abend_20140626_7.jpg",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
