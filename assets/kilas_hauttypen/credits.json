@@ -1,0 +1,96 @@
+{
+ "query": "hands different skin tones",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/VINCENTyoung3_4_Farben.jpg/1920px-VINCENTyoung3_4_Farben.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Vincent Systems",
+   "source": "https://commons.wikimedia.org/wiki/File:VINCENTyoung3_4_Farben.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Matching_Set.jpg/1920px-Matching_Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Katherine Getchell",
+   "source": "https://commons.wikimedia.org/wiki/File:Matching_Set.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Multicultural_leadership.jpg/1920px-Multicultural_leadership.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Majocardenasa",
+   "source": "https://commons.wikimedia.org/wiki/File:Multicultural_leadership.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Infrared_HDR_Garden_of_the_Gods_Colorado_Springs_Colorado._%283684468734%29.jpg/1920px-Infrared_HDR_Garden_of_the_Gods_Colorado_Springs_Colorado._%283684468734%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "David from Colorado Springs, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Infrared_HDR_Garden_of_the_Gods_Colorado_Springs_Colorado._(3684468734).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Infrared_St_Andrew%27s_church_Brinton_Norfolk_%282991927430%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "David from Colorado Springs, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Infrared_St_Andrew%27s_church_Brinton_Norfolk_(2991927430).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Infrared_HDR_St_Peter%27s_church_Guestwick_Norfolk_%283433996681%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "David from Colorado Springs, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Infrared_HDR_St_Peter%27s_church_Guestwick_Norfolk_(3433996681).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Poinsettia_Infrared_HDR_at_F8_%286977677027%29.jpg/1920px-Poinsettia_Infrared_HDR_at_F8_%286977677027%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "David from Colorado Springs, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Poinsettia_Infrared_HDR_at_F8_(6977677027).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Infrared_HDR_St_Peter%27s_church_Melton_Constable_Norfolk_%283490538783%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "David from Colorado Springs, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Infrared_HDR_St_Peter%27s_church_Melton_Constable_Norfolk_(3490538783).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Infrared_HDR_Garden_of_the_Gods_Colorado_%282832826527%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "David from Colorado Springs, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:Infrared_HDR_Garden_of_the_Gods_Colorado_(2832826527).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/HDR_Infrared_San_Antonio_Texas_River_Walk_%282852696646%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "David from Colorado Springs, United States",
+   "source": "https://commons.wikimedia.org/wiki/File:HDR_Infrared_San_Antonio_Texas_River_Walk_(2852696646).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
