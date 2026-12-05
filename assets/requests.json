@@ -1870,5 +1870,23 @@
   "query": "general practitioner patient consultation",
   "kind": "photo",
   "n": 8
+ },
+ {
+  "key": "netzki_retinopathie",
+  "query": "diabetic retinopathy fundus",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "netzki_auge",
+  "query": "human eye close up iris",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "netzki_kamera",
+  "query": "fundus camera retinal imaging",
+  "kind": "photo",
+  "n": 10
  }
 ]
