@@ -1,0 +1,78 @@
+{
+ "query": "person using smartphone",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Smartphone_use_at_railway_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Rawpixel.com",
+   "source": "https://commons.wikimedia.org/wiki/File:Smartphone_use_at_railway_station.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Man_using_smartphone_outdoors.jpg/1920px-Man_using_smartphone_outdoors.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Bhullargraphic",
+   "source": "https://commons.wikimedia.org/wiki/File:Man_using_smartphone_outdoors.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Smartphone_Use.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Océanos y dados",
+   "source": "https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Person_looking_at_smartphone_in_the_dark_%282%29.jpg/1920px-Person_looking_at_smartphone_in_the_dark_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Japanexperterna.se from Japan",
+   "source": "https://commons.wikimedia.org/wiki/File:Person_looking_at_smartphone_in_the_dark_(2).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Abraham_Lincoln_using_a_smartphone_%28anachronism%29.jpg/1920px-Abraham_Lincoln_using_a_smartphone_%28anachronism%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dennis Sylvester Hurd",
+   "source": "https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_using_a_smartphone_(anachronism).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Person_photographing_sunset_with_a_smartphone_%282018%29.jpg/1920px-Person_photographing_sunset_with_a_smartphone_%282018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Debraj. Maji",
+   "source": "https://commons.wikimedia.org/wiki/File:Person_photographing_sunset_with_a_smartphone_(2018).jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Woman_sitting_near_the_Cais_das_Colunas_and_using_her_smartphone%2C_Pra%C3%A7a_do_Com%C3%A9rcio%2C_Lisbon%2C_Portugal_julesvernex2.jpg/1920px-Woman_sitting_near_the_Cais_das_Colunas_and_using_her_smartphone%2C_Pra%C3%A7a_do_Com%C3%A9rcio%2C_Lisbon%2C_Portugal_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jules Verne Times Two",
+   "source": "https://commons.wikimedia.org/wiki/File:Woman_sitting_near_the_Cais_das_Colunas_and_using_her_smartphone,_Pra%C3%A7a_do_Com%C3%A9rcio,_Lisbon,_Portugal_julesvernex2.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Man_using_smartphone%2C_Passeio_das_T%C3%A1gides%2C_Parque_das_Na%C3%A7%C3%B5es%2C_Lisbon%2C_Portugal_julesvernex2.jpg/1920px-Man_using_smartphone%2C_Passeio_das_T%C3%A1gides%2C_Parque_das_Na%C3%A7%C3%B5es%2C_Lisbon%2C_Portugal_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jules Verne Times Two",
+   "source": "https://commons.wikimedia.org/wiki/File:Man_using_smartphone,_Passeio_das_T%C3%A1gides,_Parque_das_Na%C3%A7%C3%B5es,_Lisbon,_Portugal_julesvernex2.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  }
+ ]
+}
