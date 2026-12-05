@@ -1846,5 +1846,29 @@
   "query": "ambulance emergency",
   "kind": "photo",
   "n": 8
+ },
+ {
+  "key": "netzki_fundus",
+  "query": "fundus photograph retina",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "netzki_untersuchung",
+  "query": "eye examination ophthalmologist",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "netzki_blutzucker",
+  "query": "blood glucose meter diabetes",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "netzki_hausarzt",
+  "query": "general practitioner patient consultation",
+  "kind": "photo",
+  "n": 8
  }
 ]
