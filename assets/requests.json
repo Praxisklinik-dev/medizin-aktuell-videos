@@ -1912,5 +1912,35 @@
   "query": "artificial intelligence computer screen",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "aog_einsatz",
+  "query": "medical tent humanitarian aid",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "aog_bonn",
+  "query": "Bonn Rhine city view",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "aog_logistik",
+  "query": "humanitarian aid supplies warehouse boxes",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "aog_bruessel",
+  "query": "Brussels city skyline",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "aog_klinik",
+  "query": "field hospital nurse patient Africa",
+  "kind": "photo",
+  "n": 10
  }
 ]
