@@ -93,6 +93,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "DNA-Baustein": "De-En-A-Baustein", "DNA": "De-En-A", "Basen-Editor": "Basen-Editor", "Gen-Editierung": "Gen-Editierung", "Infusionsreaktionen": "Infusions-Reaktionen", "Kontrollgruppe": "Kontroll-Gruppe", "Cholesterinsenker": "Cholesterin-Senker",
     # Neuauflage Nr. 54 KI bei der Darmspiegelung (04.12.2026)
     "Krebsvorstufe": "Krebs-Vorstufe", "Krebsvorsorgen": "Krebs-Vorsorgen", "Beobachtungsstudie": "Beobachtungs-Studie", "Trefferquote": "Treffer-Quote",
+    # Neuauflage Nr. 57 ChatGPT als Arzt (05.12.2026)
+    "chatten": "tschätten", "Geburtsdatum": "Geburts-Datum",
 }
 
 def year(m):
