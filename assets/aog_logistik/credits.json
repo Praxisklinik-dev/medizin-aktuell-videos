@@ -1,0 +1,24 @@
+{
+ "query": "humanitarian aid supplies warehouse boxes",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/US_Navy_080811-N-2821G-133_Culinary_Specialist_2nd_Class_Paul_Thomas%2C_assigned_to_Commander%2C_Task_Force_%28CTF%29_43%2C_labels_a_box_of_Project_Handclasp_humanitarian_aid_supplies_before_storing_it_in_the_CTF-43_warehouse.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Navy photo by Mass Communication Specialist 3rd Class Alan Gragg",
+   "source": "https://commons.wikimedia.org/wiki/File:US_Navy_080811-N-2821G-133_Culinary_Specialist_2nd_Class_Paul_Thomas,_assigned_to_Commander,_Task_Force_(CTF)_43,_labels_a_box_of_Project_Handclasp_humanitarian_aid_supplies_before_storing_it_in_the_CTF-43_warehouse.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/US_Navy_050916-N-1512O-055_Canadian_Sailors_assigned_to_the_patrol_frigate_HMCS_Toronto_%28FFH_333%29_sort_boxes_of_relief_supplies_at_a_Salvation_Army_warehouse_managed_by_the_Federal_Emergency_Management_Agency_%28FEMA%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Navy photo by Photographer’s Mate Airman Apprentice Stephen Oleksiak",
+   "source": "https://commons.wikimedia.org/wiki/File:US_Navy_050916-N-1512O-055_Canadian_Sailors_assigned_to_the_patrol_frigate_HMCS_Toronto_(FFH_333)_sort_boxes_of_relief_supplies_at_a_Salvation_Army_warehouse_managed_by_the_Federal_Emergency_Management_Agency_(FEMA).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}

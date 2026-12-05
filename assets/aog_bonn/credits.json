@@ -1,0 +1,96 @@
+{
+ "query": "Bonn Rhine city view",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Bonn%2C_Sterntor_--_2020_--_6505.jpg/1920px-Bonn%2C_Sterntor_--_2020_--_6505.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Sterntor_--_2020_--_6505.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Langer_Eugen%2C_Bonn%2C_June_2018.jpg/1920px-Langer_Eugen%2C_Bonn%2C_June_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Martin Falbisoner",
+   "source": "https://commons.wikimedia.org/wiki/File:Langer_Eugen,_Bonn,_June_2018.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bonn%2C_Beethoven-Denkmal_--_2020_--_6513.jpg/1920px-Bonn%2C_Beethoven-Denkmal_--_2020_--_6513.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Beethoven-Denkmal_--_2020_--_6513.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Bonn%2C_Sterntor_--_2020_--_6510.jpg/1920px-Bonn%2C_Sterntor_--_2020_--_6510.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Sterntor_--_2020_--_6510.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Bonn%2C_Altes_Abgeordnetenhochhaus_--_2017_--_2113.jpg/1920px-Bonn%2C_Altes_Abgeordnetenhochhaus_--_2017_--_2113.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Altes_Abgeordnetenhochhaus_--_2017_--_2113.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bonn%2C_Beuel_--_2016_--_4201.jpg/1920px-Bonn%2C_Beuel_--_2016_--_4201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Beuel_--_2016_--_4201.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/A_view_of_the_Rhine_and_Bonn_from_the_observation_platform_at_the_Drachenfels_mountain_%282022%29.jpg/1920px-A_view_of_the_Rhine_and_Bonn_from_the_observation_platform_at_the_Drachenfels_mountain_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "OnwardToThePast",
+   "source": "https://commons.wikimedia.org/wiki/File:A_view_of_the_Rhine_and_Bonn_from_the_observation_platform_at_the_Drachenfels_mountain_(2022).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Bonn%2C_Heerstra%C3%9Fe_--_2020_--_6484.jpg/1920px-Bonn%2C_Heerstra%C3%9Fe_--_2020_--_6484.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Heerstra%C3%9Fe_--_2020_--_6484.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bonn%2C_Sterntor_--_2020_--_6507.jpg/1920px-Bonn%2C_Sterntor_--_2020_--_6507.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Sterntor_--_2020_--_6507.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Bonn%2C_Alter_Friedhof%2C_Grabst%C3%A4tte_-Clason-_--_2018_--_0861.jpg/1920px-Bonn%2C_Alter_Friedhof%2C_Grabst%C3%A4tte_-Clason-_--_2018_--_0861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonn,_Alter_Friedhof,_Grabst%C3%A4tte_-Clason-_--_2018_--_0861.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
