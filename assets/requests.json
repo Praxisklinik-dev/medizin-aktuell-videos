@@ -1888,5 +1888,29 @@
   "query": "fundus camera retinal imaging",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "kilas_roboter",
+  "query": "robotic arm laboratory",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kilas_laser",
+  "query": "laser skin treatment dermatology",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kilas_hauttypen",
+  "query": "hands different skin tones",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kilas_ki",
+  "query": "artificial intelligence computer screen",
+  "kind": "photo",
+  "n": 10
  }
 ]
