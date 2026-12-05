@@ -1942,5 +1942,17 @@
   "query": "field hospital nurse patient Africa",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "aog_berlin",
+  "query": "Berlin Spree skyline",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "aog_online",
+  "query": "laptop video conference home",
+  "kind": "photo",
+  "n": 10
  }
 ]
