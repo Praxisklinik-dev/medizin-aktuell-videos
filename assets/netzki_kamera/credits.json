@@ -1,0 +1,24 @@
+{
+ "query": "fundus camera retinal imaging",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Retinal_camera.jpg/1920px-Retinal_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jason Ruck (User:Jason7825)",
+   "source": "https://commons.wikimedia.org/wiki/File:Retinal_camera.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/MacularDegenerationFundus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Tmhlee",
+   "source": "https://commons.wikimedia.org/wiki/File:MacularDegenerationFundus.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}
