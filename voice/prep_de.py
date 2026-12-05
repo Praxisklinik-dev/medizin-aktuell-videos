@@ -92,6 +92,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     # Neuauflage Nr. 53 Gen-Editierung gegen Cholesterin (04.12.2026)
     "DNA-Baustein": "De-En-A-Baustein", "DNA": "De-En-A", "Basen-Editor": "Basen-Editor", "Gen-Editierung": "Gen-Editierung", "Infusionsreaktionen": "Infusions-Reaktionen", "Kontrollgruppe": "Kontroll-Gruppe", "Cholesterinsenker": "Cholesterin-Senker",
     # Neuauflage Nr. 54 KI bei der Darmspiegelung (04.12.2026)
+    # Neuauflage Nr. 58 KI prüft die Netzhaut (05.12.2026)
+    "Hausarztpraxis": "Hausarzt-Praxis", "Zulassungsstudien": "Zulassungs-Studien", "behandlungsbedürftigen": "behandlungs-bedürftigen", "Diabetes-Schäden": "Diabetes-Schäden",
     "Krebsvorstufe": "Krebs-Vorstufe", "Krebsvorsorgen": "Krebs-Vorsorgen", "Beobachtungsstudie": "Beobachtungs-Studie", "Trefferquote": "Treffer-Quote",
     # Neuauflage Nr. 57 ChatGPT als Arzt (05.12.2026)
     "chatten": "tschätten", "Geburtsdatum": "Geburts-Datum",
