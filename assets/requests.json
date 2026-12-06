@@ -2116,5 +2116,29 @@
   "query": "biosafety level 4 laboratory positive pressure suit",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "fleischzucker_steak",
+  "query": "raw beef steak meat",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "fleischzucker_lamm",
+  "query": "lamb chops meat butcher",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "fleischzucker_blutzucker",
+  "query": "blood glucose meter test",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "fleischzucker_huelsen",
+  "query": "lentils beans legumes chicken fish healthy food",
+  "kind": "photo",
+  "n": 10
  }
 ]
