@@ -102,6 +102,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     # Neuauflage Nr. 61 KI hört beim Arzt mit (06.12.2026)
     "Gesprächsaufnahmen": "Gesprächs-Aufnahmen", "Schreibarbeit": "Schreib-Arbeit", "Sprach-KI": "Sprach-Ka-I",
     # Neuauflage Nr. 59 KI am Laser – was kann sie wirklich? (05.12.2026)
+    # Neuauflage Nr. 63 Rotes Fleisch und Diabetes / Neu5Gc (06.12.2026)
+    "Neu5Gc": "Neu-fünf-Ge-Ze", "Typ-2-Diabetes": "Typ-zwei-Diabetes", "Lammfleisch": "Lamm-Fleisch", "Rindfleisch": "Rind-Fleisch", "Insulinresistenz": "Insulin-Resistenz", "Hülsenfrüchte": "Hülsen-Früchte", "Säugetiere": "Säuge-Tiere",
     "Hautärzte": "Haut-Ärzte", "Lasereinstellungen": "Laser-Einstellungen", "Pulsdauer": "Puls-Dauer", "Laser-Roboter": "Laser-Roboter", "KI-Laser": "Ka-I-Laser",
 }
 
