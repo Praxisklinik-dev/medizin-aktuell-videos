@@ -1,0 +1,96 @@
+{
+ "query": "laser hair removal",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Laser-hair-removal-face-ama-regenerative-medicine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Amaregenmed (Alice Pien, MD)",
+   "source": "https://commons.wikimedia.org/wiki/File:Laser-hair-removal-face-ama-regenerative-medicine.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hair_removal_laser_-_Cynosure_Apogee_Elite.jpg/1920px-Hair_removal_laser_-_Cynosure_Apogee_Elite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Secretlondon",
+   "source": "https://commons.wikimedia.org/wiki/File:Hair_removal_laser_-_Cynosure_Apogee_Elite.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Dr_Braun_Performing_Laser_Hair_Removal.jpg/1920px-Dr_Braun_Performing_Laser_Hair_Removal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dr. Braun",
+   "source": "https://commons.wikimedia.org/wiki/File:Dr_Braun_Performing_Laser_Hair_Removal.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/MORI_Vision_Laser_Hair_Removal_at_Gloow_4-wave_diode_ice.webp/1920px-MORI_Vision_Laser_Hair_Removal_at_Gloow_4-wave_diode_ice.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gloow europe",
+   "source": "https://commons.wikimedia.org/wiki/File:MORI_Vision_Laser_Hair_Removal_at_Gloow_4-wave_diode_ice.webp",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Male_laser_hair_removal_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Figurestudy",
+   "source": "https://commons.wikimedia.org/wiki/File:Male_laser_hair_removal_04.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Laser-hair-removal-legs-ama-regenerative-medicine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Amaregenmed",
+   "source": "https://commons.wikimedia.org/wiki/File:Laser-hair-removal-legs-ama-regenerative-medicine.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Laser-hair-removal-legs-2-ama-regenerative-medicine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Amaregenmed",
+   "source": "https://commons.wikimedia.org/wiki/File:Laser-hair-removal-legs-2-ama-regenerative-medicine.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Laser_hair_removal_after_6_months.jpg/1920px-Laser_hair_removal_after_6_months.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Nowforever",
+   "source": "https://commons.wikimedia.org/wiki/File:Laser_hair_removal_after_6_months.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Pre_Laser_Treatment_20201112_162237.jpg/1920px-Pre_Laser_Treatment_20201112_162237.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "S23115RPyan",
+   "source": "https://commons.wikimedia.org/wiki/File:Pre_Laser_Treatment_20201112_162237.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Male_genital_laser_hair_removal_before_after.jpg/1920px-Male_genital_laser_hair_removal_before_after.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Soldatenchor",
+   "source": "https://commons.wikimedia.org/wiki/File:Male_genital_laser_hair_removal_before_after.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "query": "skin care cream application",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_%28page_2%29.jpg/1920px-Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_%28page_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "George W. Luft Co",
+   "source": "https://commons.wikimedia.org/wiki/File:Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_(page_2).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_%28page_1%29.jpg/1920px-Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_%28page_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "George W. Luft Co",
+   "source": "https://commons.wikimedia.org/wiki/File:Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_(page_1).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_%28page_3%29.jpg/1920px-Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_%28page_3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "George W. Luft Co",
+   "source": "https://commons.wikimedia.org/wiki/File:Tangee_Face_Powder_-_DPLA_-_08da22f42f776a4e1ac3b9da29f5097e_(page_3).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}
