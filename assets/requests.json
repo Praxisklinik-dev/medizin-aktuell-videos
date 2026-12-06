@@ -2026,5 +2026,35 @@
   "query": "diode laser hair removal",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "lp3_sunscreen",
+  "query": "sunscreen",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "lp3_suncream",
+  "query": "applying sunscreen",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "lp3_lotion",
+  "query": "lotion hand skin",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "lp3_laser",
+  "query": "laser treatment skin",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "lp3_dermatologist",
+  "query": "dermatologist examining skin",
+  "kind": "photo",
+  "n": 10
  }
 ]
