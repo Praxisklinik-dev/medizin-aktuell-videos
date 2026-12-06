@@ -1,0 +1,42 @@
+{
+ "query": "padlock security data",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Padlock_unlocked_%284141457002%29.jpg/1920px-Padlock_unlocked_%284141457002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Lee Haywood from Wollaton, Nottingham, England",
+   "source": "https://commons.wikimedia.org/wiki/File:Padlock_unlocked_(4141457002).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Paris%2C_Pont_de_l%E2%80%99Archev%C3%AAch%C3%A9_--_2014_--_1515.jpg/1920px-Paris%2C_Pont_de_l%E2%80%99Archev%C3%AAch%C3%A9_--_2014_--_1515.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dietmar Rabich",
+   "source": "https://commons.wikimedia.org/wiki/File:Paris,_Pont_de_l%E2%80%99Archev%C3%AAch%C3%A9_--_2014_--_1515.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lock_it_down_%284040440%29.jpeg/1920px-Lock_it_down_%284040440%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Air Force image by Tech. Sgt. David Salanitri",
+   "source": "https://commons.wikimedia.org/wiki/File:Lock_it_down_(4040440).jpeg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Agreements%2C_contracts_and_promises_%2826742442309%29.jpg/1920px-Agreements%2C_contracts_and_promises_%2826742442309%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Hernán Piñera from Marbella",
+   "source": "https://commons.wikimedia.org/wiki/File:Agreements,_contracts_and_promises_(26742442309).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  }
+ ]
+}

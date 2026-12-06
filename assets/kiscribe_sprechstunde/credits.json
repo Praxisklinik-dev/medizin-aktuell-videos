@@ -1,0 +1,96 @@
+{
+ "query": "doctor talking with patient",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Doctor_talking_with_a_patient.jpg/1920px-Doctor_talking_with_a_patient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "National Cancer Institute",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_talking_with_a_patient.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/A_doctor_and_his_patient_talking_at_cross_purposes._Coloured_Wellcome_V0010950.jpg/1920px-A_doctor_and_his_patient_talking_at_cross_purposes._Coloured_Wellcome_V0010950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_doctor_and_his_patient_talking_at_cross_purposes._Coloured_Wellcome_V0010950.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/A_doctor_and_the_wife_of_his_patient_talking_at_cross_purpos_Wellcome_V0011512.jpg/1920px-A_doctor_and_the_wife_of_his_patient_talking_at_cross_purpos_Wellcome_V0011512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_doctor_and_the_wife_of_his_patient_talking_at_cross_purpos_Wellcome_V0011512.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Middle-aged_female_doctor_talking_to_a_patient_during_a_video_consultation_at_home_in_a_cozy_setting.jpg/1920px-Middle-aged_female_doctor_talking_to_a_patient_during_a_video_consultation_at_home_in_a_cozy_setting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Shixart1985",
+   "source": "https://commons.wikimedia.org/wiki/File:Middle-aged_female_doctor_talking_to_a_patient_during_a_video_consultation_at_home_in_a_cozy_setting.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Doctor_and_couple_talking_%281%29.jpg/1920px-Doctor_and_couple_talking_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Rhoda Baer (Photographer)",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_and_couple_talking_(1).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Cartoon%3B_Doctor_trying_to_distract_patient._Wellcome_L0000775.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:Cartoon;_Doctor_trying_to_distract_patient._Wellcome_L0000775.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/A_gouty_man_talking_to_his_doctor_who_is_totally_unsympathet_Wellcome_V0011446.jpg/1920px-A_gouty_man_talking_to_his_doctor_who_is_totally_unsympathet_Wellcome_V0011446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_gouty_man_talking_to_his_doctor_who_is_totally_unsympathet_Wellcome_V0011446.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Doctor_and_couple_talking.jpg/1920px-Doctor_and_couple_talking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Rhoda Baer (Photographer)",
+   "source": "https://commons.wikimedia.org/wiki/File:Doctor_and_couple_talking.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/A_talk_with_a_patient.jpg/1920px-A_talk_with_a_patient.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Mona Hassan Abo-Abda",
+   "source": "https://commons.wikimedia.org/wiki/File:A_talk_with_a_patient.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_broker_feigning_deafness_to_avoid_paying_the_doctor_who_cu_Wellcome_V0010942.jpg/1920px-A_broker_feigning_deafness_to_avoid_paying_the_doctor_who_cu_Wellcome_V0010942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_broker_feigning_deafness_to_avoid_paying_the_doctor_who_cu_Wellcome_V0010942.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
