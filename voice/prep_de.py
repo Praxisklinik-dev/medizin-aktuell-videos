@@ -99,6 +99,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Krebsvorstufe": "Krebs-Vorstufe", "Krebsvorsorgen": "Krebs-Vorsorgen", "Beobachtungsstudie": "Beobachtungs-Studie", "Trefferquote": "Treffer-Quote",
     # Neuauflage Nr. 57 ChatGPT als Arzt (05.12.2026)
     "chatten": "tschätten", "Geburtsdatum": "Geburts-Datum",
+    # Neuauflage Nr. 61 KI hört beim Arzt mit (06.12.2026)
+    "Gesprächsaufnahmen": "Gesprächs-Aufnahmen", "Schreibarbeit": "Schreib-Arbeit", "Sprach-KI": "Sprach-Ka-I",
     # Neuauflage Nr. 59 KI am Laser – was kann sie wirklich? (05.12.2026)
     "Hautärzte": "Haut-Ärzte", "Lasereinstellungen": "Laser-Einstellungen", "Pulsdauer": "Puls-Dauer", "Laser-Roboter": "Laser-Roboter", "KI-Laser": "Ka-I-Laser",
 }
