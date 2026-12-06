@@ -1,0 +1,96 @@
+{
+ "query": "blood glucose meter test",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Accu-chek_blood_glucose_test_strips.jpg/1920px-Accu-chek_blood_glucose_test_strips.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Karl101",
+   "source": "https://commons.wikimedia.org/wiki/File:Accu-chek_blood_glucose_test_strips.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Blood_Glucose_Testing.JPG/1920px-Blood_Glucose_Testing.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "David-i98 (talk) (Uploads)",
+   "source": "https://commons.wikimedia.org/wiki/File:Blood_Glucose_Testing.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Accu-Answer_blood_glucose_meter_with_accessories.jpg/1920px-Accu-Answer_blood_glucose_meter_with_accessories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Confidence24",
+   "source": "https://commons.wikimedia.org/wiki/File:Accu-Answer_blood_glucose_meter_with_accessories.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%2820250417%29_Blood_glucose_meter_09.jpg/1920px-%2820250417%29_Blood_glucose_meter_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Roy Zuo",
+   "source": "https://commons.wikimedia.org/wiki/File:(20250417)_Blood_glucose_meter_09.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mendor_Discreet_All-in-one_Blood_Glucose_Meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Mendor Ltd",
+   "source": "https://commons.wikimedia.org/wiki/File:Mendor_Discreet_All-in-one_Blood_Glucose_Meter.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Blood_Glucose_Testing_-_Kolkata_2011-07-25_3975.jpg/1920px-Blood_Glucose_Testing_-_Kolkata_2011-07-25_3975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Biswarup Ganguly",
+   "source": "https://commons.wikimedia.org/wiki/File:Blood_Glucose_Testing_-_Kolkata_2011-07-25_3975.jpg",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Blood_Glucose_Testing_-_Kolkata_2011-07-25_3982.JPG/1920px-Blood_Glucose_Testing_-_Kolkata_2011-07-25_3982.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Biswarup Ganguly",
+   "source": "https://commons.wikimedia.org/wiki/File:Blood_Glucose_Testing_-_Kolkata_2011-07-25_3982.JPG",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Blood_Glucose_Testing_-_Kolkata_2011-07-25_3981.JPG/1920px-Blood_Glucose_Testing_-_Kolkata_2011-07-25_3981.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Biswarup Ganguly",
+   "source": "https://commons.wikimedia.org/wiki/File:Blood_Glucose_Testing_-_Kolkata_2011-07-25_3981.JPG",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Glucose_test.JPG/1920px-Glucose_test.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Erik1980",
+   "source": "https://commons.wikimedia.org/wiki/File:Glucose_test.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Capteur_de_glyc%C3%A9mie_pour_personnes_diab%C3%A9tiques.jpg/1920px-Capteur_de_glyc%C3%A9mie_pour_personnes_diab%C3%A9tiques.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Celeda",
+   "source": "https://commons.wikimedia.org/wiki/File:Capteur_de_glyc%C3%A9mie_pour_personnes_diab%C3%A9tiques.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "query": "raw beef steak meat",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Steak_Tartare_in_Dresden.jpg/1920px-Steak_Tartare_in_Dresden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dr. Bernd Gross",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_Tartare_in_Dresden.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Steak_tartare%2C_vegetable_crisps_and_toasted_bread_-_Petit_Pois_Restaurant_2024-07-11.jpg/1920px-Steak_tartare%2C_vegetable_crisps_and_toasted_bread_-_Petit_Pois_Restaurant_2024-07-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Andy Li",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_tartare,_vegetable_crisps_and_toasted_bread_-_Petit_Pois_Restaurant_2024-07-11.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Steak_tartare_tatar_Panewniki.jpg/1920px-Steak_tartare_tatar_Panewniki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Abraham",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_tartare_tatar_Panewniki.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Steak_tartare%2C_Walsdorf.jpg/1920px-Steak_tartare%2C_Walsdorf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gerda Arendt",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_tartare,_Walsdorf.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Steak_tartare%2C_Walsdorf%2C_outside.jpg/1920px-Steak_tartare%2C_Walsdorf%2C_outside.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gerda Arendt",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_tartare,_Walsdorf,_outside.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Steak_tartare_002.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Arnaud 25",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_tartare_002.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Steak_tartare_003.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Arnaud 25",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_tartare_003.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Steak_tartare%2C_Walsdorf%2C_water.jpg/1920px-Steak_tartare%2C_Walsdorf%2C_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gerda Arendt",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_tartare,_Walsdorf,_water.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Steak_tartare_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Arnaud 25",
+   "source": "https://commons.wikimedia.org/wiki/File:Steak_tartare_001.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Tartare_de_cheval_pr%C3%A9par%C3%A9_-_Restaurant_Carnegie_Hall_%C3%A0_Lyon.jpg/1920px-Tartare_de_cheval_pr%C3%A9par%C3%A9_-_Restaurant_Carnegie_Hall_%C3%A0_Lyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Sebleouf",
+   "source": "https://commons.wikimedia.org/wiki/File:Tartare_de_cheval_pr%C3%A9par%C3%A9_-_Restaurant_Carnegie_Hall_%C3%A0_Lyon.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
