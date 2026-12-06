@@ -2140,5 +2140,23 @@
   "query": "lentils beans legumes chicken fish healthy food",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "fleischzucker_linsen",
+  "query": "lentils",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "fleischzucker_metzger",
+  "query": "butcher shop meat",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "fleischzucker_labor",
+  "query": "laboratory blood sample tubes",
+  "kind": "photo",
+  "n": 10
  }
 ]
