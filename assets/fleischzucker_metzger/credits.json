@@ -1,0 +1,96 @@
+{
+ "query": "butcher shop meat",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/A_Butcher_cutting_buffalo_meat.jpg/1920px-A_Butcher_cutting_buffalo_meat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Sabina Bajracharya",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Butcher_cutting_buffalo_meat.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Gary_Hoover%2C_Butcher-Beckwith_Meat_Co.%2C_Minneapolis%2C_MN_1955.jpg/1920px-Gary_Hoover%2C_Butcher-Beckwith_Meat_Co.%2C_Minneapolis%2C_MN_1955.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gary Hoover",
+   "source": "https://commons.wikimedia.org/wiki/File:Gary_Hoover,_Butcher-Beckwith_Meat_Co.,_Minneapolis,_MN_1955.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Meat_at_the_butcher_shop.JPG/1920px-Meat_at_the_butcher_shop.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Revital Salomon",
+   "source": "https://commons.wikimedia.org/wiki/File:Meat_at_the_butcher_shop.JPG",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Lyndale_Meat_Packing_butchers_with_very_tall_salesman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Myotus",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyndale_Meat_Packing_butchers_with_very_tall_salesman.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Meat_on_hooks_in_butcher_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "saguayo",
+   "source": "https://commons.wikimedia.org/wiki/File:Meat_on_hooks_in_butcher_shop.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Male_meat_butcher.jpg/1920px-Male_meat_butcher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "TopmanJnr1",
+   "source": "https://commons.wikimedia.org/wiki/File:Male_meat_butcher.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Meat_shop_%28132234038%29.jpg/1920px-Meat_shop_%28132234038%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "tara hunt from Montreal, Canada",
+   "source": "https://commons.wikimedia.org/wiki/File:Meat_shop_(132234038).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Meat_display_in_butcher%27s_shop%2C_Bodmin%2C_Cornwall_-_January_2023.jpg/1920px-Meat_display_in_butcher%27s_shop%2C_Bodmin%2C_Cornwall_-_January_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Mutney",
+   "source": "https://commons.wikimedia.org/wiki/File:Meat_display_in_butcher%27s_shop,_Bodmin,_Cornwall_-_January_2023.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mural_at_Antonio_Mart%C3%ADn_butcher%27s_shop_02.jpg/1920px-Mural_at_Antonio_Mart%C3%ADn_butcher%27s_shop_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Daniel Capilla",
+   "source": "https://commons.wikimedia.org/wiki/File:Mural_at_Antonio_Mart%C3%ADn_butcher%27s_shop_02.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Fish_Meat_Sushi_store.jpg/1920px-Fish_Meat_Sushi_store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Violette79",
+   "source": "https://commons.wikimedia.org/wiki/File:Fish_Meat_Sushi_store.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
