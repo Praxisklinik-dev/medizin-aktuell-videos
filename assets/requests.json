@@ -2056,5 +2056,29 @@
   "query": "dermatologist examining skin",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "kiscribe_mikrofon",
+  "query": "microphone recording audio",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kiscribe_schloss",
+  "query": "padlock security data",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kiscribe_sprechstunde",
+  "query": "doctor talking with patient",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "kiscribe_notiz",
+  "query": "doctor writing notes",
+  "kind": "photo",
+  "n": 10
  }
 ]
