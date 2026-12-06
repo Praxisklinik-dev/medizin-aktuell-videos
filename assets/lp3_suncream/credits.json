@@ -1,0 +1,96 @@
+{
+ "query": "applying sunscreen",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sunscreen_Sonnencreme_in_Z%C3%BCrich_Switzerland.jpg/1920px-Sunscreen_Sonnencreme_in_Z%C3%BCrich_Switzerland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Alpantex",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunscreen_Sonnencreme_in_Z%C3%BCrich_Switzerland.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Woman_applying_sunscreen.jpg/1920px-Woman_applying_sunscreen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Bill Branson (photographer)",
+   "source": "https://commons.wikimedia.org/wiki/File:Woman_applying_sunscreen.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Zebra_Applying_Sunscreen_2020-02-28.jpg/1920px-Zebra_Applying_Sunscreen_2020-02-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Eric Kilby",
+   "source": "https://commons.wikimedia.org/wiki/File:Zebra_Applying_Sunscreen_2020-02-28.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Applying_sunscreen_to_the_triathlete_-_DC_Capital_Pride_street_festival_-_2013-06-09_%289007269679%29.jpg/1920px-Applying_sunscreen_to_the_triathlete_-_DC_Capital_Pride_street_festival_-_2013-06-09_%289007269679%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Tim Evanson from Washington, D.C., United States of America",
+   "source": "https://commons.wikimedia.org/wiki/File:Applying_sunscreen_to_the_triathlete_-_DC_Capital_Pride_street_festival_-_2013-06-09_(9007269679).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Applying_sunscreen.jpg/1920px-Applying_sunscreen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "National Cancer Institute",
+   "source": "https://commons.wikimedia.org/wiki/File:Applying_sunscreen.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sunscreen_Helps_Shield_Against_Cancer%2C_Burns_DVIDS304727.jpg/1920px-Sunscreen_Helps_Shield_Against_Cancer%2C_Burns_DVIDS304727.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Cpl. Jo Jones",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunscreen_Helps_Shield_Against_Cancer,_Burns_DVIDS304727.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Wimbledon_Sunscreen_Supplier.JPG/1920px-Wimbledon_Sunscreen_Supplier.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Clavecin",
+   "source": "https://commons.wikimedia.org/wiki/File:Wimbledon_Sunscreen_Supplier.JPG",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/New_Sunscreen_Labeling_%285829848553%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "The U.S. Food and Drug Administration",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Sunscreen_Labeling_(5829848553).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/New_Sunscreen_Labeling_%285830397070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "The U.S. Food and Drug Administration",
+   "source": "https://commons.wikimedia.org/wiki/File:New_Sunscreen_Labeling_(5830397070).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/No_Hat%2C_No_Sunscreen%2C_Just_Fun%21_%289821465%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "U.S. Army USAGJ by Ayako Watsuji",
+   "source": "https://commons.wikimedia.org/wiki/File:No_Hat,_No_Sunscreen,_Just_Fun!_(9821465).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}

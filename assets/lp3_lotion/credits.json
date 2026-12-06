@@ -1,0 +1,24 @@
+{
+ "query": "lotion hand skin",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Eighth_Army_Best_Medic_Competition_-_CBRNE_Lane_%289998397%29.jpg/1920px-Eighth_Army_Best_Medic_Competition_-_CBRNE_Lane_%289998397%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Army photo by Pfc. Yunseong Jang",
+   "source": "https://commons.wikimedia.org/wiki/File:Eighth_Army_Best_Medic_Competition_-_CBRNE_Lane_(9998397).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lan-Lay%2C_Modern_Dressing_and_Treatment_-_Advertising_Postcard_%284246951653%29.jpg/1920px-Lan-Lay%2C_Modern_Dressing_and_Treatment_-_Advertising_Postcard_%284246951653%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Steve Shook from Moscow, Idaho, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Lan-Lay,_Modern_Dressing_and_Treatment_-_Advertising_Postcard_(4246951653).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}
