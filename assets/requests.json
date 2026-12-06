@@ -2104,5 +2104,17 @@
   "query": "airport terminal travelers",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "ebola_helfer",
+  "query": "Ebola treatment unit health workers protective suits",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "ebola_biolabor",
+  "query": "biosafety level 4 laboratory positive pressure suit",
+  "kind": "photo",
+  "n": 10
  }
 ]
