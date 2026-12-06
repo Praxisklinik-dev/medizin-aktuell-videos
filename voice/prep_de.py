@@ -29,6 +29,8 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Schweineniere": "Schweine-Niere", "Genschere": "Gen-Schere",
     # Neuauflage Nr. 5 Heimgeräte (21.11.2026)
     "Praxislaser": "Praxis-Laser", "Energiedichte": "Energie-Dichte", "Hautkontakt-Sensor": "Haut-Kontakt-Sensor", "IPL": "I-Pe-El",
+    # Neu Nr. 66 Hautpflege vor/nach Laser (06.12.2026)
+    "CO2-Laser": "Ce-O-zwei-Laser", "duftstofffreie": "duftstoff-freie", "Selbstbräuner": "Selbst-Bräuner", "Haarentfernung": "Haar-Entfernung", "Klinik-Merkblatt": "Klinik-Merkblatt",
     # Neuauflage Nr. 6 Spinat und Eisen (22.11.2026)
     "Oxalsäure": "Oxal-säure", "Polyphenole": "Poly-phenole", "Vitamin C": "Vitamin Zeh", "Kommafehler": "Komma-Fehler",
     # Neuauflage Nr. 7 KI-Medikamente (22.11.2026)
