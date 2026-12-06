@@ -2080,5 +2080,29 @@
   "query": "doctor writing notes",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "ebola_labor",
+  "query": "virus laboratory protective suit",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "ebola_mikroskop",
+  "query": "ebola virus electron microscope",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "ebola_schutz",
+  "query": "health worker personal protective equipment",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "ebola_flughafen",
+  "query": "airport terminal travelers",
+  "kind": "photo",
+  "n": 10
  }
 ]
