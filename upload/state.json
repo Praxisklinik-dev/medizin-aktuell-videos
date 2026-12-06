@@ -772,7 +772,8 @@
     "video_id": "SQEO76wQRsw",
     "uploaded_at": "2026-12-06T02:25:38+00:00",
     "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
-    "publish_at": "2026-12-06T17:30:00Z"
+    "publish_at": "2026-12-06T17:30:00Z",
+    "comment_done": true
   },
   "remake_61_ki_hoert_mit": {
     "video_id": "VYZ6s3gzogo",
@@ -794,6 +795,8 @@
     "video_id": "ntdzpfd_PLk",
     "uploaded_at": "2026-12-06T13:48:42+00:00",
     "title": "Rotes Fleisch und Diabetes: Steckt ein Zucker dahinter? #Shorts",
-    "publish_at": "2026-12-06T15:30:00Z"
+    "publish_at": "2026-12-06T15:30:00Z",
+    "replaced_done": true,
+    "comment_done": true
   }
 }
