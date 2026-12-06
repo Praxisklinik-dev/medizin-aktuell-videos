@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-05T07:22Z",
+ "stand": "2026-12-06T07:19Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 5,
- "aufrufe_gesamt": 3085,
+ "aufrufe_gesamt": 4314,
  "videos_gesamt": 68,
  "videos": [
   {
@@ -19,8 +19,8 @@
    "title": "Krankheiten erkennen, bevor sie ausbrechen? So könnte Medizin 2036 aussehen #Shorts",
    "published": "2026-12-04T18:30:02Z",
    "privacy": "public",
-   "views": 257,
-   "likes": 1,
+   "views": 254,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -28,7 +28,7 @@
    "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
    "published": "2026-12-04T09:30:22Z",
    "privacy": "public",
-   "views": 244,
+   "views": 248,
    "likes": 1,
    "comments": 1
   },
@@ -37,8 +37,26 @@
    "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
    "published": "2026-12-01T18:30:07Z",
    "privacy": "public",
-   "views": 223,
+   "views": 225,
    "likes": 5,
+   "comments": 1
+  },
+  {
+   "id": "4LSjXKge7iY",
+   "title": "Ärzte ohne Grenzen saß in Bonn – und wie man heute mitarbeitet #Shorts",
+   "published": "2026-12-05T18:30:09Z",
+   "privacy": "public",
+   "views": 210,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "z0NFyM7eEpg",
+   "title": "Diagnose ohne Arzt? KI prüft die Netzhaut bei Diabetes #Shorts",
+   "published": "2026-12-05T12:30:25Z",
+   "privacy": "public",
+   "views": 207,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -51,11 +69,38 @@
    "comments": 1
   },
   {
+   "id": "HSEBEoefD_c",
+   "title": "KI gegen Hautärzte: Kann sie bald selbst lasern? #Shorts",
+   "published": "2026-12-05T15:30:01Z",
+   "privacy": "public",
+   "views": 200,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "ztB1sbm7HYo",
    "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
    "published": "2026-12-04T15:30:35Z",
    "privacy": "public",
-   "views": 186,
+   "views": 197,
+   "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "FuH-hlDejZc",
+   "title": "ChatGPT als Arzt? Wofür Chatbots taugen – und wofür nicht #Shorts",
+   "published": "2026-12-05T09:30:39Z",
+   "privacy": "public",
+   "views": 188,
+   "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "kZAH1l_UHTk",
+   "title": "Findet KI bei der Darmspiegelung mehr Polypen? Die überraschende Kehrseite #Shorts",
+   "published": "2026-12-04T12:30:05Z",
+   "privacy": "public",
+   "views": 180,
    "likes": 1,
    "comments": 1
   },
@@ -64,16 +109,7 @@
    "title": "Obanyaki: Japans runder Bohnenkuchen erklärt #Shorts",
    "published": "2026-12-04T10:30:39Z",
    "privacy": "public",
-   "views": 176,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "kZAH1l_UHTk",
-   "title": "Findet KI bei der Darmspiegelung mehr Polypen? Die überraschende Kehrseite #Shorts",
-   "published": "2026-12-04T12:30:05Z",
-   "privacy": "public",
-   "views": 173,
+   "views": 175,
    "likes": 0,
    "comments": 1
   },
@@ -91,7 +127,7 @@
    "title": "Was verrät ein EKG mit KI? Herzschwäche & Vorhofflimmern #Shorts",
    "published": "2026-11-21T12:30:02Z",
    "privacy": "public",
-   "views": 124,
+   "views": 123,
    "likes": 1,
    "comments": 1
   },
@@ -136,7 +172,7 @@
    "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
    "published": "2026-11-23T12:30:12Z",
    "privacy": "public",
-   "views": 88,
+   "views": 91,
    "likes": 0,
    "comments": 1
   },
@@ -222,20 +258,20 @@
    "comments": 0
   },
   {
-   "id": "8Zi_7i-z4DM",
-   "title": "Tattoo komplett weglasern? Was wirklich möglich ist #Shorts",
-   "published": "2026-11-22T18:30:14Z",
+   "id": "E75VnT62-qo",
+   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
+   "published": "2026-11-25T12:30:11Z",
    "privacy": "public",
    "views": 63,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "E75VnT62-qo",
-   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
-   "published": "2026-11-25T12:30:11Z",
+   "id": "8Zi_7i-z4DM",
+   "title": "Tattoo komplett weglasern? Was wirklich möglich ist #Shorts",
+   "published": "2026-11-22T18:30:14Z",
    "privacy": "public",
-   "views": 61,
+   "views": 63,
    "likes": 1,
    "comments": 1
   },
@@ -258,6 +294,15 @@
    "comments": 1
   },
   {
+   "id": "xGP_E4xUtB4",
+   "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
+   "published": "2026-11-29T09:30:13Z",
+   "privacy": "public",
+   "views": 56,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "JNxxc8zZxSU",
    "title": "Wie sieht die Medizin 2031 aus? #Shorts",
    "published": "2026-10-31T22:04:02Z",
@@ -273,15 +318,6 @@
    "privacy": "public",
    "views": 55,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "xGP_E4xUtB4",
-   "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
-   "published": "2026-11-29T09:30:13Z",
-   "privacy": "public",
-   "views": 54,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -456,6 +492,15 @@
    "comments": 1
   },
   {
+   "id": "2yVAtC8_8LE",
+   "title": "Abnehmspritze gegen Knieschmerzen? Was 2 große Studien zeigen #Shorts",
+   "published": "2026-11-28T15:30:18Z",
+   "privacy": "public",
+   "views": 32,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "V7BJTvhoVbQ",
    "title": "Im Sommer nie lasern? Laser-Mythos im Check #Shorts",
    "published": "2026-11-20T17:30:13Z",
@@ -474,11 +519,11 @@
    "comments": 0
   },
   {
-   "id": "2yVAtC8_8LE",
-   "title": "Abnehmspritze gegen Knieschmerzen? Was 2 große Studien zeigen #Shorts",
-   "published": "2026-11-28T15:30:18Z",
+   "id": "klkqOQGULfQ",
+   "title": "Arztbesuch 2031: Was sich in 5 Jahren ändert – und was nicht #Shorts",
+   "published": "2026-11-29T12:30:01Z",
    "privacy": "public",
-   "views": 31,
+   "views": 30,
    "likes": 1,
    "comments": 1
   },
@@ -497,15 +542,6 @@
    "published": "2026-11-23T09:30:10Z",
    "privacy": "public",
    "views": 29,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "klkqOQGULfQ",
-   "title": "Arztbesuch 2031: Was sich in 5 Jahren ändert – und was nicht #Shorts",
-   "published": "2026-11-29T12:30:01Z",
-   "privacy": "public",
-   "views": 27,
    "likes": 1,
    "comments": 1
   },
@@ -546,6 +582,15 @@
    "comments": 1
   },
   {
+   "id": "yAX0K9zuwvU",
+   "title": "Vermeidbar: Masern, Ebola, Cholera – was Ärzte ohne Grenzen meldet #Shorts",
+   "published": "2026-12-03T09:30:31Z",
+   "privacy": "public",
+   "views": 24,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "hgEkAIFhqaQ",
    "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
    "published": "2026-12-02T18:30:07Z",
@@ -582,18 +627,18 @@
    "comments": 0
   },
   {
-   "id": "yAX0K9zuwvU",
-   "title": "Vermeidbar: Masern, Ebola, Cholera – was Ärzte ohne Grenzen meldet #Shorts",
-   "published": "2026-12-03T09:30:31Z",
+   "id": "9ETFlnxaBiE",
+   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
+   "published": "2026-11-30T12:30:23Z",
    "privacy": "public",
    "views": 23,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "9ETFlnxaBiE",
-   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
-   "published": "2026-11-30T12:30:23Z",
+   "id": "qDkWvKV3SLg",
+   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
+   "published": "2026-11-24T15:30:19Z",
    "privacy": "public",
    "views": 23,
    "likes": 1,
@@ -618,6 +663,15 @@
    "comments": 1
   },
   {
+   "id": "r-SqnsR4zGA",
+   "title": "Älter werden = abbauen? Fast jeder Zweite über 65 legt zu #Shorts",
+   "published": "2026-11-28T12:30:32Z",
+   "privacy": "public",
+   "views": 22,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "QRBxawNKu9c",
    "title": "Wie viel Krafttraining verlängert das Leben? 90 Minuten pro Woche #Shorts",
    "published": "2026-11-28T09:30:25Z",
@@ -627,18 +681,9 @@
    "comments": 1
   },
   {
-   "id": "r-SqnsR4zGA",
-   "title": "Älter werden = abbauen? Fast jeder Zweite über 65 legt zu #Shorts",
-   "published": "2026-11-28T12:30:32Z",
-   "privacy": "public",
-   "views": 21,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "qDkWvKV3SLg",
-   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
-   "published": "2026-11-24T15:30:19Z",
+   "id": "LFFoj5FSb6Q",
+   "title": "Medizin 2051: Wer pflegt die Hochbetagten? Zukunft der Medizin, Teil 4 #Shorts",
+   "published": "2026-11-30T15:30:34Z",
    "privacy": "public",
    "views": 21,
    "likes": 1,
@@ -652,15 +697,6 @@
    "views": 21,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "LFFoj5FSb6Q",
-   "title": "Medizin 2051: Wer pflegt die Hochbetagten? Zukunft der Medizin, Teil 4 #Shorts",
-   "published": "2026-11-30T15:30:34Z",
-   "privacy": "public",
-   "views": 20,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "OnAY27Frq-E",
@@ -699,6 +735,15 @@
    "comments": 0
   },
   {
+   "id": "hmb6PIMXIEI",
+   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
+   "published": "2026-11-29T15:30:04Z",
+   "privacy": "public",
+   "views": 16,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "hHw6Z1Ar-YI",
    "title": "Findet KI Brustkrebs früher? Zwei große Studien im Check #Shorts",
    "published": "2026-11-17T17:00:13Z",
@@ -711,15 +756,6 @@
    "id": "QxwEa9k9jvg",
    "title": "Nur winzige Punkte lasern? So wirkt der fraktionierte Laser #Shorts",
    "published": "2026-12-02T12:30:07Z",
-   "privacy": "public",
-   "views": 15,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "hmb6PIMXIEI",
-   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
-   "published": "2026-11-29T15:30:04Z",
    "privacy": "public",
    "views": 15,
    "likes": 1,
@@ -807,6 +843,15 @@
    "comments": 0
   },
   {
+   "id": "6HlJQfSNVS4",
+   "title": "KI im Augenlaser und beim Nierenstein: Was wirklich dahintersteckt #Shorts",
+   "published": "2026-12-03T12:30:39Z",
+   "privacy": "public",
+   "views": 10,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "dgiZXMRXwHk",
    "title": "KI am Laser: Wer haftet, wenn die KI irrt? Regeln 2026 #Shorts",
    "published": "2026-11-27T15:30:08Z",
@@ -837,17 +882,8 @@
    "id": "waTSYVtvsLI",
    "title": "ChatGPT als Arzt? Was Chatbots bei Gesundheitsfragen können #Shorts",
    "published": "2026-11-18T17:00:27Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 10,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "6HlJQfSNVS4",
-   "title": "KI im Augenlaser und beim Nierenstein: Was wirklich dahintersteckt #Shorts",
-   "published": "2026-12-03T12:30:39Z",
-   "privacy": "public",
-   "views": 9,
    "likes": 0,
    "comments": 1
   },
@@ -864,7 +900,7 @@
    "id": "lm3Q6RH9ZxM",
    "title": "KI am Laser: Was kann sie wirklich? #Shorts",
    "published": "2026-11-12T11:32:30Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 9,
    "likes": 1,
    "comments": 0
@@ -873,7 +909,7 @@
    "id": "aMFbTNCwxf8",
    "title": "Diagnose ohne Arzt? KI prüft die Netzhaut bei Diabetes #Shorts",
    "published": "2026-11-10T17:05:48Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 9,
    "likes": 1,
    "comments": 0
@@ -882,7 +918,7 @@
    "id": "m_hDWFGmlms",
    "title": "Ärzte ohne Grenzen: Mitarbeiten oder helfen – auch aus Aachen? #Shorts",
    "published": "2026-11-05T23:41:01Z",
-   "privacy": "public",
+   "privacy": "unlisted",
    "views": 9,
    "likes": 0,
    "comments": 0
@@ -910,7 +946,7 @@
    "title": "Warum trifft der Laser nur das Ziel? Selektive Photothermolyse erklärt #Shorts",
    "published": "2026-11-25T15:30:34Z",
    "privacy": "public",
-   "views": 5,
+   "views": 6,
    "likes": 1,
    "comments": 1
   },
@@ -948,6 +984,15 @@
    "privacy": "public",
    "views": 2,
    "likes": 1,
+   "comments": 0
+  },
+  {
+   "id": "SQEO76wQRsw",
+   "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
+   "published": "2026-12-06T02:25:34Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
    "comments": 0
   },
   {
