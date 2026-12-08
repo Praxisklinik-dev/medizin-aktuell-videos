@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-07T19:10Z",
+ "stand": "2026-12-08T18:16Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 5,
- "aufrufe_gesamt": 5252,
+ "aufrufe_gesamt": 5276,
  "videos_gesamt": 69,
  "videos": [
   {
@@ -19,7 +19,7 @@
    "title": "Rotes Fleisch und Diabetes: Steckt ein Zucker dahinter? #Shorts",
    "published": "2026-12-06T15:30:33Z",
    "privacy": "public",
-   "views": 307,
+   "views": 308,
    "likes": 1,
    "comments": 1
   },
@@ -37,7 +37,7 @@
    "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
    "published": "2026-12-04T09:30:22Z",
    "privacy": "public",
-   "views": 252,
+   "views": 254,
    "likes": 1,
    "comments": 1
   },
@@ -46,7 +46,7 @@
    "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
    "published": "2026-12-01T18:30:07Z",
    "privacy": "public",
-   "views": 226,
+   "views": 228,
    "likes": 5,
    "comments": 1
   },
@@ -60,21 +60,21 @@
    "comments": 1
   },
   {
+   "id": "SQEO76wQRsw",
+   "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
+   "published": "2026-12-06T17:30:25Z",
+   "privacy": "public",
+   "views": 210,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "4LSjXKge7iY",
    "title": "Ärzte ohne Grenzen saß in Bonn – und wie man heute mitarbeitet #Shorts",
    "published": "2026-12-05T18:30:09Z",
    "privacy": "public",
    "views": 210,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "SQEO76wQRsw",
-   "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
-   "published": "2026-12-06T17:30:25Z",
-   "privacy": "public",
-   "views": 209,
-   "likes": 0,
    "comments": 1
   },
   {
@@ -87,20 +87,11 @@
    "comments": 1
   },
   {
-   "id": "djj_lL4HTKQ",
-   "title": "Ebola im Kongo: Wie groß ist das Risiko für uns? #Shorts",
-   "published": "2026-12-06T12:30:24Z",
-   "privacy": "public",
-   "views": 203,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "ztB1sbm7HYo",
    "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
    "published": "2026-12-04T15:30:35Z",
    "privacy": "public",
-   "views": 202,
+   "views": 203,
    "likes": 2,
    "comments": 1
   },
@@ -111,6 +102,15 @@
    "privacy": "public",
    "views": 202,
    "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "djj_lL4HTKQ",
+   "title": "Ebola im Kongo: Wie groß ist das Risiko für uns? #Shorts",
+   "published": "2026-12-06T12:30:24Z",
+   "privacy": "public",
+   "views": 200,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -136,7 +136,7 @@
    "title": "Findet KI bei der Darmspiegelung mehr Polypen? Die überraschende Kehrseite #Shorts",
    "published": "2026-12-04T12:30:05Z",
    "privacy": "public",
-   "views": 180,
+   "views": 182,
    "likes": 1,
    "comments": 1
   },
@@ -208,7 +208,7 @@
    "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
    "published": "2026-11-23T12:30:12Z",
    "privacy": "public",
-   "views": 92,
+   "views": 94,
    "likes": 0,
    "comments": 1
   },
@@ -271,7 +271,7 @@
    "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
    "published": "2026-11-25T12:30:11Z",
    "privacy": "public",
-   "views": 71,
+   "views": 72,
    "likes": 1,
    "comments": 1
   },
@@ -582,6 +582,15 @@
    "comments": 1
   },
   {
+   "id": "yAX0K9zuwvU",
+   "title": "Vermeidbar: Masern, Ebola, Cholera – was Ärzte ohne Grenzen meldet #Shorts",
+   "published": "2026-12-03T09:30:31Z",
+   "privacy": "public",
+   "views": 28,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "UTTA6f29qRE",
    "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
    "published": "2026-11-29T18:30:32Z",
@@ -591,20 +600,11 @@
    "comments": 1
   },
   {
-   "id": "yAX0K9zuwvU",
-   "title": "Vermeidbar: Masern, Ebola, Cholera – was Ärzte ohne Grenzen meldet #Shorts",
-   "published": "2026-12-03T09:30:31Z",
-   "privacy": "public",
-   "views": 27,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "2KWlIXKsgMI",
    "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
    "published": "2026-11-27T12:30:08Z",
    "privacy": "public",
-   "views": 27,
+   "views": 28,
    "likes": 1,
    "comments": 1
   },
@@ -613,7 +613,16 @@
    "title": "Fleck weglasern? Warum KI die Hautärztin nicht ersetzt #Shorts",
    "published": "2026-11-30T18:30:25Z",
    "privacy": "public",
-   "views": 26,
+   "views": 27,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "KxfJroG0XNQ",
+   "title": "Augenlasern begann mit einem Truthahn – die verrückte Geschichte #Shorts",
+   "published": "2026-12-03T15:30:17Z",
+   "privacy": "public",
+   "views": 25,
    "likes": 1,
    "comments": 1
   },
@@ -636,9 +645,18 @@
    "comments": 1
   },
   {
-   "id": "KxfJroG0XNQ",
-   "title": "Augenlasern begann mit einem Truthahn – die verrückte Geschichte #Shorts",
-   "published": "2026-12-03T15:30:17Z",
+   "id": "9ETFlnxaBiE",
+   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
+   "published": "2026-11-30T12:30:23Z",
+   "privacy": "public",
+   "views": 24,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "qDkWvKV3SLg",
+   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
+   "published": "2026-11-24T15:30:19Z",
    "privacy": "public",
    "views": 24,
    "likes": 1,
@@ -663,9 +681,9 @@
    "comments": 0
   },
   {
-   "id": "9ETFlnxaBiE",
-   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
-   "published": "2026-11-30T12:30:23Z",
+   "id": "hgEkAIFhqaQ",
+   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
+   "published": "2026-12-02T18:30:07Z",
    "privacy": "public",
    "views": 23,
    "likes": 1,
@@ -681,15 +699,6 @@
    "comments": 1
   },
   {
-   "id": "qDkWvKV3SLg",
-   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
-   "published": "2026-11-24T15:30:19Z",
-   "privacy": "public",
-   "views": 23,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "00yXBBJCV18",
    "title": "Erfindet KI neue Medikamente? #Shorts",
    "published": "2026-10-31T22:17:39Z",
@@ -697,15 +706,6 @@
    "views": 23,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "hgEkAIFhqaQ",
-   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
-   "published": "2026-12-02T18:30:07Z",
-   "privacy": "public",
-   "views": 22,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "r-SqnsR4zGA",
@@ -735,6 +735,15 @@
    "comments": 0
   },
   {
+   "id": "hmb6PIMXIEI",
+   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
+   "published": "2026-11-29T15:30:04Z",
+   "privacy": "public",
+   "views": 19,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "OnAY27Frq-E",
    "title": "Ärzte ohne Grenzen im November 2026: von Darfur bis Dnipro #Shorts",
    "published": "2026-11-05T23:31:45Z",
@@ -750,15 +759,6 @@
    "privacy": "unlisted",
    "views": 18,
    "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "hmb6PIMXIEI",
-   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
-   "published": "2026-11-29T15:30:04Z",
-   "privacy": "public",
-   "views": 17,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -780,6 +780,24 @@
    "comments": 0
   },
   {
+   "id": "QxwEa9k9jvg",
+   "title": "Nur winzige Punkte lasern? So wirkt der fraktionierte Laser #Shorts",
+   "published": "2026-12-02T12:30:07Z",
+   "privacy": "public",
+   "views": 16,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "vaPjGQy5d1U",
+   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
+   "published": "2026-11-26T09:30:11Z",
+   "privacy": "public",
+   "views": 16,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "hHw6Z1Ar-YI",
    "title": "Findet KI Brustkrebs früher? Zwei große Studien im Check #Shorts",
    "published": "2026-11-17T17:00:13Z",
@@ -796,15 +814,6 @@
    "views": 16,
    "likes": 0,
    "comments": 0
-  },
-  {
-   "id": "QxwEa9k9jvg",
-   "title": "Nur winzige Punkte lasern? So wirkt der fraktionierte Laser #Shorts",
-   "published": "2026-12-02T12:30:07Z",
-   "privacy": "public",
-   "views": 15,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "9MfWAF1seOU",
@@ -830,15 +839,6 @@
    "published": "2026-11-28T18:30:12Z",
    "privacy": "public",
    "views": 14,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "vaPjGQy5d1U",
-   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
-   "published": "2026-11-26T09:30:11Z",
-   "privacy": "public",
-   "views": 13,
    "likes": 1,
    "comments": 1
   },
