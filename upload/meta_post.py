@@ -18,7 +18,7 @@ API = "https://graph.facebook.com/v21.0"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 QUEUE = os.path.join(ROOT, "social", "queue.json")
 STATE = os.path.join(ROOT, "social", "state.json")
-MAX_PER_RUN = 3
+MAX_PER_RUN = 4  # FB + IG je Eintrag = 2 Aktionen, also 2 Reels pro Lauf (GitHub-Zeitplan startet oft nur 1–3x täglich)
 
 
 def call(method, path, **params):
