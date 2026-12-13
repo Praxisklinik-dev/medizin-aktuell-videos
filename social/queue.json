@@ -7,8 +7,7 @@
   "video_url": "https://static.metricool.com/planner/202611/7786103-file-9215253897249541167.mp4",
   "ig_caption": "Mythos-Check: Hat Spinat wirklich so viel Eisen?\n\nMacht Spinat stark, weil er so viel Eisen hat? Der Mythos: Spinat ist der Eisenlieferant schlechthin. Unser Urteil: Stimmt teilweise. Spinat enthält Eisen, aber nicht außergewöhnlich viel: Eine halbe Tasse gekochter Spinat liefert laut NIH etwa 3 mg – genauso viel wie eine halbe Tasse gekochte Linsen oder fester Tofu; eine Tasse weiße Bohnen aus der Dose kommt auf etwa 8 mg. Pflanzliches Eisen nimmt der Körper schlechter auf als Eisen aus Fleisch oder Fisch, und Spinat enthält Hemmstoffe wie Polyphenole und Oxalsäure, die die Aufnahme zusätzlich bremsen. Nach NIH-Angaben liegt die Bioverfügbarkeit von Eisen bei gemischter Kost mit Fleisch, Fisch und Vitamin C bei etwa 14 bis 18 Prozent, bei vegetarischer Kost bei etwa 5 bis 12 Prozent. Übrigens: Die Geschichte vom verrutschten Komma ist selbst nicht belegt. Tipp: Pflanzliche Eisenquellen mit Vitamin C kombinieren, zum Beispiel mit Paprika; Kaffee und schwarzen Tee nicht direkt zur Mahlzeit. Wer sich dauerhaft müde fühlt oder blass ist, sollte Blutwerte ärztlich prüfen lassen, statt auf eigene Faust Eisenpräparate zu nehmen.\n\nGanzer Beitrag mit Quellen: Link in der Bio (medizin-aktuell.eu).\nAllgemeine Information, ersetzt keine ärztliche Beratung. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\n #medizin #gesundheit #medizinaktuell",
   "skip": true,
-  "skip_reason": "alte Stimme – wird durch Neuauflage ersetzt",
-  "note": "Testlauf 2 nach Eintrag der Meta-Secrets 13.12.2026"
+  "skip_reason": "alte Stimme – wird durch Neuauflage ersetzt"
  },
  {
   "key": "s_426376479",
@@ -372,7 +371,7 @@
  },
  {
   "key": "s_remake_10",
-  "publish_at": "2026-12-14T12:00:00Z",
+  "publish_at": "2026-12-13T12:20:00Z",
   "fb_message": "Kann KI Krebs im Gewebe erkennen? In der Pathologie hilft sie schon: Mit der ersten zugelassenen Pathologie-KI fanden Fachleute im Mittel 7,3 % mehr Krebsbefunde. Die Diagnose stellt aber weiterhin die Pathologin oder der Pathologe.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
   "link": "https://medizin-aktuell.eu/ki-pathologie/",
   "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/remake_10_ki_pathologie.mp4",
@@ -381,7 +380,7 @@
  },
  {
   "key": "s_remake_11",
-  "publish_at": "2026-12-14T17:30:00Z",
+  "publish_at": "2026-12-13T12:50:00Z",
   "fb_message": "Findet KI bei der Darmspiegelung mehr Polypen? Ja – im Mittel bei 36,6 % statt 25,2 % der Untersuchungen. Doch eine Studie aus Polen zeigt eine Kehrseite: Ohne KI sank die Trefferquote danach von 28,4 auf 22,4 %.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
   "link": "https://medizin-aktuell.eu/ki-darmspiegelung/",
   "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/remake_11_ki_darmspiegelung.mp4",
@@ -390,7 +389,7 @@
  },
  {
   "key": "s_remake_12",
-  "publish_at": "2026-12-15T12:00:00Z",
+  "publish_at": "2026-12-13T13:20:00Z",
   "fb_message": "Bremst Semaglutid das Altern? In einer kleinen, placebokontrollierten Studie lief eine epigenetische Uhr nach 32 Wochen rund 9 % langsamer. Ein Hinweis, kein Beweis – ob daraus mehr gesunde Lebensjahre werden, ist offen.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
   "link": "https://medizin-aktuell.eu/bremst-semaglutid-die-biologische-uhr-erste-hinweise-aus-einer-randomisierten-studie/",
   "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/remake_12_semaglutid_altern.mp4",
