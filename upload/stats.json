@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-12T22:03Z",
+ "stand": "2026-12-13T21:26Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 5,
- "aufrufe_gesamt": 5369,
+ "aufrufe_gesamt": 5391,
  "videos_gesamt": 69,
  "videos": [
   {
@@ -46,7 +46,7 @@
    "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
    "published": "2026-12-01T18:30:07Z",
    "privacy": "public",
-   "views": 236,
+   "views": 237,
    "likes": 5,
    "comments": 1
   },
@@ -91,7 +91,7 @@
    "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
    "published": "2026-12-04T15:30:35Z",
    "privacy": "public",
-   "views": 203,
+   "views": 204,
    "likes": 2,
    "comments": 1
   },
@@ -163,7 +163,7 @@
    "title": "Was verrät ein EKG mit KI? Herzschwäche & Vorhofflimmern #Shorts",
    "published": "2026-11-21T12:30:02Z",
    "privacy": "public",
-   "views": 124,
+   "views": 125,
    "likes": 1,
    "comments": 1
   },
@@ -213,6 +213,15 @@
    "comments": 1
   },
   {
+   "id": "E75VnT62-qo",
+   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
+   "published": "2026-11-25T12:30:11Z",
+   "privacy": "public",
+   "views": 89,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "QWOaZuI1oe8",
    "title": "Kann KI Krebs im Gewebe erkennen? KI in der Pathologie #Shorts",
    "published": "2026-11-08T17:07:18Z",
@@ -220,15 +229,6 @@
    "views": 87,
    "likes": 0,
    "comments": 0
-  },
-  {
-   "id": "E75VnT62-qo",
-   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
-   "published": "2026-11-25T12:30:11Z",
-   "privacy": "public",
-   "views": 85,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "fqZV7TlgTwQ",
@@ -316,7 +316,7 @@
    "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
    "published": "2026-11-19T21:53:33Z",
    "privacy": "public",
-   "views": 61,
+   "views": 63,
    "likes": 1,
    "comments": 1
   },
@@ -325,7 +325,7 @@
    "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
    "published": "2026-11-29T09:30:13Z",
    "privacy": "public",
-   "views": 60,
+   "views": 61,
    "likes": 1,
    "comments": 1
   },
@@ -546,6 +546,15 @@
    "comments": 1
   },
   {
+   "id": "klkqOQGULfQ",
+   "title": "Arztbesuch 2031: Was sich in 5 Jahren ändert – und was nicht #Shorts",
+   "published": "2026-11-29T12:30:01Z",
+   "privacy": "public",
+   "views": 32,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "2yVAtC8_8LE",
    "title": "Abnehmspritze gegen Knieschmerzen? Was 2 große Studien zeigen #Shorts",
    "published": "2026-11-28T15:30:18Z",
@@ -564,6 +573,15 @@
    "comments": 0
   },
   {
+   "id": "hgEkAIFhqaQ",
+   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
+   "published": "2026-12-02T18:30:07Z",
+   "privacy": "public",
+   "views": 31,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "yAX0K9zuwvU",
    "title": "Vermeidbar: Masern, Ebola, Cholera – was Ärzte ohne Grenzen meldet #Shorts",
    "published": "2026-12-03T09:30:31Z",
@@ -573,18 +591,9 @@
    "comments": 1
   },
   {
-   "id": "hgEkAIFhqaQ",
-   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
-   "published": "2026-12-02T18:30:07Z",
-   "privacy": "public",
-   "views": 30,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "klkqOQGULfQ",
-   "title": "Arztbesuch 2031: Was sich in 5 Jahren ändert – und was nicht #Shorts",
-   "published": "2026-11-29T12:30:01Z",
+   "id": "2KWlIXKsgMI",
+   "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
+   "published": "2026-11-27T12:30:08Z",
    "privacy": "public",
    "views": 30,
    "likes": 1,
@@ -609,15 +618,6 @@
    "comments": 0
   },
   {
-   "id": "2KWlIXKsgMI",
-   "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
-   "published": "2026-11-27T12:30:08Z",
-   "privacy": "public",
-   "views": 29,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "EwAzIVuYBHQ",
    "title": "Erkennt KI Krebs im Gewebe? KI in der Pathologie #Shorts",
    "published": "2026-11-23T09:30:10Z",
@@ -639,6 +639,15 @@
    "id": "KxfJroG0XNQ",
    "title": "Augenlasern begann mit einem Truthahn – die verrückte Geschichte #Shorts",
    "published": "2026-12-03T15:30:17Z",
+   "privacy": "public",
+   "views": 26,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "9ETFlnxaBiE",
+   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
+   "published": "2026-11-30T12:30:23Z",
    "privacy": "public",
    "views": 26,
    "likes": 1,
@@ -669,15 +678,6 @@
    "privacy": "public",
    "views": 25,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "9ETFlnxaBiE",
-   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
-   "published": "2026-11-30T12:30:23Z",
-   "privacy": "public",
-   "views": 25,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -726,6 +726,15 @@
    "comments": 1
   },
   {
+   "id": "hmb6PIMXIEI",
+   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
+   "published": "2026-11-29T15:30:04Z",
+   "privacy": "public",
+   "views": 21,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "iVfDYVimeVE",
    "title": "Was verrät ein EKG mit KI? #Shorts",
    "published": "2026-10-31T22:15:52Z",
@@ -733,15 +742,6 @@
    "views": 21,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "hmb6PIMXIEI",
-   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
-   "published": "2026-11-29T15:30:04Z",
-   "privacy": "public",
-   "views": 20,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "OnAY27Frq-E",
@@ -771,6 +771,15 @@
    "comments": 1
   },
   {
+   "id": "9MfWAF1seOU",
+   "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
+   "published": "2026-12-01T15:30:12Z",
+   "privacy": "public",
+   "views": 17,
+   "likes": 3,
+   "comments": 1
+  },
+  {
    "id": "vaPjGQy5d1U",
    "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
    "published": "2026-11-26T09:30:11Z",
@@ -796,15 +805,6 @@
    "views": 17,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "9MfWAF1seOU",
-   "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
-   "published": "2026-12-01T15:30:12Z",
-   "privacy": "public",
-   "views": 16,
-   "likes": 3,
-   "comments": 1
   },
   {
    "id": "otOew-XiRHs",
