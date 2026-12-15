@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-13T21:26Z",
+ "stand": "2026-12-15T01:29Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 5,
- "aufrufe_gesamt": 5391,
+ "aufrufe_gesamt": 5409,
  "videos_gesamt": 69,
  "videos": [
   {
@@ -28,7 +28,7 @@
    "title": "Krankheiten erkennen, bevor sie ausbrechen? So könnte Medizin 2036 aussehen #Shorts",
    "published": "2026-12-04T18:30:02Z",
    "privacy": "public",
-   "views": 257,
+   "views": 261,
    "likes": 2,
    "comments": 1
   },
@@ -37,7 +37,7 @@
    "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
    "published": "2026-12-04T09:30:22Z",
    "privacy": "public",
-   "views": 256,
+   "views": 258,
    "likes": 1,
    "comments": 1
   },
@@ -64,7 +64,7 @@
    "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
    "published": "2026-12-06T17:30:25Z",
    "privacy": "public",
-   "views": 211,
+   "views": 213,
    "likes": 1,
    "comments": 1
   },
@@ -78,21 +78,21 @@
    "comments": 1
   },
   {
+   "id": "ztB1sbm7HYo",
+   "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
+   "published": "2026-12-04T15:30:35Z",
+   "privacy": "public",
+   "views": 205,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "HSEBEoefD_c",
    "title": "KI gegen Hautärzte: Kann sie bald selbst lasern? #Shorts",
    "published": "2026-12-05T15:30:01Z",
    "privacy": "public",
    "views": 204,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "ztB1sbm7HYo",
-   "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
-   "published": "2026-12-04T15:30:35Z",
-   "privacy": "public",
-   "views": 204,
-   "likes": 2,
    "comments": 1
   },
   {
@@ -190,7 +190,7 @@
    "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
    "published": "2026-11-23T12:30:12Z",
    "privacy": "public",
-   "views": 101,
+   "views": 102,
    "likes": 0,
    "comments": 1
   },
@@ -217,7 +217,7 @@
    "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
    "published": "2026-11-25T12:30:11Z",
    "privacy": "public",
-   "views": 89,
+   "views": 92,
    "likes": 1,
    "comments": 1
   },
@@ -285,6 +285,15 @@
    "comments": 1
   },
   {
+   "id": "soQgBKySNzw",
+   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
+   "published": "2026-11-19T21:53:33Z",
+   "privacy": "public",
+   "views": 71,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "EVik4YMCAfA",
    "title": "Sind Süßstoffe harmlos für den Darm? 39 Süßstoffe im Labortest #Shorts",
    "published": "2026-11-11T17:03:58Z",
@@ -306,15 +315,6 @@
    "id": "8Zi_7i-z4DM",
    "title": "Tattoo komplett weglasern? Was wirklich möglich ist #Shorts",
    "published": "2026-11-22T18:30:14Z",
-   "privacy": "public",
-   "views": 63,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "soQgBKySNzw",
-   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
-   "published": "2026-11-19T21:53:33Z",
    "privacy": "public",
    "views": 63,
    "likes": 1,
@@ -501,6 +501,15 @@
    "comments": 0
   },
   {
+   "id": "qDkWvKV3SLg",
+   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
+   "published": "2026-11-24T15:30:19Z",
+   "privacy": "public",
+   "views": 36,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "4Nukwn3XuUA",
    "title": "Operiert bald ein Roboter allein? Was KI im OP heute kann #Shorts",
    "published": "2026-11-26T18:30:16Z",
@@ -528,20 +537,20 @@
    "comments": 1
   },
   {
-   "id": "V7BJTvhoVbQ",
-   "title": "Im Sommer nie lasern? Laser-Mythos im Check #Shorts",
-   "published": "2026-11-20T17:30:13Z",
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
    "privacy": "public",
    "views": 33,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
+   "id": "V7BJTvhoVbQ",
+   "title": "Im Sommer nie lasern? Laser-Mythos im Check #Shorts",
+   "published": "2026-11-20T17:30:13Z",
    "privacy": "public",
-   "views": 32,
+   "views": 33,
    "likes": 1,
    "comments": 1
   },
@@ -594,15 +603,6 @@
    "id": "2KWlIXKsgMI",
    "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
    "published": "2026-11-27T12:30:08Z",
-   "privacy": "public",
-   "views": 30,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "qDkWvKV3SLg",
-   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
-   "published": "2026-11-24T15:30:19Z",
    "privacy": "public",
    "views": 30,
    "likes": 1,
@@ -1009,7 +1009,7 @@
    "title": "Medizin 2031: Was heute schon feststeht #Shorts",
    "published": "2026-11-25T09:30:19Z",
    "privacy": "public",
-   "views": 2,
+   "views": 4,
    "likes": 1,
    "comments": 1
   },
