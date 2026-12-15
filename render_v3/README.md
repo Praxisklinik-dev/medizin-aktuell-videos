@@ -1,3 +1,17 @@
+# Shorts- und Titelbild-Stil v4 (freigegeben von Dr. Atalay am 15.12.2026)
+- short.html = Stil v4 (Markenfarben Hellblau/Navy, Kreuz-Logo, scharfe Fotos oben mit Farbverlauf, Infokarten in der unteren Hälfte, markiertes Schlüsselwort, 3-Wort-Untertitel mit Markierung, Quellen-Etikett, Filmkörnung). Alter Stil: short_v3_alt.html.
+- Datenfelder unverändert; Hervorhebungsfarbe in Daten: #8FD6FF (Akzent), #9FB3D1 (Vergleich), #FF6B6B (Warnung), #5EE0A8 (gut).
+- Titelbilder: titelbild.html + titelbild.js (1200x675, Foto + Rubrik + Überschrift mit <em>Schlüsselwort</em> + Unterzeile). Für alle neuen Beiträge verwenden.
+
+## Foto-Standard (gilt ab sofort, schon bei der Auswahl)
+1. Thema sichtbar: Das Foto zeigt das Thema konkret (Behandlung, Untersuchung, Labor, Hände, Gerät, Körperregion) – keine Symbolbilder ohne Bezug, keine Schilder/Logos/fremde Texte, keine Firmenmarken.
+2. Technik: mind. 1600 px breit (Shorts: mind. 1080 px hoch nutzbar), scharf, gut belichtet, kein Wasserzeichen, kein starkes Rauschen.
+3. Bildaufbau: Hauptmotiv rechts oder mittig, ruhige Fläche links bzw. oben für Text; Hochformat-tauglicher Ausschnitt für Shorts.
+4. Stimmung: natürlich, professionell, eher kühle/neutrale Töne (passt zu Navy/Hellblau); keine grellen Farben, keine Horror-/Blutbilder.
+5. Menschen: keine erkennbaren Patienten in intimen oder belastenden Situationen, keine Vorher-nachher-Bilder, keine Personenfotos ohne passende Lizenz.
+6. Lizenz: nur CC0, Public Domain oder CC BY (nie BY-SA); Urheber + Lizenz in credit und in der Beschreibung.
+7. Pro Video 3–6 unterschiedliche Fotos (keine Wiederholung desselben Bildes in einem Short), aus mindestens 8 Kandidaten die besten wählen; vor dem Rendern Einzelbilder ansehen.
+
 # Shorts-Stil v3 (19.11.2026)
 Echte, lizenzfreie Fotos (assets/, über Workflow „Bilder-Clips-holen“) mit Kamerafahrt und Überblendung, animierte
 Infografik-Karten (hook, genes, gauge, check, study, cta – in short.html, Funktion vis()), Story-Fortschrittsbalken,
