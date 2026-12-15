@@ -3,6 +3,8 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Longevity-Dossier Sinclair (15.12.2026)
+    "Sinclair": "Sinkler", "Resveratrol": "Res-vera-trol", "Steuergene": "Steuer-Gene", "Lesezeichen": "Lese-Zeichen", "Zellversuchen": "Zell-Versuchen", "Hauptursache": "Haupt-Ursache",
     "Handchirurgie": "Hand-Chirurgie", "Lp(a)HORIZON": "El-Pe-A-Horizon", "Lp(a)": "El-Pe-A", "vs.": "gegenüber", "Lipoprotein(a)": "Lipoprotein A", "LDL": "El-De-El", "HDL": "Ha-De-El",
     "KI": "Ka-I", "Hautkrebs": "Haut-Krebs", "HIV": "Ha-I-Vau", "Abnehmspritze": "Abnehm-Spritze", "EU": "E-U", "EMA": "E-M-A", "FDA": "F-D-A", "WHO": "W-H-O", "RKI": "R-K-I", "CRISPR": "Krisper", "ECDC": "E-Ze-De-Ze", "Bundibugyo": "Bundi-Bugjo",
     "Karpaltunnelsyndrom": "Karpal-Tunnel-Syndrom", "Kortisonspritze": "Kortison-Spritze", "Pelacarsen": "Pelazarsen", "Olpasiran": "Olpasiran", "Retatrutid": "Reta-trutid", "Semaglutid": "Sema-glutid",
