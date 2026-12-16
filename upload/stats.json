@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-15T01:29Z",
+ "stand": "2026-12-16T02:17Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 5,
- "aufrufe_gesamt": 5409,
- "videos_gesamt": 69,
+ "aufrufe_gesamt": 5443,
+ "videos_gesamt": 70,
  "videos": [
   {
    "id": "nishehCx2pA",
@@ -19,7 +19,7 @@
    "title": "Rotes Fleisch und Diabetes: Steckt ein Zucker dahinter? #Shorts",
    "published": "2026-12-06T15:30:33Z",
    "privacy": "public",
-   "views": 310,
+   "views": 312,
    "likes": 1,
    "comments": 1
   },
@@ -55,7 +55,7 @@
    "title": "Diagnose ohne Arzt? KI prüft die Netzhaut bei Diabetes #Shorts",
    "published": "2026-12-05T12:30:25Z",
    "privacy": "public",
-   "views": 217,
+   "views": 218,
    "likes": 0,
    "comments": 1
   },
@@ -82,7 +82,7 @@
    "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
    "published": "2026-12-04T15:30:35Z",
    "privacy": "public",
-   "views": 205,
+   "views": 206,
    "likes": 2,
    "comments": 1
   },
@@ -136,7 +136,7 @@
    "title": "Findet KI bei der Darmspiegelung mehr Polypen? Die überraschende Kehrseite #Shorts",
    "published": "2026-12-04T12:30:05Z",
    "privacy": "public",
-   "views": 185,
+   "views": 186,
    "likes": 1,
    "comments": 1
   },
@@ -190,7 +190,7 @@
    "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
    "published": "2026-11-23T12:30:12Z",
    "privacy": "public",
-   "views": 102,
+   "views": 104,
    "likes": 0,
    "comments": 1
   },
@@ -217,7 +217,7 @@
    "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
    "published": "2026-11-25T12:30:11Z",
    "privacy": "public",
-   "views": 92,
+   "views": 94,
    "likes": 1,
    "comments": 1
   },
@@ -325,7 +325,7 @@
    "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
    "published": "2026-11-29T09:30:13Z",
    "privacy": "public",
-   "views": 61,
+   "views": 62,
    "likes": 1,
    "comments": 1
   },
@@ -357,6 +357,15 @@
    "comments": 1
   },
   {
+   "id": "IPd7zaj1AwU",
+   "title": "Süßstoffe und Darmbakterien: Was 39 Süßstoffe im Labortest zeigten #Shorts",
+   "published": "2026-11-24T09:30:34Z",
+   "privacy": "public",
+   "views": 54,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "5tKJOMuN_lc",
    "title": "Plasmaaustausch gegen das Altern? Die erste Placebo-Studie #Shorts",
    "published": "2026-11-16T00:35:44Z",
@@ -373,15 +382,6 @@
    "views": 54,
    "likes": 3,
    "comments": 0
-  },
-  {
-   "id": "IPd7zaj1AwU",
-   "title": "Süßstoffe und Darmbakterien: Was 39 Süßstoffe im Labortest zeigten #Shorts",
-   "published": "2026-11-24T09:30:34Z",
-   "privacy": "public",
-   "views": 53,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "dKObFQy8f44",
@@ -501,20 +501,20 @@
    "comments": 0
   },
   {
-   "id": "qDkWvKV3SLg",
-   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
-   "published": "2026-11-24T15:30:19Z",
+   "id": "4Nukwn3XuUA",
+   "title": "Operiert bald ein Roboter allein? Was KI im OP heute kann #Shorts",
+   "published": "2026-11-26T18:30:16Z",
    "privacy": "public",
    "views": 36,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "4Nukwn3XuUA",
-   "title": "Operiert bald ein Roboter allein? Was KI im OP heute kann #Shorts",
-   "published": "2026-11-26T18:30:16Z",
+   "id": "qDkWvKV3SLg",
+   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
+   "published": "2026-11-24T15:30:19Z",
    "privacy": "public",
-   "views": 35,
+   "views": 36,
    "likes": 1,
    "comments": 1
   },
@@ -528,20 +528,20 @@
    "comments": 0
   },
   {
-   "id": "lPKaNqOdtmU",
-   "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
-   "published": "2026-11-19T17:00:11Z",
-   "privacy": "unlisted",
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
+   "privacy": "public",
    "views": 34,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 33,
+   "id": "lPKaNqOdtmU",
+   "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
+   "published": "2026-11-19T17:00:11Z",
+   "privacy": "unlisted",
+   "views": 34,
    "likes": 1,
    "comments": 1
   },
@@ -762,6 +762,15 @@
    "comments": 1
   },
   {
+   "id": "vaPjGQy5d1U",
+   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
+   "published": "2026-11-26T09:30:11Z",
+   "privacy": "public",
+   "views": 18,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "Ivu1BlrmIoc",
    "title": "Augenlaser & Nierenstein: Wie viel KI steckt drin? #Shorts",
    "published": "2026-11-15T23:48:06Z",
@@ -777,15 +786,6 @@
    "privacy": "public",
    "views": 17,
    "likes": 3,
-   "comments": 1
-  },
-  {
-   "id": "vaPjGQy5d1U",
-   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
-   "published": "2026-11-26T09:30:11Z",
-   "privacy": "public",
-   "views": 17,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -897,6 +897,15 @@
    "comments": 1
   },
   {
+   "id": "pUnuLpzMxvI",
+   "title": "Darf ich ChatGPT nach Symptomen fragen? Was eine Oxford-Studie zeigt #Shorts",
+   "published": "2026-11-27T09:30:22Z",
+   "privacy": "public",
+   "views": 11,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "J7RirqEnNaE",
    "title": "Krankheiten erkennen, bevor sie ausbrechen? Medizin 2036 #Shorts",
    "published": "2026-11-05T17:01:47Z",
@@ -909,15 +918,6 @@
    "id": "dgiZXMRXwHk",
    "title": "KI am Laser: Wer haftet, wenn die KI irrt? Regeln 2026 #Shorts",
    "published": "2026-11-27T15:30:08Z",
-   "privacy": "public",
-   "views": 10,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "pUnuLpzMxvI",
-   "title": "Darf ich ChatGPT nach Symptomen fragen? Was eine Oxford-Studie zeigt #Shorts",
-   "published": "2026-11-27T09:30:22Z",
    "privacy": "public",
    "views": 10,
    "likes": 1,
@@ -969,6 +969,15 @@
    "comments": 0
   },
   {
+   "id": "VlAWTK_F2NM",
+   "title": "Warum trifft der Laser nur das Ziel? Selektive Photothermolyse erklärt #Shorts",
+   "published": "2026-11-25T15:30:34Z",
+   "privacy": "public",
+   "views": 7,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "Eu7rPH-mZFQ",
    "title": "Die KI hört beim Arzt mit? #Shorts",
    "published": "2026-10-31T22:13:43Z",
@@ -978,20 +987,11 @@
    "comments": 0
   },
   {
-   "id": "VlAWTK_F2NM",
-   "title": "Warum trifft der Laser nur das Ziel? Selektive Photothermolyse erklärt #Shorts",
-   "published": "2026-11-25T15:30:34Z",
-   "privacy": "public",
-   "views": 6,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "fOsxYEWW6R0",
    "title": "Macht Laser Krebs? Was wirklich dahintersteckt #Shorts",
    "published": "2026-12-02T09:30:10Z",
    "privacy": "public",
-   "views": 5,
+   "views": 6,
    "likes": 1,
    "comments": 1
   },
@@ -1012,6 +1012,15 @@
    "views": 4,
    "likes": 1,
    "comments": 1
+  },
+  {
+   "id": "UanpEg4uaM4",
+   "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
+   "published": "2026-12-15T17:45:25Z",
+   "privacy": "public",
+   "views": 3,
+   "likes": 0,
+   "comments": 0
   },
   {
    "id": "lUkG7ZJ5Fos",
