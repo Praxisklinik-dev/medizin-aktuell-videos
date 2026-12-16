@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-16T02:17Z",
+ "stand": "2026-12-16T17:09Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 5,
- "aufrufe_gesamt": 5443,
+ "aufrufe_gesamt": 5457,
  "videos_gesamt": 70,
  "videos": [
   {
@@ -64,7 +64,7 @@
    "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
    "published": "2026-12-06T17:30:25Z",
    "privacy": "public",
-   "views": 213,
+   "views": 216,
    "likes": 1,
    "comments": 1
   },
@@ -73,7 +73,7 @@
    "title": "Ärzte ohne Grenzen saß in Bonn – und wie man heute mitarbeitet #Shorts",
    "published": "2026-12-05T18:30:09Z",
    "privacy": "public",
-   "views": 207,
+   "views": 208,
    "likes": 1,
    "comments": 1
   },
@@ -280,7 +280,7 @@
    "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
    "published": "2026-11-24T18:30:31Z",
    "privacy": "public",
-   "views": 71,
+   "views": 72,
    "likes": 0,
    "comments": 1
   },
@@ -465,6 +465,15 @@
    "comments": 0
   },
   {
+   "id": "CwgyZB6JXJ4",
+   "title": "Pigmentflecken weglasern? Was vorher und nachher wirklich zählt #Shorts",
+   "published": "2026-11-24T12:30:06Z",
+   "privacy": "public",
+   "views": 41,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "G4ZQIvhVa48",
    "title": "Medizin 2031: Wie sieht der Arztbesuch in 5 Jahren aus? #Shorts",
    "published": "2026-11-16T17:00:33Z",
@@ -479,15 +488,6 @@
    "published": "2026-11-16T02:10:43Z",
    "privacy": "unlisted",
    "views": 41,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "CwgyZB6JXJ4",
-   "title": "Pigmentflecken weglasern? Was vorher und nachher wirklich zählt #Shorts",
-   "published": "2026-11-24T12:30:06Z",
-   "privacy": "public",
-   "views": 40,
    "likes": 0,
    "comments": 1
   },
@@ -969,6 +969,15 @@
    "comments": 0
   },
   {
+   "id": "UanpEg4uaM4",
+   "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
+   "published": "2026-12-15T17:45:25Z",
+   "privacy": "public",
+   "views": 7,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "VlAWTK_F2NM",
    "title": "Warum trifft der Laser nur das Ziel? Selektive Photothermolyse erklärt #Shorts",
    "published": "2026-11-25T15:30:34Z",
@@ -1012,15 +1021,6 @@
    "views": 4,
    "likes": 1,
    "comments": 1
-  },
-  {
-   "id": "UanpEg4uaM4",
-   "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
-   "published": "2026-12-15T17:45:25Z",
-   "privacy": "public",
-   "views": 3,
-   "likes": 0,
-   "comments": 0
   },
   {
    "id": "lUkG7ZJ5Fos",
