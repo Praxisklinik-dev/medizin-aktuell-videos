@@ -79,8 +79,8 @@ def upload(yt, e):
             "description": e["description"],
             "tags": e.get("tags", []),
             "categoryId": e.get("category_id", "27"),
-            "defaultLanguage": "de",
-            "defaultAudioLanguage": "de",
+            "defaultLanguage": e.get("language", "de"),
+            "defaultAudioLanguage": e.get("language", "de"),
         },
         "status": status,
     }
