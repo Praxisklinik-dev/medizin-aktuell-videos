@@ -1,0 +1,127 @@
+{
+ "seed": 5,
+ "root": 48,
+ "scenes": [
+  {
+   "id": "s1",
+   "audio": "/home/claude/en/out_brain_s1/s1.wav",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2041_gehirn/02.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Brain",
+   "title": [
+    {
+     "t": "Only"
+    },
+    {
+     "t": "10 %",
+     "hl": true
+    },
+    {
+     "t": "of your"
+    },
+    {
+     "t": "brain?"
+    }
+   ],
+   "credit": "Gaetan Lee, CC BY 2.0",
+   "text": "Do we really only use ten percent of our brains?"
+  },
+  {
+   "id": "s2",
+   "audio": "/home/claude/en/out_brain_s2/s2.wav",
+   "vis": "check",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2041_gehirn/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "UNI NOVA, University of Basel 2026",
+   "big": "False",
+   "lab": "Myth debunked",
+   "note": "Almost all brain areas are active – even during sleep",
+   "credit": "Radiologie Uniklinik Uppsala, CC0",
+   "text": "Short answer: no. Brain scans show that almost every area of the brain is active, even while we sleep."
+  },
+  {
+   "id": "s3",
+   "audio": "/home/claude/en/out_brain_s3/s3.wav",
+   "vis": "study",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2041_gehirn/05.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Raichle & Gusnard, PNAS 2002",
+   "head": "The brain's share of the body",
+   "groups": [
+    {
+     "lab": "Body weight",
+     "bars": [
+      [
+       "Brain",
+       2,
+       25,
+       "#9FB3D1",
+       "2 %"
+      ]
+     ]
+    },
+    {
+     "lab": "Oxygen use",
+     "bars": [
+      [
+       "Brain",
+       20,
+       25,
+       "#F4D03F",
+       "20 %"
+      ]
+     ]
+    }
+   ],
+   "credit": "NIAID/Ryan Kissinger, Public Domain",
+   "text": "Your brain is only about two percent of your body weight, but it uses around twenty percent of your oxygen."
+  },
+  {
+   "id": "s4",
+   "audio": "/home/claude/en/out_brain_s4/s4.wav",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2041_gehirn/08.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Beyerstein, Scientific American",
+   "big": "No evidence",
+   "lab": "for the “Einstein quote”",
+   "card2": "The Einstein archives found no record",
+   "credit": "Wellcome Collection, CC BY 4.0",
+   "text": "And that famous Einstein quote? There's no record of it. Even the Einstein archives found nothing."
+  },
+  {
+   "id": "s5",
+   "audio": "/home/claude/en/out_brain_s5/s5.wav",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2041_gehirn/06w.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Beyerstein, Scientific American",
+   "big": "No reserve",
+   "lab": "no unused part of the brain",
+   "card2": "Even limited damage can cause loss of function",
+   "credit": "Grafton Elliot Smith (1928), Public Domain",
+   "text": "So there's no spare brain waiting to be unlocked. Even limited damage, after a stroke for example, can cause loss of function."
+  },
+  {
+   "id": "s6",
+   "audio": "/home/claude/en/out_brain_s6/s6.wav",
+   "vis": "cta",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2041_gehirn/07.jpg",
+   "pan": 1,
+   "items": [
+    "Learning",
+    "Exercise",
+    "Good sleep"
+   ],
+   "sub": "keeps your brain fit",
+   "credit": "Tumisu, CC0",
+   "text": "What actually helps your brain: learning new things, moving regularly and getting enough sleep. More at medizin-aktuell.eu."
+  }
+ ],
+ "lang": "en"
+}

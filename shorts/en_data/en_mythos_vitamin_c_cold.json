@@ -1,0 +1,127 @@
+{
+ "seed": 7,
+ "root": 50,
+ "scenes": [
+  {
+   "id": "s1",
+   "audio": "/home/claude/en/out_vitc_s1/s1.wav",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/spinat_orange/04.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Nutrition",
+   "title": [
+    {
+     "t": "Does"
+    },
+    {
+     "t": "vitamin C",
+     "hl": true
+    },
+    {
+     "t": "stop"
+    },
+    {
+     "t": "colds?"
+    }
+   ],
+   "credit": "Public Domain",
+   "text": "Does vitamin C really protect you from colds?"
+  },
+  {
+   "id": "s2",
+   "audio": "/home/claude/en/out_vitc_s2/s2.wav",
+   "vis": "check",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/spinat_orange/03.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Cochrane review 2013 (Hemilä & Chalker)",
+   "big": "Partly true",
+   "lab": "No protection for most people",
+   "note": "29 trial comparisons, 11,306 participants",
+   "credit": "Scott Bauer, USDA, Public Domain",
+   "text": "Our verdict: partly true. For most people, vitamin C does not lower the risk of catching a cold."
+  },
+  {
+   "id": "s3",
+   "audio": "/home/claude/en/out_vitc_s3/s3.wav",
+   "vis": "study",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/03.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Cochrane review 2013 (Hemilä & Chalker)",
+   "head": "Shorter colds with regular intake",
+   "groups": [
+    {
+     "lab": "Adults",
+     "bars": [
+      [
+       "Vitamin C",
+       8,
+       20,
+       "#F4D03F",
+       "−8 %"
+      ]
+     ]
+    },
+    {
+     "lab": "Children",
+     "bars": [
+      [
+       "Vitamin C",
+       14,
+       20,
+       "#F39C12",
+       "−14 %"
+      ]
+     ]
+    }
+   ],
+   "credit": "Alabama Extension, CC0",
+   "text": "If you take it regularly, colds are a little shorter, though. About eight percent in adults, and about fourteen percent in children."
+  },
+  {
+   "id": "s4",
+   "audio": "/home/claude/en/out_vitc_s4/s4.wav",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Cochrane review 2013 (Hemilä & Chalker)",
+   "big": "No effect",
+   "lab": "when started at the first symptoms",
+   "card2": "7 trial comparisons: no consistent effect",
+   "credit": "Pöllö, CC BY 3.0",
+   "text": "Starting only once the first symptoms show up gave no reliable benefit in studies."
+  },
+  {
+   "id": "s5",
+   "audio": "/home/claude/en/out_vitc_s5/s5.wav",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_taschentuch/01.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Cochrane review 2013 (Hemilä & Chalker)",
+   "big": "Risk halved",
+   "lab": "only under extreme physical stress",
+   "card2": "5 trials, 598 marathon runners, skiers, soldiers",
+   "credit": "Fougasse / Wellcome Collection, CC BY 4.0",
+   "text": "The exception: marathon runners, skiers and soldiers under extreme physical stress. For them, the risk was cut in half."
+  },
+  {
+   "id": "s6",
+   "audio": "/home/claude/en/out_vitc_s6/s6.wav",
+   "vis": "cta",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/spinat_paprika/05.jpg",
+   "pan": 1,
+   "items": [
+    "Peppers",
+    "Citrus fruit",
+    "Clean hands"
+   ],
+   "sub": "cover your needs, prevent colds",
+   "credit": "George Chernilevsky, CC BY 4.0",
+   "text": "Peppers, citrus fruit and potatoes usually cover what you need. And against colds, clean hands help most. More at medizin-aktuell.eu."
+  }
+ ],
+ "lang": "en"
+}
