@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-17T12:56Z",
+ "stand": "2026-12-18T12:37Z",
  "kanal": "Medizin Aktuell ",
- "abonnenten": 5,
- "aufrufe_gesamt": 5469,
- "videos_gesamt": 70,
+ "abonnenten": 6,
+ "aufrufe_gesamt": 5497,
+ "videos_gesamt": 72,
  "videos": [
   {
    "id": "nishehCx2pA",
@@ -199,8 +199,17 @@
    "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
    "published": "2026-11-25T12:30:11Z",
    "privacy": "public",
-   "views": 98,
+   "views": 102,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "h7SFv1Ay0TM",
+   "title": "Mythos-Check: Helfen Antibiotika gegen Erkältung? #Shorts",
+   "published": "2026-11-16T11:30:09Z",
+   "privacy": "unlisted",
+   "views": 97,
+   "likes": 3,
    "comments": 1
   },
   {
@@ -276,21 +285,21 @@
    "comments": 1
   },
   {
+   "id": "soQgBKySNzw",
+   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
+   "published": "2026-11-19T21:53:33Z",
+   "privacy": "public",
+   "views": 73,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "wCZRdxnu4Oo",
    "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
    "published": "2026-11-24T18:30:31Z",
    "privacy": "public",
    "views": 72,
    "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "soQgBKySNzw",
-   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
-   "published": "2026-11-19T21:53:33Z",
-   "privacy": "public",
-   "views": 72,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -483,6 +492,15 @@
    "comments": 1
   },
   {
+   "id": "G4ZQIvhVa48",
+   "title": "Medizin 2031: Wie sieht der Arztbesuch in 5 Jahren aus? #Shorts",
+   "published": "2026-11-16T17:00:33Z",
+   "privacy": "unlisted",
+   "views": 41,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "OsKvbOD_8cI",
    "title": "KI am Laser: Welche Regeln gelten? #Shorts",
    "published": "2026-11-16T02:10:43Z",
@@ -510,6 +528,15 @@
    "comments": 0
   },
   {
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
+   "privacy": "public",
+   "views": 36,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "4Nukwn3XuUA",
    "title": "Operiert bald ein Roboter allein? Was KI im OP heute kann #Shorts",
    "published": "2026-11-26T18:30:16Z",
@@ -528,15 +555,6 @@
    "comments": 0
   },
   {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 34,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "lPKaNqOdtmU",
    "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
    "published": "2026-11-19T17:00:11Z",
@@ -546,20 +564,20 @@
    "comments": 1
   },
   {
-   "id": "V7BJTvhoVbQ",
-   "title": "Im Sommer nie lasern? Laser-Mythos im Check #Shorts",
-   "published": "2026-11-20T17:30:13Z",
+   "id": "hgEkAIFhqaQ",
+   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
+   "published": "2026-12-02T18:30:07Z",
    "privacy": "public",
    "views": 33,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "hgEkAIFhqaQ",
-   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
-   "published": "2026-12-02T18:30:07Z",
+   "id": "V7BJTvhoVbQ",
+   "title": "Im Sommer nie lasern? Laser-Mythos im Check #Shorts",
+   "published": "2026-11-20T17:30:13Z",
    "privacy": "public",
-   "views": 32,
+   "views": 33,
    "likes": 1,
    "comments": 1
   },
@@ -780,6 +798,15 @@
    "comments": 1
   },
   {
+   "id": "GG9lvQt5E_0",
+   "title": "Can Ageing Be Reversed? David Sinclair's Theory Checked #Shorts",
+   "published": "2026-12-17T19:30:15Z",
+   "privacy": "public",
+   "views": 17,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "9MfWAF1seOU",
    "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
    "published": "2026-12-01T15:30:12Z",
@@ -805,6 +832,15 @@
    "views": 17,
    "likes": 1,
    "comments": 0
+  },
+  {
+   "id": "lWkI4tTfB4o",
+   "title": "Lp(a): The Heart Risk Most People Have Never Tested #Shorts",
+   "published": "2026-12-17T17:30:16Z",
+   "privacy": "public",
+   "views": 16,
+   "likes": 1,
+   "comments": 2
   },
   {
    "id": "otOew-XiRHs",
@@ -933,6 +969,15 @@
    "comments": 1
   },
   {
+   "id": "UanpEg4uaM4",
+   "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
+   "published": "2026-12-15T17:45:25Z",
+   "privacy": "public",
+   "views": 9,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "oQ5BHHTvJAE",
    "title": "KI schreibt beim Arzt mit: Was bringt das wirklich? #Shorts",
    "published": "2026-12-03T18:30:27Z",
@@ -967,15 +1012,6 @@
    "views": 9,
    "likes": 0,
    "comments": 0
-  },
-  {
-   "id": "UanpEg4uaM4",
-   "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
-   "published": "2026-12-15T17:45:25Z",
-   "privacy": "public",
-   "views": 8,
-   "likes": 0,
-   "comments": 1
   },
   {
    "id": "VlAWTK_F2NM",
@@ -1029,6 +1065,15 @@
    "privacy": "unlisted",
    "views": 2,
    "likes": 1,
+   "comments": 0
+  },
+  {
+   "id": "9eH6BwzdvSk",
+   "title": "Mythos-Check: Nutzen wir nur 10 % unseres Gehirns? #Shorts",
+   "published": "2026-12-18T08:29:33Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
    "comments": 0
   },
   {
@@ -1188,24 +1233,6 @@
    "id": "U6e5YCyaB90",
    "title": "Wirken Heimgeräte wie Praxislaser? Laser-Mythen (4) #Shorts",
    "published": "2026-11-16T10:46:31Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "-g9DwS8BXPU",
-   "title": "Was verrät ein EKG mit KI? Herzschwäche und Vorhofflimmern #Shorts",
-   "published": "2026-11-16T09:33:13Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "V-nj1mGzBIw",
-   "title": "Im Sommer nie lasern? Laser-Mythen im Check #Shorts",
-   "published": "2026-11-16T09:33:10Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
