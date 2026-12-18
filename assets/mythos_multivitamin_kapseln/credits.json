@@ -1,0 +1,33 @@
+{
+ "query": "vitamin capsules bottle",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Bottle_of_Super-D_oil_capsules%2C_London%2C_England%2C_1940-1945_Wellcome_L0057855.jpg/1920px-Bottle_of_Super-D_oil_capsules%2C_London%2C_England%2C_1940-1945_Wellcome_L0057855.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:Bottle_of_Super-D_oil_capsules,_London,_England,_1940-1945_Wellcome_L0057855.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Assorted_pharmaceuticals_by_LadyofProcrastination.jpg/1920px-Assorted_pharmaceuticals_by_LadyofProcrastination.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "LadyofProcrastination",
+   "source": "https://commons.wikimedia.org/wiki/File:Assorted_pharmaceuticals_by_LadyofProcrastination.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Manns%27_superior_seeds_%2816389172592%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Henry G. Gilbert Nursery and Seed Trade Catalog Collection.; J. Manns &amp; Co.",
+   "source": "https://commons.wikimedia.org/wiki/File:Manns%27_superior_seeds_(16389172592).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}
