@@ -1,0 +1,157 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass man von Schokolade Pickel bekommt?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt teilweise. Schokolade ist nicht die Ursache von Akne, entscheidend sind vor allem Hormone und Veranlagung."
+  },
+  {
+   "id": "s3",
+   "text": "Eine Studie von 1969 fand keinen Effekt. Doch ihr Vergleichsriegel enthielt selbst viel Fett."
+  },
+  {
+   "id": "s4",
+   "text": "Neuere kleine Studien mit Männern zeigten nach viel Kakao mehr Pickel, sogar bei ungesüßtem Kakao."
+  },
+  {
+   "id": "s5",
+   "text": "Die Studien sind aber sehr klein. Diskutiert werden auch schnell verfügbare Kohlenhydrate und Magermilch."
+  },
+  {
+   "id": "s6",
+   "text": "Ein Schokoladenverbot ist nicht nötig. Achten Sie auf Ihre eigenen Auslöser, und lassen Sie starke Akne hautärztlich behandeln. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data": {
+  "seed": 7,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/mythos_schoko_grafik/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Haut",
+    "title": [
+     {
+      "t": "Pickel"
+     },
+     {
+      "t": "von"
+     },
+     {
+      "t": "Schokolade?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Stimmt es, dass man von Schokolade Pickel bekommt?",
+    "audio": "/home/claude/vo/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "photo": "/home/claude/videos/assets/spt_haut/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Teilweise",
+    "lab": "Stimmt teilweise",
+    "note": "Hauptursachen: Hormone und Veranlagung",
+    "src": "IQWiG, gesundheitsinformation.de (2025)",
+    "credit": "Montavius Howard (TongCreator), CC0",
+    "text": "Unser Urteil: Stimmt teilweise. Schokolade ist nicht die Ursache von Akne, entscheidend sind vor allem Hormone und Veranlagung.",
+    "audio": "/home/claude/vo/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "genes",
+    "photo": "/home/claude/videos/assets/mythos_schoko_grafik/01.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "1969",
+    "lab": "Studie: kein Unterschied",
+    "card2": "Aber: Der Vergleichsriegel enthielt selbst viel Fett",
+    "src": "Fulton et al., JAMA 1969",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Eine Studie von 1969 fand keinen Effekt. Doch ihr Vergleichsriegel enthielt selbst viel Fett.",
+    "audio": "/home/claude/vo/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "genes",
+    "photo": "/home/claude/videos/assets/tattoo_haut/06.jpg",
+    "blur": true,
+    "pan": 1,
+    "count": 14,
+    "pre": "",
+    "suf": " Männer",
+    "lab": "einmalig reiner Kakao: mehr Pickel",
+    "card2": "25 Männer, 4 Wochen dunkle Schokolade: mehr Pickel",
+    "src": "Caperton 2014 · Vongraviopap 2016",
+    "credit": "Dr. Polona Zalar, CC0",
+    "text": "Neuere kleine Studien mit Männern zeigten nach viel Kakao mehr Pickel, sogar bei ungesüßtem Kakao.",
+    "audio": "/home/claude/vo/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "genes",
+    "photo": "/home/claude/videos/assets/suess_kaffee/05.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "Sehr klein",
+    "lab": "Studien, nur mit Männern",
+    "card2": "Diskutiert: Süßes, Weißbrot, Magermilch",
+    "src": "AAD; IQWiG",
+    "credit": "Nenad Stojkovic, CC BY 2.0",
+    "text": "Die Studien sind aber sehr klein. Diskutiert werden auch schnell verfügbare Kohlenhydrate und Magermilch.",
+    "audio": "/home/claude/vo/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/videos/assets/kortison_creme/01.jpg",
+    "pan": 1,
+    "items": [
+     "Eigene Auslöser beobachten",
+     "Tagebuch führen",
+     "Starke Akne: Hautarzt"
+    ],
+    "sub": "",
+    "credit": "Shixart1985, CC BY 2.0",
+    "text": "Ein Schokoladenverbot ist nicht nötig. Achten Sie auf Ihre eigenen Auslöser, und lassen Sie starke Akne hautärztlich behandeln. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/vo/out_s6/s6.wav"
+   }
+  ]
+ },
+ "queue_entry": {
+  "key": "mythos_schokolade_pickel",
+  "publish_at": "2026-11-25T19:45:00Z",
+  "video_file": "shorts/mythos_schokolade_pickel.mp4",
+  "title": "Mythos-Check: Bekommt man von Schokolade Pickel? #Shorts",
+  "description": "Bekommt man von Schokolade Pickel? Unser Urteil: Stimmt teilweise. Schokolade ist nicht die Ursache von Akne – entscheidend sind vor allem Hormone und Veranlagung. Eine Studie von 1969 fand keinen Effekt, ihr Vergleichsriegel war aber kein neutrales Placebo. Neuere, sehr kleine Studien mit Männern sahen nach viel Kakao oder dunkler Schokolade mehr Pickel. Diskutiert werden auch schnell verfügbare Kohlenhydrate und Magermilch. Ein Verbot ist nicht nötig – wer einen Zusammenhang bemerkt, kann ihn mit einem Tagebuch prüfen; starke Akne gehört in hautärztliche Behandlung.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-schokolade-pickel/\n\nQuellen:\n- IQWiG, gesundheitsinformation.de: Akne (12.11.2025). https://www.gesundheitsinformation.de/akne.html\n- American Academy of Dermatology: Can the right diet get rid of acne? https://www.aad.org/public/diseases/acne/causes/diet\n- Caperton C et al., J Clin Aesthet Dermatol 2014;7(5):19–23. https://pmc.ncbi.nlm.nih.gov/articles/PMC4025515/\n- Vongraviopap S, Asawanonda P, Int J Dermatol 2016;55(5):587–591. https://pubmed.ncbi.nlm.nih.gov/26711092/\n- Fulton JE et al., JAMA 1969. https://scilit.com/publications/223a5dc226661fa4eeeab7ee552251cd\n\nFotos: Montavius Howard (TongCreator), CC0; Dr. Polona Zalar, CC0; Nenad Stojkovic, CC BY 2.0; Shixart1985, CC BY 2.0 (alle via Wikimedia Commons); Grafik: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man von Schokolade Pickel bekommt? Unser Urteil: Stimmt teilweise. Schokolade ist nicht die Ursache von Akne, entscheidend sind vor allem Hormone und Veranlagung. Eine Studie von 1969 fand keinen Effekt. Doch ihr Vergleichsriegel enthielt selbst viel Fett. Neuere kleine Studien mit Männern zeigten nach viel Kakao mehr Pickel, sogar bei ungesüßtem Kakao. Die Studien sind aber sehr klein. Diskutiert werden auch schnell verfügbare Kohlenhydrate und Magermilch. Ein Schokoladenverbot ist nicht nötig. Achten Sie auf Ihre eigenen Auslöser, und lassen Sie starke Akne hautärztlich behandeln. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Does chocolate cause acne? Verdict: partly true. Chocolate does not cause acne, but small studies in men suggest large amounts of cocoa may worsen spots in acne-prone people. The evidence is thin.\nFull article: https://medizin-aktuell.eu/en/myth-check-chocolate-acne/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that chocolate gives you pimples? Our verdict: partly true. Chocolate is not the cause of acne; hormones and genetic predisposition matter most. A study from 1969 found no effect. But its comparison bar itself contained a lot of fat. Newer small studies in men showed more spots after a lot of cocoa, even with unsweetened cocoa. But the studies are very small. Fast-acting carbohydrates and skim milk are also under discussion. There is no need to ban chocolate. Watch for your own triggers, and have severe acne treated by a dermatologist. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Akne #Schokolade #Haut #Gesundheit",
+  "tags": [
+   "Mythos-Check",
+   "Schokolade",
+   "Pickel",
+   "Akne",
+   "Haut",
+   "Ernährung",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Alle Quellen und Details im Beitrag: https://medizin-aktuell.eu/mythos-check-schokolade-pickel/\nEnglish version: https://medizin-aktuell.eu/en/myth-check-chocolate-acne/"
+ },
+ "social_entry": {
+  "key": "s_mythos_schokolade_pickel",
+  "publish_at": "2026-11-25T20:15:00Z",
+  "fb_message": "Mythos-Check: Bekommt man von Schokolade Pickel? Unser Urteil: Stimmt teilweise. Schokolade ist nicht die Ursache von Akne, kleine Studien deuten aber darauf hin, dass viel Kakao bei Akne-Neigung Pickel verstärken könnte.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nGanzer Beitrag mit Quellen:",
+  "link": "https://medizin-aktuell.eu/mythos-check-schokolade-pickel/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_schokolade_pickel.mp4",
+  "ig_caption": "Mythos-Check: Bekommt man von Schokolade Pickel? Unser Urteil: Stimmt teilweise. Schokolade ist nicht die Ursache von Akne – kleine Studien deuten aber darauf hin, dass viel Kakao bei Akne-Neigung Pickel verstärken könnte. Ganzer Beitrag mit Quellen: Link in Bio.\n\n#MythosCheck #Akne #Schokolade #Haut #Gesundheit #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "en_transcript": "Is it true that chocolate gives you pimples? Our verdict: partly true. Chocolate is not the cause of acne; hormones and genetic predisposition matter most. A study from 1969 found no effect. But its comparison bar itself contained a lot of fat. Newer small studies in men showed more spots after a lot of cocoa, even with unsweetened cocoa. But the studies are very small. Fast-acting carbohydrates and skim milk are also under discussion. There is no need to ban chocolate. Watch for your own triggers, and have severe acne treated by a dermatologist. More at medizin-aktuell.eu."
+}

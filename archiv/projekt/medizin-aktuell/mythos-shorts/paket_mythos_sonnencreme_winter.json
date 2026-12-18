@@ -1,0 +1,160 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass man im Winter keine Sonnencreme braucht?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt teilweise. Im Alltag ist die UV-Strahlung bei uns im Winter meist zu schwach für einen Sonnenbrand."
+  },
+  {
+   "id": "s3",
+   "text": "Sonnenschutz wird ab einem UV-Index von 3 empfohlen. Diesen Wert erreicht die Sonne im Flachland im Winter fast nie."
+  },
+  {
+   "id": "s4",
+   "text": "In den Bergen ist das anders. Pro tausend Höhenmeter steigt die UV-Strahlung um etwa 10 Prozent."
+  },
+  {
+   "id": "s5",
+   "text": "Und frischer Schnee wirft bis zu 90 Prozent der Strahlung zurück. Das kann auch die Augen entzünden."
+  },
+  {
+   "id": "s6",
+   "text": "Beim Skifahren also Sonnencreme mit hohem Lichtschutzfaktor und eine Sonnenbrille mit UV-Schutz. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data": {
+  "seed": 23,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_winter_grafik/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Haut",
+    "title": [
+     {
+      "t": "Keine"
+     },
+     {
+      "t": "Sonnencreme"
+     },
+     {
+      "t": "im Winter?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Stimmt es, dass man im Winter keine Sonnencreme braucht?",
+    "audio": "/home/claude/vo/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_winter_grafik/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Teilweise",
+    "lab": "Stimmt teilweise",
+    "note": "Im Alltag meist kein UV-Schutz nötig – in Bergen und Schnee schon",
+    "src": "Bundesamt für Strahlenschutz 2026",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Unser Urteil: Stimmt teilweise. Im Alltag ist die UV-Strahlung bei uns im Winter meist zu schwach für einen Sonnenbrand.",
+    "audio": "/home/claude/vo/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_winter_grafik/03.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "UV-Index 3",
+    "lab": "ab hier Sonnenschutz empfohlen",
+    "card2": "im Flachland im Winter fast nie erreicht",
+    "src": "BfS; Öko-Test 2023",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Sonnenschutz wird ab einem UV-Index von 3 empfohlen. Diesen Wert erreicht die Sonne im Flachland im Winter fast nie.",
+    "audio": "/home/claude/vo/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_winter_grafik/04.jpg",
+    "blur": true,
+    "pan": 1,
+    "lab": "UV-Strahlung pro 1000 Höhenmeter",
+    "card2": "in den Bergen deutlich mehr UV",
+    "src": "WHO: UV radiation Q&A",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "In den Bergen ist das anders. Pro tausend Höhenmeter steigt die UV-Strahlung um etwa 10 Prozent.",
+    "audio": "/home/claude/vo/out_s4/s4.wav",
+    "count": 10,
+    "pre": "+",
+    "suf": " %"
+   },
+   {
+    "id": "s5",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_winter_grafik/05.jpg",
+    "blur": true,
+    "pan": -1,
+    "lab": "reflektiert frischer Schnee",
+    "card2": "Augen: Bindehaut und Hornhaut gefährdet",
+    "src": "BfS 2026",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Und frischer Schnee wirft bis zu 90 Prozent der Strahlung zurück. Das kann auch die Augen entzünden.",
+    "audio": "/home/claude/vo/out_s5/s5.wav",
+    "count": 90,
+    "pre": "bis ",
+    "suf": " %"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_winter_grafik/06.jpg",
+    "pan": 1,
+    "items": [
+     "LSF 30, besser 50",
+     "Nach 2 Stunden nachcremen",
+     "Sonnenbrille mit UV400"
+    ],
+    "sub": "",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Beim Skifahren also Sonnencreme mit hohem Lichtschutzfaktor und eine Sonnenbrille mit UV-Schutz. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/vo/out_s6/s6.wav"
+   }
+  ]
+ },
+ "queue_entry": {
+  "key": "mythos_sonnencreme_winter",
+  "publish_at": "2026-12-01T19:45:00Z",
+  "video_file": "shorts/mythos_sonnencreme_winter.mp4",
+  "title": "Mythos-Check: Braucht man im Winter keine Sonnencreme? #Shorts",
+  "description": "Braucht man im Winter keine Sonnencreme? Unser Urteil: Stimmt teilweise. Im Alltag in Deutschland ist die UV-Strahlung im Winter meist so schwach, dass laut Bundesamt für Strahlenschutz (BfS) kein Sonnenschutz nötig ist – Sonnenschutz wird ab UV-Index 3 empfohlen, und dieser Wert wird im Flachland im Winter fast nie erreicht. In den Bergen ist das anders: Pro 1000 Höhenmeter steigt die UV-Strahlung um etwa 10 Prozent (WHO), frischer Schnee reflektiert bis zu 90 Prozent (BfS). Beim Skifahren: Lichtschutzfaktor mindestens 30, besser 50, spätestens nach zwei Stunden nachcremen, Lippen schützen, Sonnenbrille mit UV400.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-sonnencreme-winter/\n\nQuellen:\n- BfS via idw: Sonne in den Bergen: Auch im Winter auf UV-Schutz achten (05.01.2026). https://idw-online.de/de/news863929\n- Pharmazeutische Zeitung/dpa: Auch im Winter braucht die Haut Schutz – manchmal (23.01.2026). https://www.pharmazeutische-zeitung.de/auch-im-winter-braucht-die-haut-schutz-manchmal-162173/\n- WHO: Radiation: Ultraviolet (UV) radiation (09.03.2016). https://www.who.int/uv/faq/whatisuv/en/index2.html\n- ADAC: Sonnencreme im Winter? (17.11.2025). https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/sonnenschutz-beim-skifahren/\n- Öko-Test: Täglich Sonnencreme: Wie sinnvoll ist das im Winter? (13.02.2023). https://www.oekotest.de/kosmetik-wellness/taeglich-sonnencreme-wie-sinnvoll-ist-das-im-winter_13349_1.html\n\nBilder: eigene Grafiken (Medizin Aktuell).\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man im Winter keine Sonnencreme braucht? Unser Urteil: Stimmt teilweise. Im Alltag ist die UV-Strahlung bei uns im Winter meist zu schwach für einen Sonnenbrand. Sonnenschutz wird ab einem UV-Index von 3 empfohlen. Diesen Wert erreicht die Sonne im Flachland im Winter fast nie. In den Bergen ist das anders. Pro tausend Höhenmeter steigt die UV-Strahlung um etwa 10 Prozent. Und frischer Schnee wirft bis zu 90 Prozent der Strahlung zurück. Das kann auch die Augen entzünden. Beim Skifahren also Sonnencreme mit hohem Lichtschutzfaktor und eine Sonnenbrille mit UV-Schutz. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Don't you need sunscreen in winter? Verdict: partly true. In everyday life in Germany winter UV is usually too low; in the mountains and snow you do need sun protection.\nFull article: https://medizin-aktuell.eu/en/myth-check-sunscreen-winter/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that you don't need sunscreen in winter? Our verdict: partly true. In everyday life here, winter UV radiation is usually too weak to cause sunburn. Sun protection is recommended from a UV index of 3. In the lowlands, the sun almost never reaches this level in winter. In the mountains it's different. UV radiation rises by about 10 percent for every thousand metres of altitude. And fresh snow reflects up to 90 percent of the radiation. That can also inflame your eyes. So when skiing, use sunscreen with a high SPF and sunglasses with UV protection. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Sonnencreme #Winter #Skifahren #UVSchutz #Gesundheit",
+  "tags": [
+   "Mythos-Check",
+   "Sonnencreme",
+   "Winter",
+   "Skifahren",
+   "UV-Index",
+   "Sonnenschutz",
+   "Haut",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Alle Quellen und Details im Beitrag: https://medizin-aktuell.eu/mythos-check-sonnencreme-winter/\nEnglish version: https://medizin-aktuell.eu/en/myth-check-sunscreen-winter/"
+ },
+ "social_entry": {
+  "key": "s_mythos_sonnencreme_winter",
+  "publish_at": "2026-12-01T20:15:00Z",
+  "fb_message": "Mythos-Check: Braucht man im Winter keine Sonnencreme? Unser Urteil: Stimmt teilweise. Im Alltag ist die UV-Strahlung bei uns im Winter meist zu schwach – in den Bergen und im Schnee aber nicht: Frischer Schnee wirft bis zu 90 Prozent der UV-Strahlung zurück.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nGanzer Beitrag mit Quellen:",
+  "link": "https://medizin-aktuell.eu/mythos-check-sonnencreme-winter/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_sonnencreme_winter.mp4",
+  "ig_caption": "Mythos-Check: Keine Sonnencreme im Winter? Unser Urteil: Stimmt teilweise. Im Flachland reicht die Winter-Sonne meist nicht für einen Sonnenbrand – beim Skifahren schon. Dann: LSF 30, besser 50, und eine Sonnenbrille mit UV400. Ganzer Beitrag mit Quellen: Link in Bio.\n\n#MythosCheck #Sonnencreme #Winter #Skifahren #Gesundheit #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "en_transcript": "Is it true that you don't need sunscreen in winter? Our verdict: partly true. In everyday life here, winter UV radiation is usually too weak to cause sunburn. Sun protection is recommended from a UV index of 3. In the lowlands, the sun almost never reaches this level in winter. In the mountains it's different. UV radiation rises by about 10 percent for every thousand metres of altitude. And fresh snow reflects up to 90 percent of the radiation. That can also inflame your eyes. So when skiing, use sunscreen with a high SPF and sunglasses with UV protection. More at medizin-aktuell.eu.",
+ "hinweis": "Grafiken assets/mythos_sonne_winter_grafik/01–06.jpg (eigene Grafiken, Pillow, Generator g.py) nur lokal. LEX ergänzt (nicht gepusht): UV-Index/UV-Schutz/UV-Strahlung → U-Vau-…, Höhenmeter, Lippenpflege."
+}

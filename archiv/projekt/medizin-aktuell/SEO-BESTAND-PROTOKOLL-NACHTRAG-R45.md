@@ -1,0 +1,36 @@
+# SEO-Bestand – Nachtrag Runde 45 (07.12.2026)
+
+ACHTUNG: Hauptdatei medizin-aktuell/SEO-BESTAND-PROTOKOLL.md (~200 KB) wurde auch in Runde 45 NICHT fortgeschrieben. Vor Runde 46 ZUERST NACHTRAG-R37.md (R37/R38), -R39, -R40, -R41, -R42, -R43, -R44 und diesen Nachtrag lesen; Übernahme in die Hauptdatei weiterhin offen.
+
+Datengrundlage R45: monsterinsights_get_search_queries 10.11.–07.12.2026 (116 Impr., 9 Klicks, CTR 7,76 %, Ø 42,44; Vorperiode 68 Impr., 1 Klick; Tageswerte 26.11.–04.12.: 5/15/11/9/5/5/4/0/1, ab 05.12. noch 0) + Kurzzeitraum 03.–07.12.2026 (66 Impr., 0 Klicks, Ø 53,33; Tageswerte 29/23/14, 06./07.12. noch 0; Ausschnitt endet bei „akut otitis media“). Neu gegenüber R44: „a lp a“ (94), „ablauf hiv infektion“ (92), „about insulin“ (89), „ai act medtech“ (5), „aids hiv“ (77), „aids ansteckungsgefahr“ (81), „100 heart beat“ (91), „100 heartbeats per minute“ (100).
+
+## Neue Tabellenzeilen (Format wie Hauptdatei)
+
+| Datum | DE-ID | EN-ID | Suchbegriff | Position vorher | Änderungen | Position danach |
+|---|---|---|---|---|---|---|
+| 07.12.2026 (R45) | 15443 | 15449 | a lp a | 94 (1 Impr., Kurzzeitraum 03.–07.12., neu) | Beitrag Lp(a)-Wert / Lp(a) test (16.11., Gruppe 1268; per wp_search „Lipoprotein(a)“ status any gefunden; bisher nicht im Protokoll): Titel → „Lp(a)-Wert: Normalwerte, Bedeutung und wer messen sollte“ (EN „Lp(a) Test: Normal Levels, What It Means, Who Should Test“) – vorher ohne „ | Medizin Aktuell“ und > 60 Zeichen; Beschreibung mit Suchfrage „Was ist ein normaler Lp(a)-Wert?“ (147) / „What is a normal Lp(a) level?“ (145); Fokus „Lp(a)-Wert, Lipoprotein(a), Lp(a) normal, Lp(a) erhöht, Lp a“ / „Lp(a) test, lipoprotein(a), Lp(a) normal level, high Lp(a), Lp a“ (vorher nur 1 Begriff); FAQ +1 je Sprache („Was bedeutet „Lp(a)“ oder „Lp a“ im Laborbefund?“ / „What does “Lp(a)” or “Lp a” mean on a blood test result?“ – Schreibweisen Lp a/Lpa, Apolipoprotein(a), Einheit/Laborgrenzen, < 30 unauffällig, > 50 mg/dl deutlich erhöht – identisch zu den Seitenwerten) am Ende der ma-faq (expected_count 1). Kurz gesagt, Auf einen Blick, Wann zum Arzt (112), FAQ (5), interne Links, Quellen (ESC 2025, NEJM/Cleveland Clinic, TCTMD, Bioscientia, aponet, G-BA) und Hinweis waren vorhanden – keine neue Quelle. HWG: keine Marken | Gerendert 200 (DE + EN), Titel/Beschreibung korrekt. Messung ab 21.12. |
+| 07.12.2026 (R45) | 18776 | – (keine EN-Fassung) | akrochordons | 37,33 (3 Impr., Kurzzeitraum 03.–07.12.; R44-Kandidat) | Stielwarzen (Titel/Beschreibung aus R40/R43 beibehalten; „Akrochordons“ stand bereits im Kurztext): FAQ +1 („Was sind Akrochordons?“ – Fachbegriff für Stielwarzen/weiche Fibrome, Mehrzahl Akrochordons/Akrochorda, typische Stellen, gutartig, nicht ansteckend, keine gefährliche Diagnose im Befund; Abklärung bei Wachstum/Farb-/Formänderung/Blutung) am Ende der ma-faq (Anker „kann eine Blutzuckerkontrolle sinnvoll sein.</p></details></section>“, expected_count 1); Fokus + „Akrochordon, Akrochordons“. Quelle StatPearls NBK547724 vorhanden | Gerendert 200, ma-faq vorhanden. Messung ab 21.12. |
+| 07.12.2026 (R45) | (10974) | 10981 | acute otitis media (56,92, 11 Impr.) / acute otitis (35,75, 3 Impr.) | 56,92 / 35,75 (Kurzzeitraum 03.–07.12.; vor R15 20,79, zwischendurch 16,58) | EN Otitis – Titeltest nach Wirkungskontrolle (geplant seit R43/R44): Titel → „Acute Otitis Media (Middle Ear Infection): Symptoms, Causes“ (59 Zeichen; vorher „Acute Otitis Media: Symptoms, Duration, Treatment“). Beschreibung (R41), Fokus, Inhalt (Antwortabsatz, Auf einen Blick, FAQ, NHS-Quellen) unverändert | Gerendert 200, Titel korrekt, hreflang DE/EN ok. Messung ab 21.12. |
+| 07.12.2026 (R45) | (3769) | 4795 | ai act medtech | 5 (1 Impr., EN, Kurzzeitraum, neu) | EN AI-Act-Beitrag: nur Fokus + „ai act medtech“ (Titel „AI Act and Medical Devices …“ deckt MedTech ab, Pos. 5) | Messung ab 21.12. |
+
+## Wirkungskontrolle
+- Runde 17/18 (23.11., 14 Tage): Holter/Langzeit-EKG („24 hours heart monitor“), Dyspnoea („acute sob“), ACE („ace hemmer medikamente/wirkung“, „ace inhibitor“), Aerotitis, HbA1c („54 mmol“, „61 mmol/mol“) in keinem Fenster sichtbar – Wirkung nicht messbar. Albumin: letzter Stand R44 „albumin erhöhen“ 56,17 (vor R18 58), „albumin“ 93,5 (vor R18 86) – keine Wirkung. Akzessorische Brustdrüse: „aberrierende mamma“ Pos. 1 (1 Impr.), weiter 0 Klicks – CTR nach Titeländerung nicht messbar (zu wenige Impressionen). ERFOLG Otitis DE-Titel (R18): „akut otitis media“ 7 (2 Impr.; vorher 28–33). In die Hauptdatei bei den Zeilen 23.11. (R17/R18) als „MESSUNG 07.12. (R45)“ eintragen.
+- Runde 1–16 unverändert: winterstein fraktur 21 (1 Klick), iron deficiency 8,91 (54 Impr., 1 Klick, Altwert), renal colic 6 (1 Klick), magen-darm 65 (1 Klick), wieso hat man morgens mundgeruch 6 (1 Klick), lumboischialgie dauer 16 (2 Klicks), krank durch brustimplantate erfahrungen 59 (1 Klick), denervierung nach wilhelm 4 (1 Klick), sichelzellkrankheit 3, 10 erythrozyten im urin 11.
+- Zwischenstände (03.–07.12.): achsel stielwarzen 6,5 (2 Impr.), achsel warzen 6; 20 mg vitamin d 7; 100/60 10; 100÷60 5; acute bilateral otitis media 10; aids ursachen 11; akrozyanose bilder 40. Weiter schwach: (sehnenscheidenentzündung hand) 79,5 – Bewertung 10.12.
+- Gesamt: 9 Klicks in 28 Tagen (Vorperiode 1), 116 Impressionen (Vorperiode 68), CTR 7,76 %. Kurzzeitraum 03.–07.12.: 0 Klicks.
+
+## Hinweise Runde 45
+- Vorher gelesen: Hauptdatei, NACHTRAG-R37, -R39, -R40, -R41, -R42, -R43, -R44. Keine Überschneidung: Lp(a)-Beiträge erstmals bearbeitet; Akrochordon-FAQ neu (Seite vorher vollständig gelesen).
+- Alle Themen bestehende Seiten/Beiträge (keine Neuanlage, keine Doubletten). Alle Ersetzungen mit expected_count 1 ohne Hash, Inhalt vor Rank Math – keine Ablehnungen, keine Fehler.
+- Anker Lp(a): DE „Weitere Wirkstoffe werden derzeit geprüft.</p></details></section>“; EN „</p></details></section>“ (dry_run 1×).
+- Kein WebSearch: Ergänzungen im Rahmen der vorhandenen, verlinkten Quellen.
+- HWG: keine Marken, keine Dosierungsratschläge, keine Heilversprechen.
+
+## Nächste Kandidaten (Runde 46)
+- ZUERST NACHTRAG-R37, -R39 bis -R44 und diesen Nachtrag lesen; Übernahme in die Hauptdatei weiterhin offen (lokale Kopie + project_write local_path).
+- Ab 08.12.: Wirkungskontrolle Runde 19/20 (Pap-Abstrich 15360/15368, Holter EN 48 h, ACE Unverträglichkeit, akzessorische Mamille, Otitis seröse OM, Gastroenteritis Ursachen, Dyspnoe Symptome, Langzeit-EKG 48 h); ab 09.12. R21/R22; ab 10.12. Sehnenscheidenentzündung 16961 (ggf. DE-Titel testen)
+- R45 beobachten (ab 21.12.): Lp(a) 15443/15449 („a lp a“ 94); Stielwarzen 18776 („akrochordons“ 37,33); Otitis EN 10981 (neuer Titel – „acute otitis media“ 56,92); AI Act EN 4795 („ai act medtech“ 5)
+- NEU, nicht bearbeitet: „about insulin“ (89, EN) → Insulin 14415 beobachten; „ablauf hiv infektion“ (92), „aids hiv“ (77), „aids ansteckungsgefahr“ (81) → HIV 17825 (R41, Verlauf/Ansteckung abgedeckt) – ab 19.12. bewerten; „100 heart beat“/„100 heartbeats per minute“ → 18174 beobachten
+- Lp(a): DE-Lexikon-Kurzeintrag /medizin-lexikon/l/#lipoprotein-a mit „Ausführlich erklärt“ auf 15443 verlinken (Markup vorher prüfen)
+- EN „Skin tags“ fehlt weiterhin (vor Neuanlage status any „skin tag“/„acrochordon“ suchen)
+- Übrige Kandidaten unverändert aus NACHTRAG-R44 bis -R37 und Hauptdatei „Nächste Kandidaten (Runde 37)“

@@ -1,0 +1,180 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass Kaffee dem Körper Wasser entzieht?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Koffein wirkt zwar leicht harntreibend, aber die Flüssigkeit im Kaffee gleicht das mehr als aus."
+  },
+  {
+   "id": "s3",
+   "text": "In einer Studie tranken Männer drei Tage lang vier Tassen Kaffee am Tag und drei Tage lang Wasser. Der Wasserhaushalt blieb praktisch gleich."
+  },
+  {
+   "id": "s4",
+   "text": "Eine Auswertung von 16 Studien zeigt: Nach Koffein bildet der Körper im Schnitt nur etwa 110 Milliliter mehr Urin."
+  },
+  {
+   "id": "s5",
+   "text": "Kaffee zählt deshalb zur täglichen Trinkmenge. Wichtiger ist das Koffein: Bis zu vier Tassen am Tag gelten für Gesunde als sicher."
+  },
+  {
+   "id": "s6",
+   "text": "Zählen Sie Ihren Kaffee also ruhig mit. Den Durst löschen Sie trotzdem am besten mit Wasser. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data": {
+  "seed": 29,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/04.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Ernährung",
+    "title": [
+     {
+      "t": "Entzieht"
+     },
+     {
+      "t": "Kaffee"
+     },
+     {
+      "t": "dem Körper"
+     },
+     {
+      "t": "Wasser?",
+      "hl": true
+     }
+    ],
+    "credit": "shixugang, CC0",
+    "text": "Stimmt es, dass Kaffee dem Körper Wasser entzieht?",
+    "audio": "/home/claude/vo/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/03.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Falsch",
+    "lab": "Stimmt nicht",
+    "note": "Koffein wirkt nur leicht harntreibend",
+    "src": "Killer et al., PLOS ONE 2014",
+    "credit": "Evan Swigart, CC BY 2.0",
+    "text": "Unser Urteil: Stimmt nicht. Koffein wirkt zwar leicht harntreibend, aber die Flüssigkeit im Kaffee gleicht das mehr als aus.",
+    "audio": "/home/claude/vo/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "study",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/hyaluron_glas/06.jpg",
+    "blur": true,
+    "pan": -1,
+    "head": "Studie · 50 Männer, je 3 Tage",
+    "groups": [
+     {
+      "lab": "Harnmenge in 24 Stunden",
+      "bars": [
+       [
+        "Kaffee",
+        2409,
+        3000,
+        "#F4D03F",
+        "2,41 L"
+       ],
+       [
+        "Wasser",
+        2428,
+        3000,
+        "#7CC6E8",
+        "2,43 L"
+       ]
+      ]
+     }
+    ],
+    "src": "Killer et al., PLOS ONE 2014",
+    "credit": "Derek Jensen (Tysto), Public Domain",
+    "text": "In einer Studie tranken Männer drei Tage lang vier Tassen Kaffee am Tag und drei Tage lang Wasser. Der Wasserhaushalt blieb praktisch gleich.",
+    "audio": "/home/claude/vo/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/05.jpg",
+    "blur": true,
+    "pan": 1,
+    "count": 109,
+    "pre": "+",
+    "suf": " ml",
+    "lab": "mehr Urin nach Koffein, im Schnitt",
+    "card2": "16 Studien · 379 Erwachsene",
+    "src": "Zhang et al., J Sci Med Sport 2015",
+    "credit": "Nenad Stojkovic, CC BY 2.0",
+    "text": "Eine Auswertung von 16 Studien zeigt: Nach Koffein bildet der Körper im Schnitt nur etwa 110 Milliliter mehr Urin.",
+    "audio": "/home/claude/vo/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/02.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "400 mg",
+    "lab": "Koffein am Tag gelten für Gesunde als unbedenklich",
+    "card2": "etwa 4 Tassen Filterkaffee · Schwangere höchstens 200 mg",
+    "src": "EFSA 2015; BfR",
+    "credit": "Evan Swigart, CC BY 2.0",
+    "text": "Kaffee zählt deshalb zur täglichen Trinkmenge. Wichtiger ist das Koffein: Bis zu vier Tassen am Tag gelten für Gesunde als sicher.",
+    "audio": "/home/claude/vo/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/hyaluron_glas/04.jpg",
+    "pan": 1,
+    "items": [
+     "Kaffee zählt zur Trinkmenge",
+     "Durstlöscher Nr. 1: Wasser",
+     "Max. 400 mg Koffein am Tag"
+    ],
+    "sub": "",
+    "credit": "Kurt Kaiser, CC0",
+    "text": "Zählen Sie Ihren Kaffee also ruhig mit. Den Durst löschen Sie trotzdem am besten mit Wasser. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/vo/out_s6/s6.wav"
+   }
+  ]
+ },
+ "queue_entry": {
+  "key": "mythos_kaffee_entwaessert",
+  "publish_at": "2026-12-02T19:45:00Z",
+  "video_file": "shorts/mythos_kaffee_entwaessert.mp4",
+  "title": "Mythos-Check: Entzieht Kaffee dem Körper Wasser? #Shorts",
+  "description": "Entzieht Kaffee dem Körper Wasser? Unser Urteil: Stimmt nicht. Koffein wirkt nur leicht harntreibend. In einer Studie mit 50 regelmäßigen Kaffeetrinkern (PLOS ONE 2014) versorgten vier Tassen Kaffee am Tag den Körper ähnlich gut mit Wasser wie Wasser; eine Metaanalyse von 16 Studien fand im Schnitt nur etwa 109 ml mehr Urin nach Koffein. Kaffee zählt zur Trinkmenge. Für gesunde Erwachsene gelten bis zu 400 mg Koffein am Tag als unbedenklich (EFSA), Schwangere höchstens 200 mg.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-kaffee-entwaessert/\n\nQuellen:\n- Killer SC et al., PLOS ONE 2014;9(1):e84154. https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084154\n- Zhang Y et al., J Sci Med Sport 2015;18(5):569–574. https://pmc.ncbi.nlm.nih.gov/articles/PMC4725310/\n- Pharmazeutische Zeitung 43/2004: Kaffee doch kein Flüssigkeitsräuber. https://www.pharmazeutische-zeitung.de/medizin2-43-2004/\n- Stiftung Warentest: Richtig trinken (05.11.2026). https://www.test.de/Richtig-trinken-Tipps-fuer-hohe-Temperaturen-1404468-0/\n- EFSA: Caffeine (2015). https://www.efsa.europa.eu/en/topics/topic/caffeine\n- BfR: FAQ Koffein (23.07.2015). https://www.bfr.bund.de/cm/349/frequently-asked-questions-on-caffeine-and-foods-containing-caffeine-including-energy-drinks.pdf\n\nFotos: shixugang (CC0); Evan Swigart (CC BY 2.0); Derek Jensen/Tysto (Public Domain); Nenad Stojkovic (CC BY 2.0); Kurt Kaiser (CC0) – Wikimedia Commons.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass Kaffee dem Körper Wasser entzieht? Unser Urteil: Stimmt nicht. Koffein wirkt zwar leicht harntreibend, aber die Flüssigkeit im Kaffee gleicht das mehr als aus. In einer Studie tranken Männer drei Tage lang vier Tassen Kaffee am Tag und drei Tage lang Wasser. Der Wasserhaushalt blieb praktisch gleich. Eine Auswertung von 16 Studien zeigt: Nach Koffein bildet der Körper im Schnitt nur etwa 110 Milliliter mehr Urin. Kaffee zählt deshalb zur täglichen Trinkmenge. Wichtiger ist das Koffein: Bis zu vier Tassen am Tag gelten für Gesunde als sicher. Zählen Sie Ihren Kaffee also ruhig mit. Den Durst löschen Sie trotzdem am besten mit Wasser. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Does coffee dehydrate you? Verdict: false. Caffeine is only mildly diuretic; coffee counts towards your fluid intake. Up to 400 mg caffeine a day is considered safe for healthy adults.\nFull article: https://medizin-aktuell.eu/en/myth-check-coffee-dehydrate/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that coffee draws water out of your body? Our verdict: false. Caffeine has a mild diuretic effect, but the fluid in the coffee more than makes up for it. In one study, men drank four cups of coffee a day for three days and water for three days. Their body water stayed practically the same. An analysis of 16 studies shows that after caffeine the body produces on average only about 110 millilitres more urine. That's why coffee counts towards your daily fluid intake. Caffeine matters more: up to four cups a day are considered safe for healthy people. So go ahead and count your coffee. But water is still the best way to quench your thirst. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Kaffee #Koffein #Trinken #Ernährung #Gesundheit",
+  "tags": [
+   "Mythos-Check",
+   "Kaffee",
+   "Koffein",
+   "entwässert",
+   "Trinkmenge",
+   "Ernährung",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Alle Quellen und Details im Beitrag: https://medizin-aktuell.eu/mythos-check-kaffee-entwaessert/\nEnglish version: https://medizin-aktuell.eu/en/myth-check-coffee-dehydrate/"
+ },
+ "social_entry": {
+  "key": "s_mythos_kaffee_entwaessert",
+  "publish_at": "2026-12-02T20:15:00Z",
+  "fb_message": "Mythos-Check: Entzieht Kaffee dem Körper Wasser? Unser Urteil: Stimmt nicht. Koffein wirkt nur leicht harntreibend – Kaffee zählt zur täglichen Trinkmenge. Wichtiger ist die Koffeinmenge: bis zu 400 mg am Tag gelten für Gesunde als unbedenklich.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nGanzer Beitrag mit Quellen:",
+  "link": "https://medizin-aktuell.eu/mythos-check-kaffee-entwaessert/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_kaffee_entwaessert.mp4",
+  "ig_caption": "Mythos-Check: Entwässert Kaffee? Unser Urteil: Stimmt nicht. Kaffee zählt zur Trinkmenge – den Durst löscht man trotzdem am besten mit Wasser. Ganzer Beitrag mit Quellen: Link in Bio.\n\n#MythosCheck #Kaffee #Koffein #Gesundheit #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "en_transcript": "Is it true that coffee draws water out of your body? Our verdict: false. Caffeine has a mild diuretic effect, but the fluid in the coffee more than makes up for it. In one study, men drank four cups of coffee a day for three days and water for three days. Their body water stayed practically the same. An analysis of 16 studies shows that after caffeine the body produces on average only about 110 millilitres more urine. That's why coffee counts towards your daily fluid intake. Caffeine matters more: up to four cups a day are considered safe for healthy people. So go ahead and count your coffee. But water is still the best way to quench your thirst. More at medizin-aktuell.eu.",
+ "hinweis": "Fotos aus vorhandenen Ordnern: suess_kaffee 04/03/05/02, hyaluron_glas 06/04. Scores s1 0,875 / s2 0,895 / s3 0,87 / s4 0,947 / s5 1,0 / s6 0,93. Keine LEX-Ergänzungen nötig."
+}

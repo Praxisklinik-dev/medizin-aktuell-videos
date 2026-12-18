@@ -1,0 +1,250 @@
+{
+ "key": "mythos_schlaf_im_alter",
+ "de_id": 22841,
+ "en_id": 22843,
+ "featured_media": 22840,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass man im Alter weniger Schlaf braucht?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt teilweise. Ältere schlafen oft etwas kürzer und leichter. Ihr Bedarf sinkt aber kaum."
+  },
+  {
+   "id": "s3",
+   "text": "Die amerikanische Schlafstiftung empfiehlt ab 65 Jahren sieben bis acht Stunden pro Nacht. Für jüngere Erwachsene sind es sieben bis neun."
+  },
+  {
+   "id": "s4",
+   "text": "In einer Studie schliefen gesunde Menschen über fünfundsechzig gut vierzig Minuten kürzer als junge Erwachsene. Tagsüber waren sie aber sogar weniger müde."
+  },
+  {
+   "id": "s5",
+   "text": "Andere Forschende sehen es anders: Das Gehirn bildet im Alter weniger Tiefschlaf, obwohl es ihn bräuchte. Die Frage ist noch offen."
+  },
+  {
+   "id": "s6",
+   "text": "Achten Sie auf Tageslicht und feste Schlafzeiten. Sind Sie tagsüber ständig müde, lassen Sie das ärztlich abklären. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 22,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/repo/assets/mythos_schlaf_alter_grafik/01.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Mythos-Check · Schlaf",
+    "title": [
+     {
+      "t": "Braucht"
+     },
+     {
+      "t": "man"
+     },
+     {
+      "t": "im"
+     },
+     {
+      "t": "Alter",
+      "hl": true
+     },
+     {
+      "t": "weniger"
+     },
+     {
+      "t": "Schlaf?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s1/s1.wav",
+    "text": "Stimmt es, dass man im Alter weniger Schlaf braucht?"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "big": "Stimmt teilweise",
+    "lab": "Schlaf wird kürzer und leichter",
+    "note": "Der Bedarf sinkt aber kaum",
+    "photo": "/home/claude/repo/assets/mythos_schlaf_alter_grafik/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "National Sleep Foundation 2022",
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s2/s2.wav",
+    "text": "Unser Urteil: Stimmt teilweise. Ältere schlafen oft etwas kürzer und leichter. Ihr Bedarf sinkt aber kaum."
+   },
+   {
+    "id": "s3",
+    "vis": "study",
+    "head": "Empfehlung National Sleep Foundation",
+    "groups": [
+     {
+      "lab": "Schlaf pro Nacht",
+      "bars": [
+       [
+        "18–64 J.",
+        9,
+        10,
+        "#9FB3D1",
+        "7–9 h"
+       ],
+       [
+        "ab 65 J.",
+        8,
+        10,
+        "#F4D03F",
+        "7–8 h"
+       ]
+      ]
+     }
+    ],
+    "photo": "/home/claude/repo/assets/altern_denken/07.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "Hirshkowitz et al., Sleep Health 2015",
+    "credit": "Ane Marie Hansen, Public Domain",
+    "audio": "/home/claude/short/out_s3/s3.wav",
+    "text": "Die amerikanische Schlafstiftung empfiehlt ab 65 Jahren sieben bis acht Stunden pro Nacht. Für jüngere Erwachsene sind es sieben bis neun."
+   },
+   {
+    "id": "s4",
+    "vis": "study",
+    "head": "Studie mit 110 gesunden Menschen",
+    "groups": [
+     {
+      "lab": "Schlafdauer im Labor",
+      "bars": [
+       [
+        "20–30 J.",
+        434,
+        450,
+        "#9FB3D1",
+        "434 Min"
+       ],
+       [
+        "66–83 J.",
+        390,
+        450,
+        "#F4D03F",
+        "390 Min"
+       ]
+      ]
+     },
+     {
+      "lab": "Einschlafen am Tag (länger = weniger müde)",
+      "bars": [
+       [
+        "20–30 J.",
+        8.7,
+        16,
+        "#9FB3D1",
+        "8,7 Min"
+       ],
+       [
+        "66–83 J.",
+        14.2,
+        16,
+        "#F4D03F",
+        "14,2 Min"
+       ]
+      ]
+     }
+    ],
+    "photo": "/home/claude/repo/assets/patho_mikroskop/03.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Dijk et al., Sleep 2010",
+    "credit": "City of Minneapolis Archives, CC BY 2.0",
+    "audio": "/home/claude/short/out_s4/s4.wav",
+    "text": "In einer Studie schliefen gesunde Menschen über fünfundsechzig gut vierzig Minuten kürzer als junge Erwachsene. Tagsüber waren sie aber sogar weniger müde."
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/repo/assets/mythos_schlaf_alter_grafik/01.jpg",
+    "blur": true,
+    "pan": -1,
+    "kicker": "Gegenposition · Neuron 2017",
+    "title": [
+     {
+      "t": "Weniger"
+     },
+     {
+      "t": "Tiefschlaf",
+      "hl": true
+     },
+     {
+      "t": "–"
+     },
+     {
+      "t": "aber"
+     },
+     {
+      "t": "nicht"
+     },
+     {
+      "t": "weniger"
+     },
+     {
+      "t": "Bedarf?",
+      "hl": true
+     }
+    ],
+    "src": "Mander, Winer & Walker, Neuron 2017",
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s5/s5.wav",
+    "text": "Andere Forschende sehen es anders: Das Gehirn bildet im Alter weniger Tiefschlaf, obwohl es ihn bräuchte. Die Frage ist noch offen."
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "items": [
+     "Tageslicht am Tag",
+     "Feste Schlafzeiten",
+     "Mittagsschlaf höchstens 30 Min."
+    ],
+    "sub": "Ständig müde? Ärztlich abklären",
+    "photo": "/home/claude/repo/assets/plasma_senioren/01.jpg",
+    "pan": 1,
+    "credit": "Rhoda Baer, Public Domain",
+    "audio": "/home/claude/short/out_s6/s6.wav",
+    "text": "Achten Sie auf Tageslicht und feste Schlafzeiten. Sind Sie tagsüber ständig müde, lassen Sie das ärztlich abklären. Mehr dazu auf medizin-aktuell.eu."
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_schlaf_im_alter",
+  "publish_at": "2026-12-12T19:45:00Z",
+  "video_file": "shorts/mythos_schlaf_im_alter.mp4",
+  "title": "Mythos-Check: Braucht man im Alter weniger Schlaf? #Shorts",
+  "description": "Braucht man im Alter weniger Schlaf? Ältere schlafen im Schnitt etwas kürzer, leichter und mit mehr Wachphasen. Die National Sleep Foundation empfiehlt ab 65 Jahren aber weiterhin 7 bis 8 Stunden (Erwachsene 7 bis 9). In einer Laborstudie mit 110 Gesunden schliefen 66- bis 83-Jährige gut 40 Minuten kürzer als 20- bis 30-Jährige und waren tagsüber weniger schläfrig. Andere Forschende gehen eher von einem ungedeckten Schlafbedarf aus. Unser Urteil: Stimmt teilweise.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-schlaf-im-alter/\n\nQuellen:\n- Hirshkowitz M et al., Sleep Health 2015;1(1):40–43: https://pubmed.ncbi.nlm.nih.gov/29073412/\n- National Sleep Foundation, Promoting Healthy Sleep for Older Adults (2022): https://www.thensf.org/wp-content/uploads/2022/12/NSF-2022-OlderAdults-Report-Digital.pdf\n- Dijk DJ et al., Sleep 2010;33(2):211–223: https://pmc.ncbi.nlm.nih.gov/articles/PMC2817908\n- Mander BA, Winer JR, Walker MP, Neuron 2017;94(1):19–36: https://pubmed.ncbi.nlm.nih.gov/28384471/\n- BARMER, Tipps für einen gesunden Schlaf im Alter: https://www.barmer.de/gesundheit-verstehen/leben/schlaf/schlaf-im-alter-1057106\n\nFotos (Wikimedia Commons): Ane Marie Hansen (Public Domain), City of Minneapolis Archives (CC BY 2.0), Rhoda Baer (Public Domain). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man im Alter weniger Schlaf braucht? Unser Urteil: Stimmt teilweise. Ältere schlafen oft etwas kürzer und leichter. Ihr Bedarf sinkt aber kaum. Die amerikanische Schlafstiftung empfiehlt ab 65 Jahren sieben bis acht Stunden pro Nacht. Für jüngere Erwachsene sind es sieben bis neun. In einer Studie schliefen gesunde Menschen über fünfundsechzig gut vierzig Minuten kürzer als junge Erwachsene. Tagsüber waren sie aber sogar weniger müde. Andere Forschende sehen es anders: Das Gehirn bildet im Alter weniger Tiefschlaf, obwohl es ihn bräuchte. Die Frage ist noch offen. Achten Sie auf Tageslicht und feste Schlafzeiten. Sind Sie tagsüber ständig müde, lassen Sie das ärztlich abklären. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Do older people need less sleep? Sleep gets a little shorter and lighter with age, but experts still recommend 7 to 8 hours from age 65. Whether the need really falls is debated. Our verdict: partly true.\nFull article: https://medizin-aktuell.eu/en/myth-check-older-people-less-sleep/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that you need less sleep as you get older? Our verdict: partly true. Older people often sleep a little shorter and more lightly. But their need for sleep barely falls. The American sleep foundation recommends seven to eight hours a night from age 65. For younger adults, it's seven to nine. In one study, healthy people over sixty-five slept just over forty minutes less than young adults. Yet during the day they were even less sleepy. Other researchers see it differently: with age, the brain produces less deep sleep, even though it would need it. The question is still open. Make sure you get daylight and keep regular sleep times. If you're constantly tired during the day, have it checked by a doctor. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Schlaf #SchlafImAlter #Longevity #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "Schlaf",
+   "Schlaf im Alter",
+   "Schlafstörungen",
+   "Longevity",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-schlaf-im-alter/ · English: https://medizin-aktuell.eu/en/myth-check-older-people-less-sleep/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_schlaf_im_alter",
+  "publish_at": "2026-12-12T20:15:00Z",
+  "fb_message": "Mythos-Check: Braucht man im Alter weniger Schlaf?\n\nÄltere schlafen oft etwas kürzer und leichter – empfohlen werden ab 65 aber weiterhin 7 bis 8 Stunden. Ob der Bedarf wirklich sinkt, ist umstritten. Unser Urteil: Stimmt teilweise.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-schlaf-im-alter/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_schlaf_im_alter.mp4",
+  "ig_caption": "Mythos-Check: Braucht man im Alter weniger Schlaf?\n\nEtwas kürzer und leichter ja – aber ab 65 werden weiter 7 bis 8 Stunden empfohlen. Ständig müde? Ärztlich abklären. Unser Urteil: Stimmt teilweise.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Schlaf #Longevity #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that you need less sleep as you get older? Our verdict: partly true. Older people often sleep a little shorter and more lightly. But their need for sleep barely falls. The American sleep foundation recommends seven to eight hours a night from age 65. For younger adults, it's seven to nine. In one study, healthy people over sixty-five slept just over forty minutes less than young adults. Yet during the day they were even less sleepy. Other researchers see it differently: with age, the brain produces less deep sleep, even though it would need it. The question is still open. Make sure you get daylight and keep regular sleep times. If you're constantly tired during the day, have it checked by a doctor. More at medizin-aktuell.eu.",
+ "hinweis": "Fotos aus vorhandenen Ordnern (Push/Workflows gesperrt): altern_denken 07 (Ane Marie Hansen, PD), patho_mikroskop 03 (City of Minneapolis Archives, CC BY 2.0), plasma_senioren 01 (Rhoda Baer, PD); Szenen 1, 2, 5 eigene Grafik (Medizin Aktuell; lokal assets/mythos_schlaf_alter_grafik/01.jpg – beim Nachholen neu erstellen, Vorlage = Titelbild 22840 hochkant). Video 51,7 s. Scores s1 1,0 / s2 1,0 / s3 0,81 (Erkennung wortgleich, Abzug nur Ziffern statt Zahlwörter) / s4 0,91 / s5 1,0 / s6 0,86. s3, s4, s5 je einmal umformuliert. Keine LEX-Ergänzungen. publish_at beim Nachholen neu setzen."
+}

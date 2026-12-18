@@ -1,0 +1,181 @@
+{
+ "hinweis": "Produktionspaket Mythos-Check-Short 23.11.2026 (Upload offen: Repo Praxisklinik-dev/medizin-aktuell-videos war in diesem Lauf erneut nicht für Push/Workflows freigegeben). Stimme v5: voice/gen_voice.py je Szene, Scores s1 1.0, s2 1.0, s3 0.95, s4 1.0, s5 1.0, s6 0.872. Fotos aus vorhandenen Ordnern assets/spinat_orange (04, 03), antib_fieber (03), kima_tabletten (01), antib_taschentuch (01), spinat_paprika (05) – alle CC0/PD/CC BY. Render: CBX_PY=… python3 render_v3/build.py data.json shorts/mythos_vitamin_c_erkaeltung.mp4 → 48,7 s. Video an Dr. Atalay im Chat gesendet. Beim Nachholen: Audio neu erzeugen (Pfade /home/claude/vg/out_sN/sN.wav), rendern, publish_at neu setzen, Einträge in upload/queue.json und social/queue.json anhängen.",
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass Vitamin C vor Erkältungen schützt?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt teilweise. Für die meisten Menschen senkt Vitamin C das Erkältungsrisiko nicht."
+  },
+  {
+   "id": "s3",
+   "text": "Wer es regelmäßig nimmt, ist aber etwas kürzer erkältet. Bei Erwachsenen um etwa 8 Prozent, bei Kindern um etwa 14 Prozent."
+  },
+  {
+   "id": "s4",
+   "text": "Erst bei den ersten Symptomen damit anzufangen, brachte in Studien keinen verlässlichen Nutzen."
+  },
+  {
+   "id": "s5",
+   "text": "Nur bei Marathonläufern, Skiläufern und Soldaten unter extremer Belastung halbierte sich das Risiko."
+  },
+  {
+   "id": "s6",
+   "text": "Paprika, Orangen und Kartoffeln decken den Bedarf. Gegen Erkältung helfen vor allem saubere Hände. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 7,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "audio": "/home/claude/vg/out_s1/s1.wav",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/spinat_orange/04.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Ernährung",
+    "title": [
+     {
+      "t": "Schützt"
+     },
+     {
+      "t": "Vitamin C",
+      "hl": true
+     },
+     {
+      "t": "vor"
+     },
+     {
+      "t": "Erkältung?"
+     }
+    ],
+    "credit": "Public Domain",
+    "text": "Stimmt es, dass Vitamin C vor Erkältungen schützt?"
+   },
+   {
+    "id": "s2",
+    "audio": "/home/claude/vg/out_s2/s2.wav",
+    "vis": "check",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/spinat_orange/03.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Cochrane-Review 2013 (Hemilä & Chalker)",
+    "big": "Stimmt teilweise",
+    "lab": "Kein Schutz für die meisten",
+    "note": "29 Studienvergleiche, 11.306 Teilnehmende",
+    "credit": "Scott Bauer, USDA, Public Domain",
+    "text": "Unser Urteil: Stimmt teilweise. Für die meisten Menschen senkt Vitamin C das Erkältungsrisiko nicht."
+   },
+   {
+    "id": "s3",
+    "audio": "/home/claude/vg/out_s3/s3.wav",
+    "vis": "study",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/03.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "Cochrane-Review 2013 (Hemilä & Chalker)",
+    "head": "Erkältung kürzer bei regelmäßiger Einnahme",
+    "groups": [
+     {
+      "lab": "Erwachsene",
+      "bars": [
+       [
+        "Vitamin C",
+        8,
+        20,
+        "#F4D03F",
+        "−8 %"
+       ]
+      ]
+     },
+     {
+      "lab": "Kinder",
+      "bars": [
+       [
+        "Vitamin C",
+        14,
+        20,
+        "#F39C12",
+        "−14 %"
+       ]
+      ]
+     }
+    ],
+    "credit": "Alabama Extension, CC0",
+    "text": "Wer es regelmäßig nimmt, ist aber etwas kürzer erkältet. Bei Erwachsenen um etwa 8 Prozent, bei Kindern um etwa 14 Prozent."
+   },
+   {
+    "id": "s4",
+    "audio": "/home/claude/vg/out_s4/s4.wav",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Cochrane-Review 2013 (Hemilä & Chalker)",
+    "big": "Kein Effekt",
+    "lab": "wenn man erst bei Symptomen beginnt",
+    "card2": "7 Studienvergleiche: keine einheitliche Wirkung",
+    "credit": "Pöllö, CC BY 3.0",
+    "text": "Erst bei den ersten Symptomen damit anzufangen, brachte in Studien keinen verlässlichen Nutzen."
+   },
+   {
+    "id": "s5",
+    "audio": "/home/claude/vg/out_s5/s5.wav",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/antib_taschentuch/01.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "Cochrane-Review 2013 (Hemilä & Chalker)",
+    "big": "Risiko halbiert",
+    "lab": "nur bei extremer Belastung",
+    "card2": "5 Studien, 598 Marathonläufer, Skiläufer, Soldaten",
+    "credit": "Fougasse / Wellcome Collection, CC BY 4.0",
+    "text": "Nur bei Marathonläufern, Skiläufern und Soldaten unter extremer Belastung halbierte sich das Risiko."
+   },
+   {
+    "id": "s6",
+    "audio": "/home/claude/vg/out_s6/s6.wav",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/spinat_paprika/05.jpg",
+    "pan": 1,
+    "items": [
+     "Paprika",
+     "Orangen",
+     "Saubere Hände"
+    ],
+    "sub": "Bedarf decken, Erkältung vorbeugen",
+    "credit": "George Chernilevsky, CC BY 4.0",
+    "text": "Paprika, Orangen und Kartoffeln decken den Bedarf. Gegen Erkältung helfen vor allem saubere Hände. Mehr dazu auf medizin-aktuell.eu."
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_vitamin_c_erkaeltung",
+  "publish_at": "2026-11-23T19:45:00Z",
+  "video_file": "shorts/mythos_vitamin_c_erkaeltung.mp4",
+  "title": "Mythos-Check: Schützt Vitamin C vor Erkältung? #Shorts",
+  "description": "Schützt Vitamin C vor Erkältung? Urteil: Stimmt teilweise. Laut Cochrane-Review (2013; 29 Studienvergleiche, 11.306 Teilnehmende) senkt regelmäßiges Vitamin C das Erkältungsrisiko in der Allgemeinbevölkerung nicht. Erkältungen dauern damit im Schnitt etwas kürzer – bei Erwachsenen um etwa 8 %, bei Kindern um etwa 14 %. Erst bei Symptombeginn zu starten, zeigte keine verlässliche Wirkung. Nur bei extremer körperlicher Belastung (598 Marathonläufer, Skiläufer, Soldaten) halbierte sich das Risiko. Den Tagesbedarf (DGE: Männer 110 mg, Frauen 95 mg) decken Obst und Gemüse in der Regel gut.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-vitamin-c-erkaeltung/\n\nQuellen:\n- Hemilä H, Chalker E: Vitamin C for preventing and treating the common cold. Cochrane Database of Systematic Reviews 2013, CD000980. https://www.cochrane.org/evidence/CD000980_vitamin-c-preventing-and-treating-common-cold\n- Techniker Krankenkasse / IQWiG: Erkältungen – Hält Vitamin C gesund? https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/atemwegs-und-hno-erkrankungen/erkaeltungen-haelt-vitamin-c-gesund-2022858\n- DGE: Referenzwerte Vitamin C. https://www.dge.de/wissenschaft/referenzwerte/vitamin-c/\n\nFotos (Wikimedia Commons):\n- Public Domain: https://commons.wikimedia.org/wiki/File:Ambersweet_oranges.jpg\n- Scott Bauer, USDA, Public Domain: https://commons.wikimedia.org/wiki/File:Citrus_fruits.jpg\n- Alabama Extension, CC0: https://commons.wikimedia.org/wiki/File:Thermometer_(Fever)_(50838273611).jpg\n- Pöllö, CC BY 3.0: https://commons.wikimedia.org/wiki/File:Medicine_cocktail_tablets_and_pills_in_glass.jpg\n- Fougasse / Wellcome Collection, CC BY 4.0: https://commons.wikimedia.org/wiki/File:A_knotted_handkerchief_with_a_cold_Wellcome_V0047587.jpg\n- George Chernilevsky, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Peppers_in_basket_2025_G1.jpg\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass Vitamin C vor Erkältungen schützt? Unser Urteil: Stimmt teilweise. Für die meisten Menschen senkt Vitamin C das Erkältungsrisiko nicht. Wer es regelmäßig nimmt, ist aber etwas kürzer erkältet. Bei Erwachsenen um etwa 8 Prozent, bei Kindern um etwa 14 Prozent. Erst bei den ersten Symptomen damit anzufangen, brachte in Studien keinen verlässlichen Nutzen. Nur bei Marathonläufern, Skiläufern und Soldaten unter extremer Belastung halbierte sich das Risiko. Paprika, Orangen und Kartoffeln decken den Bedarf. Gegen Erkältung helfen vor allem saubere Hände. Mehr dazu auf medizin-aktuell.eu.\n\n— ENGLISH —\nMyth check: Does vitamin C prevent colds?\n\nPartly true. According to a Cochrane review (2013; 29 trial comparisons, 11,306 participants), regular vitamin C does not lower the risk of catching a cold in the general population. Colds are slightly shorter on average – about 8 % in adults and 14 % in children. Starting at symptom onset showed no reliable effect. Only under extreme physical stress was the risk halved.\n\nFull article in English with all sources: https://medizin-aktuell.eu/en/myth-check-vitamin-c-cold/\nGeneral information, not a substitute for medical advice. Graphics and music were created with digital assistance. Voice: AI replica of Dr. Görkem Atalay, authorised.\n\nTranscript:\nIs it true that vitamin C protects you from colds? Our verdict: partly true. For most people, vitamin C does not lower the risk of catching a cold. But people who take it regularly have slightly shorter colds. About 8 percent shorter in adults, about 14 percent in children. Starting only at the first symptoms brought no reliable benefit in studies. Only in marathon runners, skiers and soldiers under extreme physical stress was the risk halved. Peppers, oranges and potatoes cover your needs. Against colds, clean hands help most. More at medizin-aktuell.eu.\n\n#MythosCheck #VitaminC #Erkältung #Ernährung #Medizin #Gesundheit #MythCheck #Shorts",
+  "tags": [
+   "Mythos-Check",
+   "Vitamin C",
+   "Erkältung",
+   "Schnupfen",
+   "Immunsystem",
+   "Ernährung",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-vitamin-c-erkaeltung/\nEnglish article: https://medizin-aktuell.eu/en/myth-check-vitamin-c-cold/\nWelchen Gesundheitsmythos sollen wir als Nächstes prüfen?"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_vitamin_c_erkaeltung",
+  "publish_at": "2026-11-23T20:15:00Z",
+  "fb_message": "Schützt Vitamin C vor Erkältung? Nur teilweise: Für die meisten Menschen sinkt das Erkältungsrisiko nicht – regelmäßig eingenommen dauert eine Erkältung aber etwas kürzer. Nur bei extremer körperlicher Belastung halbierte sich das Risiko.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nGanzer Beitrag mit Quellen:",
+  "link": "https://medizin-aktuell.eu/mythos-check-vitamin-c-erkaeltung/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_vitamin_c_erkaeltung.mp4",
+  "ig_caption": "Schützt Vitamin C vor Erkältung? Nur teilweise: Für die meisten Menschen sinkt das Risiko nicht. Regelmäßig eingenommen, dauert eine Erkältung im Schnitt etwas kürzer – bei Erwachsenen um etwa 8 %. Besser schützt Händewaschen.\n\nGanzer Beitrag mit Quellen: Link in der Bio (medizin-aktuell.eu).\nAllgemeine Information, ersetzt keine ärztliche Beratung. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\n#mythoscheck #vitaminc #erkältung #ernährung #medizin #gesundheit #medizinaktuell"
+ }
+}

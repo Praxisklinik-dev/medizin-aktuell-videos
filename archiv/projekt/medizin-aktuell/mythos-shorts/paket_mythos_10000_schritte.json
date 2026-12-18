@@ -1,0 +1,181 @@
+{
+ "key": "mythos_10000_schritte",
+ "de_id": 20716,
+ "en_id": 20718,
+ "featured_media": 20715,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass man 10.000 Schritte am Tag gehen muss, um gesund zu bleiben?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt teilweise. Mehr Schritte sind gesund. Aber die Zahl 10.000 stammt aus der Werbung für einen japanischen Schrittzähler."
+  },
+  {
+   "id": "s3",
+   "text": "Eine große Auswertung von 57 Studien zeigt: Schon mit etwa 7.000 Schritten am Tag war das Sterberisiko um 47 Prozent niedriger als mit 2.000 Schritten."
+  },
+  {
+   "id": "s4",
+   "text": "Darüber wird der zusätzliche Nutzen meist kleiner. Bei Menschen über 60 flachte er in einer Analyse schon bei 6.000 bis 8.000 Schritten ab."
+  },
+  {
+   "id": "s5",
+   "text": "Die Studien zeigen allerdings Zusammenhänge, keinen Beweis. Klar ist aber: Jede Bewegung ist besser als keine."
+  },
+  {
+   "id": "s6",
+   "text": "Steigern Sie sich also Schritt für Schritt, zum Beispiel mit einem Spaziergang in der Mittagspause. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 5,
+  "root": 48,
+  "scenes": [
+   {
+    "id": "s1",
+    "audio": "/home/claude/short/out_s1/s1.wav",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/altern_gehen/04.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Bewegung",
+    "title": [
+     {
+      "t": "Braucht"
+     },
+     {
+      "t": "man"
+     },
+     {
+      "t": "10.000",
+      "hl": true
+     },
+     {
+      "t": "Schritte?"
+     }
+    ],
+    "credit": "bluesbby, CC BY 2.0",
+    "text": "Stimmt es, dass man 10.000 Schritte am Tag gehen muss, um gesund zu bleiben?"
+   },
+   {
+    "id": "s2",
+    "audio": "/home/claude/short/out_s2/s2.wav",
+    "vis": "check",
+    "big": "Stimmt teilweise",
+    "lab": "10.000 ist eine Werbezahl",
+    "note": "Japanischer Schrittzähler „Manpo-kei“, 1960er-Jahre",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/04.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Harvard Health 2019; Paluch et al., Lancet Public Health 2022",
+    "credit": "NPS Photo, Public Domain",
+    "text": "Unser Urteil: Stimmt teilweise. Mehr Schritte sind gesund. Aber die Zahl 10.000 stammt aus der Werbung für einen japanischen Schrittzähler."
+   },
+   {
+    "id": "s3",
+    "audio": "/home/claude/short/out_s3/s3.wav",
+    "vis": "study",
+    "head": "57 Studien · Lancet Public Health 2025",
+    "groups": [
+     {
+      "lab": "Sterberisiko",
+      "bars": [
+       [
+        "2.000 Schritte",
+        100,
+        100,
+        "#9FB3D1",
+        "100 %"
+       ],
+       [
+        "7.000 Schritte",
+        53,
+        100,
+        "#F4D03F",
+        "−47 %"
+       ]
+      ]
+     }
+    ],
+    "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/05.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "Ding et al., Lancet Public Health 2025",
+    "credit": "Rick Obst, CC BY 2.0",
+    "text": "Eine große Auswertung von 57 Studien zeigt: Schon mit etwa 7.000 Schritten am Tag war das Sterberisiko um 47 Prozent niedriger als mit 2.000 Schritten."
+   },
+   {
+    "id": "s4",
+    "audio": "/home/claude/short/out_s4/s4.wav",
+    "vis": "genes",
+    "big": "6.000–8.000",
+    "lab": "Schritte: Ab hier flachte der Nutzen bei Menschen über 60 ab",
+    "card2": "Unter 60 Jahren: bei 8.000–10.000 Schritten",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/hundelang_hundspaziergang/07.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Paluch et al., Lancet Public Health 2022",
+    "credit": "sarah n, CC BY 2.0",
+    "text": "Darüber wird der zusätzliche Nutzen meist kleiner. Bei Menschen über 60 flachte er in einer Analyse schon bei 6.000 bis 8.000 Schritten ab."
+   },
+   {
+    "id": "s5",
+    "audio": "/home/claude/short/out_s5/s5.wav",
+    "vis": "check",
+    "big": "Jede Bewegung",
+    "lab": "ist besser als keine",
+    "note": "Beobachtungsstudien: Zusammenhang, kein Beweis",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/ekgki_uhr/12.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "WHO Fact Sheet Physical activity, 2026",
+    "credit": "Tyler Hendy, CC0",
+    "text": "Die Studien zeigen allerdings Zusammenhänge, keinen Beweis. Klar ist aber: Jede Bewegung ist besser als keine."
+   },
+   {
+    "id": "s6",
+    "audio": "/home/claude/short/out_s6/s6.wav",
+    "vis": "cta",
+    "items": [
+     "Spaziergang am Mittag",
+     "Treppe statt Aufzug",
+     "Schritt für Schritt steigern"
+    ],
+    "sub": "realistisches Ziel: rund 7.000–8.000",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/06.jpg",
+    "pan": 1,
+    "credit": "NPS Photo, Public Domain",
+    "text": "Steigern Sie sich also Schritt für Schritt, zum Beispiel mit einem Spaziergang in der Mittagspause. Mehr dazu auf medizin-aktuell.eu."
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_10000_schritte",
+  "publish_at": "2026-12-03T19:45:00Z",
+  "video_file": "shorts/mythos_10000_schritte.mp4",
+  "title": "Mythos-Check: Braucht man 10.000 Schritte am Tag? #Shorts",
+  "description": "Braucht man wirklich 10.000 Schritte am Tag? Die Zahl stammt aus der Werbung für einen japanischen Schrittzähler der 1960er-Jahre. Große Auswertungen zeigen: Schon rund 7.000 Schritte am Tag gehen mit deutlich geringeren Risiken einher, darüber wird der Zusatznutzen meist kleiner. Unser Urteil: Stimmt teilweise.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-10000-schritte/\n\nQuellen:\n- Ding D et al., The Lancet Public Health 2025 (Pressemitteilung): https://www.eurekalert.org/news-releases/1092050\n- Universität Sydney via ScienceDaily: https://www.sciencedaily.com/releases/2025/07/250726234359.htm\n- Paluch AE et al., Lancet Public Health 2022: https://pmc.ncbi.nlm.nih.gov/articles/PMC9289978/\n- Lee IM et al., JAMA Intern Med 2019: https://pubmed.ncbi.nlm.nih.gov/31141585/\n- Harvard Health Publishing 2019: https://www.health.harvard.edu/blog/10000-steps-a-day-or-fewer-2019071117305\n- WHO Fact Sheet Physical activity: https://www.who.int/news-room/fact-sheets/detail/physical-activity\n\nFotos (Wikimedia Commons): bluesbby (CC BY 2.0), NPS Photo (Public Domain), Rick Obst (CC BY 2.0), sarah n (CC BY 2.0), Tyler Hendy (CC0).\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man 10.000 Schritte am Tag gehen muss, um gesund zu bleiben? Unser Urteil: Stimmt teilweise. Mehr Schritte sind gesund. Aber die Zahl 10.000 stammt aus der Werbung für einen japanischen Schrittzähler. Eine große Auswertung von 57 Studien zeigt: Schon mit etwa 7.000 Schritten am Tag war das Sterberisiko um 47 Prozent niedriger als mit 2.000 Schritten. Darüber wird der zusätzliche Nutzen meist kleiner. Bei Menschen über 60 flachte er in einer Analyse schon bei 6.000 bis 8.000 Schritten ab. Die Studien zeigen allerdings Zusammenhänge, keinen Beweis. Klar ist aber: Jede Bewegung ist besser als keine. Steigern Sie sich also Schritt für Schritt, zum Beispiel mit einem Spaziergang in der Mittagspause. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Do you really need 10,000 steps a day? The number began as advertising for a Japanese pedometer in the 1960s. Large analyses show that about 7,000 steps a day are already linked to clearly lower risks. Our verdict: partly true.\nFull article: https://medizin-aktuell.eu/en/myth-check-10000-steps/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that you have to walk 10,000 steps a day to stay healthy? Our verdict: partly true. More steps are good for you. But the number 10,000 comes from advertising for a Japanese pedometer. A large analysis of 57 studies shows that with about 7,000 steps a day, the risk of death was already 47 percent lower than with 2,000 steps. Beyond that, the extra benefit usually becomes smaller. In people over 60, one analysis found it levelled off at 6,000 to 8,000 steps. The studies show associations, though, not proof. But one thing is clear: any physical activity is better than none. So build up step by step, for example with a walk at lunchtime. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Bewegung #Schritte #Gehen #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "10000 Schritte",
+   "Schritte am Tag",
+   "Gehen",
+   "Bewegung",
+   "Gesundheit",
+   "Longevity",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-10000-schritte/ · English: https://medizin-aktuell.eu/en/myth-check-10000-steps/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_10000_schritte",
+  "publish_at": "2026-12-03T20:15:00Z",
+  "fb_message": "Mythos-Check: Braucht man 10.000 Schritte am Tag?\n\nDie Zahl stammt aus der Werbung für einen japanischen Schrittzähler. Große Auswertungen zeigen: Schon rund 7.000 Schritte am Tag gehen mit deutlich geringeren Risiken einher. Unser Urteil: Stimmt teilweise.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-10000-schritte/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_10000_schritte.mp4",
+  "ig_caption": "Mythos-Check: Braucht man 10.000 Schritte am Tag?\n\nDie Zahl stammt aus der Werbung für einen japanischen Schrittzähler. Schon rund 7.000 Schritte am Tag gehen mit deutlich geringeren Risiken einher. Unser Urteil: Stimmt teilweise.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Bewegung #Schritte #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that you have to walk 10,000 steps a day to stay healthy? Our verdict: partly true. More steps are good for you. But the number 10,000 comes from advertising for a Japanese pedometer. A large analysis of 57 studies shows that with about 7,000 steps a day, the risk of death was already 47 percent lower than with 2,000 steps. Beyond that, the extra benefit usually becomes smaller. In people over 60, one analysis found it levelled off at 6,000 to 8,000 steps. The studies show associations, though, not proof. But one thing is clear: any physical activity is better than none. So build up step by step, for example with a walk at lunchtime. More at medizin-aktuell.eu."
+}

@@ -1,0 +1,215 @@
+{
+ "key": "mythos_nasenspray_suechtig",
+ "de_id": 22271,
+ "en_id": 22273,
+ "featured_media": 22270,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass man von Nasenspray abhängig wird?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt teilweise. Nur abschwellende Sprays können bei zu langer Anwendung dazu führen, dass die Nase ohne Spray immer wieder zuschwillt."
+  },
+  {
+   "id": "s3",
+   "text": "In Studien mit Freiwilligen war die Nase nach zehn Tagen meist noch in Ordnung. Nach dreißig Tagen war sie bei den meisten verstopft."
+  },
+  {
+   "id": "s4",
+   "text": "Seit April 2026 empfiehlt die britische Arzneimittelbehörde deshalb höchstens fünf Tage am Stück. Vorher waren es sieben."
+  },
+  {
+   "id": "s5",
+   "text": "Kochsalz- und Kortisonsprays machen nicht abhängig. Und wer schon abhängig ist, kommt meist wieder los, auch wenn das Wochen dauern kann."
+  },
+  {
+   "id": "s6",
+   "text": "Halten Sie sich also an die Packungsbeilage. Ist die Nase nach einer Woche noch zu, lassen Sie sich in der Apotheke oder ärztlich beraten. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 21,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/mythos_nasenspray_grafik/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Schnupfen",
+    "title": [
+     {
+      "t": "Macht"
+     },
+     {
+      "t": "Nasenspray",
+      "hl": true
+     },
+     {
+      "t": "süchtig?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s1/s1.wav",
+    "text": "Stimmt es, dass man von Nasenspray abhängig wird?",
+    "blur": true
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "big": "Stimmt teilweise",
+    "lab": "Nur abschwellende Sprays",
+    "note": "Bei zu langer Anwendung: Gewöhnung",
+    "photo": "/home/claude/videos/assets/antib_taschentuch/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Stinson & Sadofsky, Front Pharmacol 2025",
+    "credit": "Fougasse/Wellcome Collection, CC BY 4.0",
+    "audio": "/home/claude/short/out_s2/s2.wav",
+    "text": "Unser Urteil: Stimmt teilweise. Nur abschwellende Sprays können bei zu langer Anwendung dazu führen, dass die Nase ohne Spray immer wieder zuschwillt."
+   },
+   {
+    "id": "s3",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/patho_mikroskop/03.jpg",
+    "blur": true,
+    "pan": -1,
+    "kicker": "Studien · gesunde Freiwillige",
+    "title": [
+     {
+      "t": "10 Tage:",
+      "hl": true
+     },
+     {
+      "t": "meist"
+     },
+     {
+      "t": "ok"
+     },
+     {
+      "t": "–"
+     },
+     {
+      "t": "30 Tage:",
+      "hl": true
+     },
+     {
+      "t": "Schwellung"
+     }
+    ],
+    "src": "Graf & Juto, zit. n. Front Pharmacol 2025",
+    "credit": "City of Minneapolis Archives, CC BY 2.0",
+    "audio": "/home/claude/short/out_s3/s3.wav",
+    "text": "In Studien mit Freiwilligen war die Nase nach zehn Tagen meist noch in Ordnung. Nach dreißig Tagen war sie bei den meisten verstopft."
+   },
+   {
+    "id": "s4",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/grapefruit_apotheke/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "kicker": "Britische Arzneimittelbehörde · 2026",
+    "title": [
+     {
+      "t": "Höchstens"
+     },
+     {
+      "t": "5",
+      "hl": true
+     },
+     {
+      "t": "Tage"
+     },
+     {
+      "t": "am"
+     },
+     {
+      "t": "Stück",
+      "hl": true
+     }
+    ],
+    "src": "MHRA, Drug Safety Update 30.04.2026",
+    "credit": "Wilfredor, CC0",
+    "audio": "/home/claude/short/out_s4/s4.wav",
+    "text": "Seit April 2026 empfiehlt die britische Arzneimittelbehörde deshalb höchstens fünf Tage am Stück. Vorher waren es sieben."
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/suess_apotheke/04.jpg",
+    "blur": true,
+    "pan": -1,
+    "kicker": "Gut zu wissen",
+    "title": [
+     {
+      "t": "Kochsalz",
+      "hl": true
+     },
+     {
+      "t": "und"
+     },
+     {
+      "t": "Kortison:",
+      "hl": true
+     },
+     {
+      "t": "keine"
+     },
+     {
+      "t": "Gewöhnung"
+     }
+    ],
+    "src": "AMA 2025; Spektrum.de 2024",
+    "credit": "MatthewHoobin, CC0",
+    "audio": "/home/claude/short/out_s5/s5.wav",
+    "text": "Kochsalz- und Kortisonsprays machen nicht abhängig. Und wer schon abhängig ist, kommt meist wieder los, auch wenn das Wochen dauern kann."
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "items": [
+     "Packungsbeilage beachten",
+     "Nach einer Woche noch zu? Beraten lassen",
+     "Kochsalzspray als Alternative"
+    ],
+    "sub": "Kurz angewendet: sicher und wirksam",
+    "photo": "/home/claude/videos/assets/mythos_nasenspray_grafik/01.jpg",
+    "pan": 1,
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s6/s6.wav",
+    "text": "Halten Sie sich also an die Packungsbeilage. Ist die Nase nach einer Woche noch zu, lassen Sie sich in der Apotheke oder ärztlich beraten. Mehr dazu auf medizin-aktuell.eu."
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_nasenspray_suechtig",
+  "publish_at": "2026-12-10T19:45:00Z",
+  "video_file": "shorts/mythos_nasenspray_suechtig.mp4",
+  "title": "Mythos-Check: Macht Nasenspray süchtig? #Shorts",
+  "description": "Macht Nasenspray süchtig? Nur abschwellende Nasensprays (z. B. mit Xylometazolin oder Oxymetazolin) können bei zu langer Anwendung einen Arzneimittelschnupfen auslösen: Die Nase schwillt ohne Spray immer wieder zu. In älteren Studien mit Freiwilligen trat das nach 10 Tagen meist noch nicht auf, nach 30 Tagen bei den meisten. Die britische Arzneimittelbehörde MHRA empfiehlt seit 30.04.2026 höchstens fünf Tage am Stück (bisher sieben). Kochsalz- und Kortisonsprays lösen den Effekt nicht aus. Unser Urteil: Stimmt teilweise.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-nasenspray-suechtig/\n\nQuellen:\n- MHRA, 30.04.2026: https://www.gov.uk/government/news/recommended-use-of-some-nasal-decongestant-sprays-limited-to-five-days-by-uk-regulator\n- Stinson RJ, Sadofsky LR, Front Pharmacol 2025;16:1655254: https://pmc.ncbi.nlm.nih.gov/articles/PMC12698587\n- American Medical Association, 29.08.2025: https://www.ama-assn.org/public-health/chronic-diseases/what-doctors-want-patients-know-about-rebound-congestion\n- Spektrum.de, 29.02.2024: https://www.spektrum.de/news/nasenspray-5-fakten-ueber-abschwellende-nasentropfen-und-sprays/2208721\n- BARMER, Nasenspray-Sucht: https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/nasenspray-sucht-1070044\n\nFotos (Wikimedia Commons): Fougasse/Wellcome Collection (CC BY 4.0), City of Minneapolis Archives (CC BY 2.0), Wilfredor (CC0), MatthewHoobin (CC0). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man von Nasenspray abhängig wird? Unser Urteil: Stimmt teilweise. Nur abschwellende Sprays können bei zu langer Anwendung dazu führen, dass die Nase ohne Spray immer wieder zuschwillt. In Studien mit Freiwilligen war die Nase nach zehn Tagen meist noch in Ordnung. Nach dreißig Tagen war sie bei den meisten verstopft. Seit April 2026 empfiehlt die britische Arzneimittelbehörde deshalb höchstens fünf Tage am Stück. Vorher waren es sieben. Kochsalz- und Kortisonsprays machen nicht abhängig. Und wer schon abhängig ist, kommt meist wieder los, auch wenn das Wochen dauern kann. Halten Sie sich also an die Packungsbeilage. Ist die Nase nach einer Woche noch zu, lassen Sie sich in der Apotheke oder ärztlich beraten. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Is nasal spray addictive? Only decongestant sprays can cause medication-induced rhinitis when used for too long; saline and steroid sprays do not. The UK regulator now recommends a maximum of five days. Our verdict: partly true.\nFull article: https://medizin-aktuell.eu/en/myth-check-nasal-spray-addictive/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that you can become dependent on nasal spray? Our verdict: partly true. Only decongestant sprays, used for too long, can make your nose keep swelling shut without the spray. In studies with volunteers, the nose was usually still fine after ten days. After thirty days, it was blocked in most of them. Since April 2026, the UK medicines regulator has therefore recommended no more than five days in a row. Previously it was seven. Saline and steroid sprays are not habit-forming. And people who are already dependent can usually stop, even if it takes weeks. So stick to the package leaflet. If your nose is still blocked after a week, ask your pharmacist or doctor for advice. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Nasenspray #Schnupfen #Erkältung #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "Nasenspray",
+   "Schnupfen",
+   "Erkältung",
+   "Arzneimittelschnupfen",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-nasenspray-suechtig/ · English: https://medizin-aktuell.eu/en/myth-check-nasal-spray-addictive/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_nasenspray_suechtig",
+  "publish_at": "2026-12-10T20:15:00Z",
+  "fb_message": "Mythos-Check: Macht Nasenspray süchtig?\n\nNur abschwellende Sprays können bei zu langer Anwendung dazu führen, dass die Nase ohne Spray immer wieder zuschwillt. Kochsalz- und Kortisonsprays nicht. Die britische Arzneimittelbehörde empfiehlt inzwischen höchstens fünf Tage am Stück. Unser Urteil: Stimmt teilweise.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-nasenspray-suechtig/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_nasenspray_suechtig.mp4",
+  "ig_caption": "Mythos-Check: Macht Nasenspray süchtig?\n\nNur abschwellende Sprays – und nur bei zu langer Anwendung. Packungsbeilage beachten! Unser Urteil: Stimmt teilweise.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Nasenspray #Schnupfen #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that you can become dependent on nasal spray? Our verdict: partly true. Only decongestant sprays, used for too long, can make your nose keep swelling shut without the spray. In studies with volunteers, the nose was usually still fine after ten days. After thirty days, it was blocked in most of them. Since April 2026, the UK medicines regulator has therefore recommended no more than five days in a row. Previously it was seven. Saline and steroid sprays are not habit-forming. And people who are already dependent can usually stop, even if it takes weeks. So stick to the package leaflet. If your nose is still blocked after a week, ask your pharmacist or doctor for advice. More at medizin-aktuell.eu.",
+ "hinweis": "Fotos aus vorhandenen Ordnern (keine neuen Anfragen möglich): antib_taschentuch 01 (Fougasse/Wellcome Collection, CC BY 4.0), patho_mikroskop 03 (City of Minneapolis Archives, CC BY 2.0), grapefruit_apotheke 01 (Wilfredor, CC0), suess_apotheke 04 (MatthewHoobin, CC0); Szenen 1 + 6 eigene Grafik (Medizin Aktuell; lokal assets/mythos_nasenspray_grafik/01.jpg, im lokalen Commit 17a9caf enthalten – beim Nachholen neu erstellen, Vorlage = Titelbild 22270 hochkant). Video 54,6 s. Scores s1 1,0 / s2 0,909 / s3 0,913 / s4 1,0 / s5 0,952 / s6 0,949. s1, s3, s4 umformuliert (‚Nasenspray süchtig‘ wurde als ‚Nasenspreis wichtig‘ erkannt, ‚schwoll‘ unsicher). Keine LEX-Ergänzungen. publish_at beim Nachholen neu setzen."
+}

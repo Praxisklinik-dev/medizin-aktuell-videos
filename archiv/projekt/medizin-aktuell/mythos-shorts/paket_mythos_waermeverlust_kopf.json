@@ -1,0 +1,156 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass man die meiste Wärme über den Kopf verliert?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Jede unbedeckte Hautfläche gibt Wärme ab, ungefähr im Verhältnis zu ihrer Größe."
+  },
+  {
+   "id": "s3",
+   "text": "Der Kopf macht nur etwa 7 Prozent der Körperoberfläche aus. Die oft genannten 40 bis 45 Prozent stammen aus einem Armee-Handbuch von 1970."
+  },
+  {
+   "id": "s4",
+   "text": "In einer Studie im kalten Wasser stieg der Wärmeverlust nur um etwa 10 Prozent, wenn der Kopf mit untertauchte."
+  },
+  {
+   "id": "s5",
+   "text": "Der Körperkern kühlte dabei aber schneller aus. Einen kalten Kopf sollte man also nicht unterschätzen."
+  },
+  {
+   "id": "s6",
+   "text": "Tragen Sie im Winter ruhig eine Mütze, aber genauso Handschuhe und Schal. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data": {
+  "seed": 13,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_grafik/02.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Kälte",
+    "title": [
+     {
+      "t": "Wärme"
+     },
+     {
+      "t": "über den"
+     },
+     {
+      "t": "Kopf?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Stimmt es, dass man die meiste Wärme über den Kopf verliert?",
+    "audio": "/home/claude/vo/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_grafik/03.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Falsch",
+    "lab": "Stimmt nicht",
+    "note": "Wärmeverlust etwa im Verhältnis zur Hautfläche",
+    "src": "Vreeman & Carroll, BMJ 2008",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Unser Urteil: Stimmt nicht. Jede unbedeckte Hautfläche gibt Wärme ab, ungefähr im Verhältnis zu ihrer Größe.",
+    "audio": "/home/claude/vo/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_grafik/03.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "ca. 7 %",
+    "lab": "der Körperoberfläche ist der Kopf",
+    "card2": "„40–45 %“: US-Armee-Handbuch 1970",
+    "src": "Pretorius et al. 2006; BMJ 2008",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Der Kopf macht nur etwa 7 Prozent der Körperoberfläche aus. Die oft genannten 40 bis 45 Prozent stammen aus einem Armee-Handbuch von 1970.",
+    "audio": "/home/claude/vo/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_grafik/04.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "+10 %",
+    "lab": "mehr Wärmeverlust mit untergetauchtem Kopf",
+    "card2": "8 Männer, Wasser 17 °C",
+    "src": "Pretorius et al., J Appl Physiol 2006",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "In einer Studie im kalten Wasser stieg der Wärmeverlust nur um etwa 10 Prozent, wenn der Kopf mit untertauchte.",
+    "audio": "/home/claude/vo/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_grafik/05.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "1,17 °C",
+    "lab": "Abkühlung in 30 Min. statt 0,84 °C",
+    "card2": "Körperkern kühlte schneller aus",
+    "src": "Pretorius et al., J Appl Physiol 2006",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Der Körperkern kühlte dabei aber schneller aus. Einen kalten Kopf sollte man also nicht unterschätzen.",
+    "audio": "/home/claude/vo/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_grafik/01.jpg",
+    "pan": 1,
+    "items": [
+     "Mütze aufsetzen",
+     "Handschuhe und Schal",
+     "Möglichst viel Haut bedecken"
+    ],
+    "sub": "",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Tragen Sie im Winter ruhig eine Mütze, aber genauso Handschuhe und Schal. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/vo/out_s6/s6.wav"
+   }
+  ]
+ },
+ "queue_entry": {
+  "key": "mythos_waermeverlust_kopf",
+  "publish_at": "2026-11-28T19:45:00Z",
+  "video_file": "shorts/mythos_waermeverlust_kopf.mp4",
+  "title": "Mythos-Check: Verliert man die meiste Wärme über den Kopf? #Shorts",
+  "description": "Verliert man die meiste Wärme über den Kopf? Unser Urteil: Stimmt nicht. Jede unbedeckte Hautfläche gibt Wärme ab, ungefähr im Verhältnis zu ihrer Größe. Der Kopf macht nur etwa 7 Prozent der Körperoberfläche aus; die oft genannten 40 bis 45 Prozent stammen aus einem Überlebenshandbuch der US-Armee von 1970. In einer Studie mit 8 Männern in 17 °C kaltem Wasser stieg der gesamte Wärmeverlust mit untergetauchtem Kopf nur um etwa 10 Prozent – der Körperkern kühlte dabei aber schneller aus. Eine Mütze ist sinnvoll, genauso wie Handschuhe und Schal.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-waermeverlust-kopf/\n\nQuellen:\n- Vreeman RC, Carroll AE: Festive medical myths. BMJ 2008;337:a2769. https://core.ac.uk/download/46958424.pdf\n- Pretorius T et al.: Thermal effects of whole head submersion in cold water on nonshivering humans. J Appl Physiol 2006;101:669–675. https://smithengineering.queensu.ca/mme/faculty/deluzio/jam/files/Pretorius.pdf\n- Indiana University School of Medicine (18.12.2008). https://medicine.iu.edu/news/2008/12/medical-myths-for-the-holiday-season-true-false-or-unproven\n- PTAheute: Zehn Mythen über Kälte (16.01.2024). https://www.ptaheute.de/aktuelles/2024/01/16/zehn-mythen-ueber-kaelte\n\nBilder: eigene Grafiken (Medizin Aktuell).\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man die meiste Wärme über den Kopf verliert? Unser Urteil: Stimmt nicht. Jede unbedeckte Hautfläche gibt Wärme ab, ungefähr im Verhältnis zu ihrer Größe. Der Kopf macht nur etwa 7 Prozent der Körperoberfläche aus. Die oft genannten 40 bis 45 Prozent stammen aus einem Armee-Handbuch von 1970. In einer Studie im kalten Wasser stieg der Wärmeverlust nur um etwa 10 Prozent, wenn der Kopf mit untertauchte. Der Körperkern kühlte dabei aber schneller aus. Einen kalten Kopf sollte man also nicht unterschätzen. Tragen Sie im Winter ruhig eine Mütze, aber genauso Handschuhe und Schal. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Do you lose most of your body heat through your head? Verdict: false. Heat loss is roughly proportional to the uncovered skin area; the head is about 7 percent of the body surface. The 40–45 percent figure comes from a 1970 US Army manual.\nFull article: https://medizin-aktuell.eu/en/myth-check-heat-loss-head/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that you lose most of your body heat through your head? Our verdict: false. Any uncovered area of skin gives off heat, roughly in proportion to its size. The head makes up only about 7 percent of the body's surface. The often-quoted 40 to 45 percent comes from an army manual from 1970. In a study in cold water, heat loss rose by only about 10 percent when the head was submerged as well. But the body's core cooled faster. So a cold head shouldn't be underestimated. Do wear a hat in winter, but gloves and a scarf just as much. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Kälte #Winter #Mütze #Gesundheit",
+  "tags": [
+   "Mythos-Check",
+   "Wärmeverlust",
+   "Kopf",
+   "Mütze",
+   "Kälte",
+   "Winter",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Alle Quellen und Details im Beitrag: https://medizin-aktuell.eu/mythos-check-waermeverlust-kopf/\nEnglish version: https://medizin-aktuell.eu/en/myth-check-heat-loss-head/"
+ },
+ "social_entry": {
+  "key": "s_mythos_waermeverlust_kopf",
+  "publish_at": "2026-11-28T20:15:00Z",
+  "fb_message": "Mythos-Check: Verliert man die meiste Wärme über den Kopf? Unser Urteil: Stimmt nicht. Der Kopf macht nur rund 7 Prozent der Körperoberfläche aus – die berühmten 40 bis 45 Prozent stammen aus einem alten Armee-Handbuch. Eine Mütze lohnt sich trotzdem, genauso wie Handschuhe und Schal.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nGanzer Beitrag mit Quellen:",
+  "link": "https://medizin-aktuell.eu/mythos-check-waermeverlust-kopf/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_waermeverlust_kopf.mp4",
+  "ig_caption": "Mythos-Check: Verliert man die meiste Wärme über den Kopf? Unser Urteil: Stimmt nicht. Jede unbedeckte Hautfläche gibt Wärme ab – der Kopf ist nur rund 7 Prozent davon. Mütze, Handschuhe und Schal gehören trotzdem zum Winter. Ganzer Beitrag mit Quellen: Link in Bio.\n\n#MythosCheck #Kälte #Winter #Gesundheit #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "en_transcript": "Is it true that you lose most of your body heat through your head? Our verdict: false. Any uncovered area of skin gives off heat, roughly in proportion to its size. The head makes up only about 7 percent of the body's surface. The often-quoted 40 to 45 percent comes from an army manual from 1970. In a study in cold water, heat loss rose by only about 10 percent when the head was submerged as well. But the body's core cooled faster. So a cold head shouldn't be underestimated. Do wear a hat in winter, but gloves and a scarf just as much. More at medizin-aktuell.eu.",
+ "hinweis": "Grafiken assets/mythos_kopf_grafik/01–05.jpg (eigene Grafiken: Figur mit Mütze, Figur mit Wärmewellen, Körper mit gleichmäßig verteilten Wärmepunkten, Kopf über Wasser, Thermometer) nur lokal; Generator: Pillow, beim Nachholen neu erstellen. Scores v5: s1 1,0 / s2 1,0 / s3 0,89 (TRIES=1 nach Speicherabbruch) / s4 1,0 / s5 1,0 / s6 0,914."
+}

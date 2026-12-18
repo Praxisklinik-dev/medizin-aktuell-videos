@@ -1,0 +1,189 @@
+{
+ "key": "longevity_sinclair_informationstheorie",
+ "de_id": 26157,
+ "en_id": 26159,
+ "featured_media": 26156,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Kann man Altern rückgängig machen? Der Harvard-Forscher David Sinclair sagt: im Prinzip ja."
+  },
+  {
+   "id": "s2",
+   "text": "Seine Theorie: Zellen verlieren mit der Zeit die Information, welche Gene sie ablesen sollen. Das Erbgut bleibt, die Lesezeichen verrutschen."
+  },
+  {
+   "id": "s3",
+   "text": "Bei Mäusen brachten drei Steuergene gealterte Sehnerven teilweise wieder zum Arbeiten. Rund 90 Prozent der veränderten Gene wurden wieder jung."
+  },
+  {
+   "id": "s4",
+   "text": "Aber: Dass dies die Hauptursache des Alterns ist, ist nicht bewiesen. Fast alles stammt aus Tier- und Zellversuchen."
+  },
+  {
+   "id": "s5",
+   "text": "Am Menschen gibt es erst Daten von drei Patienten. Und Resveratrol verlängerte das Leben von Mäusen im großen Test nicht."
+  },
+  {
+   "id": "s6",
+   "text": "Was nachweislich hilft: Bewegung, Nichtrauchen, gute Blutdruckwerte und genug Schlaf. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 31,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/longevity_sinclair_grafik/01.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Longevity · Forschung",
+    "title": [
+     {
+      "t": "Altern"
+     },
+     {
+      "t": "rückgängig",
+      "hl": true
+     },
+     {
+      "t": "machen?"
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Kann man Altern rückgängig machen? Der Harvard-Forscher David Sinclair sagt: im Prinzip ja.",
+    "audio": "/home/claude/short_sinclair/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/er100_dna/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Information",
+    "lab": "geht verloren – nicht das Erbgut",
+    "card2": "„Informationstheorie des Alterns“",
+    "src": "Nature Aging 2023",
+    "credit": "Flocci Nivis, CC BY 4.0",
+    "text": "Seine Theorie: Zellen verlieren mit der Zeit die Information, welche Gene sie ablesen sollen. Das Erbgut bleibt, die Lesezeichen verrutschen.",
+    "audio": "/home/claude/short_sinclair/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/er100_auge/02.jpg",
+    "blur": true,
+    "pan": -1,
+    "count": 90,
+    "pre": "≈ ",
+    "suf": " %",
+    "lab": "der altersveränderten Gene wieder jung",
+    "card2": "Sehnerv bei Mäusen · 3 Steuergene (OSK)",
+    "src": "Lu et al., Nature 2020",
+    "credit": "Kamil Saitov, CC BY 4.0",
+    "text": "Bei Mäusen brachten drei Steuergene gealterte Sehnerven teilweise wieder zum Arbeiten. Rund 90 Prozent der veränderten Gene wurden wieder jung.",
+    "audio": "/home/claude/short_sinclair/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/seno_zellen/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "kicker": "Die Kritik",
+    "title": [
+     {
+      "t": "Hauptursache?"
+     },
+     {
+      "t": "Nicht",
+      "hl": true
+     },
+     {
+      "t": "bewiesen",
+      "hl": true
+     }
+    ],
+    "src": "Cell Metabolism 2023",
+    "credit": "ZEISS Microscopy, CC BY 2.0",
+    "text": "Aber: Dass dies die Hauptursache des Alterns ist, ist nicht bewiesen. Fast alles stammt aus Tier- und Zellversuchen.",
+    "audio": "/home/claude/short_sinclair/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/er100_labor/01.jpg",
+    "blur": true,
+    "pan": -1,
+    "kicker": "Am Menschen",
+    "title": [
+     {
+      "t": "erst"
+     },
+     {
+      "t": "3 Patienten",
+      "hl": true
+     },
+     {
+      "t": "Resveratrol:"
+     },
+     {
+      "t": "kein Effekt",
+      "hl": true
+     }
+    ],
+    "src": "ER-100 2026; NIA ITP 2011",
+    "credit": "James Gathany/CDC, Public Domain",
+    "text": "Am Menschen gibt es erst Daten von drei Patienten. Und Resveratrol verlängerte das Leben von Mäusen im großen Test nicht.",
+    "audio": "/home/claude/short_sinclair/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/longevity_sinclair_grafik/03.jpg",
+    "pan": 1,
+    "items": [
+     "Bewegung",
+     "Nichtrauchen",
+     "Blutdruck",
+     "Schlaf"
+    ],
+    "sub": "statt Wundermittel",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Was nachweislich hilft: Bewegung, Nichtrauchen, gute Blutdruckwerte und genug Schlaf. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/short_sinclair/out_s6/s6.wav"
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "longevity_sinclair_informationstheorie",
+  "publish_at": "2026-12-15T17:45:00Z",
+  "video_file": "shorts/longevity_sinclair_informationstheorie.mp4",
+  "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
+  "description": "Kann man Altern rückgängig machen? David Sinclair (Harvard Medical School) sieht in seiner „Informationstheorie des Alterns“ den Verlust epigenetischer Information als Ursache. Bei Mäusen stellte eine Gentherapie mit drei Yamanaka-Faktoren (OSK) die Sehfunktion teilweise wieder her; rund 90 % von 464 altersveränderten Genen kehrten auf jugendliche Werte zurück (Lu et al., Nature 2020). Dass der Informationsverlust die Hauptursache des Alterns ist, gilt als nicht bewiesen (Kommentar Cell Metabolism 2023 zu den ICE-Mäusen). Am Menschen gibt es erst Unternehmensdaten von 3 Glaukom-Patienten (ER-100, 2026). Resveratrol verlängerte im NIA-Testprogramm die Lebensdauer von Mäusen nicht. Keine Empfehlung für Nahrungsergänzungsmittel.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/david-sinclair-informationstheorie-des-alterns/\n\nQuellen:\n- Lu YR, Tian X, Sinclair DA, The Information Theory of Aging, Nat Aging 2023: https://pubmed.ncbi.nlm.nih.gov/38102202/\n- Lu Y et al., Nature 2020;588:124–129: https://pmc.ncbi.nlm.nih.gov/articles/PMC7752134/\n- Yang JH et al., Cell 2023;186:305–326: https://eye.hms.harvard.edu/publications/loss-epigenetic-information-cause-mammalian-aging\n- Teefy & Benayoun, Cell Metab 2023 (Kommentar): https://pmc.ncbi.nlm.nih.gov/articles/PMC10592682/\n- Miller RA et al., J Gerontol A 2011 (NIA ITP): https://pmc.ncbi.nlm.nih.gov/articles/PMC3021372/\n- Life Biosciences, ER-100 Phase 1 (08.10.2026): https://www.globenewswire.com/news-release/2026/10/08/3377649/0/en/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies.html\n\nFotos (Wikimedia Commons): Flocci Nivis (CC BY 4.0), Kamil Saitov (CC BY 4.0), ZEISS Microscopy (CC BY 2.0), James Gathany/CDC (Public Domain). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nKann man Altern rückgängig machen? Der Harvard-Forscher David Sinclair sagt: im Prinzip ja. Seine Theorie: Zellen verlieren mit der Zeit die Information, welche Gene sie ablesen sollen. Das Erbgut bleibt, die Lesezeichen verrutschen. Bei Mäusen brachten drei Steuergene gealterte Sehnerven teilweise wieder zum Arbeiten. Rund 90 Prozent der veränderten Gene wurden wieder jung. Aber: Dass dies die Hauptursache des Alterns ist, ist nicht bewiesen. Fast alles stammt aus Tier- und Zellversuchen. Am Menschen gibt es erst Daten von drei Patienten. Und Resveratrol verlängerte das Leben von Mäusen im großen Test nicht. Was nachweislich hilft: Bewegung, Nichtrauchen, gute Blutdruckwerte und genug Schlaf. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Can ageing be reversed? Harvard's David Sinclair thinks cells lose epigenetic information. In mice, OSK gene therapy partly restored vision – but it is not proven that this is the main cause of ageing, and human data are minimal.\nFull article: https://medizin-aktuell.eu/en/david-sinclair-information-theory-of-ageing/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Can ageing be reversed? Harvard researcher David Sinclair says: in principle, yes. His theory: over time, cells lose the information about which genes to read. The DNA stays, the bookmarks slip. In mice, three control genes partly got aged optic nerves working again. Around 90 per cent of the altered genes became young again. But: that this is the main cause of ageing has not been proven. Almost everything comes from animal and cell experiments. In humans there are only data from three patients so far. And resveratrol did not extend the lives of mice in a large test. What demonstrably helps: exercise, not smoking, good blood pressure and enough sleep. More at medizin-aktuell.eu.\n\n#Shorts #Longevity #Altern #Epigenetik #Gentherapie #MedizinAktuell",
+  "tags": [
+   "Longevity",
+   "David Sinclair",
+   "Altern",
+   "Epigenetik",
+   "Reprogrammierung",
+   "Gentherapie",
+   "Harvard",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/david-sinclair-informationstheorie-des-alterns/ · English: https://medizin-aktuell.eu/en/david-sinclair-information-theory-of-ageing/"
+ },
+ "social_queue_entry": {
+  "key": "s_longevity_sinclair_informationstheorie",
+  "publish_at": "2026-12-15T18:15:00Z",
+  "fb_message": "Kann man Altern rückgängig machen? Harvard-Forscher David Sinclair meint: im Prinzip ja – Zellen verlieren mit der Zeit epigenetische Information. Bei Mäusen gab es eindrucksvolle Befunde. Bewiesen ist die Theorie aber nicht, und Daten am Menschen gibt es erst von drei Patienten.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/david-sinclair-informationstheorie-des-alterns/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/longevity_sinclair_informationstheorie.mp4",
+  "ig_caption": "Kann man Altern umkehren? David Sinclairs „Informationstheorie des Alterns“ im Check: eindrucksvoll bei Mäusen, beim Menschen noch offen.\n\nLink in Bio\n\n#Longevity #Altern #Epigenetik #Gentherapie #MedizinAktuell\n\nAllgemeine Information, ersetzt keine ärztliche Beratung. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Can ageing be reversed? Harvard researcher David Sinclair says: in principle, yes. His theory: over time, cells lose the information about which genes to read. The DNA stays, the bookmarks slip. In mice, three control genes partly got aged optic nerves working again. Around 90 per cent of the altered genes became young again. But: that this is the main cause of ageing has not been proven. Almost everything comes from animal and cell experiments. In humans there are only data from three patients so far. And resveratrol did not extend the lives of mice in a large test. What demonstrably helps: exercise, not smoking, good blood pressure and enough sleep. More at medizin-aktuell.eu.",
+ "hinweis": "Video produziert (54,6 s) und am 15.12.2026 gepusht (Commit cdc606e). Einbettung in 26157/26159 offen, sobald YouTube-ID in upload/state.json steht. Eigene Grafiken assets/longevity_sinclair_grafik/01–03 im Repo."
+}

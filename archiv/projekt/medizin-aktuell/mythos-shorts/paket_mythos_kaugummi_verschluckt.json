@@ -1,0 +1,156 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass ein verschluckter Kaugummi sieben Jahre im Magen bleibt?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Die Kaumasse wird zwar nicht verdaut, aber ganz normal mit dem Stuhl ausgeschieden."
+  },
+  {
+   "id": "s3",
+   "text": "Festkleben kann er auch nicht. Magen und Darm sind von einem feinen Flüssigkeitsfilm überzogen."
+  },
+  {
+   "id": "s4",
+   "text": "Ärzte, die Magen und Darm spiegeln, finden keine alten Kaugummis. Was sie sehen, ist meist höchstens eine Woche alt."
+  },
+  {
+   "id": "s5",
+   "text": "Nur wer sehr viele Kaugummis schluckt, riskiert selten eine Verstopfung im Darm. Beschrieben ist das vor allem bei Kindern."
+  },
+  {
+   "id": "s6",
+   "text": "Am besten spucken Sie den Kaugummi aus. Und Kleinkinder sollten gar keinen bekommen. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data": {
+  "seed": 11,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaugummi_grafik/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Verdauung",
+    "title": [
+     {
+      "t": "7 Jahre"
+     },
+     {
+      "t": "im"
+     },
+     {
+      "t": "Magen?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Stimmt es, dass ein verschluckter Kaugummi sieben Jahre im Magen bleibt?",
+    "audio": "/home/claude/vo/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaugummi_grafik/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Falsch",
+    "lab": "Stimmt nicht",
+    "note": "Kaumasse unverdaulich, wird aber ausgeschieden",
+    "src": "Mayo Clinic (2025); Barmer (2025)",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Unser Urteil: Stimmt nicht. Die Kaumasse wird zwar nicht verdaut, aber ganz normal mit dem Stuhl ausgeschieden.",
+    "audio": "/home/claude/vo/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/kolo_darm/09.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "Kein Kleben",
+    "lab": "Flüssigkeitsfilm auf der Schleimhaut",
+    "card2": "Kaugummi wandert durch wie Ballaststoffe",
+    "src": "Barmer (2025); Duke Health",
+    "credit": "Alan Hoofring / National Cancer Institute, Public Domain",
+    "text": "Festkleben kann er auch nicht. Magen und Darm sind von einem feinen Flüssigkeitsfilm überzogen.",
+    "audio": "/home/claude/vo/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/kolo_endoskop/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "≤ 1 Woche",
+    "lab": "so alt ist Kaugummi bei Spiegelungen meist",
+    "card2": "Jahrealte Kaugummis: nicht gefunden",
+    "src": "D. Milov in Scientific American",
+    "credit": "Linda Bartlett / National Cancer Institute, Public Domain",
+    "text": "Ärzte, die Magen und Darm spiegeln, finden keine alten Kaugummis. Was sie sehen, ist meist höchstens eine Woche alt.",
+    "audio": "/home/claude/vo/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/kolo_endoskop/06.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "Selten",
+    "lab": "Verstopfung durch sehr viele Kaugummis",
+    "card2": "Beschrieben v. a. bei Kindern (Pediatrics 1998)",
+    "src": "Mayo Clinic; Milov et al. 1998",
+    "credit": "Yuya Tamai, CC BY 2.0",
+    "text": "Nur wer sehr viele Kaugummis schluckt, riskiert selten eine Verstopfung im Darm. Beschrieben ist das vor allem bei Kindern.",
+    "audio": "/home/claude/vo/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaugummi_grafik/01.jpg",
+    "pan": 1,
+    "items": [
+     "Kaugummi ausspucken",
+     "Nicht zur Gewohnheit machen",
+     "Kleinkinder: keinen Kaugummi"
+    ],
+    "sub": "",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Am besten spucken Sie den Kaugummi aus. Und Kleinkinder sollten gar keinen bekommen. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/vo/out_s6/s6.wav"
+   }
+  ]
+ },
+ "queue_entry": {
+  "key": "mythos_kaugummi_verschluckt",
+  "publish_at": "2026-11-26T19:45:00Z",
+  "video_file": "shorts/mythos_kaugummi_verschluckt.mp4",
+  "title": "Mythos-Check: Bleibt verschluckter Kaugummi 7 Jahre im Magen? #Shorts",
+  "description": "Bleibt ein verschluckter Kaugummi sieben Jahre im Magen? Unser Urteil: Stimmt nicht. Die Kaumasse (Kaugummibase) wird zwar nicht verdaut, wandert aber wie Ballaststoffe durch Magen und Darm und wird mit dem Stuhl ausgeschieden. Festkleben kann sie nicht, weil die Schleimhaut von einem Flüssigkeitsfilm überzogen ist. Bei Spiegelungen gesehener Kaugummi ist meist höchstens etwa eine Woche alt. Nur wer sehr viele Kaugummis schluckt, riskiert selten eine Verstopfung des Darms – beschrieben vor allem bei Kindern. Kleinkinder sollten keinen Kaugummi bekommen, weil er in die Atemwege geraten kann.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-kaugummi-verschluckt/\n\nQuellen:\n- Barmer: Können verschluckte Kaugummis den Magen verkleben? (05.02.2025). https://www.barmer.de/presse/presseinformationen/newsletter-gesundheit-im-blick/koennen-verschluckte-kaugummis-den-magen-verkleben-1282420\n- Mayo Clinic: Swallowing gum: Is it harmful? (14.05.2025). https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446\n- Scientific American: Fact or Fiction?: Chewing Gum Takes Seven Years to Digest. https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/\n- Duke Health: Myth or Fact: It Takes Seven Years to Digest Chewing Gum. https://www.dukehealth.org/blog/myth-or-fact-it-takes-seven-years-digest-chewing-gum\n- Nemours KidsHealth: What Happens to Swallowed Gum? https://kidshealth.org/en/parents/swallowed-gum.html\n\nFotos: Alan Hoofring / National Cancer Institute, Public Domain; Linda Bartlett / National Cancer Institute, Public Domain; Yuya Tamai, CC BY 2.0 (alle via Wikimedia Commons); Grafik: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass ein verschluckter Kaugummi sieben Jahre im Magen bleibt? Unser Urteil: Stimmt nicht. Die Kaumasse wird zwar nicht verdaut, aber ganz normal mit dem Stuhl ausgeschieden. Festkleben kann er auch nicht. Magen und Darm sind von einem feinen Flüssigkeitsfilm überzogen. Ärzte, die Magen und Darm spiegeln, finden keine alten Kaugummis. Was sie sehen, ist meist höchstens eine Woche alt. Nur wer sehr viele Kaugummis schluckt, riskiert selten eine Verstopfung im Darm. Beschrieben ist das vor allem bei Kindern. Am besten spucken Sie den Kaugummi aus. Und Kleinkinder sollten gar keinen bekommen. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Does swallowed gum stay in your stomach for seven years? Verdict: false. Gum base is not digested, but it passes through the gut and leaves the body in the stool. Only swallowing a lot of gum can rarely cause a blockage, mainly described in children.\nFull article: https://medizin-aktuell.eu/en/myth-check-swallowed-gum-seven-years/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that swallowed gum stays in your stomach for seven years? Our verdict: false. The gum base is not digested, but it passes out normally with the stool. It can't stick either. The stomach and bowel are covered by a thin film of fluid. Doctors who look inside the stomach and bowel don't find old gum. What they see is usually no more than a week old. Only people who swallow a lot of gum risk, rarely, a blockage in the bowel. This has been described mainly in children. It's best to spit your gum out. And toddlers shouldn't get any at all. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Kaugummi #Verdauung #Magen #Gesundheit",
+  "tags": [
+   "Mythos-Check",
+   "Kaugummi",
+   "Kaugummi verschluckt",
+   "Magen",
+   "Verdauung",
+   "Kinder",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Alle Quellen und Details im Beitrag: https://medizin-aktuell.eu/mythos-check-kaugummi-verschluckt/\nEnglish version: https://medizin-aktuell.eu/en/myth-check-swallowed-gum-seven-years/"
+ },
+ "social_entry": {
+  "key": "s_mythos_kaugummi_verschluckt",
+  "publish_at": "2026-11-26T20:15:00Z",
+  "fb_message": "Mythos-Check: Bleibt ein verschluckter Kaugummi sieben Jahre im Magen? Unser Urteil: Stimmt nicht. Die Kaumasse wird nicht verdaut, aber ganz normal ausgeschieden – nur sehr viele Kaugummis können selten den Darm verstopfen.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nGanzer Beitrag mit Quellen:",
+  "link": "https://medizin-aktuell.eu/mythos-check-kaugummi-verschluckt/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_kaugummi_verschluckt.mp4",
+  "ig_caption": "Mythos-Check: Bleibt ein verschluckter Kaugummi sieben Jahre im Magen? Unser Urteil: Stimmt nicht. Die Kaumasse wird nicht verdaut, aber ganz normal ausgeschieden. Kleinkinder sollten trotzdem keinen Kaugummi bekommen. Ganzer Beitrag mit Quellen: Link in Bio.\n\n#MythosCheck #Kaugummi #Verdauung #Gesundheit #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "en_transcript": "Is it true that swallowed gum stays in your stomach for seven years? Our verdict: false. The gum base is not digested, but it passes out normally with the stool. It can't stick either. The stomach and bowel are covered by a thin film of fluid. Doctors who look inside the stomach and bowel don't find old gum. What they see is usually no more than a week old. Only people who swallow a lot of gum risk, rarely, a blockage in the bowel. This has been described mainly in children. It's best to spit your gum out. And toddlers shouldn't get any at all. More at medizin-aktuell.eu.",
+ "hinweis": "Grafik assets/mythos_kaugummi_grafik/01.jpg+02.jpg (eigene abstrakte Kaugummi-Grafik) liegt nur lokal; beim Nachholen neu erstellen oder durch CC0-Foto ersetzen. Scores v5: s1 1,0 / s2 1,0 / s3 1,0 / s4 0,947 / s5 0,947 / s6 0,919 (s6 umformuliert, 1. Fassung 0,828)."
+}

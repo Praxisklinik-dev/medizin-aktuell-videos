@@ -1,0 +1,190 @@
+{
+ "key": "mythos_kalt_duschen_immunsystem",
+ "de_id": 26725,
+ "en_id": 26727,
+ "featured_media": 26724,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass kaltes Duschen das Immunsystem stärkt?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt teilweise. Einen Schutz vor Erkältungen konnte keine Studie belegen. Einen kleinen Effekt gab es aber."
+  },
+  {
+   "id": "s3",
+   "text": "In einer Studie mit über 3.000 Erwachsenen duschten viele einen Monat lang zum Schluss kalt. Krank waren sie aber genauso viele Tage wie die anderen."
+  },
+  {
+   "id": "s4",
+   "text": "Bei der Arbeit fehlten sie trotzdem 29 Prozent seltener, nach eigenen Angaben. Vielleicht fühlten sich die Beschwerden schwächer an."
+  },
+  {
+   "id": "s5",
+   "text": "Eine Übersicht von 2025 mit elf Studien fand keine gesicherte Wirkung auf die Abwehr. Und die Kälte belastet kurz Herz und Kreislauf."
+  },
+  {
+   "id": "s6",
+   "text": "Wer gesund ist, kann es also ruhig ausprobieren. Bei Herzproblemen, Fieber oder in der Schwangerschaft lieber verzichten. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 37,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kalt_duschen_grafik/01.jpg",
+    "pan": -1,
+    "blur": false,
+    "kicker": "Mythos-Check · Alltag",
+    "title": [
+     {
+      "t": "Stärkt"
+     },
+     {
+      "t": "kalt duschen",
+      "hl": true
+     },
+     {
+      "t": "das"
+     },
+     {
+      "t": "Immunsystem?",
+      "hl": true
+     }
+    ],
+    "credit": "Medizin Aktuell (eigene Grafik)",
+    "text": "Stimmt es, dass kaltes Duschen das Immunsystem stärkt?",
+    "audio": "/home/claude/short/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "big": "Stimmt teilweise",
+    "lab": "Schutz vor Erkältung nicht belegt",
+    "note": "Ein kleiner Effekt zeigte sich aber",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kalt_duschen_grafik/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Buijze et al., PLOS ONE 2016; Cain et al., PLOS ONE 2025",
+    "credit": "Medizin Aktuell (eigene Grafik)",
+    "text": "Unser Urteil: Stimmt teilweise. Einen Schutz vor Erkältungen konnte keine Studie belegen. Einen kleinen Effekt gab es aber.",
+    "audio": "/home/claude/short/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/antib_taschentuch/01.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Studie · 3.018 Erwachsene",
+    "title": [
+     {
+      "t": "30 Tage"
+     },
+     {
+      "t": "kalt duschen:",
+      "hl": true
+     },
+     {
+      "t": "gleich viele"
+     },
+     {
+      "t": "Krankheitstage",
+      "hl": true
+     }
+    ],
+    "src": "Buijze et al., PLOS ONE 2016",
+    "credit": "Fougasse, CC BY 4.0",
+    "text": "In einer Studie mit über 3.000 Erwachsenen duschten viele einen Monat lang zum Schluss kalt. Krank waren sie aber genauso viele Tage wie die anderen.",
+    "audio": "/home/claude/short/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "genes",
+    "count": 29,
+    "pre": "− ",
+    "suf": " %",
+    "lab": "seltener krankgemeldet",
+    "card2": "nach eigenen Angaben, ohne Verblindung",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kalt_duschen_grafik/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Buijze et al., PLOS ONE 2016",
+    "credit": "Medizin Aktuell (eigene Grafik)",
+    "text": "Bei der Arbeit fehlten sie trotzdem 29 Prozent seltener, nach eigenen Angaben. Vielleicht fühlten sich die Beschwerden schwächer an.",
+    "audio": "/home/claude/short/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/ekg_herz/04.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Übersicht 2025 · 11 Studien",
+    "title": [
+     {
+      "t": "Abwehr:"
+     },
+     {
+      "t": "keine gesicherte",
+      "hl": true
+     },
+     {
+      "t": "Wirkung"
+     }
+    ],
+    "src": "Cain et al., PLOS ONE 2025; DAK 2026",
+    "credit": "NIAID/Ryan Kissinger, Public Domain",
+    "text": "Eine Übersicht von 2025 mit elf Studien fand keine gesicherte Wirkung auf die Abwehr. Und die Kälte belastet kurz Herz und Kreislauf.",
+    "audio": "/home/claude/short/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "items": [
+     "Gesund? Ausprobieren erlaubt",
+     "Herzprobleme: lieber nicht",
+     "Fieber, Schwangerschaft: verzichten"
+    ],
+    "sub": "Kein Ersatz für Schlaf, Bewegung, Impfungen",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kalt_duschen_grafik/03.jpg",
+    "pan": 1,
+    "credit": "Medizin Aktuell (eigene Grafik)",
+    "text": "Wer gesund ist, kann es also ruhig ausprobieren. Bei Herzproblemen, Fieber oder in der Schwangerschaft lieber verzichten. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/short/out_s6/s6.wav"
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_kalt_duschen_immunsystem",
+  "publish_at": "2026-12-15T19:45:00Z",
+  "video_file": "shorts/mythos_kalt_duschen_immunsystem.mp4",
+  "title": "Mythos-Check: Stärkt kalt duschen das Immunsystem? #Shorts",
+  "description": "Stärkt kaltes Duschen das Immunsystem? Nicht nachweislich. In einer randomisierten Studie mit 3.018 Erwachsenen (Niederlande, PLOS ONE 2016) hatten Kaltduscher gleich viele Krankheitstage wie die Vergleichsgruppe, meldeten sich aber nach eigenen Angaben 29 % seltener bei der Arbeit krank – ohne Verblindung, Placebo-Effekt möglich. Eine Übersicht von 2025 (11 Studien, 3.177 Erwachsene) fand keine gesicherte Wirkung auf die Immunabwehr. Der Kältereiz belastet kurz Herz und Kreislauf: bei Herz-Kreislauf-Erkrankungen, Fieber oder in der Schwangerschaft lieber verzichten. Unser Urteil: Stimmt teilweise.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-kalt-duschen-immunsystem/\n\nQuellen:\n- Buijze GA et al., PLOS ONE 2016;11(9):e0161749: https://pmc.ncbi.nlm.nih.gov/articles/PMC5025014/\n- Cain T et al., PLOS ONE 2025;20(1):e0317615: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0317615\n- Espeland D et al., Int J Circumpolar Health 2022;81(1):2111789: https://pmc.ncbi.nlm.nih.gov/articles/PMC9518606/\n- DAK-Gesundheit, Kalt duschen (Stand 03.11.2026): https://www.dak.de/dak/gesundheit/koerper-seele/kalt-duschen_222906\n- gesundheit.gv.at, Kneippen: https://www.gesundheit.gv.at/gesundheitsleistungen/komplementaer-medizin/kneipp-medizin.html\n\nFotos (Wikimedia Commons): Fougasse/Wellcome Collection (CC BY 4.0), NIAID/Ryan Kissinger (Public Domain). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass kaltes Duschen das Immunsystem stärkt? Unser Urteil: Stimmt teilweise. Einen Schutz vor Erkältungen konnte keine Studie belegen. Einen kleinen Effekt gab es aber. In einer Studie mit über 3.000 Erwachsenen duschten viele einen Monat lang zum Schluss kalt. Krank waren sie aber genauso viele Tage wie die anderen. Bei der Arbeit fehlten sie trotzdem 29 Prozent seltener, nach eigenen Angaben. Vielleicht fühlten sich die Beschwerden schwächer an. Eine Übersicht von 2025 mit elf Studien fand keine gesicherte Wirkung auf die Abwehr. Und die Kälte belastet kurz Herz und Kreislauf. Wer gesund ist, kann es also ruhig ausprobieren. Bei Herzproblemen, Fieber oder in der Schwangerschaft lieber verzichten. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Do cold showers boost your immune system? Not provably. In a large Dutch trial, cold showerers had as many days of illness but reported 29% less sickness absence. A 2025 review found no proven immune effect. Our verdict: partly true.\nFull article: https://medizin-aktuell.eu/en/myth-check-cold-shower-immune-system/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that cold showers strengthen your immune system? Our verdict: partly true. No study has been able to show protection against colds. But there was a small effect. In a study of more than 3,000 adults, many finished their shower with cold water for a month. But they were ill for just as many days as the others. Even so, they missed work 29 percent less often, according to their own reports. Perhaps their symptoms felt milder. A 2025 review of eleven studies found no proven effect on immune defences. And the cold briefly puts strain on the heart and circulation. So if you're healthy, feel free to try it. With heart problems, a fever or during pregnancy, it's better to skip it. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #KaltDuschen #Immunsystem #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "kalt duschen",
+   "Immunsystem",
+   "Erkältung",
+   "Abhärtung",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-kalt-duschen-immunsystem/ · English: https://medizin-aktuell.eu/en/myth-check-cold-shower-immune-system/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_kalt_duschen_immunsystem",
+  "publish_at": "2026-12-15T20:15:00Z",
+  "fb_message": "Mythos-Check: Stärkt kalt duschen das Immunsystem?\n\nNicht nachweislich. In einer großen Studie hatten Kaltduscher gleich viele Krankheitstage, meldeten sich aber seltener krank. Eine Übersicht von 2025 fand keine gesicherte Wirkung auf die Abwehr. Unser Urteil: Stimmt teilweise.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-kalt-duschen-immunsystem/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_kalt_duschen_immunsystem.mp4",
+  "ig_caption": "Mythos-Check: Stärkt kalt duschen das Immunsystem?\n\nGleich viele Krankheitstage, aber seltener krankgemeldet. Eine Wirkung auf die Abwehr ist nicht belegt. Bei Herzproblemen, Fieber oder in der Schwangerschaft lieber verzichten. Unser Urteil: Stimmt teilweise.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #KaltDuschen #Immunsystem #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that cold showers strengthen your immune system? Our verdict: partly true. No study has been able to show protection against colds. But there was a small effect. In a study of more than 3,000 adults, many finished their shower with cold water for a month. But they were ill for just as many days as the others. Even so, they missed work 29 percent less often, according to their own reports. Perhaps their symptoms felt milder. A 2025 review of eleven studies found no proven effect on immune defences. And the cold briefly puts strain on the heart and circulation. So if you're healthy, feel free to try it. With heart problems, a fever or during pregnancy, it's better to skip it. More at medizin-aktuell.eu.",
+ "hinweis": "Fotos: antib_taschentuch 01 (Fougasse/Wellcome Collection, CC BY 4.0), ekg_herz 04 (NIAID/Ryan Kissinger, PD); Szenen 1, 2, 4, 6 eigene Grafiken (Medizin Aktuell; assets/mythos_kalt_duschen_grafik/01–03.jpg, nur lokaler Commit f250be0 – beim Nachholen neu erstellen: Duschkopf mit Tropfen/Schneeflocken, Thermometer, Schild mit Fragezeichen + Herz, hochkant 1080x1920 wie Titelbild 26724). Video 56,4 s. Scores s1 1.0, s2 1.0 (2. Fassung), s3 0.941, s4 1.0, s5 0.93, s6 0.933. publish_at beim Nachholen neu setzen."
+}

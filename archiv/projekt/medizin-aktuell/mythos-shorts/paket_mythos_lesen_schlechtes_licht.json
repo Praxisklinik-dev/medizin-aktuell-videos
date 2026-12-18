@@ -1,0 +1,184 @@
+{
+ "key": "mythos_lesen_schlechtes_licht",
+ "de_id": 21013,
+ "en_id": 21015,
+ "featured_media": 21012,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass man sich beim Lesen bei schlechtem Licht die Augen verdirbt?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Lesen im Halbdunkel ist anstrengend, schadet den Augen aber nach heutigem Wissen nicht dauerhaft."
+  },
+  {
+   "id": "s3",
+   "text": "Die Augen können ermüden und trocken werden, weil man seltener blinzelt. Manche bekommen Kopfschmerzen. Nach einer Pause ist das wieder vorbei."
+  },
+  {
+   "id": "s4",
+   "text": "Ob viel Lesen im Halbdunkel bei Kindern die Kurzsichtigkeit fördert, ist nicht sicher geklärt. Eindeutige Beweise dafür gibt es nicht."
+  },
+  {
+   "id": "s5",
+   "text": "Gut belegt ist dagegen Tageslicht. In einer Studie wurden Kinder mit vierzig Minuten mehr im Freien pro Schultag seltener kurzsichtig: rund 30 statt knapp 40 Prozent."
+  },
+  {
+   "id": "s6",
+   "text": "Lesen Sie also ruhig weiter, am besten bei gutem Licht und mit Pausen. Und Kinder sollten täglich raus ins Tageslicht. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 6,
+  "root": 47,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_lesen_grafik/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Augen",
+    "title": [
+     {
+      "t": "Verdirbt"
+     },
+     {
+      "t": "schlechtes"
+     },
+     {
+      "t": "Licht",
+      "hl": true
+     },
+     {
+      "t": "die"
+     },
+     {
+      "t": "Augen?"
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s1/s1.wav",
+    "text": "Stimmt es, dass man sich beim Lesen bei schlechtem Licht die Augen verdirbt?"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "big": "Stimmt nicht",
+    "lab": "Anstrengend, aber kein Dauerschaden",
+    "note": "Mehrheitsmeinung der Augenheilkunde",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/er100_auge/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Vreeman & Carroll, BMJ 2007",
+    "credit": "Kamil Saitov, CC BY 4.0",
+    "audio": "/home/claude/short/out_s2/s2.wav",
+    "text": "Unser Urteil: Stimmt nicht. Lesen im Halbdunkel ist anstrengend, schadet den Augen aber nach heutigem Wissen nicht dauerhaft."
+   },
+   {
+    "id": "s3",
+    "vis": "check",
+    "big": "Vorübergehend",
+    "lab": "Müde, trockene Augen, Kopfschmerzen",
+    "note": "Seltener blinzeln trocknet die Augen aus",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/er100_auge/10.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "Vreeman & Carroll, BMJ 2007; dpa 2026",
+    "credit": "Björn Markmann, CC BY 3.0",
+    "audio": "/home/claude/short/out_s3/s3.wav",
+    "text": "Die Augen können ermüden und trocken werden, weil man seltener blinzelt. Manche bekommen Kopfschmerzen. Nach einer Pause ist das wieder vorbei."
+   },
+   {
+    "id": "s4",
+    "vis": "check",
+    "big": "Unklar",
+    "lab": "Kinder: fördert viel Naharbeit Kurzsichtigkeit?",
+    "note": "Eindeutige Beweise fehlen",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/augstein_spaltlampe/07.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Correctiv 2024; Apotheken Umschau",
+    "credit": "U.S. Navy, Public Domain",
+    "audio": "/home/claude/short/out_s4/s4.wav",
+    "text": "Ob viel Lesen im Halbdunkel bei Kindern die Kurzsichtigkeit fördert, ist nicht sicher geklärt. Eindeutige Beweise dafür gibt es nicht."
+   },
+   {
+    "id": "s5",
+    "vis": "study",
+    "head": "12 Schulen · Guangzhou · 3 Jahre",
+    "groups": [
+     {
+      "lab": "Neu kurzsichtig",
+      "bars": [
+       [
+        "Üblicher Schulalltag",
+        39.5,
+        50,
+        "#9FB3D1",
+        "39,5 %"
+       ],
+       [
+        "+40 Min. draußen pro Schultag",
+        30.4,
+        50,
+        "#F4D03F",
+        "30,4 %"
+       ]
+      ]
+     }
+    ],
+    "photo": "/home/claude/medizin-aktuell-videos/assets/krafttraining_laufen/04.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "He et al., JAMA 2015",
+    "credit": "BLM Oregon & Washington, Public Domain",
+    "audio": "/home/claude/short/out_s5/s5.wav",
+    "text": "Gut belegt ist dagegen Tageslicht. In einer Studie wurden Kinder mit vierzig Minuten mehr im Freien pro Schultag seltener kurzsichtig: rund 30 statt knapp 40 Prozent."
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "items": [
+     "Gutes Licht",
+     "Pausen beim Lesen",
+     "Kinder täglich ins Tageslicht"
+    ],
+    "sub": "DOG: rund 2 Stunden draußen pro Tag",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_lesen_grafik/02.jpg",
+    "pan": 1,
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s6/s6.wav",
+    "text": "Lesen Sie also ruhig weiter, am besten bei gutem Licht und mit Pausen. Und Kinder sollten täglich raus ins Tageslicht. Mehr dazu auf medizin-aktuell.eu."
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_lesen_schlechtes_licht",
+  "publish_at": "2026-12-04T19:45:00Z",
+  "video_file": "shorts/mythos_lesen_schlechtes_licht.mp4",
+  "title": "Mythos-Check: Schadet Lesen bei schlechtem Licht den Augen? #Shorts",
+  "description": "Verdirbt man sich beim Lesen bei schlechtem Licht die Augen? Lesen im Halbdunkel ist anstrengend: Die Augen ermüden, werden trocken, manche bekommen Kopfschmerzen. Dauerhafte Schäden sind nach heutigem Wissen aber nicht belegt. Für Kinder gilt: Zeit im Tageslicht schützt vor Kurzsichtigkeit. Unser Urteil: Stimmt nicht.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-lesen-schlechtes-licht/\n\nQuellen:\n- Vreeman RC, Carroll AE, Medical myths, BMJ 2007: https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/\n- He M et al., JAMA 2015: https://jamanetwork.com/journals/jama/fullarticle/2441261\n- Apotheken Umschau, Augen-Mythen: https://www.apotheken-umschau.de/familie/kindergesundheit/augen-mythen-was-schadet-wirklich-792619.html\n- Pharmazeutische Zeitung/dpa 2026: https://www.pharmazeutische-zeitung.de/lesen-bei-schummrigen-licht-und-das-sehvermoegen-163789/\n- Correctiv 2024: https://correctiv.org/faktencheck/2024/07/18/geruechtekiller-4-schadet-lesen-bei-schlechtem-licht-den-augen/\n- Deutsche Ophthalmologische Gesellschaft 2022: https://idw-online.de/en/pdfnews805606\n\nFotos (Wikimedia Commons): Kamil Saitov (CC BY 4.0), Björn Markmann (CC BY 3.0), U.S. Navy (Public Domain), BLM Oregon & Washington (Public Domain). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man sich beim Lesen bei schlechtem Licht die Augen verdirbt? Unser Urteil: Stimmt nicht. Lesen im Halbdunkel ist anstrengend, schadet den Augen aber nach heutigem Wissen nicht dauerhaft. Die Augen können ermüden und trocken werden, weil man seltener blinzelt. Manche bekommen Kopfschmerzen. Nach einer Pause ist das wieder vorbei. Ob viel Lesen im Halbdunkel bei Kindern die Kurzsichtigkeit fördert, ist nicht sicher geklärt. Eindeutige Beweise dafür gibt es nicht. Gut belegt ist dagegen Tageslicht. In einer Studie wurden Kinder mit vierzig Minuten mehr im Freien pro Schultag seltener kurzsichtig: rund 30 statt knapp 40 Prozent. Lesen Sie also ruhig weiter, am besten bei gutem Licht und mit Pausen. Und Kinder sollten täglich raus ins Tageslicht. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Does reading in dim light ruin your eyes? It is tiring, but according to current knowledge it causes no lasting damage. For children, time in daylight protects against short-sightedness. Our verdict: false.\nFull article: https://medizin-aktuell.eu/en/myth-check-reading-dim-light/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that reading in poor light ruins your eyes? Our verdict: false. Reading in dim light is tiring, but according to current knowledge it does not damage the eyes permanently. Your eyes can get tired and dry because you blink less often. Some people get headaches. After a break, it passes. Whether a lot of reading in dim light encourages short-sightedness in children has not been clearly established. There is no clear proof. Daylight, on the other hand, is well supported. In one study, children with forty extra minutes outdoors per school day became short-sighted less often: around 30 instead of almost 40 percent. So keep reading, ideally in good light and with breaks. And children should get out into daylight every day. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Augen #Lesen #Kurzsichtigkeit #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "Lesen bei schlechtem Licht",
+   "Augen",
+   "Kurzsichtigkeit",
+   "Augengesundheit",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-lesen-schlechtes-licht/ · English: https://medizin-aktuell.eu/en/myth-check-reading-dim-light/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_lesen_schlechtes_licht",
+  "publish_at": "2026-12-04T20:15:00Z",
+  "fb_message": "Mythos-Check: Schadet Lesen bei schlechtem Licht den Augen?\n\nLesen im Halbdunkel ist anstrengend, dauerhafte Schäden sind nach heutigem Wissen aber nicht belegt. Für Kinder zählt vor allem Zeit im Tageslicht. Unser Urteil: Stimmt nicht.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-lesen-schlechtes-licht/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_lesen_schlechtes_licht.mp4",
+  "ig_caption": "Mythos-Check: Schadet Lesen bei schlechtem Licht den Augen?\n\nAnstrengend ja, dauerhaft schädlich nein. Für Kinder zählt vor allem Zeit im Tageslicht. Unser Urteil: Stimmt nicht.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Augen #Lesen #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that reading in poor light ruins your eyes? Our verdict: false. Reading in dim light is tiring, but according to current knowledge it does not damage the eyes permanently. Your eyes can get tired and dry because you blink less often. Some people get headaches. After a break, it passes. Whether a lot of reading in dim light encourages short-sightedness in children has not been clearly established. There is no clear proof. Daylight, on the other hand, is well supported. In one study, children with forty extra minutes outdoors per school day became short-sighted less often: around 30 instead of almost 40 percent. So keep reading, ideally in good light and with breaks. And children should get out into daylight every day. More at medizin-aktuell.eu.",
+ "hinweis": "Grafiken assets/mythos_lesen_grafik/01-02 nur lokal (beim Nachholen neu erstellen). LEX-Ergänzungen: keine nötig."
+}

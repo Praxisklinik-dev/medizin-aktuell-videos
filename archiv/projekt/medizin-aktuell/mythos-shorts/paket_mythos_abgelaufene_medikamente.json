@@ -1,0 +1,214 @@
+{
+ "key": "mythos_abgelaufene_medikamente",
+ "de_id": 21675,
+ "en_id": 21677,
+ "featured_media": 2517,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass abgelaufene Medikamente gefährlich oder wirkungslos sind?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt teilweise. Giftig werden sie nur sehr selten. Aber nach dem Verfallsdatum garantiert niemand mehr ihre Wirkung."
+  },
+  {
+   "id": "s3",
+   "text": "In einem Programm der US-Arzneimittelbehörde ließ sich bei 88 Prozent der geprüften Proben die Haltbarkeit um mindestens ein Jahr verlängern. Allerdings bei idealer Lagerung."
+  },
+  {
+   "id": "s4",
+   "text": "Selbst Tabletten, die seit Jahrzehnten abgelaufen waren, enthielten meist noch mindestens 90 Prozent ihres Wirkstoffs. Ob sie sicher sind, wurde aber nicht geprüft."
+  },
+  {
+   "id": "s5",
+   "text": "Heikel sind vor allem Säfte, Tropfen und geöffnete Augentropfen. Und zu schwache Antibiotika können Resistenzen fördern."
+  },
+  {
+   "id": "s6",
+   "text": "Sortieren Sie Abgelaufenes also aus, und entsorgen Sie es nie über die Toilette. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 9,
+  "root": 45,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Medikamente",
+    "title": [
+     {
+      "t": "Sind"
+     },
+     {
+      "t": "abgelaufene",
+      "hl": true
+     },
+     {
+      "t": "Medikamente"
+     },
+     {
+      "t": "gefährlich?"
+     }
+    ],
+    "credit": "Pöllö, CC BY 3.0",
+    "audio": "/home/claude/short/out_s1/s1.wav",
+    "text": "Stimmt es, dass abgelaufene Medikamente gefährlich oder wirkungslos sind?"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "big": "Stimmt teilweise",
+    "lab": "Giftig: nur sehr selten",
+    "note": "Nach dem Verfallsdatum: keine Garantie mehr",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/suess_apotheke/04.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Stiftung Warentest 2022; FDA 2024",
+    "credit": "MatthewHoobin, CC0",
+    "audio": "/home/claude/short/out_s2/s2.wav",
+    "text": "Unser Urteil: Stimmt teilweise. Giftig werden sie nur sehr selten. Aber nach dem Verfallsdatum garantiert niemand mehr ihre Wirkung."
+   },
+   {
+    "id": "s3",
+    "vis": "study",
+    "head": "122 Arzneimittel · 3.005 Chargen",
+    "groups": [
+     {
+      "lab": "Haltbarkeit um mind. 1 Jahr verlängert",
+      "bars": [
+       [
+        "Proben",
+        88,
+        100,
+        "#F4D03F",
+        "88 %"
+       ]
+      ]
+     },
+     {
+      "lab": "Im Schnitt +66 Monate – bei idealer Lagerung",
+      "bars": []
+     }
+    ],
+    "photo": "/home/claude/medizin-aktuell-videos/assets/plaque_tabletten/04.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "Lyon et al., J Pharm Sci 2006",
+    "credit": "epSos .de, CC BY 2.0",
+    "audio": "/home/claude/short/out_s3/s3.wav",
+    "text": "In einem Programm der US-Arzneimittelbehörde ließ sich bei 88 Prozent der geprüften Proben die Haltbarkeit um mindestens ein Jahr verlängern. Allerdings bei idealer Lagerung."
+   },
+   {
+    "id": "s4",
+    "vis": "study",
+    "head": "8 Medikamente · 28–40 Jahre abgelaufen",
+    "groups": [
+     {
+      "lab": "Wirkstoffe mit mind. 90 % Gehalt",
+      "bars": [
+       [
+        "Wirkstoffe",
+        11,
+        14,
+        "#F4D03F",
+        "11 von 14"
+       ]
+      ]
+     },
+     {
+      "lab": "Gemessen: nur Gehalt, nicht Sicherheit",
+      "bars": []
+     }
+    ],
+    "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/08.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Cantrell et al., Arch Intern Med 2012",
+    "credit": "Mx. Granger, CC0",
+    "audio": "/home/claude/short/out_s4/s4.wav",
+    "text": "Selbst Tabletten, die seit Jahrzehnten abgelaufen waren, enthielten meist noch mindestens 90 Prozent ihres Wirkstoffs. Ob sie sicher sind, wurde aber nicht geprüft."
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/antib_tabletten/06.jpg",
+    "blur": true,
+    "pan": -1,
+    "kicker": "FDA · Stiftung Warentest",
+    "title": [
+     {
+      "t": "Heikel:"
+     },
+     {
+      "t": "Säfte,"
+     },
+     {
+      "t": "Tropfen,"
+     },
+     {
+      "t": "Augentropfen",
+      "hl": true
+     },
+     {
+      "t": "und"
+     },
+     {
+      "t": "Antibiotika",
+      "hl": true
+     }
+    ],
+    "src": "FDA 2024; Stiftung Warentest 2022",
+    "credit": "NIAID, CC BY 2.0",
+    "audio": "/home/claude/short/out_s5/s5.wav",
+    "text": "Heikel sind vor allem Säfte, Tropfen und geöffnete Augentropfen. Und zu schwache Antibiotika können Resistenzen fördern."
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "items": [
+     "Abgelaufenes aussortieren",
+     "Anbruchdatum notieren",
+     "Nie über die Toilette entsorgen"
+    ],
+    "sub": "Meist Restmüll – manche Apotheken nehmen zurück",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/plaque_tabletten/01.jpg",
+    "pan": 1,
+    "credit": "Pöllö, CC BY 3.0",
+    "audio": "/home/claude/short/out_s6/s6.wav",
+    "text": "Sortieren Sie Abgelaufenes also aus, und entsorgen Sie es nie über die Toilette. Mehr dazu auf medizin-aktuell.eu."
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_abgelaufene_medikamente",
+  "publish_at": "2026-12-07T19:45:00Z",
+  "video_file": "shorts/mythos_abgelaufene_medikamente.mp4",
+  "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
+  "description": "Sind abgelaufene Medikamente gefährlich oder wirkungslos? Giftig werden sie nur sehr selten, und viele Tabletten enthalten auch Jahre später noch fast den vollen Wirkstoff. Nach dem Verfallsdatum garantiert aber niemand mehr Wirkung und Qualität; Säfte, Tropfen, geöffnete Augentropfen und Antibiotika sind besonders heikel. Unser Urteil: Stimmt teilweise.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-abgelaufene-medikamente/\n\nQuellen:\n- Lyon RC et al., J Pharm Sci 2006: https://pubmed.ncbi.nlm.nih.gov/16721796/\n- Pharmacy Times zu Cantrell et al., Arch Intern Med 2012: https://www.pharmacytimes.com/news/some-medications-last-long-past-expiration-date\n- FDA, Don't Be Tempted to Use Expired Medicines: https://www.fda.gov/drugs/special-features/dont-be-tempted-use-expired-medicines\n- Stiftung Warentest, Abgelaufene Medikamente: https://www.test.de/Abgelaufene-Medikamente-Wegwerfen-oder-verwenden-5878094-0/\n- Apotheken Umschau, Medikament abgelaufen: https://www.apotheken-umschau.de/medikamente/basiswissen/medikament-abgelaufen-und-dann-719475.html\n- Arzneimittelentsorgung.de: https://www.arzneimittelentsorgung.de/\n\nFotos (Wikimedia Commons): Pöllö (CC BY 3.0), MatthewHoobin (CC0), epSos .de (CC BY 2.0), Mx. Granger (CC0), NIAID (CC BY 2.0).\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass abgelaufene Medikamente gefährlich oder wirkungslos sind? Unser Urteil: Stimmt teilweise. Giftig werden sie nur sehr selten. Aber nach dem Verfallsdatum garantiert niemand mehr ihre Wirkung. In einem Programm der US-Arzneimittelbehörde ließ sich bei 88 Prozent der geprüften Proben die Haltbarkeit um mindestens ein Jahr verlängern. Allerdings bei idealer Lagerung. Selbst Tabletten, die seit Jahrzehnten abgelaufen waren, enthielten meist noch mindestens 90 Prozent ihres Wirkstoffs. Ob sie sicher sind, wurde aber nicht geprüft. Heikel sind vor allem Säfte, Tropfen und geöffnete Augentropfen. Und zu schwache Antibiotika können Resistenzen fördern. Sortieren Sie Abgelaufenes also aus, und entsorgen Sie es nie über die Toilette. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Are expired medicines dangerous? They rarely become toxic and many tablets keep most of their active ingredient for years, but after the expiry date nothing is guaranteed. Liquids, opened eye drops and antibiotics are the main concern. Our verdict: partly true.\nFull article: https://medizin-aktuell.eu/en/myth-check-expired-medicines/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that expired medicines are dangerous or don't work? Our verdict: partly true. They very rarely become toxic. But after the expiry date, nobody guarantees that they still work. In a programme run by the US drug agency, the shelf life of 88 percent of the samples tested could be extended by at least one year. But that was under ideal storage. Even tablets that had expired decades ago usually still contained at least 90 percent of their active ingredient. Whether they were safe, however, was not tested. Syrups, drops and opened eye drops are especially delicate. And antibiotics that are too weak can encourage resistance. So sort out expired medicines, and never flush them down the toilet. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Medikamente #Hausapotheke #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "abgelaufene Medikamente",
+   "Verfallsdatum",
+   "Hausapotheke",
+   "Medikamente entsorgen",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-abgelaufene-medikamente/ · English: https://medizin-aktuell.eu/en/myth-check-expired-medicines/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_abgelaufene_medikamente",
+  "publish_at": "2026-12-07T20:15:00Z",
+  "fb_message": "Mythos-Check: Sind abgelaufene Medikamente gefährlich?\n\nGiftig werden sie nur sehr selten, und viele Tabletten halten länger als aufgedruckt. Nach dem Verfallsdatum garantiert aber niemand mehr die Wirkung – vor allem Säfte, Augentropfen und Antibiotika sind heikel. Unser Urteil: Stimmt teilweise.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-abgelaufene-medikamente/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_abgelaufene_medikamente.mp4",
+  "ig_caption": "Mythos-Check: Sind abgelaufene Medikamente gefährlich?\n\nSelten giftig, aber ohne Garantie auf Wirkung. Unser Urteil: Stimmt teilweise.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Medikamente #Hausapotheke #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that expired medicines are dangerous or don't work? Our verdict: partly true. They very rarely become toxic. But after the expiry date, nobody guarantees that they still work. In a programme run by the US drug agency, the shelf life of 88 percent of the samples tested could be extended by at least one year. But that was under ideal storage. Even tablets that had expired decades ago usually still contained at least 90 percent of their active ingredient. Whether they were safe, however, was not tested. Syrups, drops and opened eye drops are especially delicate. And antibiotics that are too weak can encourage resistance. So sort out expired medicines, and never flush them down the toilet. More at medizin-aktuell.eu.",
+ "hinweis": "Fotos aus vorhandenen Ordnern (keine neuen Anfragen möglich): kima_tabletten 01 (Pöllö, CC BY 3.0), suess_apotheke 04 (MatthewHoobin, CC0), plaque_tabletten 04 (epSos .de, CC BY 2.0), kima_tabletten 08 (Mx. Granger, CC0), antib_tabletten 06 (NIAID, CC BY 2.0), plaque_tabletten 01 (Pöllö, CC BY 3.0). Video 58,6 s; lokal committet (e76e73c, nicht gepusht). Scores s1 1,0 / s2 1,0 / s3 0,98 / s4 0,93 / s5 1,0 / s6 0,92. „Vorräte“ und „Chargen“ wurden schlecht gesprochen → im Sprechtext „Proben“. Einblendung s4 „11 von 14“ bricht um (kosmetisch). Keine LEX-Ergänzungen."
+}

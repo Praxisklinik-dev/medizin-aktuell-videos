@@ -1,0 +1,156 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass Alkohol bei Kälte von innen wärmt?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Alkohol weitet die Blutgefäße in der Haut. Das fühlt sich warm an, ist aber eine Täuschung."
+  },
+  {
+   "id": "s3",
+   "text": "Über die gut durchblutete Haut gibt der Körper mehr Wärme nach außen ab. Die Körpertemperatur steigt nicht, sie kann sogar sinken."
+  },
+  {
+   "id": "s4",
+   "text": "Außerdem stört Alkohol die natürliche Abwehr gegen Kälte. Und er trübt das Gespür dafür, wie kalt einem eigentlich ist."
+  },
+  {
+   "id": "s5",
+   "text": "Die US-Gesundheitsbehörde zählt Menschen, die viel trinken, deshalb zu den Risikogruppen für eine Unterkühlung."
+  },
+  {
+   "id": "s6",
+   "text": "Wärmen Sie sich lieber mit Tee oder Punsch ohne Alkohol und mit warmer Kleidung. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data": {
+  "seed": 17,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alkohol_grafik/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Kälte",
+    "title": [
+     {
+      "t": "Wärmt"
+     },
+     {
+      "t": "Alkohol"
+     },
+     {
+      "t": "bei Kälte?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Stimmt es, dass Alkohol bei Kälte von innen wärmt?",
+    "audio": "/home/claude/vo/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alkohol_grafik/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Falsch",
+    "lab": "Stimmt nicht",
+    "note": "Nur ein Wärmegefühl durch weite Hautgefäße",
+    "src": "Cleveland Clinic 2024; PTAheute 2024",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Unser Urteil: Stimmt nicht. Alkohol weitet die Blutgefäße in der Haut. Das fühlt sich warm an, ist aber eine Täuschung.",
+    "audio": "/home/claude/vo/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alkohol_grafik/03.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "Wärme raus",
+    "lab": "über die gut durchblutete Haut",
+    "card2": "Körpertemperatur steigt nicht",
+    "src": "Cleveland Clinic 2024; BZgA via PZ",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Über die gut durchblutete Haut gibt der Körper mehr Wärme nach außen ab. Die Körpertemperatur steigt nicht, sie kann sogar sinken.",
+    "audio": "/home/claude/vo/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alkohol_grafik/04.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Kälteabwehr",
+    "lab": "gestört: Hautgefäße verengen sich nicht",
+    "card2": "Gespür für Kälte getrübt",
+    "src": "CDC, MMWR 2003",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Außerdem stört Alkohol die natürliche Abwehr gegen Kälte. Und er trübt das Gespür dafür, wie kalt einem eigentlich ist.",
+    "audio": "/home/claude/vo/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alkohol_grafik/04.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "Risikogruppe",
+    "lab": "für Unterkühlung: wer viel trinkt",
+    "card2": "laut US-Behörde CDC",
+    "src": "CDC: Preventing Hypothermia, 2026",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Die US-Gesundheitsbehörde zählt Menschen, die viel trinken, deshalb zu den Risikogruppen für eine Unterkühlung.",
+    "audio": "/home/claude/vo/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alkohol_grafik/05.jpg",
+    "pan": 1,
+    "items": [
+     "Tee oder Punsch ohne Alkohol",
+     "Warme Kleidung in Schichten",
+     "Nasse Sachen wechseln"
+    ],
+    "sub": "",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Wärmen Sie sich lieber mit Tee oder Punsch ohne Alkohol und mit warmer Kleidung. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/vo/out_s6/s6.wav"
+   }
+  ]
+ },
+ "queue_entry": {
+  "key": "mythos_alkohol_waermt",
+  "publish_at": "2026-11-30T19:45:00Z",
+  "video_file": "shorts/mythos_alkohol_waermt.mp4",
+  "title": "Mythos-Check: Wärmt Alkohol bei Kälte? #Shorts",
+  "description": "Wärmt Alkohol bei Kälte von innen? Unser Urteil: Stimmt nicht. Alkohol weitet die Blutgefäße in der Haut – das fühlt sich warm an, doch der Körper gibt dadurch mehr Wärme nach außen ab. Die Körpertemperatur steigt nicht, sie kann sogar sinken. Alkohol stört zudem die natürliche Kälteabwehr (das Engstellen der Hautgefäße) und trübt das Gespür für Kälte. Die US-Gesundheitsbehörde CDC zählt Menschen, die viel trinken, zu den Risikogruppen für eine Unterkühlung. Besser aufwärmen: heiße Getränke ohne Alkohol, warme Kleidung, nasse Sachen wechseln.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-alkohol-waermt/\n\nQuellen:\n- CDC: Hypothermia-Related Deaths – Philadelphia, 2001, and United States, 1999. MMWR 2003;52(5):86. https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5205a3.htm\n- CDC: Preventing Hypothermia (Stand August 2026). https://www.cdc.gov/winter-weather/prevention/index.html\n- Cleveland Clinic: Drinking Alcohol in the Cold? (16.02.2024). https://health.clevelandclinic.org/having-a-cold-one-out-in-the-cold-5-safety-tips\n- Pharmazeutische Zeitung: Kälte-Mythen im Faktencheck (mit Angaben der BZgA). https://www.pharmazeutische-zeitung.de/kaelte-mythen-im-faktencheck-144723/seite/2/\n- PTAheute: Glühwein, Bier und Co.: Mythen rund um Alkohol (03.12.2024). https://www.ptaheute.de/aktuelles/2024/12/03/gluehwein-bier-und-co-mythen-rund-um-alkohol\n\nBilder: eigene Grafiken (Medizin Aktuell).\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass Alkohol bei Kälte von innen wärmt? Unser Urteil: Stimmt nicht. Alkohol weitet die Blutgefäße in der Haut. Das fühlt sich warm an, ist aber eine Täuschung. Über die gut durchblutete Haut gibt der Körper mehr Wärme nach außen ab. Die Körpertemperatur steigt nicht, sie kann sogar sinken. Außerdem stört Alkohol die natürliche Abwehr gegen Kälte. Und er trübt das Gespür dafür, wie kalt einem eigentlich ist. Die US-Gesundheitsbehörde zählt Menschen, die viel trinken, deshalb zu den Risikogruppen für eine Unterkühlung. Wärmen Sie sich lieber mit Tee oder Punsch ohne Alkohol und mit warmer Kleidung. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Does alcohol keep you warm in the cold? Verdict: false. Alcohol widens skin blood vessels, so the body loses more heat; it also disrupts the body's cold defence and dulls the sense of cold.\nFull article: https://medizin-aktuell.eu/en/myth-check-alcohol-keeps-you-warm/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that alcohol warms you up from the inside when it's cold? Our verdict: false. Alcohol widens the blood vessels in the skin. That feels warm, but it's an illusion. Through the well-perfused skin, the body releases more heat to the outside. Body temperature doesn't rise; it can even fall. Alcohol also disrupts the body's natural defence against cold. And it dulls your sense of how cold you really are. That's why the US health agency lists people who drink heavily among the risk groups for hypothermia. Warm up with tea or alcohol-free punch and warm clothing instead. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Glühwein #Alkohol #Kälte #Winter #Gesundheit",
+  "tags": [
+   "Mythos-Check",
+   "Alkohol",
+   "Glühwein",
+   "Kälte",
+   "Unterkühlung",
+   "Winter",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Alle Quellen und Details im Beitrag: https://medizin-aktuell.eu/mythos-check-alkohol-waermt/\nEnglish version: https://medizin-aktuell.eu/en/myth-check-alcohol-keeps-you-warm/"
+ },
+ "social_entry": {
+  "key": "s_mythos_alkohol_waermt",
+  "publish_at": "2026-11-30T20:15:00Z",
+  "fb_message": "Mythos-Check: Wärmt Glühwein von innen? Unser Urteil: Stimmt nicht. Alkohol weitet die Hautgefäße – das fühlt sich warm an, doch der Körper gibt dadurch mehr Wärme ab und kühlt eher aus. Besser: Tee oder Punsch ohne Alkohol und warme Kleidung.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nGanzer Beitrag mit Quellen:",
+  "link": "https://medizin-aktuell.eu/mythos-check-alkohol-waermt/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_alkohol_waermt.mp4",
+  "ig_caption": "Mythos-Check: Wärmt Alkohol bei Kälte? Unser Urteil: Stimmt nicht. Das warme Gefühl kommt von weiten Hautgefäßen – darüber verliert der Körper sogar mehr Wärme. Zum Aufwärmen lieber Tee oder Punsch ohne Alkohol. Ganzer Beitrag mit Quellen: Link in Bio.\n\n#MythosCheck #Glühwein #Kälte #Winter #Gesundheit #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "en_transcript": "Is it true that alcohol warms you up from the inside when it's cold? Our verdict: false. Alcohol widens the blood vessels in the skin. That feels warm, but it's an illusion. Through the well-perfused skin, the body releases more heat to the outside. Body temperature doesn't rise; it can even fall. Alcohol also disrupts the body's natural defence against cold. And it dulls your sense of how cold you really are. That's why the US health agency lists people who drink heavily among the risk groups for hypothermia. Warm up with tea or alcohol-free punch and warm clothing instead. More at medizin-aktuell.eu.",
+ "hinweis": "Grafiken assets/mythos_alkohol_grafik/01–05.jpg (eigene Grafiken: rote Tasse mit Dampf, Hautquerschnitt mit weitem Gefäß und Wärmepfeilen, Figur mit roten Wangen und Wärmewellen, Thermometer mit Pfeil nach unten, grüne Tasse) nur lokal; Generator Pillow. Scores v5: s1 1,0 / s2 0,95 / s3 1,0 / s4 1,0 / s5 1,0 / s6 0,923."
+}

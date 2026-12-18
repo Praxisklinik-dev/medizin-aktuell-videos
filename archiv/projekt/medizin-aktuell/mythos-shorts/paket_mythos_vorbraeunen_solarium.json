@@ -1,0 +1,199 @@
+{
+ "key": "mythos_vorbraeunen_solarium",
+ "de_id": 27987,
+ "en_id": 27989,
+ "featured_media": 27986,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass Vorbräunen im Solarium vor Sonnenbrand schützt?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Selbst eine echte Sonnenbräune wirkt höchstens wie Lichtschutzfaktor drei bis vier."
+  },
+  {
+   "id": "s3",
+   "text": "Solarien bräunen vor allem mit UV-A-Strahlung. Diese Bräune schützt meist noch schlechter."
+  },
+  {
+   "id": "s4",
+   "text": "Dafür steigt das Risiko für Hautkrebs. Wer vor dem dreißigsten Lebensjahr mit Solarien beginnt, hat ein um 75 Prozent höheres Risiko für schwarzen Hautkrebs."
+  },
+  {
+   "id": "s5",
+   "text": "Die WHO stuft Solarien als krebserregend ein. In Deutschland sind sie für Minderjährige verboten."
+  },
+  {
+   "id": "s6",
+   "text": "Suchen Sie lieber Schatten, tragen Sie Kleidung, und cremen Sie sich mit hohem Lichtschutzfaktor ein. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 37,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/mythos_solarium_grafik/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Haut",
+    "title": [
+     {
+      "t": "Vorbräunen"
+     },
+     {
+      "t": "im Solarium",
+      "hl": true
+     },
+     {
+      "t": "gegen"
+     },
+     {
+      "t": "Sonnenbrand?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Stimmt es, dass Vorbräunen im Solarium vor Sonnenbrand schützt?",
+    "audio": "/home/claude/short/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "bad": true,
+    "big": "Stimmt nicht",
+    "lab": "Bräune ≈ höchstens LSF 3–4",
+    "note": "Empfohlen: Sonnencreme mit LSF 30–50",
+    "photo": "/home/claude/videos/assets/mythos_solarium_grafik/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Deutsche Krebshilfe 2025; CDC",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Unser Urteil: Stimmt nicht. Selbst eine echte Sonnenbräune wirkt höchstens wie Lichtschutzfaktor drei bis vier.",
+    "audio": "/home/claude/short/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/laserkrebs_sonne/01.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Solarium",
+    "title": [
+     {
+      "t": "Vor allem"
+     },
+     {
+      "t": "UV-A:",
+      "hl": true
+     },
+     {
+      "t": "noch"
+     },
+     {
+      "t": "weniger Schutz",
+      "hl": true
+     }
+    ],
+    "src": "BAG Schweiz; Scientific American",
+    "credit": "NASA/Goddard Space Flight Center, Public Domain",
+    "text": "Solarien bräunen vor allem mit UV-A-Strahlung. Diese Bräune schützt meist noch schlechter.",
+    "audio": "/home/claude/short/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/laser_strand/02.jpg",
+    "pan": 1,
+    "blur": true,
+    "kicker": "Melanom-Risiko",
+    "title": [
+     {
+      "t": "Start vor 30:"
+     },
+     {
+      "t": "+75 %",
+      "hl": true
+     }
+    ],
+    "src": "IARC/WHO 2009",
+    "credit": "Ruslan Keba, CC BY 3.0",
+    "text": "Dafür steigt das Risiko für Hautkrebs. Wer vor dem dreißigsten Lebensjahr mit Solarien beginnt, hat ein um 75 Prozent höheres Risiko für schwarzen Hautkrebs.",
+    "audio": "/home/claude/short/out_s4b/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/videos/assets/laser_strand/04.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "WHO-Krebsagentur",
+    "title": [
+     {
+      "t": "Solarien:"
+     },
+     {
+      "t": "krebserregend",
+      "hl": true
+     },
+     {
+      "t": "· unter 18"
+     },
+     {
+      "t": "verboten",
+      "hl": true
+     }
+    ],
+    "src": "IARC 2009; § 4 NiSG",
+    "credit": "Shixart1985, CC BY 2.0",
+    "text": "Die WHO stuft Solarien als krebserregend ein. In Deutschland sind sie für Minderjährige verboten.",
+    "audio": "/home/claude/short/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "items": [
+     "Schatten suchen",
+     "Kleidung und Hut",
+     "Hoher Lichtschutzfaktor"
+    ],
+    "sub": "Kein Vorbräunen",
+    "photo": "/home/claude/videos/assets/lp3_suncream/05.jpg",
+    "pan": 1,
+    "credit": "National Cancer Institute, Public Domain",
+    "text": "Suchen Sie lieber Schatten, tragen Sie Kleidung, und cremen Sie sich mit hohem Lichtschutzfaktor ein. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/short/out_s6b/s6.wav"
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_vorbraeunen_solarium",
+  "publish_at": "2026-12-16T19:45:00Z",
+  "video_file": "shorts/mythos_vorbraeunen_solarium.mp4",
+  "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
+  "description": "Schützt Vorbräunen im Solarium vor Sonnenbrand? Nein. Selbst eine echte Sonnenbräune entspricht höchstens etwa Lichtschutzfaktor 3 bis 4 (Deutsche Krebshilfe; CDC: etwa 3 oder weniger). Solarien bräunen vor allem mit UV-A, diese Bräune schützt meist noch schlechter. Gleichzeitig steigt das Hautkrebsrisiko: Die WHO-Krebsagentur IARC stuft Solarien seit 2009 als krebserregend ein; wer vor dem 30. Lebensjahr beginnt, hat ein um 75 % höheres Melanomrisiko. In Deutschland ist die Solariennutzung für Minderjährige verboten (§ 4 NiSG). Besser: Kleidung, Schatten, Sonnencreme mit LSF 30–50. Unser Urteil: Stimmt nicht.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-vorbraeunen-solarium/\n\nQuellen:\n- IARC/WHO, Sunbeds and UV Radiation (29.07.2009): https://www.iarc.who.int/media-centre-iarc-news-32/\n- WHO (21.06.2017): https://www.who.int/news/item/21-06-2017-more-can-be-done-to-restrict-sunbeds-to-prevent-increasing-rates-of-skin-cancer\n- Deutsche Krebshilfe, Faltblatt Krebsrisikofaktor Solarien (Stand 9/2025): https://www.krebshilfe.de/fileadmin/Downloads/PDFs/Praeventionsfaltblaetter_Frueherkennung/447_0015_FB_Krebsrisikofaktor_Solarien.pdf\n- CDC, A Base tan is not a safe tan (2014): https://stacks.cdc.gov/view/cdc/28485\n- ADAC, Sonnenschutz-Mythen (20.05.2026): https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/sonnenschutz-mythen/\n- BAG Schweiz, Solarien: https://www.bag.admin.ch/de/solarium\n- Scientific American, Fact or Fiction: A Base Tan: https://www.scientificamerican.com/article/fact-or-fiction-a-base-tan-can-protect-against-sunburn/\n- NiSG § 4: https://www.gesetze-im-internet.de/nisg/BJNR243310009.html\n\nFotos (Wikimedia Commons): NASA/Goddard Space Flight Center (Public Domain), Ruslan Keba (CC BY 3.0), Shixart1985 (CC BY 2.0), National Cancer Institute (Public Domain). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass Vorbräunen im Solarium vor Sonnenbrand schützt? Unser Urteil: Stimmt nicht. Selbst eine echte Sonnenbräune wirkt höchstens wie Lichtschutzfaktor drei bis vier. Solarien bräunen vor allem mit UV-A-Strahlung. Diese Bräune schützt meist noch schlechter. Dafür steigt das Risiko für Hautkrebs. Wer vor dem dreißigsten Lebensjahr mit Solarien beginnt, hat ein um 75 Prozent höheres Risiko für schwarzen Hautkrebs. Die WHO stuft Solarien als krebserregend ein. In Deutschland sind sie für Minderjährige verboten. Suchen Sie lieber Schatten, tragen Sie Kleidung, und cremen Sie sich mit hohem Lichtschutzfaktor ein. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Does a base tan from a sunbed protect against sunburn? No – a tan is equivalent to an SPF of about 3 to 4 at most, a sunbed tan usually less, and sunbeds raise the risk of skin cancer. Our verdict: false.\nFull article: https://medizin-aktuell.eu/en/myth-check-base-tan-sunbed/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that pre-tanning on a sunbed protects you from sunburn? Our verdict: false. Even a real suntan works at most like a sun protection factor of three to four. Sunbeds tan mainly with UVA radiation. This tan usually protects even less. Instead, the risk of skin cancer goes up. People who start using sunbeds before the age of thirty have a 75 percent higher risk of melanoma. The WHO classifies sunbeds as carcinogenic. In Germany, they are banned for minors. Seek shade instead, wear clothing, and apply a high sun protection factor. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Solarium #Sonnenschutz #Hautkrebs #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "Solarium",
+   "Vorbräunen",
+   "Sonnenbrand",
+   "Sonnenschutz",
+   "Hautkrebs",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-vorbraeunen-solarium/ · English: https://medizin-aktuell.eu/en/myth-check-base-tan-sunbed/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_vorbraeunen_solarium",
+  "publish_at": "2026-12-16T20:15:00Z",
+  "fb_message": "Mythos-Check: Schützt Vorbräunen im Solarium vor Sonnenbrand?\n\nNein. Selbst echte Sonnenbräune wirkt höchstens wie Lichtschutzfaktor 3 bis 4, Solariumbräune meist noch weniger. Dafür steigt das Hautkrebsrisiko – die WHO stuft Solarien als krebserregend ein. Unser Urteil: Stimmt nicht.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-vorbraeunen-solarium/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_vorbraeunen_solarium.mp4",
+  "ig_caption": "Mythos-Check: Schützt Vorbräunen im Solarium?\n\nNein! Bräune = höchstens etwa LSF 3–4, Solariumbräune meist weniger. Dafür mehr Hautkrebsrisiko. Besser: Kleidung, Schatten, Sonnencreme LSF 30–50. Unser Urteil: Stimmt nicht.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Solarium #Sonnenschutz #Hautkrebs #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that pre-tanning on a sunbed protects you from sunburn? Our verdict: false. Even a real suntan works at most like a sun protection factor of three to four. Sunbeds tan mainly with UVA radiation. This tan usually protects even less. Instead, the risk of skin cancer goes up. People who start using sunbeds before the age of thirty have a 75 percent higher risk of melanoma. The WHO classifies sunbeds as carcinogenic. In Germany, they are banned for minors. Seek shade instead, wear clothing, and apply a high sun protection factor. More at medizin-aktuell.eu.",
+ "hinweis": "Fotos: laserkrebs_sonne 01 (NASA/Goddard Space Flight Center, PD), laser_strand 02 (Ruslan Keba, CC BY 3.0), laser_strand 04 (Shixart1985, CC BY 2.0), lp3_suncream 05 (National Cancer Institute, PD); Szenen 1+2 eigene Grafiken (Medizin Aktuell; nur lokal assets/mythos_solarium_grafik/01–02.jpg – Vorlage Titelbild 27986 hochkant bzw. kleiner brauner vs. großer hellblauer Schild unter Sonne). Video 53,7 s. Scores s1 0.889, s2 0.867, s3 0.889, s4 0.96 (umformuliert, erste Fassung 0.842), s5 0.89, s6 0.927 (umformuliert, erste Fassung 0.80: Schatten/Sonnencreme schlecht gesprochen). LEX neu (nur lokal): UV-A-Strahlung, UV-Strahlung, Vorbräunen, Sonnenbräune, Melanomrisiko, Hautkrebsrisiko. render_v3/short.html: check-Karte \"bad\": true (rotes X) erneut eingebaut – nur lokaler Commit 0d5400d. publish_at beim Nachholen neu setzen."
+}

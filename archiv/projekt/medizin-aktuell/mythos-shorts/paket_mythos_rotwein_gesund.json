@@ -1,0 +1,208 @@
+{
+ "key": "mythos_rotwein_gesund",
+ "de_id": 21184,
+ "en_id": 21186,
+ "featured_media": 21183,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass ein Glas Rotwein am Tag gesund fürs Herz ist?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Der Mythos geht vor allem auf eine amerikanische Fernsehsendung von 1991 über das französische Paradox zurück."
+  },
+  {
+   "id": "s3",
+   "text": "Eine Auswertung von 107 Studien zeigt: Wer wenig trinkt, schien länger zu leben. Doch nach Korrektur von Verzerrungen blieb kein gesicherter Vorteil."
+  },
+  {
+   "id": "s4",
+   "text": "Denn unter den Nichttrinkern waren oft Menschen, die wegen Krankheit aufgehört hatten. Und wer wenig trinkt, lebt oft insgesamt gesünder."
+  },
+  {
+   "id": "s5",
+   "text": "Gleichzeitig verursacht Alkohol mindestens sieben Krebsarten, darunter Darmkrebs und Brustkrebs. Eine Menge ganz ohne Risiko gibt es laut WHO nicht."
+  },
+  {
+   "id": "s6",
+   "text": "Wein ist also ein Genussmittel, keine Medizin. Ihrem Herzen helfen vor allem Bewegung und ein rauchfreies Leben. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 8,
+  "root": 45,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_rotwein_grafik/01.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Herz",
+    "title": [
+     {
+      "t": "Ist"
+     },
+     {
+      "t": "Rotwein"
+     },
+     {
+      "t": "gesund",
+      "hl": true
+     },
+     {
+      "t": "fürs"
+     },
+     {
+      "t": "Herz?"
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s1/s1.wav",
+    "text": "Stimmt es, dass ein Glas Rotwein am Tag gesund fürs Herz ist?"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "big": "Stimmt nicht",
+    "lab": "Ursprung: „französisches Paradox“, US-TV 1991",
+    "note": "Nie bestätigt",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_rotwein_grafik/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "CBS News 2016; Live Science 2010",
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s2/s2.wav",
+    "text": "Unser Urteil: Stimmt nicht. Der Mythos geht vor allem auf eine amerikanische Fernsehsendung von 1991 über das französische Paradox zurück."
+   },
+   {
+    "id": "s3",
+    "vis": "study",
+    "head": "107 Studien · über 4,8 Mio. Menschen",
+    "groups": [
+     {
+      "lab": "Relatives Sterberisiko bei wenig Alkohol (Nichttrinker = 1,0)",
+      "bars": [
+       [
+        "Ohne Korrektur",
+        85,
+        100,
+        "#9FB3D1",
+        "0,85"
+       ],
+       [
+        "Nach Korrektur",
+        93,
+        100,
+        "#F4D03F",
+        "0,93"
+       ]
+      ]
+     },
+     {
+      "lab": "Nach Korrektur: kein gesicherter Vorteil",
+      "bars": []
+     }
+    ],
+    "photo": "/home/claude/medizin-aktuell-videos/assets/kimed_forschung/03.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "Zhao et al., JAMA Netw Open 2023",
+    "credit": "NIAID, Public Domain",
+    "audio": "/home/claude/short/out_s3/s3.wav",
+    "text": "Eine Auswertung von 107 Studien zeigt: Wer wenig trinkt, schien länger zu leben. Doch nach Korrektur von Verzerrungen blieb kein gesicherter Vorteil."
+   },
+   {
+    "id": "s4",
+    "vis": "check",
+    "big": "Schiefer Vergleich",
+    "lab": "Ehemalige Trinker in der Nichttrinker-Gruppe",
+    "note": "Wenig-Trinker leben oft insgesamt gesünder",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/ekg_herz/04.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Zhao 2023; Biddinger et al., JAMA Netw Open 2022",
+    "credit": "NIAID/Ryan Kissinger, Public Domain",
+    "audio": "/home/claude/short/out_s4/s4.wav",
+    "text": "Denn unter den Nichttrinkern waren oft Menschen, die wegen Krankheit aufgehört hatten. Und wer wenig trinkt, lebt oft insgesamt gesünder."
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/kolo_darm/09.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "WHO Europa 2023; DGE 2024",
+    "credit": "Alan Hoofring/NCI, Public Domain",
+    "audio": "/home/claude/short/out_s5/s5.wav",
+    "text": "Gleichzeitig verursacht Alkohol mindestens sieben Krebsarten, darunter Darmkrebs und Brustkrebs. Eine Menge ganz ohne Risiko gibt es laut WHO nicht.",
+    "kicker": "WHO Europa · DGE",
+    "title": [
+     {
+      "t": "Mindestens"
+     },
+     {
+      "t": "7",
+      "hl": true
+     },
+     {
+      "t": "Krebsarten."
+     },
+     {
+      "t": "Keine"
+     },
+     {
+      "t": "risikofreie",
+      "hl": true
+     },
+     {
+      "t": "Menge."
+     }
+    ]
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "items": [
+     "Wein ist keine Medizin",
+     "Bewegung",
+     "Rauchfrei leben"
+    ],
+    "sub": "DGE: am besten kein Alkohol",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/04.jpg",
+    "pan": 1,
+    "credit": "NPS Photo, Public Domain",
+    "audio": "/home/claude/short/out_s6/s6.wav",
+    "text": "Wein ist also ein Genussmittel, keine Medizin. Ihrem Herzen helfen vor allem Bewegung und ein rauchfreies Leben. Mehr dazu auf medizin-aktuell.eu."
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_rotwein_gesund",
+  "publish_at": "2026-12-05T19:45:00Z",
+  "video_file": "shorts/mythos_rotwein_gesund.mp4",
+  "title": "Mythos-Check: Ist ein Glas Rotwein am Tag gesund? #Shorts",
+  "description": "Ist ein Glas Rotwein am Tag gesund fürs Herz? Der Ruf stammt vor allem aus dem „französischen Paradox“ von 1991. Eine Auswertung von 107 Studien fand nach Korrektur von Verzerrungen keinen gesicherten Vorteil von wenig Alkohol für die Lebenserwartung. Gleichzeitig verursacht Alkohol mindestens sieben Krebsarten. Unser Urteil: Stimmt nicht.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-rotwein-gesund/\n\nQuellen:\n- Zhao J et al., JAMA Netw Open 2023: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2802963\n- Biddinger KJ et al., JAMA Netw Open 2022: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2790520\n- WHO Europa 2023: https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health\n- DGE-Positionspapier Alkohol 2024: https://www.dge.de/wissenschaft/stellungnahmen-und-positionspapiere/positionen/alcohol/\n- Mayo Clinic, Red wine and resveratrol: https://www.mayoclinic.org/diseases-conditions/heart-disease/in-depth/red-wine/art-20048281\n- Live Science, Is Wine Really Good for You?: https://www.livescience.com/8341-wine-good.html\n\nFotos (Wikimedia Commons): NIAID (Public Domain), NIAID/Ryan Kissinger (Public Domain), Alan Hoofring/NCI (Public Domain), NPS Photo (Public Domain). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass ein Glas Rotwein am Tag gesund fürs Herz ist? Unser Urteil: Stimmt nicht. Der Mythos geht vor allem auf eine amerikanische Fernsehsendung von 1991 über das französische Paradox zurück. Eine Auswertung von 107 Studien zeigt: Wer wenig trinkt, schien länger zu leben. Doch nach Korrektur von Verzerrungen blieb kein gesicherter Vorteil. Denn unter den Nichttrinkern waren oft Menschen, die wegen Krankheit aufgehört hatten. Und wer wenig trinkt, lebt oft insgesamt gesünder. Gleichzeitig verursacht Alkohol mindestens sieben Krebsarten, darunter Darmkrebs und Brustkrebs. Eine Menge ganz ohne Risiko gibt es laut WHO nicht. Wein ist also ein Genussmittel, keine Medizin. Ihrem Herzen helfen vor allem Bewegung und ein rauchfreies Leben. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Is a glass of red wine a day good for your heart? After correcting for biases, large analyses find no reliable benefit, while alcohol causes at least seven types of cancer. Our verdict: false.\nFull article: https://medizin-aktuell.eu/en/myth-check-red-wine-healthy/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that a glass of red wine a day is good for your heart? Our verdict: false. The myth goes back mainly to an American TV programme from 1991 about the French paradox. An analysis of 107 studies shows: people who drink a little seemed to live longer. But after correcting for biases, no reliable benefit remained. That's because the non-drinkers often included people who had stopped because of illness. And people who drink a little often live healthier lives overall. At the same time, alcohol causes at least seven types of cancer, including bowel cancer and breast cancer. According to the WHO, there is no amount entirely without risk. So wine is something to enjoy, not a medicine. What helps your heart most is exercise and a smoke-free life. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Rotwein #Alkohol #Herz #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "Rotwein gesund",
+   "Alkohol",
+   "Herz",
+   "Krebsrisiko",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-rotwein-gesund/ · English: https://medizin-aktuell.eu/en/myth-check-red-wine-healthy/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_rotwein_gesund",
+  "publish_at": "2026-12-05T20:15:00Z",
+  "fb_message": "Mythos-Check: Ist ein Glas Rotwein am Tag gesund?\n\nDer gute Ruf stammt vor allem aus dem „französischen Paradox“. Neuere Auswertungen finden nach Korrektur von Verzerrungen keinen gesicherten Vorteil, dafür steigt das Krebsrisiko. Unser Urteil: Stimmt nicht.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-rotwein-gesund/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_rotwein_gesund.mp4",
+  "ig_caption": "Mythos-Check: Ist ein Glas Rotwein am Tag gesund?\n\nKein gesicherter Vorteil fürs Herz, dafür ein höheres Krebsrisiko. Unser Urteil: Stimmt nicht.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Rotwein #Alkohol #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that a glass of red wine a day is good for your heart? Our verdict: false. The myth goes back mainly to an American TV programme from 1991 about the French paradox. An analysis of 107 studies shows: people who drink a little seemed to live longer. But after correcting for biases, no reliable benefit remained. That's because the non-drinkers often included people who had stopped because of illness. And people who drink a little often live healthier lives overall. At the same time, alcohol causes at least seven types of cancer, including bowel cancer and breast cancer. According to the WHO, there is no amount entirely without risk. So wine is something to enjoy, not a medicine. What helps your heart most is exercise and a smoke-free life. More at medizin-aktuell.eu.",
+ "hinweis": "Grafiken assets/mythos_rotwein_grafik/01-02 nur lokal (beim Nachholen neu erstellen: Weinglas + Herz mit Fragezeichen, dunkler Hintergrund). Fotos: kimed_forschung 03, ekg_herz 04, kolo_darm 09, zukunft2031_sport 04 (alle Public Domain). LEX-Ergänzungen: keine. s5 („Krebs“) neigt zu Fehlaussprache – mehrere Versuche einplanen."
+}

@@ -1,0 +1,11 @@
+# Tageslauf 02.12.2026 – Zusammenführung, Nacharbeit, Stichprobe
+
+- Zusammenführung: keine neuen batch_*.md seit 21.11.; alle Batch-Zeilen 01–17 stehen bereits im Hauptprotokoll. Hauptprotokoll unverändert.
+- Nacharbeit: keine offenen oder fehlerhaften Paare (Bereinigungsliste vollständig erledigt).
+- Stichprobe (3 Seiten, Batches 08, 04, 17):
+  - 3442 Gicht (DE, Batch 08) – fachlich korrekt (Zielwert < 6 mg/dl, Harnsäure im Anfall oft normal, Kristallnachweis, Colchicin-Prophylaxe bei Therapiebeginn), HWG-konform. BEFUND: Überschrift „Weiterlesen auf Medizin Aktuell“ doppelt → zweiten Block entfernt, Link „Rheuma und Ernährung“ in die erste Liste übernommen. Interne Links Harnsäure/Arthritis/Rheuma und Ernährung → 200; Seite nach Änderung 200 mit .ma-warn. (Doppelter Pflichthinweis Nov./Okt. und AWMF 060-005 verlinkt + unverlinkt: Teil des offenen Sammellaufs Quellen-Dubletten.)
+  - 4921 Lipoedema (EN, Batch 04) – fachlich korrekt (klinische Diagnose, symptom- statt stadienorientierte Therapie laut S2k 2024, Liposuktion mit Risiken, keine Ergebniszusagen), britisches Englisch, HWG-konform. BEFUND: zwei deutschsprachige, unverlinkte Quellenzeilen (DGPL-Leitlinie doppelt zur verlinkten englischen Fassung, G-BA) → zu einer englischen Zeile „Federal Joint Committee (G-BA), Germany: decision on liposuction for lipoedema“ zusammengefasst. Interne Links (cellulite, liposuction, oedema) → 200; Seite nach Änderung 200 mit .ma-faq.
+  - 12546 Krätze (DE, Batch 17) – fachlich korrekt (Permethrin 1. Wahl, Ivermectin bei Borkenkrätze/Ausbrüchen, Kontaktpersonen gleichzeitig, § 34 IfSG, Juckreiz 2–4 Wochen danach), HWG-konform, Pflichthinweis vorhanden. Ohne Befund. Hinweis: Quelle verlinkt auf englische Seite gesund.bund.de/en/scabies – Erreichbarkeit nicht prüfbar (externe Abrufe in diesem Lauf nicht freigegeben); bei nächster Überarbeitung ggf. auf deutsche gesund.bund.de-Seite umstellen.
+- Externe Quelllinks nicht abgerufen (Web-Abruf ohne Freigabe im unbeaufsichtigten Lauf). Cache-Control weiterhin max-age=2678400 (Maßnahme 7 offen).
+- Zähler „Stichproben ohne Befund in Folge“: 0 (zwei kleinere Strukturbefunde, korrigiert).
+- Weiter offen: Sammellauf Quellen-Dubletten und doppelte Pflichthinweise / doppelte „Weiterlesen“-Überschriften (Batches 01–17, eigener Auftrag sinnvoll); Cache leeren.

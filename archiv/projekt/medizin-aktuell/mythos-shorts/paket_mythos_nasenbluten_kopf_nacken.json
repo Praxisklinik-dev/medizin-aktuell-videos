@@ -1,0 +1,203 @@
+{
+ "key": "mythos_nasenbluten_kopf_nacken",
+ "de_id": 22512,
+ "en_id": 22514,
+ "featured_media": 22511,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass man bei Nasenbluten den Kopf in den Nacken legen sollte?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Das Blut läuft dann nur unbemerkt in den Rachen und wird geschluckt. Das kann Übelkeit und Erbrechen auslösen."
+  },
+  {
+   "id": "s3",
+   "text": "Meist blutet es ganz vorn an der Nasenscheidewand. Genau dort hilft Druck von außen am besten."
+  },
+  {
+   "id": "s4",
+   "text": "Besser: Setzen Sie sich aufrecht hin, und beugen Sie den Kopf leicht nach vorn. Drücken Sie dann die weichen Nasenflügel zehn bis fünfzehn Minuten lang fest zusammen."
+  },
+  {
+   "id": "s5",
+   "text": "Und der kalte Lappen im Nacken? Ob er hilft, ist nicht sicher belegt. Kleine Studien kamen zu unterschiedlichen Ergebnissen."
+  },
+  {
+   "id": "s6",
+   "text": "Hört die Blutung nach zwanzig Minuten nicht auf, bei Kindern schon nach etwa zehn, holen Sie ärztliche Hilfe. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 27,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenbluten_grafik/01.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Mythos-Check · Erste Hilfe",
+    "title": [
+     {
+      "t": "Nasenbluten:"
+     },
+     {
+      "t": "Kopf",
+      "hl": true
+     },
+     {
+      "t": "in den"
+     },
+     {
+      "t": "Nacken?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s1/s1.wav",
+    "text": "Stimmt es, dass man bei Nasenbluten den Kopf in den Nacken legen sollte?"
+   },
+   {
+    "id": "s2",
+    "vis": "check",
+    "big": "Stimmt nicht",
+    "lab": "Blut läuft in den Rachen",
+    "note": "Kann Übelkeit und Erbrechen auslösen",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/antib_taschentuch/01.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "NHS; ADAC 2026",
+    "credit": "Fougasse/Wellcome Collection, CC BY 4.0",
+    "audio": "/home/claude/short/out_s2/s2.wav",
+    "text": "Unser Urteil: Stimmt nicht. Das Blut läuft dann nur unbemerkt in den Rachen und wird geschluckt. Das kann Übelkeit und Erbrechen auslösen.",
+    "bad": true
+   },
+   {
+    "id": "s3",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenbluten_grafik/02.jpg",
+    "pan": -1,
+    "kicker": "Wo es meist blutet",
+    "title": [
+     {
+      "t": "90–95 %",
+      "hl": true
+     },
+     {
+      "t": "vorn"
+     },
+     {
+      "t": "an der"
+     },
+     {
+      "t": "Nasenscheidewand",
+      "hl": true
+     }
+    ],
+    "src": "ADAC, 22.01.2026",
+    "credit": "Grafik: Medizin Aktuell",
+    "blur": true,
+    "audio": "/home/claude/short/out_s3/s3.wav",
+    "text": "Meist blutet es ganz vorn an der Nasenscheidewand. Genau dort hilft Druck von außen am besten."
+   },
+   {
+    "id": "s4",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenbluten_grafik/03.jpg",
+    "pan": 1,
+    "blur": true,
+    "kicker": "So geht's richtig",
+    "title": [
+     {
+      "t": "Kopf"
+     },
+     {
+      "t": "nach vorn,",
+      "hl": true
+     },
+     {
+      "t": "10–15 Min.",
+      "hl": true
+     },
+     {
+      "t": "drücken"
+     }
+    ],
+    "src": "NHS; Leitlinie AAO-HNS 2020",
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s4/s4.wav",
+    "text": "Besser: Setzen Sie sich aufrecht hin, und beugen Sie den Kopf leicht nach vorn. Drücken Sie dann die weichen Nasenflügel zehn bis fünfzehn Minuten lang fest zusammen."
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenbluten_grafik/04.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Kälte im Nacken?",
+    "title": [
+     {
+      "t": "Nicht"
+     },
+     {
+      "t": "sicher",
+      "hl": true
+     },
+     {
+      "t": "belegt",
+      "hl": true
+     }
+    ],
+    "src": "Teymoortash 2003; Scheibe 2006; Berry 2021",
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s5/s5.wav",
+    "text": "Und der kalte Lappen im Nacken? Ob er hilft, ist nicht sicher belegt. Kleine Studien kamen zu unterschiedlichen Ergebnissen."
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "items": [
+     "Kopf leicht nach vorn",
+     "Nasenflügel 10–15 Min. drücken",
+     "Nach 20 Min. (Kinder: 10) ärztliche Hilfe"
+    ],
+    "sub": "Blut ausspucken, nicht schlucken",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenbluten_grafik/05.jpg",
+    "pan": 1,
+    "credit": "Grafik: Medizin Aktuell",
+    "audio": "/home/claude/short/out_s6/s6.wav",
+    "text": "Hört die Blutung nach zwanzig Minuten nicht auf, bei Kindern schon nach etwa zehn, holen Sie ärztliche Hilfe. Mehr dazu auf medizin-aktuell.eu."
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "mythos_nasenbluten_kopf_nacken",
+  "publish_at": "2026-12-11T19:45:00Z",
+  "video_file": "shorts/mythos_nasenbluten_kopf_nacken.mp4",
+  "title": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken? #Shorts",
+  "description": "Bei Nasenbluten den Kopf in den Nacken legen? Lieber nicht: Das Blut läuft dann nur in den Rachen, wird geschluckt und kann Übelkeit und Erbrechen auslösen. Meist blutet es vorn an der Nasenscheidewand (laut ADAC 90–95 % der Fälle) – dort hilft Druck von außen. Empfohlen: aufrecht hinsetzen, Kopf leicht nach vorn, die weichen Nasenflügel 10–15 Minuten zusammendrücken (US-Leitlinie AAO-HNS 2020: mindestens 5 Minuten). Ob Kälte im Nacken hilft, ist nicht sicher belegt. Unser Urteil: Stimmt nicht.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-nasenbluten-kopf-nacken/\n\nQuellen:\n- Tunkel DE et al., Clinical Practice Guideline: Nosebleed (Epistaxis), Otolaryngol Head Neck Surg 2020: https://pubmed.ncbi.nlm.nih.gov/31910111/\n- AAO-HNS, Zusammenfassung der Leitlinie: https://bulletin.entnet.org/article/clinical-practice-guideline-nosebleed-epistaxis\n- NHS, Nosebleed: https://www.nhs.uk/conditions/nosebleed/\n- ADAC, Nasenbluten (22.01.2026): https://www.adac.de/gesundheit/krankheiten/nasenbluten/\n- Teymoortash et al., Clin Otolaryngol 2003: https://www.qxmd.com/r/14616673\n- Scheibe M et al., Am J Rhinol 2006: https://pubmed.ncbi.nlm.nih.gov/16955766/\n- Berry D et al., Cureus 2021: https://pmc.ncbi.nlm.nih.gov/articles/PMC8174396\n\nFoto (Wikimedia Commons): Fougasse/Wellcome Collection (CC BY 4.0). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man bei Nasenbluten den Kopf in den Nacken legen sollte? Unser Urteil: Stimmt nicht. Das Blut läuft dann nur unbemerkt in den Rachen und wird geschluckt. Das kann Übelkeit und Erbrechen auslösen. Meist blutet es ganz vorn an der Nasenscheidewand. Genau dort hilft Druck von außen am besten. Besser: Setzen Sie sich aufrecht hin, und beugen Sie den Kopf leicht nach vorn. Drücken Sie dann die weichen Nasenflügel zehn bis fünfzehn Minuten lang fest zusammen. Und der kalte Lappen im Nacken? Ob er hilft, ist nicht sicher belegt. Kleine Studien kamen zu unterschiedlichen Ergebnissen. Hört die Blutung nach zwanzig Minuten nicht auf, bei Kindern schon nach etwa zehn, holen Sie ärztliche Hilfe. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Should you tilt your head back for a nosebleed? No – the blood just runs into your throat. Lean forward slightly and pinch the soft part of your nose for 10 to 15 minutes. Whether cold on the neck helps is not reliably proven. Our verdict: false.\nFull article: https://medizin-aktuell.eu/en/myth-check-nosebleed-head-back/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that you should tilt your head back when you have a nosebleed? Our verdict: false. The blood then just runs unnoticed into your throat and gets swallowed. That can cause nausea and vomiting. Most nosebleeds come from the very front of the nasal septum. That is exactly where pressure from outside works best. Better: sit upright and lean your head slightly forward. Then firmly pinch the soft part of your nose for ten to fifteen minutes. And the cold cloth on the neck? Whether it helps is not reliably proven. Small studies came to different results. If the bleeding hasn't stopped after twenty minutes, or after about ten in children, get medical help. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Nasenbluten #ErsteHilfe #MedizinAktuell",
+  "tags": [
+   "Mythos-Check",
+   "Nasenbluten",
+   "Erste Hilfe",
+   "Kopf in den Nacken",
+   "Gesundheit",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-nasenbluten-kopf-nacken/ · English: https://medizin-aktuell.eu/en/myth-check-nosebleed-head-back/"
+ },
+ "social_queue_entry": {
+  "key": "s_mythos_nasenbluten_kopf_nacken",
+  "publish_at": "2026-12-11T20:15:00Z",
+  "fb_message": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken legen?\n\nLieber nicht: Das Blut läuft dann nur in den Rachen und wird geschluckt. Besser aufrecht sitzen, den Kopf leicht nach vorn beugen und die Nasenflügel 10 bis 15 Minuten zusammendrücken. Unser Urteil: Stimmt nicht.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/mythos-check-nasenbluten-kopf-nacken/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_nasenbluten_kopf_nacken.mp4",
+  "ig_caption": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken?\n\nNein! Kopf leicht nach vorn, Nasenflügel 10–15 Minuten zusammendrücken. Unser Urteil: Stimmt nicht.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Nasenbluten #ErsteHilfe #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "transcript_en": "Is it true that you should tilt your head back when you have a nosebleed? Our verdict: false. The blood then just runs unnoticed into your throat and gets swallowed. That can cause nausea and vomiting. Most nosebleeds come from the very front of the nasal septum. That is exactly where pressure from outside works best. Better: sit upright and lean your head slightly forward. Then firmly pinch the soft part of your nose for ten to fifteen minutes. And the cold cloth on the neck? Whether it helps is not reliably proven. Small studies came to different results. If the bleeding hasn't stopped after twenty minutes, or after about ten in children, get medical help. More at medizin-aktuell.eu.",
+ "hinweis": "Foto aus vorhandenem Ordner: antib_taschentuch 01 (Fougasse/Wellcome Collection, CC BY 4.0); Szenen 1, 3–6 eigene Grafiken (Medizin Aktuell; lokal assets/mythos_nasenbluten_grafik/01–05.jpg, Generator wie Titelbild 22511 – beim Nachholen neu erstellen). Video 52,9 s. Scores s1 1.0, s2 0.955, s3 1.0, s4 0.906, s5 1.0, s6 0.851. s4 umformuliert (erste Fassung 0,82). render_v3/short.html: check-Karte um Option \"bad\": true (rotes X statt grünem Haken für ‚Stimmt nicht‘) ergänzt – im lokalen Commit f128dd9, beim Nachholen erneut einbauen. publish_at beim Nachholen neu setzen."
+}
