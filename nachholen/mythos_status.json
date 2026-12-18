@@ -5,9 +5,11 @@
    "key": "mythos_10_prozent_gehirn",
    "de_id": 16956,
    "en_id": 16958,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": "2026-12-18T08:04:23Z"
+   "status": "erledigt",
+   "video_id": "9eH6BwzdvSk",
+   "datum": "2026-12-18",
+   "publish_at": "2026-12-18T17:00:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_vitamin_c_erkaeltung",
