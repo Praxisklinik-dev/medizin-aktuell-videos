@@ -1,0 +1,96 @@
+{
+ "query": "watermelon",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Watermelon_yellow_2024_G1.jpg/1920px-Watermelon_yellow_2024_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "George Chernilevsky",
+   "source": "https://commons.wikimedia.org/wiki/File:Watermelon_yellow_2024_G1.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg/1920px-Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia)",
+   "source": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Frans_Post_-_Gezicht_op_Olinda%2C_Brazili%C3%AB.jpg/1920px-Frans_Post_-_Gezicht_op_Olinda%2C_Brazili%C3%AB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Frans Post",
+   "source": "https://commons.wikimedia.org/wiki/File:Frans_Post_-_Gezicht_op_Olinda,_Brazili%C3%AB.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Watermelon_with_Salt.jpg/1920px-Watermelon_with_Salt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gaurav Dhwaj Khadka",
+   "source": "https://commons.wikimedia.org/wiki/File:Watermelon_with_Salt.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Watermelon_Bahar_2.jpg/1920px-Watermelon_Bahar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Shams948",
+   "source": "https://commons.wikimedia.org/wiki/File:Watermelon_Bahar_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Watermelon_3.jpg/1920px-Watermelon_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gaurav Dhwaj Khadka",
+   "source": "https://commons.wikimedia.org/wiki/File:Watermelon_3.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Watermelon_Cultivation.jpg/1920px-Watermelon_Cultivation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "A Can o' Beans",
+   "source": "https://commons.wikimedia.org/wiki/File:Watermelon_Cultivation.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Watermelon_from_Senegal.jpg/1920px-Watermelon_from_Senegal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Wuzyprod",
+   "source": "https://commons.wikimedia.org/wiki/File:Watermelon_from_Senegal.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Watermelon_on_the_lake.jpg/1920px-Watermelon_on_the_lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "SpessiG",
+   "source": "https://commons.wikimedia.org/wiki/File:Watermelon_on_the_lake.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Watermelon_sellers.jpg/1920px-Watermelon_sellers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Abdulaziz Omer",
+   "source": "https://commons.wikimedia.org/wiki/File:Watermelon_sellers.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}

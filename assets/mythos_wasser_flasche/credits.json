@@ -1,0 +1,96 @@
+{
+ "query": "water bottle",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Metal_Water_Bottles.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Amraepowell",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_Water_Bottles.jpeg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Metal_water_bottle.jpg/1920px-Metal_water_bottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Srini297",
+   "source": "https://commons.wikimedia.org/wiki/File:Metal_water_bottle.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Water_bottle_11-26-2025.jpg/1920px-Water_bottle_11-26-2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "WikiGrower1",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_bottle_11-26-2025.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Sinulog_2026_water_bottle_Natures_Spring.jpg/1920px-Sinulog_2026_water_bottle_Natures_Spring.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ternant 728228",
+   "source": "https://commons.wikimedia.org/wiki/File:Sinulog_2026_water_bottle_Natures_Spring.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Blue_Waters_bottle_no_label.jpg/1920px-Blue_Waters_bottle_no_label.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "999real",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Waters_bottle_no_label.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bottle_of_Water.jpg/1920px-Bottle_of_Water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jiafei Slay Queen",
+   "source": "https://commons.wikimedia.org/wiki/File:Bottle_of_Water.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/A_bottle_of_cold_water_with_droplets.jpg/1920px-A_bottle_of_cold_water_with_droplets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Philsacor",
+   "source": "https://commons.wikimedia.org/wiki/File:A_bottle_of_cold_water_with_droplets.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Short_water_bottles.jpg/1920px-Short_water_bottles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jiafei Slay Queen",
+   "source": "https://commons.wikimedia.org/wiki/File:Short_water_bottles.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Stainless_Steel_Water_Bottle.jpg/1920px-Stainless_Steel_Water_Bottle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gannu03",
+   "source": "https://commons.wikimedia.org/wiki/File:Stainless_Steel_Water_Bottle.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Water_Bottle_Donation_to_LVMPD.jpg/1920px-Water_Bottle_Donation_to_LVMPD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Noah Wulf",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_Bottle_Donation_to_LVMPD.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
