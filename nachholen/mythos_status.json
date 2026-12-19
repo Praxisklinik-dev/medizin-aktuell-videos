@@ -35,10 +35,11 @@
    "key": "mythos_schokolade_pickel",
    "de_id": 18506,
    "en_id": 18508,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": "2026-12-19T06:46:00Z",
-   "publish_at": "2026-12-19T14:00:00Z"
+   "status": "erledigt",
+   "video_id": "34PGzEyy4-s",
+   "datum": "2026-12-19",
+   "publish_at": "2026-12-19T14:00:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_kaugummi_verschluckt",
