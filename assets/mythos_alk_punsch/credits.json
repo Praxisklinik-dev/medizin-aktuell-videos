@@ -1,0 +1,96 @@
+{
+ "query": "hot drink mug",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hot_Cold_mug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Damianosullivan",
+   "source": "https://commons.wikimedia.org/wiki/File:Hot_Cold_mug.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mug_Wikipedia_Malayalam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Ranjithsiji",
+   "source": "https://commons.wikimedia.org/wiki/File:Mug_Wikipedia_Malayalam.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/A_mug_with_the_runes_of_a_page_of_the_Codex_Runicus_-_Tasse_mit_Runen_einer_Seite_des_Codex_Runicus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Runologe",
+   "source": "https://commons.wikimedia.org/wiki/File:A_mug_with_the_runes_of_a_page_of_the_Codex_Runicus_-_Tasse_mit_Runen_einer_Seite_des_Codex_Runicus.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Kubek_ceramiczny_Sky_Force.jpg/1920px-Kubek_ceramiczny_Sky_Force.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Wlodek k1",
+   "source": "https://commons.wikimedia.org/wiki/File:Kubek_ceramiczny_Sky_Force.jpg",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Wandfarbe_im_kaffee.jpg/1920px-Wandfarbe_im_kaffee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Elya",
+   "source": "https://commons.wikimedia.org/wiki/File:Wandfarbe_im_kaffee.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mug.jpg/1920px-Mug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Filo gèn'",
+   "source": "https://commons.wikimedia.org/wiki/File:Mug.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/ROCS_Yi-Yang_Memorial_Cup_Right_View.jpg/1920px-ROCS_Yi-Yang_Memorial_Cup_Right_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "玄史生",
+   "source": "https://commons.wikimedia.org/wiki/File:ROCS_Yi-Yang_Memorial_Cup_Right_View.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Cerveja_copo_metal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Oliveirinha da Serra",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerveja_copo_metal.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/3coins%E3%81%AE%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%83%E3%83%97_-_2.jpg/1920px-3coins%E3%81%AE%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%83%E3%83%97_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Kyu3a",
+   "source": "https://commons.wikimedia.org/wiki/File:3coins%E3%81%AE%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%83%E3%83%97_-_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/UKPBT_Unhinged_Mug.jpg/1920px-UKPBT_Unhinged_Mug.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "ChrisB 1980",
+   "source": "https://commons.wikimedia.org/wiki/File:UKPBT_Unhinged_Mug.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
