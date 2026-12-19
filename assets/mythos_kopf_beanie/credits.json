@@ -1,0 +1,96 @@
+{
+ "query": "beanie hat",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Beanie_hat_by_Polo_Ralph_Lauren.jpg/1920px-Beanie_hat_by_Polo_Ralph_Lauren.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Menswear Market",
+   "source": "https://commons.wikimedia.org/wiki/File:Beanie_hat_by_Polo_Ralph_Lauren.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Beanie_with_cat_ears_patterned_as_pride_flags.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Subject: DuaeCat\nPhoto: Rose Abrams",
+   "source": "https://commons.wikimedia.org/wiki/File:Beanie_with_cat_ears_patterned_as_pride_flags.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Djey.JPG/1920px-Djey.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Lucas Takerkart",
+   "source": "https://commons.wikimedia.org/wiki/File:Djey.JPG",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bonnet_%28AM_1965.127-11%29.jpg/1920px-Bonnet_%28AM_1965.127-11%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Milne",
+   "source": "https://commons.wikimedia.org/wiki/File:Bonnet_(AM_1965.127-11).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Beard_and_Beanie_%28Unsplash%29.jpg/1920px-Beard_and_Beanie_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Allef Vinicius seteales",
+   "source": "https://commons.wikimedia.org/wiki/File:Beard_and_Beanie_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Slouchy_beanie_with_stars._Jacquard_knitting_pattern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Olivia Craftox",
+   "source": "https://commons.wikimedia.org/wiki/File:Slouchy_beanie_with_stars._Jacquard_knitting_pattern.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Tea_time_-_end_of_shift.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "British School",
+   "source": "https://commons.wikimedia.org/wiki/File:Tea_time_-_end_of_shift.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Amish_people_in_the_Skylon_Tower_observation_deck%2C_Niagara_Falls%2C_Canada%2C_2007.jpg/1920px-Amish_people_in_the_Skylon_Tower_observation_deck%2C_Niagara_Falls%2C_Canada%2C_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "DimiTalen",
+   "source": "https://commons.wikimedia.org/wiki/File:Amish_people_in_the_Skylon_Tower_observation_deck,_Niagara_Falls,_Canada,_2007.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/020240707_123937_bonnet_of_Wilamowice.jpg/1920px-020240707_123937_bonnet_of_Wilamowice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Silar",
+   "source": "https://commons.wikimedia.org/wiki/File:020240707_123937_bonnet_of_Wilamowice.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Brooch_%28AM_1993.183-1%29.jpg/1920px-Brooch_%28AM_1993.183-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "E K R; Reuben Watts",
+   "source": "https://commons.wikimedia.org/wiki/File:Brooch_(AM_1993.183-1).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
