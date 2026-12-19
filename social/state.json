@@ -160,9 +160,19 @@
   "ig_at": "2026-12-19T18:19:48.234892+00:00"
  },
  "s_mythos_karotten_augen": {},
- "s_longevity_multirezeptor_wirkstoffe": {},
+ "s_longevity_multirezeptor_wirkstoffe": {
+  "fb_id": "938767812985764_1484787297163950",
+  "fb_at": "2026-12-19T21:40:34.769023+00:00",
+  "ig_id": "18041516837850837",
+  "ig_at": "2026-12-19T21:40:34.769023+00:00"
+ },
  "s_mythos_waermeverlust_kopf": {},
- "s_mythos_kaffee_entwaessert": {},
+ "s_mythos_kaffee_entwaessert": {
+  "fb_id": "938767812985764_1484787703830576",
+  "fb_at": "2026-12-19T21:40:34.769023+00:00",
+  "ig_id": "18080505995494615",
+  "ig_at": "2026-12-19T21:40:34.769023+00:00"
+ },
  "s_mythos_alkohol_waermt": {},
  "s_mythos_milch_schleim": {}
 }
