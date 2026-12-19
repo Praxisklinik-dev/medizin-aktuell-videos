@@ -2560,5 +2560,47 @@
   "query": "breakfast milk cereal",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_milch3_unsplash",
+  "query": "milk Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch3_usda",
+  "query": "milk USDA",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch3_glass",
+  "query": "glass of milk Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch3_krank",
+  "query": "sick tissue Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch3_cdc",
+  "query": "sneeze CDC",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch3_kakao",
+  "query": "hot chocolate mug Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch3_dairy",
+  "query": "dairy USDA",
+  "kind": "photo",
+  "n": 12
  }
 ]
