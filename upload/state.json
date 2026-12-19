@@ -845,7 +845,8 @@
     "video_id": "RUaQAEdM-EQ",
     "uploaded_at": "2026-12-18T15:40:07+00:00",
     "title": "Myth Check: Does Vitamin C Prevent Colds? #Shorts",
-    "publish_at": "2026-12-19T15:30:00Z"
+    "publish_at": "2026-12-19T15:30:00Z",
+    "comment_done": true
   },
   "mythos_multivitamine_leben": {
     "video_id": "GSB0Umv5OoQ",
@@ -897,5 +898,11 @@
     "uploaded_at": "2026-12-19T15:18:28+00:00",
     "title": "Mythos-Check: Entzieht Kaffee dem Körper Wasser? #Shorts",
     "publish_at": "2026-12-19T18:15:00Z"
+  },
+  "mythos_alkohol_waermt": {
+    "video_id": "Y-PePT6Ewq4",
+    "uploaded_at": "2026-12-19T15:59:58+00:00",
+    "title": "Mythos-Check: Wärmt Alkohol bei Kälte? #Shorts",
+    "publish_at": "2026-12-20T14:00:00Z"
   }
 }
