@@ -55,11 +55,11 @@
    "key": "mythos_karotten_augen",
    "de_id": 18975,
    "en_id": 18977,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": null,
-   "seit": "2026-12-19T10:00:00Z",
-   "publish_at": "2026-12-20T08:00:00Z"
+   "status": "erledigt",
+   "video_id": "pQAeCwSqxM4",
+   "datum": "2026-12-19",
+   "publish_at": "2026-12-20T08:00:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_waermeverlust_kopf",
