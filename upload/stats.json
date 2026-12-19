@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-18T12:37Z",
+ "stand": "2026-12-19T11:59Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 6,
- "aufrufe_gesamt": 5497,
- "videos_gesamt": 72,
+ "aufrufe_gesamt": 5532,
+ "videos_gesamt": 77,
  "videos": [
   {
    "id": "nishehCx2pA",
@@ -21,6 +21,15 @@
    "privacy": "public",
    "views": 312,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "9eH6BwzdvSk",
+   "title": "Mythos-Check: Nutzen wir nur 10 % unseres Gehirns? #Shorts",
+   "published": "2026-12-18T17:00:14Z",
+   "privacy": "public",
+   "views": 275,
+   "likes": 3,
    "comments": 1
   },
   {
@@ -46,9 +55,18 @@
    "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
    "published": "2026-12-01T18:30:07Z",
    "privacy": "public",
-   "views": 237,
+   "views": 239,
    "likes": 5,
    "comments": 1
+  },
+  {
+   "id": "7ubBlzZ9ADk",
+   "title": "Mythos-Check: Muss man 2 Liter Wasser am Tag trinken? #Shorts",
+   "published": "2026-12-19T08:00:20Z",
+   "privacy": "public",
+   "views": 237,
+   "likes": 6,
+   "comments": 2
   },
   {
    "id": "z0NFyM7eEpg",
@@ -64,7 +82,7 @@
    "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
    "published": "2026-12-06T17:30:25Z",
    "privacy": "public",
-   "views": 216,
+   "views": 217,
    "likes": 1,
    "comments": 1
   },
@@ -82,7 +100,7 @@
    "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
    "published": "2026-12-04T15:30:35Z",
    "privacy": "public",
-   "views": 206,
+   "views": 207,
    "likes": 2,
    "comments": 1
   },
@@ -163,7 +181,7 @@
    "title": "Was verrät ein EKG mit KI? Herzschwäche & Vorhofflimmern #Shorts",
    "published": "2026-11-21T12:30:02Z",
    "privacy": "public",
-   "views": 125,
+   "views": 126,
    "likes": 1,
    "comments": 1
   },
@@ -173,6 +191,15 @@
    "published": "2026-11-26T12:30:05Z",
    "privacy": "public",
    "views": 114,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "GSB0Umv5OoQ",
+   "title": "Mythos-Check: Verlängern Multivitamine das Leben? #Shorts",
+   "published": "2026-12-18T19:45:01Z",
+   "privacy": "public",
+   "views": 112,
    "likes": 1,
    "comments": 1
   },
@@ -213,12 +240,12 @@
    "comments": 1
   },
   {
-   "id": "h7SFv1Ay0TM",
-   "title": "Mythos-Check: Helfen Antibiotika gegen Erkältung? #Shorts",
-   "published": "2026-11-16T11:30:09Z",
+   "id": "87xvSWG6ZmQ",
+   "title": "Mythos-Check: Hat Spinat wirklich so viel Eisen? #Shorts",
+   "published": "2026-11-17T11:30:28Z",
    "privacy": "unlisted",
-   "views": 97,
-   "likes": 3,
+   "views": 96,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -411,6 +438,24 @@
    "comments": 1
   },
   {
+   "id": "XcGzufP_C5Y",
+   "title": "Laser-Haarentfernung für immer? Laser-Mythen im Check #Shorts",
+   "published": "2026-11-18T11:30:01Z",
+   "privacy": "unlisted",
+   "views": 50,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "YlMH5Y6K9KI",
+   "title": "Kann Plaque in den Herzgefäßen schrumpfen? Neue Studie #Shorts",
+   "published": "2026-11-16T18:45:22Z",
+   "privacy": "unlisted",
+   "views": 48,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "YlMH5Y6K9KI",
    "title": "Kann Plaque in den Herzgefäßen schrumpfen? Neue Studie #Shorts",
    "published": "2026-11-16T18:45:22Z",
@@ -434,6 +479,15 @@
    "published": "2026-11-16T02:10:52Z",
    "privacy": "unlisted",
    "views": 47,
+   "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "4Oey1JvGgc4",
+   "title": "Verursacht Laser Krebs? Laser-Mythen im Check #Shorts",
+   "published": "2026-11-19T11:30:39Z",
+   "privacy": "unlisted",
+   "views": 44,
    "likes": 2,
    "comments": 1
   },
@@ -514,7 +568,16 @@
    "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
    "published": "2026-11-24T15:30:19Z",
    "privacy": "public",
-   "views": 38,
+   "views": 40,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
+   "privacy": "public",
+   "views": 37,
    "likes": 1,
    "comments": 1
   },
@@ -526,15 +589,6 @@
    "views": 37,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 36,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "4Nukwn3XuUA",
@@ -564,6 +618,15 @@
    "comments": 1
   },
   {
+   "id": "lPKaNqOdtmU",
+   "title": "KI schreibt mit: Was bringen KI-Notizen in der Arztpraxis? #Shorts",
+   "published": "2026-11-19T17:00:11Z",
+   "privacy": "unlisted",
+   "views": 34,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "hgEkAIFhqaQ",
    "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
    "published": "2026-12-02T18:30:07Z",
@@ -579,6 +642,15 @@
    "privacy": "public",
    "views": 33,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "RkeRdibvoDU",
+   "title": "Myth Check: Do We Only Use 10% of Our Brains? #Shorts",
+   "published": "2026-12-18T19:30:22Z",
+   "privacy": "public",
+   "views": 32,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -607,6 +679,15 @@
    "views": 32,
    "likes": 3,
    "comments": 0
+  },
+  {
+   "id": "lWkI4tTfB4o",
+   "title": "Lp(a): The Heart Risk Most People Have Never Tested #Shorts",
+   "published": "2026-12-17T17:30:16Z",
+   "privacy": "public",
+   "views": 31,
+   "likes": 1,
+   "comments": 2
   },
   {
    "id": "yAX0K9zuwvU",
@@ -654,18 +735,18 @@
    "comments": 1
   },
   {
-   "id": "KxfJroG0XNQ",
-   "title": "Augenlasern begann mit einem Truthahn – die verrückte Geschichte #Shorts",
-   "published": "2026-12-03T15:30:17Z",
+   "id": "9ETFlnxaBiE",
+   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
+   "published": "2026-11-30T12:30:23Z",
    "privacy": "public",
-   "views": 26,
+   "views": 27,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "9ETFlnxaBiE",
-   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
-   "published": "2026-11-30T12:30:23Z",
+   "id": "KxfJroG0XNQ",
+   "title": "Augenlasern begann mit einem Truthahn – die verrückte Geschichte #Shorts",
+   "published": "2026-12-03T15:30:17Z",
    "privacy": "public",
    "views": 26,
    "likes": 1,
@@ -686,6 +767,15 @@
    "published": "2026-11-23T15:30:22Z",
    "privacy": "public",
    "views": 26,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "GG9lvQt5E_0",
+   "title": "Can Ageing Be Reversed? David Sinclair's Theory Checked #Shorts",
+   "published": "2026-12-17T19:30:15Z",
+   "privacy": "public",
+   "views": 25,
    "likes": 1,
    "comments": 1
   },
@@ -798,15 +888,6 @@
    "comments": 1
   },
   {
-   "id": "GG9lvQt5E_0",
-   "title": "Can Ageing Be Reversed? David Sinclair's Theory Checked #Shorts",
-   "published": "2026-12-17T19:30:15Z",
-   "privacy": "public",
-   "views": 17,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "9MfWAF1seOU",
    "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
    "published": "2026-12-01T15:30:12Z",
@@ -834,19 +915,19 @@
    "comments": 0
   },
   {
-   "id": "lWkI4tTfB4o",
-   "title": "Lp(a): The Heart Risk Most People Have Never Tested #Shorts",
-   "published": "2026-12-17T17:30:16Z",
-   "privacy": "public",
-   "views": 16,
-   "likes": 1,
-   "comments": 2
-  },
-  {
    "id": "otOew-XiRHs",
    "title": "Wie der erste Laser entstand: Von Einstein zum Rubin #Shorts",
    "published": "2026-11-21T09:30:27Z",
    "privacy": "public",
+   "views": 16,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "hHw6Z1Ar-YI",
+   "title": "Findet KI Brustkrebs früher? Zwei große Studien im Check #Shorts",
+   "published": "2026-11-17T17:00:13Z",
+   "privacy": "unlisted",
    "views": 16,
    "likes": 1,
    "comments": 1
@@ -866,7 +947,7 @@
    "published": "2026-11-14T09:52:05Z",
    "privacy": "public",
    "views": 16,
-   "likes": 0,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -875,6 +956,15 @@
    "published": "2026-11-28T18:30:12Z",
    "privacy": "public",
    "views": 14,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "wNSmHkzgLXw",
+   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
+   "published": "2026-11-17T18:45:30Z",
+   "privacy": "unlisted",
+   "views": 13,
    "likes": 1,
    "comments": 1
   },
@@ -969,6 +1059,15 @@
    "comments": 1
   },
   {
+   "id": "waTSYVtvsLI",
+   "title": "ChatGPT als Arzt? Was Chatbots bei Gesundheitsfragen können #Shorts",
+   "published": "2026-11-18T17:00:27Z",
+   "privacy": "unlisted",
+   "views": 10,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "UanpEg4uaM4",
    "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
    "published": "2026-12-15T17:45:25Z",
@@ -983,7 +1082,7 @@
    "published": "2026-12-03T18:30:27Z",
    "privacy": "public",
    "views": 9,
-   "likes": 0,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -1068,9 +1167,54 @@
    "comments": 0
   },
   {
-   "id": "9eH6BwzdvSk",
-   "title": "Mythos-Check: Nutzen wir nur 10 % unseres Gehirns? #Shorts",
-   "published": "2026-12-18T08:29:33Z",
+   "id": "WcRcrvu7Gsk",
+   "title": "Mythos-Check: Schützt Vitamin C vor Erkältung? #Shorts",
+   "published": "2026-12-19T11:00:08Z",
+   "privacy": "public",
+   "views": 0,
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "id": "a96kKMNUS0A",
+   "title": "Abnehmspritzen gegen das Altern? Was Multi-Rezeptor-Wirkstoffe können #Shorts",
+   "published": "2026-12-19T10:17:00Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "pQAeCwSqxM4",
+   "title": "Mythos-Check: Sind Karotten gut für die Augen? #Shorts",
+   "published": "2026-12-19T10:11:32Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "ITlorfa4ONE",
+   "title": "Mythos-Check: Bleibt verschluckter Kaugummi 7 Jahre im Magen? #Shorts",
+   "published": "2026-12-19T09:45:12Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "34PGzEyy4-s",
+   "title": "Mythos-Check: Bekommt man von Schokolade Pickel? #Shorts",
+   "published": "2026-12-19T07:11:16Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "RUaQAEdM-EQ",
+   "title": "Myth Check: Does Vitamin C Prevent Colds? #Shorts",
+   "published": "2026-12-18T15:40:04Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
@@ -1167,72 +1311,9 @@
    "comments": 0
   },
   {
-   "id": "id0eW4D8J_o",
-   "title": "Zell-Verjüngung am Auge: erste Daten zur Gentherapie ER-100 #Shorts",
-   "published": "2026-11-16T11:50:40Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "ONl8B0ggF84",
-   "title": "Daumen gebrochen? Bennett, Rolando, Winterstein #Shorts",
-   "published": "2026-11-16T11:50:37Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "1v0s-Oyyl2E",
-   "title": "Pigmentflecken lasern: Vorbereitung, Nachpflege, Vitamin C 30 % #Shorts",
-   "published": "2026-11-16T10:46:52Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "WBW1h33hOcs",
-   "title": "Mythos-Check: Macht Fingerknacken Arthrose? #Shorts",
-   "published": "2026-11-16T10:46:48Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "UP7LjaFlY-o",
-   "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
-   "published": "2026-11-16T10:46:44Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "6c70rVRek80",
-   "title": "Tattoos komplett weglasern? Laser-Mythen im Check (5) #Shorts",
-   "published": "2026-11-16T10:46:40Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "k3CEM5J_imo",
-   "title": "Erfindet KI Medikamente? Nobelpreis, AlphaFold und erste Studie #Shorts",
-   "published": "2026-11-16T10:46:35Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "U6e5YCyaB90",
-   "title": "Wirken Heimgeräte wie Praxislaser? Laser-Mythen (4) #Shorts",
-   "published": "2026-11-16T10:46:31Z",
+   "id": "V-nj1mGzBIw",
+   "title": "Im Sommer nie lasern? Laser-Mythen im Check #Shorts",
+   "published": "2026-11-16T09:33:10Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
