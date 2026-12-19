@@ -2320,5 +2320,17 @@
   "query": "Bristol Beaufighter",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_karotte_mosquito",
+  "query": "de Havilland Mosquito aircraft",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_karotte_raf",
+  "query": "Royal Air Force night fighter 1941",
+  "kind": "photo",
+  "n": 10
  }
 ]
