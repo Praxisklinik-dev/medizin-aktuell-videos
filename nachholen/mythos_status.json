@@ -75,9 +75,11 @@
    "key": "mythos_alkohol_waermt",
    "de_id": 19599,
    "en_id": 19601,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": "2026-12-19T15:06:00Z"
+   "status": "erledigt",
+   "video_id": "Y-PePT6Ewq4",
+   "datum": "2026-12-19",
+   "publish_at": "2026-12-20T14:00:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_sonnencreme_winter",
