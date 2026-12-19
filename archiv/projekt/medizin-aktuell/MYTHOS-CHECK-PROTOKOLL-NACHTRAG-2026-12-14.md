@@ -1,0 +1,36 @@
+# Mythos-Check – Protokoll-Nachtrag 14.12.2026
+
+Ergänzt medizin-aktuell/MYTHOS-CHECK-PROTOKOLL.md (Hauptprotokoll sehr groß; wie am 12.12. nicht neu geschrieben, um keine Einträge beim Abschreiben zu verfälschen). Beim nächsten Lauf bitte die Zeilen aus NACHTRAG-2026-12-12 und diesem Nachtrag in die Haupttabelle übernehmen und bei der Wiederholungsprüfung berücksichtigen. (13.12. = Sonntag, kein Lauf.)
+
+## Tabellenzeile (Geprüfte Mythen)
+
+| Datum | Mythos | Urteil | DE-ID | EN-ID | Status |
+|---|---|---|---|---|---|
+| 14.12.2026 | Fieber muss man immer (sofort) senken (Fieberphobie, „ab 38,5/39 Grad Zäpfchen“, Fiebersaft gegen Fieberkrämpfe, Wadenwickel) | falsch („Stimmt nicht“) | 25279 | 25281 | veröffentlicht · Video: PRODUZIERT (52,1 s), UPLOAD OFFEN – Repo-Push verweigert (key mythos_fieber_senken, geplant war 14.12. 20:45 Berliner Zeit); Einbettung offen |
+
+Ältere offene Einträge (10 % Gehirn als erster offener Eintrag, alle weiteren „UPLOAD OFFEN“ seit 23.11., inkl. Schlaf im Alter 12.12.): am 14.12. erneut nicht nachholbar (Push verweigert), Einbettungen weiter offen.
+
+## URLs 14.12.2026
+- DE: https://medizin-aktuell.eu/mythos-check-fieber-senken/ (Kategorien 1 + Pharma 32, Schlagwort 1182, Titelbild 25278 – eigene abstrakte Grafik: Fieberthermometer mit mittlerem Stand, grünes Schutzschild mit Haken, Herz, Wassertropfen; keine Personen, kein Text, keine fremden Bildrechte; kein Fieber-Motiv in der Mediathek; per Base64 hochgeladen, ca. 7 KB WebP 960×540, SHA-256 geprüft; Fokus „Fieber senken“; Rank-Math-Titel „Fieber senken – immer nötig? Mythos-Check | Medizin Aktuell“)
+- EN: https://medizin-aktuell.eu/en/myth-check-bring-down-fever/ (Kategorien 731 + Pharma 762, Titelbild 25278, Fokus „should you bring down a fever“, ma_translation_of=25279)
+- Beide mit wp_verify_rendered_page geprüft: Status 200, ma-verdict (DE) bzw. ma-faq (EN) gerendert. Bausteine: Kurz gesagt, Auf einen Blick (ma-kasten), Wann zum Arzt? (ma-warn, inkl. 112/116 117), FAQ (4). Interne Links: Lexikon Fieber (/?p=6946 bzw. EN /?p=6951), Antibiotika- und Hühnersuppen-Mythos-Check (DE/EN).
+- Quellen (am 14.12.2026 abgerufen): DGKJ S3-Leitlinie Fiebermanagement bei Kindern und Jugendlichen, AWMF 027-074, 2025 (PDF; Empf. 4.2.1.1/4.2.1.2/5.6.1.1: keine Indikation, Fieber wegen der Temperaturhöhe zu senken; Antipyretika nur bei Beeinträchtigung/Schmerz, nur solange nötig; 5.4.1.1: verhindern keine Fieberkrämpfe; Wadenwickel körperwarm, nur bei warmen Händen/Füßen; Fieber ≥ 38,5 °C, < 3 Monate ≥ 38,0 °C; 15 Fachgesellschaften/Berufsverbände + DSAI), Niehues T et al., Dtsch Arztebl Int 2026;123:226–230 (Fieber protektiv, selbstlimitierend; Antipyretika-Ansprechen korreliert nicht mit Schwere; Abwaschen senkt 0,55–0,75 °C), aponet 11.09.2025 (DGKJ-Elternleitlinie; Warnzeichen: Bewusstseinsstörung, nicht wegdrückbare Hauteinblutungen, Luftnot, > 12 h kein Urin, Fieber > 3 Tage, < 3 Monate ab 38 °C, große Besorgnis), Deutsches Ärzteblatt 04.08.2025, NICE NG143 Empf. 1.6 (keine Antipyretika allein zur Temperatursenkung; verhindern keine Fieberkrämpfe; tepid sponging nicht empfohlen; nicht beide gleichzeitig), AAP Clinical Report Sullivan & Farrar, Pediatrics 2011;127:580–587 via AFP 2012;85(5):518–519 (kein Beleg, dass Senken Morbidität/Mortalität senkt; Schaden > 40 °C nicht bewiesen; Komfort als Ziel; bis zur Hälfte der Eltern dosiert falsch), Cochrane CD003031 Offringa et al. 2021 (32 Studien, 4.431 Kinder; Antipyretika ohne Nutzen gegen Rezidive; ca. 1 von 30 Kindern < 6 J.; ca. 1/3 Rezidiv), Schmitt, Am J Dis Child 1980;134(2):176–181 (81 Eltern; 52 % glaubten an neurologische Schäden ≤ 40 °C; 85 % Antipyretikum < 38,9 °C; Begriff „fever phobia“), Crocetti et al., Pediatrics 2001 via qxmd (340 Betreuungspersonen; 91 % schädlich, 21 % Hirnschaden, 14 % Tod), NHS „High temperature (fever) in adults“ (geprüft 19.10.2026; Ruhe, Flüssigkeit, Paracetamol/Ibuprofen bei Unwohlsein).
+- Hinweis: Autoren-Initialen von Crocetti nicht geprüft → „Crocetti et al.“. apotheken.de-Aussage „Fiebersenken verlängert die Krankheit/stört die Heilung“ nicht primär belegt → nicht verwendet. Keine Dosisangaben im Text (nur „nach Körpergewicht und Beipackzettel“). DE-Text ca. 950 Wörter inkl. Kasten, Wann-zum-Arzt und FAQ (Fließtext unter 900).
+
+## Hinweis Video 14.12.2026
+Unverändert – Klonen (git clone --depth 1, diesmal ca. 1 Min.) möglich, git push: „Praxisklinik-dev/medizin-aktuell-videos is not in this session's authorized repository set … a run cannot add repositories“. upload/state.json enthält keinen der Mythos-Keys → keine Einbettung möglich. Kein Nachholen (10 % Gehirn bleibt erster offener Eintrag), Einbettungen offen. Video lokal produziert, queue- und social-Eintrag nur lokal committet (6324002, nicht gepusht), an Dr. Atalay im Chat gesendet. Keine Speicherabbrüche (TRIES=2). Alle Szenen ≥ 0,93 (s2 und s4 im 2. Versuch neu gesampelt, bester Versuch genommen). Renderer: check-Karte mit \"bad\": true (rotes X) erneut lokal in render_v3/short.html eingebaut. Keine LEX-Ergänzungen.
+
+## Short-Skript 14.12.2026 – Muss man Fieber immer senken? – VIDEO PRODUZIERT, UPLOAD OFFEN (key mythos_fieber_senken)
+
+DE-ID 25279 / EN-ID 25281. Titelbild 25278. Video 52,1 s (Stimme v5, Stil v3; Scores s1 1,0 / s2 1,0 / s3 1,0 / s4 0,947 / s5 1,0 / s6 0,936), an Dr. Atalay im Chat gesendet. Geplant war YouTube 14.12. 20:45 Berliner Zeit (19:45Z), Social 20:15Z. Fotos aus vorhandenen Ordnern: antib_fieber 03 (Alabama Extension, CC0), antib_fieber 06 (ajay_suresh, CC BY 2.0); Szenen 2, 3, 5, 6 eigene Grafiken (Medizin Aktuell; nur lokal assets/mythos_fieber_grafik/01–04.jpg – beim Nachholen neu erstellen). Fertiges Paket: medizin-aktuell/mythos-shorts/paket_mythos_fieber_senken.json – beim Nachholen Stimme neu erzeugen, rendern, publish_at neu setzen.
+
+**DE (Sprechtext, 6 Szenen)**
+Stimmt es, dass man Fieber immer sofort senken muss?
+Unser Urteil: Stimmt nicht. Fieber ist meist eine sinnvolle Abwehrreaktion des Körpers und klingt von selbst wieder ab.
+Die neue deutsche Leitlinie zu Fieber bei Kindern sagt: Ein Fiebermittel nicht nur wegen der Temperatur geben, sondern wenn das Kind leidet oder Schmerzen hat.
+Auch Fieberkrämpfe lassen sich so nicht verhindern. Das zeigt eine Übersicht von 32 Studien mit über 4.000 Kindern.
+Wichtig: Babys unter drei Monaten mit Fieber gehören immer zum Arzt. Ebenso Fieber über drei Tage oder ein Kind, das schwer krank wirkt.
+Achten Sie also mehr auf das Befinden als auf das Thermometer, und bieten Sie viel zu trinken an. Mehr dazu auf medizin-aktuell.eu.
+
+**EN (Transcript)**
+Is it true that you always have to bring a fever down straight away? Our verdict: false. Fever is usually a useful defence reaction of the body and settles on its own. The new German guideline on fever in children says: don't give a fever medicine just because of the temperature, but when the child is suffering or in pain. Febrile seizures can't be prevented this way either. That's shown by a review of 32 studies with more than 4,000 children. Important: babies under three months with a fever should always see a doctor. The same goes for a fever lasting more than three days or a child who seems seriously ill. So pay more attention to how the person is doing than to the thermometer, and offer plenty to drink. More at medizin-aktuell.eu.
