@@ -1,0 +1,96 @@
+{
+ "query": "acne skin",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Acne_vulgaris_on_a_very_oily_skin.jpg/1920px-Acne_vulgaris_on_a_very_oily_skin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Roshu Bangal",
+   "source": "https://commons.wikimedia.org/wiki/File:Acne_vulgaris_on_a_very_oily_skin.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Acne_vulgaris_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "George Henry Fox",
+   "source": "https://commons.wikimedia.org/wiki/File:Acne_vulgaris_1.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Comedo_acne_0001.jpg/1920px-Comedo_acne_0001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "George Henry Fox. Internet Archive Book Images",
+   "source": "https://commons.wikimedia.org/wiki/File:Comedo_acne_0001.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Blausen_0811_SkinPores.es.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "BruceBlaus. When using this image in external sources it can be cited as:\n\nBlausen.com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436.",
+   "source": "https://commons.wikimedia.org/wiki/File:Blausen_0811_SkinPores.es.png",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Illustration_of_acne_zones_on_a_blonde_woman%27s_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Click2pharmacy.co.uk Images",
+   "source": "https://commons.wikimedia.org/wiki/File:Illustration_of_acne_zones_on_a_blonde_woman%27s_face.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Illustration_of_acne_zones_on_a_black_woman%E2%80%99s_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Click2pharmacy.co.uk Images",
+   "source": "https://commons.wikimedia.org/wiki/File:Illustration_of_acne_zones_on_a_black_woman%E2%80%99s_face.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Acne_zones_and_breakout_areas_on_a_man%E2%80%99s_face.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Click2pharmacy.co.uk Images",
+   "source": "https://commons.wikimedia.org/wiki/File:Acne_zones_and_breakout_areas_on_a_man%E2%80%99s_face.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Blausen_0811_SkinPores.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "BruceBlaus. When using this image in external sources it can be cited as:\n\nBlausen.com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436.",
+   "source": "https://commons.wikimedia.org/wiki/File:Blausen_0811_SkinPores.png",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Tips_and_advice_for_treating_acne.png/1920px-Tips_and_advice_for_treating_acne.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Click2pharmacy.co.uk Images",
+   "source": "https://commons.wikimedia.org/wiki/File:Tips_and_advice_for_treating_acne.png",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Orange-Skin-Effected_by_Acne.JPG/1920px-Orange-Skin-Effected_by_Acne.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "PersianDutchNetwork",
+   "source": "https://commons.wikimedia.org/wiki/File:Orange-Skin-Effected_by_Acne.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}

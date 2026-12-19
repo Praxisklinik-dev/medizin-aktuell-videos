@@ -1,0 +1,96 @@
+{
+ "query": "chocolate bar",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/2023_Baton_Danusia_Klasyczna.jpg/1920px-2023_Baton_Danusia_Klasyczna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "photo: Jacek Halicki, design and trademarks: anonymous employees of Wawel S.A.",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_Baton_Danusia_Klasyczna.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2023_Baton_kokosowy_Knoppers_%282%29.jpg/1920px-2023_Baton_kokosowy_Knoppers_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jacek Halicki",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_Baton_kokosowy_Knoppers_(2).jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Green_and_Black%27s_dark_chocolate_bar_2.jpg/1920px-Green_and_Black%27s_dark_chocolate_bar_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Mx. Granger",
+   "source": "https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_2.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2023_Baton_Danusia_Kokosowa.jpg/1920px-2023_Baton_Danusia_Kokosowa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "photo: Jacek Halicki, design and trademarks: anonymous employees of Wawel S.A.",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_Baton_Danusia_Kokosowa.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Milky-Way-Simply-Caramel-Split.jpg/1920px-Milky-Way-Simply-Caramel-Split.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Evan-Amos",
+   "source": "https://commons.wikimedia.org/wiki/File:Milky-Way-Simply-Caramel-Split.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Green_and_Black%27s_dark_chocolate_bar_1.jpg/1920px-Green_and_Black%27s_dark_chocolate_bar_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Mx. Granger",
+   "source": "https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_1.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Milky_Way_Opened.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Scott Ehardt",
+   "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_Opened.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Manam_Chocolate_bar_PJ.jpg/1920px-Manam_Chocolate_bar_PJ.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "PJeganathan",
+   "source": "https://commons.wikimedia.org/wiki/File:Manam_Chocolate_bar_PJ.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Feastables_Milk_Chocolate_Bar.png/1920px-Feastables_Milk_Chocolate_Bar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "\"greenzig\"",
+   "source": "https://commons.wikimedia.org/wiki/File:Feastables_Milk_Chocolate_Bar.png",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/1919_Morinaga_chocolate_advertisement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Morinaga",
+   "source": "https://commons.wikimedia.org/wiki/File:1919_Morinaga_chocolate_advertisement.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}

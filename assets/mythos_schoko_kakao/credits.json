@@ -1,0 +1,96 @@
+{
+ "query": "cocoa powder",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cocoa_powder.jpg/1920px-Cocoa_powder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "blair",
+   "source": "https://commons.wikimedia.org/wiki/File:Cocoa_powder.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Dutch_process_and_natural_cocoa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "F_A",
+   "source": "https://commons.wikimedia.org/wiki/File:Dutch_process_and_natural_cocoa.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Cocoa_Powder_and_Chocolate_on_Marble_Background.jpg/1920px-Cocoa_Powder_and_Chocolate_on_Marble_Background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "formulatehealth",
+   "source": "https://commons.wikimedia.org/wiki/File:Cocoa_Powder_and_Chocolate_on_Marble_Background.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Cocoa-powder-1883108.jpg/1920px-Cocoa-powder-1883108.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "thecakeschool",
+   "source": "https://commons.wikimedia.org/wiki/File:Cocoa-powder-1883108.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cocoa_Spelled_Out_in_Cocoa_Powder.jpg/1920px-Cocoa_Spelled_Out_in_Cocoa_Powder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "formulatehealth",
+   "source": "https://commons.wikimedia.org/wiki/File:Cocoa_Spelled_Out_in_Cocoa_Powder.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cans_of_Bournville_Cocoa_powder_c.1910.jpg/1920px-Cans_of_Bournville_Cocoa_powder_c.1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Stephencdickson",
+   "source": "https://commons.wikimedia.org/wiki/File:Cans_of_Bournville_Cocoa_powder_c.1910.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Chocolate_powder_on_saucer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "User:Lcarsdata",
+   "source": "https://commons.wikimedia.org/wiki/File:Chocolate_powder_on_saucer.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cocoa_powder_in_hand_in_Altamira%2C_Dominican_Republic.jpg/1920px-Cocoa_powder_in_hand_in_Altamira%2C_Dominican_Republic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Yuet Man Lee",
+   "source": "https://commons.wikimedia.org/wiki/File:Cocoa_powder_in_hand_in_Altamira,_Dominican_Republic.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/1920s_or_1930s_Swedish_Marabou_250_gr_Ergo_cocoa_powder_tin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "R. Henrik Nilsson",
+   "source": "https://commons.wikimedia.org/wiki/File:1920s_or_1930s_Swedish_Marabou_250_gr_Ergo_cocoa_powder_tin.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Chocolate_and_cocoa.jpg/1920px-Chocolate_and_cocoa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Nikowsk",
+   "source": "https://commons.wikimedia.org/wiki/File:Chocolate_and_cocoa.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
