@@ -91,10 +91,12 @@
    "key": "mythos_kaffee_entwaessert",
    "de_id": 20058,
    "en_id": 20060,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": "2026-12-19T14:32:17Z",
-   "hinweis": "Stil v5 Musterlauf im Chat (19.12.) - nicht anfassen"
+   "status": "erledigt",
+   "video_id": "5rGNORaomZQ",
+   "datum": "2026-12-19",
+   "hinweis": "Stil v5 Muster",
+   "publish_at": "2026-12-19T18:15:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_10000_schritte",
