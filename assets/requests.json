@@ -2254,5 +2254,29 @@
   "query": "dermatologist examining skin",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_kaugummi",
+  "query": "chewing gum",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kaugummi_kauen",
+  "query": "chewing gum mouth",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kaugummi_bauch",
+  "query": "stomach abdomen anatomy",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kaugummi_kind",
+  "query": "toddler",
+  "kind": "photo",
+  "n": 10
  }
 ]
