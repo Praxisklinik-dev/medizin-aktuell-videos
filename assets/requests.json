@@ -2452,5 +2452,35 @@
   "query": "hot drink mug",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_alk_gluehwein2",
+  "query": "Glühwein",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_wein2",
+  "query": "wine glass",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_markt2",
+  "query": "Weihnachtsmarkt",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_frieren",
+  "query": "shivering cold",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_haut",
+  "query": "skin blood vessels",
+  "kind": "photo",
+  "n": 10
  }
 ]
