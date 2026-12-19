@@ -58,7 +58,8 @@
    "status": "in Arbeit",
    "video_id": null,
    "datum": null,
-   "seit": "2026-12-19T10:00:00Z"
+   "seit": "2026-12-19T10:00:00Z",
+   "publish_at": "2026-12-20T08:00:00Z"
   },
   {
    "key": "mythos_waermeverlust_kopf",
