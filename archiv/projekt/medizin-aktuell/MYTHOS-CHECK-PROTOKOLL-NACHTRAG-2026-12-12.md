@@ -1,0 +1,36 @@
+# Mythos-Check – Protokoll-Nachtrag 12.12.2026
+
+Ergänzt medizin-aktuell/MYTHOS-CHECK-PROTOKOLL.md (das Haupt-Protokoll ist sehr groß; dieser Lauf hat es nicht neu geschrieben, um keine Einträge beim Abschreiben zu verfälschen). Beim nächsten Lauf bitte die Tabellenzeile unten in die Haupttabelle übernehmen und das Thema bei der Wiederholungsprüfung berücksichtigen.
+
+## Tabellenzeile (Geprüfte Mythen)
+
+| Datum | Mythos | Urteil | DE-ID | EN-ID | Status |
+|---|---|---|---|---|---|
+| 12.12.2026 | Im Alter braucht man weniger Schlaf (Senioren, „ab 60 reichen 5–6 Stunden“, Frühaufwachen, Mittagsschlaf) | teilweise („Stimmt teilweise“) | 22841 | 22843 | veröffentlicht · Video: PRODUZIERT (51,7 s), UPLOAD OFFEN – Repo-Push verweigert (key mythos_schlaf_im_alter, geplant war 12.12. 20:45 Berliner Zeit); Einbettung offen |
+
+Ältere offene Einträge (10 % Gehirn als erster offener Eintrag, alle weiteren „UPLOAD OFFEN“ seit 23.11.): am 12.12. erneut nicht nachholbar (Push verweigert), Einbettungen weiter offen.
+
+## URLs 12.12.2026
+- DE: https://medizin-aktuell.eu/mythos-check-schlaf-im-alter/ (Kategorien 1 + Longevity 321, Schlagwort 1182, Titelbild 22840 – eigene abstrakte Grafik: Bett unter Mondsichel und Sternen, Wanduhr am frühen Morgen, aufgehende Sonne; keine Personen, kein Text, keine fremden Bildrechte; kein Schlaf-Motiv in der Mediathek; per Base64 hochgeladen, ca. 7,5 KB WebP 960×540, Prüfsumme geprüft; Fokus „Schlaf im Alter“)
+- EN: https://medizin-aktuell.eu/en/myth-check-older-people-less-sleep/ (Kategorien 731 + Longevity 754, Titelbild 22840, Fokus „do older people need less sleep“, ma_translation_of=22841)
+- Beide mit wp_verify_rendered_page geprüft: Status 200, ma-verdict (DE) bzw. ma-faq (EN) gerendert. Baustein „Wann zum Arzt?“ (ma-warn) eingefügt. Interne Links: Kaffee- und 10.000-Schritte-Mythos-Check (DE/EN).
+- Quellen (am 12.12.2026 abgerufen): Hirshkowitz M et al., Sleep Health 2015;1(1):40–43 via PubMed 29073412 (18-köpfiges Gremium; Erwachsene 7–9 h, ältere Erwachsene 7–8 h), NSF-Bericht „Promoting Healthy Sleep for Older Adults“ 2022 (PDF; „Need for sleep does not decrease with age“; schlechter Schlaf keine zwangsläufige Alternsfolge; 45–60 Min. helles Außenlicht), Dijk DJ, Groeger JA, Stanley N, Deacon S, Sleep 2010;33(2):211–223 via PMC2817908 + AASM-Pressemitteilung 01.02.2010 (110 Gesunde: 44 × 20–30 J., 35 × 40–55 J., 31 × 66–83 J.; Schlafdauer 433,5/409,9/390,4 Min.; Tiefschlaf 118,4/85,3/84,2 Min.; Wachzeit nach Einschlafen 21/49,9/70,7 Min.; MSLT 8,7/11,7/14,2 Min.; „may reflect a lessening in homeostatic sleep requirement“; Ursache ungeklärt), Spektrum.de 01.02.2010 (Zusammenfassung, „rund 40 Minuten“ – nicht verlinkt), Mander BA, Winer JR, Walker MP, Neuron 2017;94(1):19–36 via PubMed 28384471 + EurekAlert 05.04.2017 (Gegenposition: kein geringerer Bedarf, sondern verminderte Fähigkeit; Tiefschlafrückgang ab Mitte 30; Schlafmittel sedieren), BARMER Presse-Newsletter (Dr. Ursula Marschall, Stand 27.06.2025; nicht weniger Schlafbedarf, aber mehr Mühe), BARMER „Tipps für einen gesunden Schlaf im Alter“ (Stand 16.11.2026, Prüfung Dr. Hans-Günter Weeß; Frühtyp; Tagesmüdigkeit als Kriterium; Mittagsschlaf vor 14 Uhr, max. 30 Min.; Koffein 8–14 h; Schlafmittel → Sturzrisiko; Arzt bei ≥ 1 Monat oder Tagesbeeinträchtigung; Schlafapnoe, Restless Legs), gesund.bund.de „Schlafstörungen“ (Stand 04.04.2025; Frauen und Ältere am häufigsten; chronisch: > 3 Nächte/Woche über > 1 Monat; ca. ein Drittel mit Ein-/Durchschlafproblemen; KVT; Benzodiazepine nur begrenzt).
+- Hinweis: PubMed 15586779 (Ohayon et al. 2004, Metaanalyse) lieferte keinen Inhalt → nicht verwendet. apotheken.de-Angabe „ab 60 nur 5–6 Stunden“ widerspricht Fachgesellschaften und wurde nicht verwendet. Spektrum-Artikel nur als gespeicherte Kopie abrufbar → Zahlen aus AASM/PMC verwendet. Kategorie Longevity (statt Innere Medizin), da Schlaf/Altern. DE-Fließtext ca. 750 Wörter (mit Kasten, Wann-zum-Arzt, FAQ ca. 980).
+
+## Hinweis Video 12.12.2026
+Unverändert – Klonen (git clone --depth 1, ca. 6 Min.) möglich, git push: „Praxisklinik-dev/medizin-aktuell-videos is not in this session's authorized repository set … a run cannot add repositories“. upload/state.json enthält keinen der Mythos-Keys → keine Einbettung möglich. Kein Nachholen (10 % Gehirn bleibt erster offener Eintrag), Einbettungen offen. Video lokal produziert, queue- und social-Eintrag nur lokal committet (7eeb798, nicht gepusht), an Dr. Atalay im Chat gesendet. Keine Speicherabbrüche (TRIES=2). Umformuliert: s3 (erste Fassung „Jüngeren Erwachsenen raten sie …“ 0,77 → „Für jüngere Erwachsene sind es …“; Score 0,81 nur wegen Ziffern statt Zahlwörter, Erkennung wortgleich – akzeptiert), s4 („gesunde Ältere/Senioren“ unsauber, 0,83–0,88 → „gesunde Menschen über fünfundsechzig“, 0,91), s5 („Das alternde Gehirn“ als „dass altern der“ erkannt → „Das Gehirn bildet im Alter …“, 1,0). Keine LEX-Ergänzungen.
+
+## Short-Skript 12.12.2026 – Braucht man im Alter weniger Schlaf? – VIDEO PRODUZIERT, UPLOAD OFFEN (key mythos_schlaf_im_alter)
+
+DE-ID 22841 / EN-ID 22843. Titelbild 22840. Video 51,7 s (Stimme v5, Stil v3; Scores s1 1,0 / s2 1,0 / s3 0,81* / s4 0,91 / s5 1,0 / s6 0,86), an Dr. Atalay im Chat gesendet. Geplant war YouTube 12.12. 20:45 Berliner Zeit (19:45Z), Social 20:15Z. Fotos aus vorhandenen Ordnern: altern_denken 07 (Ane Marie Hansen, PD), patho_mikroskop 03 (City of Minneapolis Archives, CC BY 2.0), plasma_senioren 01 (Rhoda Baer, PD); Szenen 1, 2, 5 eigene Grafik (Medizin Aktuell; nur lokal assets/mythos_schlaf_alter_grafik/01.jpg – beim Nachholen neu erstellen, Vorlage = Titelbild 22840 hochkant). Fertiges Paket: medizin-aktuell/mythos-shorts/paket_mythos_schlaf_im_alter.json – beim Nachholen Stimme neu erzeugen, rendern, publish_at neu setzen.
+
+**DE (Sprechtext, 6 Szenen)**
+Stimmt es, dass man im Alter weniger Schlaf braucht?
+Unser Urteil: Stimmt teilweise. Ältere schlafen oft etwas kürzer und leichter. Ihr Bedarf sinkt aber kaum.
+Die amerikanische Schlafstiftung empfiehlt ab 65 Jahren sieben bis acht Stunden pro Nacht. Für jüngere Erwachsene sind es sieben bis neun.
+In einer Studie schliefen gesunde Menschen über fünfundsechzig gut vierzig Minuten kürzer als junge Erwachsene. Tagsüber waren sie aber sogar weniger müde.
+Andere Forschende sehen es anders: Das Gehirn bildet im Alter weniger Tiefschlaf, obwohl es ihn bräuchte. Die Frage ist noch offen.
+Achten Sie auf Tageslicht und feste Schlafzeiten. Sind Sie tagsüber ständig müde, lassen Sie das ärztlich abklären. Mehr dazu auf medizin-aktuell.eu.
+
+**EN (Transcript)**
+Is it true that you need less sleep as you get older? Our verdict: partly true. Older people often sleep a little shorter and more lightly. But their need for sleep barely falls. The American sleep foundation recommends seven to eight hours a night from age 65. For younger adults, it's seven to nine. In one study, healthy people over sixty-five slept just over forty minutes less than young adults. Yet during the day they were even less sleepy. Other researchers see it differently: with age, the brain produces less deep sleep, even though it would need it. The question is still open. Make sure you get daylight and keep regular sleep times. If you're constantly tired during the day, have it checked by a doctor. More at medizin-aktuell.eu.
