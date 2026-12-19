@@ -65,11 +65,11 @@
    "key": "mythos_waermeverlust_kopf",
    "de_id": 19177,
    "en_id": 19179,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": null,
-   "seit": "2026-12-19T12:04:45Z",
-   "publish_at": "2026-12-20T11:00:00Z"
+   "status": "erledigt",
+   "video_id": "YMNMXk_mJ3A",
+   "datum": "2026-12-19",
+   "publish_at": "2026-12-20T11:00:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_alkohol_waermt",
