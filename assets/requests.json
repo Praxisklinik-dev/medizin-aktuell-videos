@@ -2368,5 +2368,41 @@
   "query": "people walking snow winter city",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_kopf_beanie",
+  "query": "beanie hat",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_thermogramm",
+  "query": "thermogram",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_eisbaden",
+  "query": "ice swimming",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_thermo2",
+  "query": "thermometer winter",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_muetze2",
+  "query": "woman winter hat",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_handschuhe",
+  "query": "winter gloves",
+  "kind": "photo",
+  "n": 10
  }
 ]
