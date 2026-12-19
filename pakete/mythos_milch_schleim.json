@@ -1,0 +1,147 @@
+{
+ "upload": {
+  "key": "mythos_milch_schleim",
+  "publish_at": "2026-12-19T19:45:00Z",
+  "video_file": "shorts/mythos_milch_schleim.mp4",
+  "title": "Mythos-Check: Macht Milch verschleimt? #Shorts",
+  "description": "Macht Milch bei einer Erkältung verschleimt? Unser Urteil: Stimmt nicht. In einer Studie wurden 60 gesunde Erwachsene gezielt mit einem Schnupfenvirus (Rhinovirus Typ 2) angesteckt; über zehn Tage wurde das Nasensekret durch Wiegen der Taschentücher gemessen. Ergebnis: kein statistisch belegbarer Zusammenhang zwischen Milchkonsum und Sekretmenge. Wer an den Mythos glaubte, beschrieb mehr Beschwerden, bildete aber nicht mehr Sekret. Das „schleimige“ Gefühl entsteht, weil sich Milch kurz als Film auf Zunge und Rachen legt. Bei einer echten Kuhmilchallergie gelten andere Regeln.\n\nDen ganzen Beitrag mit allen Quellen: https://medizin-aktuell.eu/mythos-check-milch-schleim/\n\nQuellen:\n- Pinnock CB et al.: Relationship between milk intake and mucus production in adult volunteers challenged with rhinovirus-2. Am Rev Respir Dis 1990;141(2):352-356. https://pubmed.ncbi.nlm.nih.gov/2154152/\n- Arney WK, Pinnock CB: The milk mucus belief. Appetite 1993;20(1):53-60. https://pubmed.ncbi.nlm.nih.gov/8452377/\n- Pharmazeutische Zeitung, 06.09.2018, zu Balfour-Lynn IM, Arch Dis Child 2018. https://www.pharmazeutische-zeitung.de/2018-09/mythos-widerlegt-milch-erzeugt-kein-schleimproblem\n\nFotos: Peggy Greb, USDA ARS (Public Domain); Mario Calvo (CC0); U.S. Department of Agriculture (CC BY 2.0); Sylwia Bartyzel (CC0); Tim Wright (CC0); Ryan Pouncy (CC0) – via Wikimedia Commons.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass Milch bei einer Erkältung verschleimt? Unser Urteil: Stimmt nicht. Milch bildet keinen zusätzlichen Schleim in Nase oder Bronchien. In einer Studie wurden sechzig Erwachsene gezielt mit einem Schnupfenvirus angesteckt. Wer mehr Milch trank, hatte trotzdem nicht mehr Nasensekret. Dafür wurden sogar die benutzten Taschentücher gewogen. Wer an den Mythos glaubte, fühlte sich verstopfter, bildete aber nicht mehr Schleim. Das schleimige Gefühl kommt von der Milch selbst. Sie legt sich kurz wie ein Film auf Zunge und Rachen. Wer Milch verträgt, darf sie also auch bei Erkältung trinken. Nur bei einer echten Milchallergie gilt etwas anderes. Mehr dazu auf medizin-aktuell.eu.\n\n— ENGLISH —\nMyth check: Does milk cause mucus?\n\nOur verdict: false. In a study, 60 healthy adults were deliberately infected with a cold virus (rhinovirus type 2); nasal secretions were measured over ten days by weighing used tissues. Result: no statistically significant link between milk intake and the amount of secretion. People who believed the myth reported more symptoms but did not produce more secretion. The mucusy feeling comes from milk briefly coating the tongue and throat. A genuine cow's milk allergy is a different matter.\n\nFull article in English with all sources: https://medizin-aktuell.eu/en/myth-check-milk-mucus/\nGeneral information, not a substitute for medical advice. Graphics and music were created with digital assistance. Voice: AI replica of Dr. Görkem Atalay, authorised.\n\nTranscript:\nIs it true that milk makes you more mucusy when you have a cold? Our verdict: false. Milk does not create extra mucus in the nose or airways. In one study, sixty adults were deliberately infected with a cold virus. Those who drank more milk still did not produce more nasal secretion. The researchers even weighed the used tissues. People who believed the myth felt more congested, but did not produce more mucus. The mucusy feeling comes from the milk itself. It briefly coats the tongue and throat like a film. So if you tolerate milk, you can keep drinking it when you have a cold. Only a genuine milk allergy is a different matter. More at medizin-aktuell.eu."
+ },
+ "social": {
+  "key": "s_mythos_milch_schleim",
+  "publish_at": "2026-12-19T20:15:00Z",
+  "fb_message": "Mythos-Check: Macht Milch bei einer Erkältung verschleimt? Unser Urteil: Stimmt nicht. In einer Studie hing die Menge des Nasensekrets nicht davon ab, wie viel Milch Erkältete tranken – das „schleimige“ Gefühl ist nur ein kurzer Film im Rachen.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nGanzer Beitrag mit Quellen:",
+  "link": "https://medizin-aktuell.eu/mythos-check-milch-schleim/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_milch_schleim.mp4",
+  "ig_caption": "Mythos-Check: Macht Milch verschleimt? Unser Urteil: Stimmt nicht. Milch bildet keinen zusätzlichen Schleim – wer sie verträgt, darf sie auch bei Erkältung trinken. Ganzer Beitrag mit Quellen: Link in Bio.\n\n#MythosCheck #Milch #Erkältung #Gesundheit #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Stimmt es, dass Milch bei einer Erkältung verschleimt?"
+  },
+  {
+   "id": "s2",
+   "text": "Unser Urteil: Stimmt nicht. Milch bildet keinen zusätzlichen Schleim in Nase oder Bronchien."
+  },
+  {
+   "id": "s3",
+   "text": "In einer Studie wurden sechzig Erwachsene gezielt mit einem Schnupfenvirus angesteckt. Wer mehr Milch trank, hatte trotzdem nicht mehr Nasensekret."
+  },
+  {
+   "id": "s4",
+   "text": "Dafür wurden sogar die benutzten Taschentücher gewogen. Wer an den Mythos glaubte, fühlte sich verstopfter, bildete aber nicht mehr Schleim."
+  },
+  {
+   "id": "s5",
+   "text": "Das schleimige Gefühl kommt von der Milch selbst. Sie legt sich kurz wie ein Film auf Zunge und Rachen."
+  },
+  {
+   "id": "s6",
+   "text": "Wer Milch verträgt, darf sie also auch bei Erkältung trinken. Nur bei einer echten Milchallergie gilt etwas anderes. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data": {
+  "seed": 11,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_milch3_usda/11.jpg",
+    "pan": -1,
+    "kicker": "Mythos-Check · Ernährung",
+    "title": [
+     {
+      "t": "Macht"
+     },
+     {
+      "t": "Milch",
+      "hl": true
+     },
+     {
+      "t": "verschleimt?"
+     }
+    ],
+    "credit": "Peggy Greb, USDA ARS, Public Domain",
+    "audio": "/home/claude/work/voice/out_s1/s1.wav",
+    "text": "Stimmt es, dass Milch bei einer Erkältung verschleimt?"
+   },
+   {
+    "id": "s2",
+    "vis": "verdict",
+    "verdict": "no",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_milch3_unsplash/04.jpg",
+    "blur": true,
+    "pan": 1,
+    "note": "Kein zusätzlicher Schleim in Nase oder Bronchien",
+    "credit": "Mario Calvo, CC0",
+    "audio": "/home/claude/work/voice/out_s2/s2.wav",
+    "text": "Unser Urteil: Stimmt nicht. Milch bildet keinen zusätzlichen Schleim in Nase oder Bronchien."
+   },
+   {
+    "id": "s3",
+    "vis": "cups",
+    "icon": "glass",
+    "n": 5,
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_milch3_usda/05.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "60",
+    "lab": "Erwachsene, gezielt mit Schnupfenvirus angesteckt",
+    "note": "Mehr Milch = <b style=\"color:#5EE0A8\">nicht</b> mehr Nasensekret",
+    "src": "Pinnock et al., Am Rev Respir Dis 1990",
+    "credit": "U.S. Department of Agriculture, CC BY 2.0",
+    "audio": "/home/claude/work/voice/out_s3/s3.wav",
+    "text": "In einer Studie wurden sechzig Erwachsene gezielt mit einem Schnupfenvirus angesteckt. Wer mehr Milch trank, hatte trotzdem nicht mehr Nasensekret."
+   },
+   {
+    "id": "s4",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_milch3_unsplash/07.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "Gewogen",
+    "chip": "Objektiv gemessen",
+    "lab": "die benutzten Taschentücher",
+    "card2": "Mythos-Gläubige: mehr Beschwerden, <b style=\"color:#5EE0A8\">nicht mehr Schleim</b>",
+    "src": "Pinnock et al. 1990",
+    "credit": "Sylwia Bartyzel, CC0",
+    "audio": "/home/claude/work/voice/out_s4/s4.wav",
+    "text": "Dafür wurden sogar die benutzten Taschentücher gewogen. Wer an den Mythos glaubte, fühlte sich verstopfter, bildete aber nicht mehr Schleim."
+   },
+   {
+    "id": "s5",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_milch3_unsplash/06.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "Ein Film",
+    "lab": "Milch legt sich kurz auf Zunge und Rachen",
+    "card2": "Ein Schluck Wasser spült ihn weg",
+    "src": "Balfour-Lynn, Arch Dis Child 2018",
+    "credit": "Tim Wright, CC0",
+    "audio": "/home/claude/work/voice/out_s5/s5.wav",
+    "text": "Das schleimige Gefühl kommt von der Milch selbst. Sie legt sich kurz wie ein Film auf Zunge und Rachen."
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_milch3_unsplash/01.jpg",
+    "pan": 1,
+    "items": [
+     "Milch darf bleiben",
+     "Bei Milchallergie meiden",
+     "Viel trinken, Ruhe gönnen"
+    ],
+    "credit": "Ryan Pouncy, CC0",
+    "audio": "/home/claude/work/voice/out_s6/s6.wav",
+    "text": "Wer Milch verträgt, darf sie also auch bei Erkältung trinken. Nur bei einer echten Milchallergie gilt etwas anderes. Mehr dazu auf medizin-aktuell.eu.",
+    "sub": "Wenn Sie Milch vertragen"
+   }
+  ]
+ },
+ "de_id": 31863,
+ "en_id": 31865,
+ "titelbild_media": 31877,
+ "en_transcript": "Is it true that milk makes you more mucusy when you have a cold? Our verdict: false. Milk does not create extra mucus in the nose or airways. In one study, sixty adults were deliberately infected with a cold virus. Those who drank more milk still did not produce more nasal secretion. The researchers even weighed the used tissues. People who believed the myth felt more congested, but did not produce more mucus. The mucusy feeling comes from the milk itself. It briefly coats the tongue and throat like a film. So if you tolerate milk, you can keep drinking it when you have a cold. Only a genuine milk allergy is a different matter. More at medizin-aktuell.eu."
+}
