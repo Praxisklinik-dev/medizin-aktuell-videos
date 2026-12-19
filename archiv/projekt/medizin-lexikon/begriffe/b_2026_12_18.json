@@ -1,0 +1,644 @@
+{
+ "lauf": 74,
+ "datum": "2026-12-18",
+ "begriffe": [
+  {
+   "de_slug": "nebenhodenentzundung",
+   "en": [
+    "e",
+    "epididymitis"
+   ],
+   "type": "MedicalCondition",
+   "ids": [
+    30597,
+    30605
+   ],
+   "url_de": "/medizin-lexikon/n/nebenhodenentzundung/",
+   "url_en": "/en/medical-encyclopedia/e/epididymitis/",
+   "bytes": [
+    12063,
+    11271
+   ],
+   "words": [
+    808,
+    852
+   ],
+   "title": [
+    "Nebenhodenentzündung (Epididymitis)",
+    "Epididymitis"
+   ],
+   "seo": {
+    "de": {
+     "title": "Nebenhodenentzündung: Symptome, Ursachen, Hilfe | Medizin Aktuell",
+     "description": "Nebenhodenentzündung (Epididymitis): Ursachen je nach Alter, typische Symptome, Abgrenzung zur Hodentorsion, Diagnose und Behandlung verständlich erklärt.",
+     "focus": "Nebenhodenentzündung"
+    },
+    "en": {
+     "title": "Epididymitis: Symptoms, Causes and Treatment | Medizin Aktuell",
+     "description": "Epididymitis explained: causes by age, typical symptoms, how it differs from testicular torsion, tests, antibiotic treatment and when to get urgent help.",
+     "focus": "epididymitis"
+    }
+   },
+   "faq_de": [
+    "Wie lange dauert eine Nebenhodenentzündung?",
+    "Ist eine Nebenhodenentzündung ansteckend?",
+    "Wie unterscheidet man Nebenhodenentzündung und Hodentorsion?",
+    "Kann eine Nebenhodenentzündung unfruchtbar machen?",
+    "Geht eine Nebenhodenentzündung von allein weg?"
+   ],
+   "faq_en": [
+    "How long does epididymitis last?",
+    "Is epididymitis contagious?",
+    "How can you tell epididymitis from testicular torsion?",
+    "Can epididymitis cause infertility?",
+    "Will epididymitis go away on its own?"
+   ],
+   "related": [
+    "hodentorsion",
+    "orchitis",
+    "hodenschmerz",
+    "chlamydien",
+    "gonorrho",
+    "prostatitis"
+   ],
+   "sources": {
+    "de": [
+     "https://www.msdmanuals.com/de/heim/kurzinformationen-gesundheitsprobleme-von-männern/erkrankungen-des-penis-und-der-hoden/nebenhodenentzündung-und-nebenhoden-hoden-entzündung",
+     "https://www.gesundheit.gv.at/krankheiten/sexualorgane/maennliche-sexualorgane/hodenentzuendung.html",
+     "https://www.nhs.uk/conditions/epididymitis/",
+     "https://www.bashh.org/_userfiles/pages/files/resources/eo2020.pdf",
+     "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
+    ],
+    "en": [
+     "https://www.nhs.uk/conditions/epididymitis/",
+     "https://www.bashh.org/_userfiles/pages/files/resources/eo2020.pdf",
+     "https://www.bashh.org/resources/51/epididymoorchitis/plain",
+     "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm",
+     "https://www.msdmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/epididymitis"
+    ]
+   }
+  },
+  {
+   "de_slug": "hamatochezie",
+   "en": [
+    "h",
+    "haematochezia"
+   ],
+   "type": "MedicalSignOrSymptom",
+   "ids": [
+    30615,
+    30622
+   ],
+   "url_de": "/medizin-lexikon/h/hamatochezie/",
+   "url_en": "/en/medical-encyclopedia/h/haematochezia/",
+   "bytes": [
+    12086,
+    11396
+   ],
+   "words": [
+    835,
+    890
+   ],
+   "title": [
+    "Hämatochezie (Blut im Stuhl, hellrot)",
+    "Haematochezia (bright red blood in stool)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Blut im Stuhl (hellrot): Ursachen, Warnzeichen | Medizin Aktuell",
+     "description": "Hellrotes Blut im Stuhl (Hämatochezie): häufige und ernste Ursachen, Abgrenzung zu Teerstuhl, Untersuchungen, Darmkrebsfrüherkennung und Warnzeichen.",
+     "focus": "Blut im Stuhl"
+    },
+    "en": {
+     "title": "Blood in Poo (Bright Red): Causes, Warning Signs | Medizin Aktuell",
+     "description": "Bright red blood in poo (haematochezia): common and serious causes, how it differs from melaena, tests, bowel cancer screening and when to get urgent help.",
+     "focus": "blood in poo"
+    }
+   },
+   "faq_de": [
+    "Ist hellrotes Blut im Stuhl gefährlich?",
+    "Was ist der Unterschied zwischen Hämatochezie und Teerstuhl?",
+    "Kann Rote Bete wie Blut im Stuhl aussehen?",
+    "Wann muss man mit Blut im Stuhl in die Notaufnahme?",
+    "Ist Blut im Stuhl ein Zeichen für Darmkrebs?"
+   ],
+   "faq_en": [
+    "Is bright red blood in stool serious?",
+    "What is the difference between haematochezia and melaena?",
+    "Can beetroot look like blood in poo?",
+    "When should I go to A&amp;E with blood in my poo?",
+    "Is blood in stool a sign of bowel cancer?"
+   ],
+   "related": [
+    "teerstuhl",
+    "blut-im-stuhl",
+    "hamorrhoiden",
+    "analfissur",
+    "darmkrebs",
+    "koloskopie",
+    "divertikelblutung"
+   ],
+   "sources": {
+    "de": [
+     "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/gastrointestinale-blutung/gastrointestinale-blutung",
+     "https://gesund.bund.de/haemorrhoiden",
+     "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1248/",
+     "https://www.bundesgesundheitsministerium.de/themen/praevention/frueherkennung-vorsorge/fragen-zur-darmkrebs-vorsorge.html",
+     "https://www.nhs.uk/conditions/bleeding-from-the-bottom-rectal-bleeding"
+    ],
+    "en": [
+     "https://www.nhs.uk/conditions/bleeding-from-the-bottom-rectal-bleeding",
+     "https://msdmanuals.com/home/digestive-disorders/gastrointestinal-bleeding/gastrointestinal-bleeding",
+     "https://nice.org.uk/guidance/dg56/chapter/recommendations",
+     "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1248/",
+     "https://www.bundesgesundheitsministerium.de/themen/praevention/frueherkennung-vorsorge/fragen-zur-darmkrebs-vorsorge.html"
+    ]
+   }
+  },
+  {
+   "de_slug": "meteorismus",
+   "en": [
+    "b",
+    "bloating-meteorism"
+   ],
+   "type": "MedicalSignOrSymptom",
+   "ids": [
+    30601,
+    30610
+   ],
+   "url_de": "/medizin-lexikon/m/meteorismus/",
+   "url_en": "/en/medical-encyclopedia/b/bloating-meteorism/",
+   "bytes": [
+    12786,
+    11451
+   ],
+   "words": [
+    877,
+    879
+   ],
+   "title": [
+    "Meteorismus (Blähungen, Blähbauch)",
+    "Bloating (meteorism)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Blähungen (Meteorismus): Ursachen und was hilft | Medizin Aktuell",
+     "description": "Blähungen und Blähbauch: Wie Gase im Darm entstehen, welche Lebensmittel und Erkrankungen dahinterstecken, was hilft und wann Sie zum Arzt sollten.",
+     "focus": "Blähungen"
+    },
+    "en": {
+     "title": "Bloating (meteorism): causes and what helps | Medizin Aktuell",
+     "description": "Bloating explained: how gas builds up in the gut, which foods and conditions cause it, what helps day to day and when to see a doctor about symptoms.",
+     "focus": "bloating"
+    }
+   },
+   "faq_de": [
+    "Was hilft schnell gegen Blähungen?",
+    "Welche Lebensmittel verursachen Blähungen?",
+    "Wann sind Blähungen gefährlich?",
+    "Woher kommt ein Blähbauch am Abend?",
+    "Kann eine Unverträglichkeit hinter Blähungen stecken?"
+   ],
+   "faq_en": [
+    "How can I get rid of bloating fast?",
+    "What foods cause bloating?",
+    "When should I worry about bloating?",
+    "Why is my stomach bloated in the evening?",
+    "Can a food intolerance cause bloating?"
+   ],
+   "related": [
+    "reizdarmsyndrom",
+    "flatulenz",
+    "laktoseintoleranz",
+    "fruktoseintoleranz",
+    "zoliakie",
+    "h2-atemtest",
+    "fodmap-arme-ernahrung",
+    "obstipation"
+   ],
+   "sources": {
+    "de": [
+     "https://www.msdmanuals.com/de/heim/verdauungsstörungen/symptome-von-verdauungsstörungen/flatulenz",
+     "https://www.dgvs.de/leitlinien/unterer-gi-trakt/reizdarmsyndrom/?digital=1",
+     "https://www.gesundheitsinformation.de/reizdarmsyndrom.html",
+     "https://www.gesundheitsinformation.de/was-hilft-bei-reizdarm-und-was-nicht.html"
+    ],
+    "en": [
+     "https://www.nhs.uk/conditions/bloating/",
+     "https://www.nhs.uk/conditions/flatulence/",
+     "https://www.msdmanuals.com/home/digestive-disorders/symptoms-of-digestive-disorders/gas",
+     "https://www.dgvs.de/leitlinien/unterer-gi-trakt/reizdarmsyndrom/?digital=1"
+    ]
+   }
+  },
+  {
+   "de_slug": "mirtazapin",
+   "en": [
+    "m",
+    "mirtazapine"
+   ],
+   "type": "Drug",
+   "ids": [
+    30616,
+    30623
+   ],
+   "url_de": "/medizin-lexikon/m/mirtazapin/",
+   "url_en": "/en/medical-encyclopedia/m/mirtazapine/",
+   "bytes": [
+    12823,
+    11869
+   ],
+   "words": [
+    876,
+    894
+   ],
+   "title": [
+    "Mirtazapin (Antidepressivum)",
+    "Mirtazapine (antidepressant)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Mirtazapin: Wirkung, Nebenwirkungen, Absetzen | Medizin Aktuell",
+     "description": "Mirtazapin verständlich erklärt: wie das Antidepressivum wirkt, typische und seltene Nebenwirkungen, Wechselwirkungen, Schwangerschaft und Absetzen.",
+     "focus": "Mirtazapin"
+    },
+    "en": {
+     "title": "Mirtazapine: uses, side effects and stopping | Medizin Aktuell",
+     "description": "Mirtazapine explained: how this antidepressant works, common and rare side effects, interactions, pregnancy and why it should be stopped gradually.",
+     "focus": "mirtazapine"
+    }
+   },
+   "faq_de": [
+    "Macht Mirtazapin dick?",
+    "Wie schnell wirkt Mirtazapin?",
+    "Wird Mirtazapin als Schlafmittel eingesetzt?",
+    "Darf man unter Mirtazapin Alkohol trinken?",
+    "Wie setzt man Mirtazapin ab?"
+   ],
+   "faq_en": [
+    "Does mirtazapine make you gain weight?",
+    "How long does mirtazapine take to work?",
+    "Is mirtazapine used for sleep?",
+    "Can I drink alcohol on mirtazapine?",
+    "How do you come off mirtazapine?"
+   ],
+   "related": [
+    "depression",
+    "antidepressivum",
+    "selektive-serotonin-wiederaufnahmehemmer-ssri",
+    "serotoninsyndrom",
+    "agranulozytose",
+    "absetzphanomen",
+    "mao-hemmer"
+   ],
+   "sources": {
+    "de": [
+     "https://www.nvl-programm.de/medien/depression/pdf/09-depression-antidepressiva.pdf",
+     "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/mirtazapin",
+     "https://www.gesundheitsinformation.de/schlafstoerung-behandlung-mit-schlaf-und-beruhigungsmitteln.html",
+     "https://www.basg.gv.at/fileadmin/redakteure/07_Unternehmen/PV-Mustertexte/Mustertext_Mirtazapin.pdf",
+     "https://www.medicines.org.uk/emc/product/531/smpc"
+    ],
+    "en": [
+     "https://www.nhs.uk/medicines/mirtazapine/side-effects-of-mirtazapine",
+     "https://www.nhs.uk/medicines/mirtazapine/common-questions-about-mirtazapine/",
+     "https://medlineplus.gov/druginfo/meds/a697009.html",
+     "https://www.medicines.org.uk/emc/product/531/smpc",
+     "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/mirtazapin",
+     "https://www.gesundheitsinformation.de/schlafstoerung-behandlung-mit-schlaf-und-beruhigungsmitteln.html"
+    ]
+   }
+  },
+  {
+   "de_slug": "zyanose",
+   "en": [
+    "c",
+    "cyanosis"
+   ],
+   "type": "MedicalSignOrSymptom",
+   "ids": [
+    30596,
+    30604
+   ],
+   "url_de": "/medizin-lexikon/z/zyanose/",
+   "url_en": "/en/medical-encyclopedia/c/cyanosis/",
+   "bytes": [
+    12349,
+    11327
+   ],
+   "words": [
+    880,
+    888
+   ],
+   "title": [
+    "Zyanose (Blaufärbung von Haut und Lippen)",
+    "Cyanosis (blue skin and lips)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Zyanose (blaue Lippen): Ursachen, Warnzeichen | Medizin Aktuell",
+     "description": "Zyanose: Warum Lippen, Haut oder Finger blau werden, wie sich zentrale und periphere Zyanose unterscheiden und wann sofort der Notruf 112 nötig ist.",
+     "focus": "Zyanose"
+    },
+    "en": {
+     "title": "Cyanosis (blue lips and skin): causes, warning signs | Medizin Aktuell",
+     "description": "Cyanosis explained: why lips, skin or fingers turn blue or grey, central versus peripheral cyanosis, and when to call 112 or 999 for emergency help.",
+     "focus": "cyanosis"
+    }
+   },
+   "faq_de": [
+    "Sind blaue Lippen bei Kälte gefährlich?",
+    "Ist es normal, dass mein Baby blaue Hände und Füße hat?",
+    "Was ist der Unterschied zwischen zentraler und peripherer Zyanose?",
+    "Wie erkennt man Zyanose bei dunkler Haut?",
+    "Kann ein Pulsoxymeter eine Zyanose ausschließen?"
+   ],
+   "faq_en": [
+    "Are blue lips in the cold dangerous?",
+    "Is it normal for my newborn to have blue hands and feet?",
+    "How do you spot cyanosis on dark skin?",
+    "Can a pulse oximeter rule out cyanosis?"
+   ],
+   "related": [
+    "zentrale-zyanose",
+    "periphere-zyanose",
+    "akrozyanose",
+    "raynaud-syndrom",
+    "pulsoxymetrie",
+    "blutgasanalyse",
+    "methamoglobinamie",
+    "dyspnoe"
+   ],
+   "sources": {
+    "de": [
+     "https://www.msdmanuals.com/de/heim/lungen-und-atemwegserkrankungen/symptome-von-lungenerkrankungen/zyanose",
+     "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/erkrankungen-der-peripheren-arterien/akrozyanose",
+     "https://www.gesundheit.gv.at/lexikon/Z/lexikon-zyanose.html",
+     "https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/",
+     "https://medlineplus.gov/ency/article/003215.htm",
+     "https://www.fda.gov/news-events/fda-brief/fda-brief-fda-warns-about-limitations-and-accuracy-pulse-oximeters"
+    ],
+    "en": [
+     "https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/",
+     "https://medlineplus.gov/ency/article/003215.htm",
+     "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/cyanosis",
+     "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/erkrankungen-der-peripheren-arterien/akrozyanose",
+     "https://www.fda.gov/news-events/fda-brief/fda-brief-fda-warns-about-limitations-and-accuracy-pulse-oximeters",
+     "https://www.ncbi.nlm.nih.gov/books/NBK482247/"
+    ]
+   }
+  },
+  {
+   "de_slug": "retikulozyten",
+   "en": [
+    "r",
+    "reticulocytes"
+   ],
+   "type": "MedicalTest",
+   "ids": [
+    30613,
+    30621
+   ],
+   "url_de": "/medizin-lexikon/r/retikulozyten/",
+   "url_en": "/en/medical-encyclopedia/r/reticulocytes/",
+   "bytes": [
+    12567,
+    11711
+   ],
+   "words": [
+    860,
+    890
+   ],
+   "title": [
+    "Retikulozyten (junge rote Blutkörperchen)",
+    "Reticulocytes (young red blood cells)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Retikulozyten: Normalwerte, erhöht, erniedrigt | Medizin Aktuell",
+     "description": "Retikulozyten sind junge rote Blutkörperchen: was der Wert über die Blutbildung zeigt, welche Normalwerte gelten und was hohe oder niedrige Werte heißen.",
+     "focus": "Retikulozyten"
+    },
+    "en": {
+     "title": "Reticulocyte count: normal range, high and low | Medizin Aktuell",
+     "description": "Reticulocytes are young red blood cells. What the reticulocyte count shows about blood production, typical ranges, and what high or low results can mean.",
+     "focus": "reticulocyte count"
+    }
+   },
+   "faq_de": [
+    "Was bedeutet es, wenn die Retikulozyten erhöht sind?",
+    "Was bedeuten niedrige Retikulozyten?",
+    "Gehören Retikulozyten zum normalen Blutbild?",
+    "Warum steigen die Retikulozyten nach einer Eisentherapie?"
+   ],
+   "faq_en": [
+    "What does a high reticulocyte count mean?",
+    "What does a low reticulocyte count mean?",
+    "Is the reticulocyte count part of a full blood count?",
+    "Why do reticulocytes rise after iron treatment?"
+   ],
+   "related": [
+    "anamie",
+    "blutbild",
+    "hamoglobin",
+    "retikulozytenproduktionsindex",
+    "retikulozytose",
+    "hamolyse",
+    "ferritin",
+    "eisenmangelanamie"
+   ],
+   "sources": {
+    "de": [
+     "https://www.gesundheit.gv.at/labor/laborwerte/blutbild/retikulozyten",
+     "https://www.kbv.de/documents/praxis/patientenversorgung/labor/labordiagnostik-anaemie.pdf",
+     "https://www.msdmanuals.com/de/profi/hämatologie/anämien-durch-verminderte-erythropoese/übersicht-über-verminderte-erythropoese",
+     "https://medlineplus.gov/lab-tests/reticulocyte-count",
+     "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia"
+    ],
+    "en": [
+     "https://medlineplus.gov/lab-tests/reticulocyte-count",
+     "https://medlineplus.gov/ency/article/003637.htm",
+     "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia",
+     "https://www.gesundheit.gv.at/labor/laborwerte/blutbild/retikulozyten",
+     "https://www.kbv.de/documents/praxis/patientenversorgung/labor/labordiagnostik-anaemie.pdf"
+    ]
+   }
+  },
+  {
+   "de_slug": "unterkuhlung",
+   "en": [
+    "h",
+    "hypothermia"
+   ],
+   "type": "MedicalCondition",
+   "ids": [
+    30598,
+    30606
+   ],
+   "url_de": "/medizin-lexikon/u/unterkuhlung/",
+   "url_en": "/en/medical-encyclopedia/h/hypothermia/",
+   "bytes": [
+    12080,
+    11174
+   ],
+   "words": [
+    844,
+    889
+   ],
+   "title": [
+    "Unterkühlung (Hypothermie)",
+    "Hypothermia"
+   ],
+   "seo": {
+    "de": {
+     "title": "Unterkühlung (Hypothermie): Anzeichen, Erste Hilfe | Medizin Aktuell",
+     "description": "Unterkühlung: Ab wann man unterkühlt ist, welche Stadien es gibt, warum das Zittern aufhört und wie Erste Hilfe richtig geht – inklusive Bergungstod.",
+     "focus": "Unterkühlung"
+    },
+    "en": {
+     "title": "Hypothermia: Signs, Stages and First Aid | Medizin Aktuell",
+     "description": "Hypothermia explained: when body temperature is too low, the stages, why shivering stops, first aid dos and don'ts, and what rescue collapse means.",
+     "focus": "hypothermia"
+    }
+   },
+   "faq_de": [
+    "Ab wann ist man unterkühlt?",
+    "Warum hört das Zittern bei Unterkühlung auf?",
+    "Darf man einer unterkühlten Person etwas zu trinken geben?",
+    "Was ist der Bergungstod?"
+   ],
+   "faq_en": [
+    "What body temperature counts as hypothermia?",
+    "Why does shivering stop in hypothermia?",
+    "Can you give someone with hypothermia a hot drink?",
+    "What is rescue collapse?"
+   ],
+   "related": [
+    "erfrierung",
+    "ertrinken",
+    "reanimation",
+    "perioperative-hypothermie",
+    "hypothyreose",
+    "rettungsdecke",
+    "erste-hilfe"
+   ],
+   "sources": {
+    "de": [
+     "https://www.msdmanuals.com/de-de/heim/verletzungen-und-vergiftung/k%C3%A4ltesch%C3%A4den/unterk%C3%BChlung",
+     "https://www.msdmanuals.com/de-de/profi/verletzungen-vergiftungen/verletzungen-durch-k%C3%A4lte/hypothermie",
+     "https://www.msdmanuals.com/professional/injuries-poisoning/cold-injury/hypothermia",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC8190767",
+     "https://www.nhs.uk/conditions/hypothermia"
+    ],
+    "en": [
+     "https://www.nhs.uk/conditions/hypothermia",
+     "https://www.msdmanuals.com/professional/injuries-poisoning/cold-injury/hypothermia",
+     "https://www.aafp.org/pubs/afp/issues/2020/1101/p571.html",
+     "https://pubmed.ncbi.nlm.nih.gov/33773826/"
+    ]
+   }
+  },
+  {
+   "de_slug": "u-untersuchungen",
+   "en": [
+    "u",
+    "u-examinations-germany"
+   ],
+   "type": "MedicalProcedure",
+   "ids": [
+    30612,
+    30620
+   ],
+   "url_de": "/medizin-lexikon/u/u-untersuchungen/",
+   "url_en": "/en/medical-encyclopedia/u/u-examinations-germany/",
+   "bytes": [
+    13405,
+    12335
+   ],
+   "words": [
+    867,
+    878
+   ],
+   "title": [
+    "U-Untersuchungen (Kinder-Früherkennung U1–U9, J1)",
+    "U examinations (child health checks in Germany, U1–U9, J1)"
+   ],
+   "seo": {
+    "de": {
+     "title": "U-Untersuchungen U1–U9: Zeitraum, Ablauf, J1 | Medizin Aktuell",
+     "description": "U-Untersuchungen U1 bis U9 und J1: Wann sie fällig sind, was untersucht wird, Gelbes Heft, Pflicht je Bundesland und Warnzeichen, die nicht warten können.",
+     "focus": "U-Untersuchungen"
+    },
+    "en": {
+     "title": "U Examinations in Germany: U1–U9 Schedule, J1 | Medizin Aktuell",
+     "description": "U examinations in Germany explained: U1 to U9 and J1 time windows, what is checked, the yellow booklet, attendance rules and warning signs not to ignore.",
+     "focus": "U examinations Germany"
+    }
+   },
+   "faq_de": [
+    "Sind U-Untersuchungen Pflicht?",
+    "Was passiert, wenn man eine U-Untersuchung verpasst?",
+    "Wer bezahlt die U-Untersuchungen?",
+    "Was muss man zur U-Untersuchung mitbringen?",
+    "Wann ist die J1?"
+   ],
+   "faq_en": [
+    "Are U examinations compulsory in Germany?",
+    "What happens if you miss a U examination?",
+    "Who pays for U examinations?",
+    "What should I bring to a U examination?"
+   ],
+   "related": [
+    "j1-untersuchung",
+    "neugeborenenscreening",
+    "huftdysplasie",
+    "amblyopie",
+    "impfkalender",
+    "meilensteine-der-entwicklung",
+    "fruhforderung",
+    "padiatrie"
+   ],
+   "sources": {
+    "de": [
+     "https://www.g-ba.de/institution/themenschwerpunkte/frueherkennung/kinder/",
+     "https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/frueherkennungsuntersuchung-bei-kindern",
+     "https://gesund.bund.de/gesundheitsuntersuchungen-kinder-jugendliche",
+     "https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/die-untersuchungen-u1-bis-u9/",
+     "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/08-20/g-ba-beschliesst-neue-frueherkennungsuntersuchung-fuer-9-bis-10-jaehrige",
+     "https://gesund.bund.de/fieber-bei-kindern"
+    ],
+    "en": [
+     "https://gesund.bund.de/en/gesundheitsuntersuchungen-kinder-jugendliche",
+     "https://www.g-ba.de/institution/themenschwerpunkte/frueherkennung/kinder/",
+     "https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/frueherkennungsuntersuchung-bei-kindern",
+     "https://www.kindergesundheit-info.de/themen/frueherkennung-u1-u9-und-j1/untersuchungen-u1-bis-u9/die-untersuchungen-u1-bis-u9/",
+     "https://www.nhs.uk/baby/health/when-to-get-urgent-medical-help-for-babies-and-children-under-5/"
+    ]
+   }
+  }
+ ],
+ "ma_lex_more": {
+  "de": [
+   2859,
+   2877,
+   2869,
+   2869,
+   2837,
+   2862,
+   2832,
+   2832
+  ],
+  "en": [
+   5577,
+   5580,
+   5580,
+   5574,
+   5585,
+   5575,
+   5590,
+   5593
+  ],
+  "note": "EN-M 5585 und EN-C 5575 je 1x 502, per dry_run als gespeichert bestaetigt"
+ },
+ "hinweis": "Spec-Format und build.py wie Paket b_2026_12_17.json (Lauf 71); TODAY 2026-12-18. Inhalte per Dateireferenz (sha256:) vom Connector als Credential abgelehnt -> Upload inline ueber Subagenten."
+}

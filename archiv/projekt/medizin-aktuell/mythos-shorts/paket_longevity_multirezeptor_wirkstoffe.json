@@ -1,0 +1,185 @@
+{
+ "key": "longevity_multirezeptor_wirkstoffe",
+ "de_id": 31460,
+ "en_id": 31462,
+ "featured_media": 31459,
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Neue Abnehmspritzen wirken an bis zu drei Hormon-Rezeptoren gleichzeitig. Bremsen sie damit auch das Altern?"
+  },
+  {
+   "id": "s2",
+   "text": "Ein Dreifach-Wirkstoff senkte das Gewicht in einer großen Studie um durchschnittlich 28 Prozent. In den USA ist seit Mitte Dezember eine neue Kombination zugelassen."
+  },
+  {
+   "id": "s3",
+   "text": "Über das Gewicht hinaus ist belegt: Bei Herzpatienten senkte eine Abnehmspritze schwere Herz-Kreislauf-Ereignisse um 20 Prozent. Auch für die Nieren gibt es gute Daten."
+  },
+  {
+   "id": "s4",
+   "text": "Aber: Ob die Mittel das Altern selbst bremsen, ist beim Menschen nicht untersucht. Gegen Alzheimer half eine solche Spritze in zwei großen Studien nicht."
+  },
+  {
+   "id": "s5",
+   "text": "Dazu kommen Übelkeit und Muskelverlust. Nicht zugelassene Wirkstoffe aus dem Internet können gefälscht sein. Finger weg!"
+  },
+  {
+   "id": "s6",
+   "text": "Fazit: stark gegen Übergewicht und seine Folgen, aber kein Jungbrunnen. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 37,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/longevity_multirezeptor_grafik/01.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Longevity · Pharma",
+    "title": [
+     {
+      "t": "Mehrere"
+     },
+     {
+      "t": "Rezeptoren",
+      "hl": true
+     },
+     {
+      "t": "auf einmal"
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Neue Abnehmspritzen wirken an bis zu drei Hormon-Rezeptoren gleichzeitig. Bremsen sie damit auch das Altern?",
+    "audio": "/home/claude/short_multirezeptor/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/m2031_labor/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "count": 28,
+    "pre": "≈ ",
+    "suf": " %",
+    "lab": "weniger Gewicht mit Retatrutid (80 Wochen)",
+    "card2": "USA: CagriSema (Glemway) zugelassen 17.12.2026",
+    "src": "TRIUMPH-1 2026; FDA 2026",
+    "credit": "U.S. FDA, Public Domain",
+    "text": "Ein Dreifach-Wirkstoff senkte das Gewicht in einer großen Studie um durchschnittlich 28 Prozent. In den USA ist seit Mitte Dezember eine neue Kombination zugelassen.",
+    "audio": "/home/claude/short_multirezeptor/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/lpa_herz/01.jpg",
+    "blur": true,
+    "pan": -1,
+    "count": 20,
+    "pre": "− ",
+    "suf": " %",
+    "lab": "schwere Herz-Kreislauf-Ereignisse",
+    "card2": "Semaglutid, 17.604 Herzpatienten · Niere: FLOW",
+    "src": "SELECT, NEJM 2023",
+    "credit": "Ekko, Public Domain",
+    "text": "Über das Gewicht hinaus ist belegt: Bei Herzpatienten senkte eine Abnehmspritze schwere Herz-Kreislauf-Ereignisse um 20 Prozent. Auch für die Nieren gibt es gute Daten.",
+    "audio": "/home/claude/short_multirezeptor/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/altern_gehen/04.jpg",
+    "blur": true,
+    "pan": 1,
+    "kicker": "Und das Altern?",
+    "title": [
+     {
+      "t": "Beim Menschen"
+     },
+     {
+      "t": "nicht",
+      "hl": true
+     },
+     {
+      "t": "untersucht",
+      "hl": true
+     }
+    ],
+    "src": "EVOKE/EVOKE+ 2025",
+    "credit": "bluesbby, CC BY 2.0",
+    "text": "Aber: Ob die Mittel das Altern selbst bremsen, ist beim Menschen nicht untersucht. Gegen Alzheimer half eine solche Spritze in zwei großen Studien nicht.",
+    "audio": "/home/claude/short_multirezeptor/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/sema_labor/03.jpg",
+    "blur": true,
+    "pan": -1,
+    "kicker": "Vorsicht",
+    "title": [
+     {
+      "t": "Übelkeit,"
+     },
+     {
+      "t": "Muskelverlust,",
+      "hl": true
+     },
+     {
+      "t": "Fälschungen",
+      "hl": true
+     }
+    ],
+    "credit": "Frankincense Diala, CC0",
+    "text": "Dazu kommen Übelkeit und Muskelverlust. Nicht zugelassene Wirkstoffe aus dem Internet können gefälscht sein. Finger weg!",
+    "audio": "/home/claude/short_multirezeptor/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/longevity_multirezeptor_grafik/02.jpg",
+    "pan": 1,
+    "items": [
+     "Gewicht: stark",
+     "Herz & Niere: belegt",
+     "Leber: offen",
+     "Altern: unbelegt"
+    ],
+    "sub": "kein Jungbrunnen",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Fazit: stark gegen Übergewicht und seine Folgen, aber kein Jungbrunnen. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/short_multirezeptor/out_s6/s6.wav"
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "longevity_multirezeptor_wirkstoffe",
+  "publish_at": "2026-12-19T17:45:00Z",
+  "video_file": "shorts/longevity_multirezeptor_wirkstoffe.mp4",
+  "title": "Abnehmspritzen gegen das Altern? Was Multi-Rezeptor-Wirkstoffe können #Shorts",
+  "description": "Neue Abnehmspritzen wirken an mehreren Hormon-Rezeptoren gleichzeitig (GLP-1, GIP, Glukagon, Amylin). Retatrutid senkte das Gewicht in TRIUMPH-1 nach 80 Wochen um 28,3 % (12 mg; Placebo 2,2 %); CagriSema ist seit 17.12.2026 in den USA als Glemway zugelassen. Über das Gewicht hinaus belegt: Semaglutid senkte bei 17.604 Herzpatienten schwere Herz-Kreislauf-Ereignisse um 20 % (SELECT, NEJM 2023) und bremste Nierenerkrankungen bei Diabetes (FLOW, NEJM 2024). Ob die Mittel das Altern selbst bremsen, ist beim Menschen nicht untersucht; in EVOKE/EVOKE+ (3.808 Personen) verlangsamte Semaglutid Alzheimer nicht. Nebenwirkungen: v. a. Übelkeit, Muskelverlust möglich. Keine Selbstmedikation, nicht zugelassene Wirkstoffe aus dem Internet können gefälscht sein.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/multi-rezeptor-wirkstoffe-gesundes-altern/\n\nQuellen:\n- TRIUMPH-1 (TCTMD, 21.05.2026): https://www.tctmd.com/news/retatrutide-achieves-large-weight-decreases-patients-without-diabetes-triumph-1\n- TRIUMPH-5 (HCPLive, 07.12.2026): https://www.hcplive.com/view/triumph-5-retatrutide-tops-tirzepatide-on-weight-loss-in-obesity\n- FDA-Zulassung Glemway (Fierce Pharma, 17.12.2026): https://www.fiercepharma.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity\n- SELECT, NEJM 2023;389:2221–2232: https://www.acc.org/latest-in-cardiology/clinical-trials/2023/11/09/15/04/select\n- FLOW, NEJM 2024;391:109–121: https://www.acc.org/latest-in-cardiology/clinical-trials/2024/05/29/17/23/flow\n- EVOKE/EVOKE+ (Alzheimer Europe, 03.12.2025): https://www.alzheimer-europe.org/news/results-evoke-and-evoke-trials-show-no-effect-oral-semaglutide-ad-progression\n\nFotos (Wikimedia Commons): U.S. FDA (Public Domain), Ekko (Public Domain), bluesbby (CC BY 2.0), Frankincense Diala (CC0). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung. Keine Empfehlung für bestimmte Arzneimittel.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nNeue Abnehmspritzen wirken an bis zu drei Hormon-Rezeptoren gleichzeitig. Bremsen sie damit auch das Altern? Ein Dreifach-Wirkstoff senkte das Gewicht in einer großen Studie um durchschnittlich 28 Prozent. In den USA ist seit Mitte Dezember eine neue Kombination zugelassen. Über das Gewicht hinaus ist belegt: Bei Herzpatienten senkte eine Abnehmspritze schwere Herz-Kreislauf-Ereignisse um 20 Prozent. Auch für die Nieren gibt es gute Daten. Aber: Ob die Mittel das Altern selbst bremsen, ist beim Menschen nicht untersucht. Gegen Alzheimer half eine solche Spritze in zwei großen Studien nicht. Dazu kommen Übelkeit und Muskelverlust. Nicht zugelassene Wirkstoffe aus dem Internet können gefälscht sein. Finger weg! Fazit: stark gegen Übergewicht und seine Folgen, aber kein Jungbrunnen. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: New weight-loss injections act on several hormone receptors at once. Retatrutide cut weight by 28% in 80 weeks; CagriSema was approved in the US on 17 Dec 2026. Heart and kidney benefits are proven for semaglutide – but whether these drugs slow ageing itself has not been studied in humans.\nFull article: https://medizin-aktuell.eu/en/multi-receptor-drugs-healthy-ageing/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\n\n#Shorts #Longevity #Abnehmspritze #GLP1 #Retatrutid #MedizinAktuell",
+  "tags": [
+   "Longevity",
+   "Retatrutid",
+   "CagriSema",
+   "Tirzepatid",
+   "Abnehmspritze",
+   "GLP-1",
+   "Altern",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/multi-rezeptor-wirkstoffe-gesundes-altern/ · English: https://medizin-aktuell.eu/en/multi-receptor-drugs-healthy-ageing/"
+ },
+ "social_queue_entry": {
+  "key": "s_longevity_multirezeptor_wirkstoffe",
+  "publish_at": "2026-12-19T18:15:00Z",
+  "fb_message": "Retatrutid, CagriSema & Co.: Die neuen Abnehmspritzen wirken an mehreren Hormon-Rezeptoren zugleich. Für Herz und Niere gibt es bei Risikopatienten gute Daten – ob sie das Altern selbst bremsen, ist beim Menschen aber nicht untersucht.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/multi-rezeptor-wirkstoffe-gesundes-altern/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/longevity_multirezeptor_wirkstoffe.mp4",
+  "ig_caption": "Abnehmspritzen gegen das Altern? Retatrutid, CagriSema & Co. im Check: stark gegen Übergewicht und seine Folgen – aber kein Jungbrunnen.\n\nLink in Bio\n\n#Longevity #Abnehmspritze #GLP1 #Altern #MedizinAktuell\n\nAllgemeine Information, ersetzt keine ärztliche Beratung. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ }
+}

@@ -1,0 +1,619 @@
+{
+ "lauf": 71,
+ "datum": "2026-12-17",
+ "begriffe": [
+  {
+   "de_slug": "tachypnoe",
+   "en": [
+    "t",
+    "tachypnoea"
+   ],
+   "type": "MedicalSignOrSymptom",
+   "ids": [
+    28875,
+    28877
+   ],
+   "url_de": "/medizin-lexikon/t/tachypnoe/",
+   "url_en": "/en/medical-encyclopedia/t/tachypnoea/",
+   "bytes": [
+    12422,
+    11681
+   ],
+   "title": [
+    "Tachypnoe (beschleunigte Atmung)",
+    "Tachypnoea (rapid breathing)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Tachypnoe (schnelle Atmung): Ursachen, Werte | Medizin Aktuell",
+     "description": "Tachypnoe heißt beschleunigte Atmung in Ruhe. Normalwerte, Ursachen von Fieber bis Sepsis, Werte bei Kindern und wann schnelle Atmung ein Notfall ist.",
+     "focus": "Tachypnoe"
+    },
+    "en": {
+     "title": "Tachypnoea (rapid breathing): causes, normal rates | Medizin Aktuell",
+     "description": "Tachypnoea means rapid breathing at rest. Normal rates, causes from fever to sepsis, values in children and when fast breathing is an emergency.",
+     "focus": "tachypnoea"
+    }
+   },
+   "faq_de": [
+    "Wie viele Atemzüge pro Minute sind normal?",
+    "Was ist der Unterschied zwischen Tachypnoe und Atemnot?",
+    "Ist schnelle Atmung bei Fieber normal?",
+    "Wie zähle ich die Atemzüge bei meinem Kind?",
+    "Kann Angst eine beschleunigte Atmung auslösen?"
+   ],
+   "faq_en": [
+    "How many breaths per minute are normal?",
+    "What is the difference between tachypnoea and breathlessness?",
+    "Is fast breathing normal with a fever?",
+    "How do I count my child's breaths?",
+    "Can anxiety cause rapid breathing?"
+   ],
+   "related": [
+    "dyspnoe",
+    "atemfrequenz",
+    "hyperventilation",
+    "lungenentzundung",
+    "sepsis",
+    "embolie",
+    "pulsoxymetrie",
+    "tachykardie"
+   ],
+   "sources": {
+    "de": [
+     "https://gesund.bund.de/sepsis",
+     "https://gesund.bund.de/lungenentzuendung",
+     "https://www.msdmanuals.com/de/heim/lungen-und-atemwegserkrankungen/symptome-von-lungenerkrankungen/kurzatmigkeit",
+     "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+     "https://medlineplus.gov/ency/article/007198.htm"
+    ],
+    "en": [
+     "https://medlineplus.gov/ency/article/007198.htm",
+     "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+     "https://www.nhs.uk/conditions/sepsis/",
+     "https://www.msdmanuals.com/home/lung-and-airway-disorders/symptoms-of-lung-disorders/shortness-of-breath"
+    ]
+   }
+  },
+  {
+   "de_slug": "oseltamivir",
+   "en": [
+    "o",
+    "oseltamivir"
+   ],
+   "type": "Drug",
+   "ids": [
+    28884,
+    28892
+   ],
+   "url_de": "/medizin-lexikon/o/oseltamivir/",
+   "url_en": "/en/medical-encyclopedia/o/oseltamivir/",
+   "bytes": [
+    11837,
+    11491
+   ],
+   "title": [
+    "Oseltamivir (Grippemittel, Neuraminidasehemmer)",
+    "Oseltamivir (flu antiviral, neuraminidase inhibitor)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Oseltamivir: Wirkung bei Grippe, Nebenwirkungen | Medizin Aktuell",
+     "description": "Oseltamivir hemmt Grippeviren: wann es hilft (früh, innerhalb 48 h), für wen, warum es die Impfung nicht ersetzt und welche Nebenwirkungen möglich sind.",
+     "focus": "Oseltamivir"
+    },
+    "en": {
+     "title": "Oseltamivir: how it works for flu, side effects | Medizin Aktuell",
+     "description": "Oseltamivir blocks flu viruses: when it helps (early, within 48 hours), who it is for, why it does not replace the flu jab and which side effects occur.",
+     "focus": "oseltamivir"
+    }
+   },
+   "faq_de": [
+    "Wie schnell muss Oseltamivir eingenommen werden?",
+    "Hilft Oseltamivir gegen Corona oder eine Erkältung?",
+    "Ersetzt Oseltamivir die Grippeimpfung?",
+    "Welche Nebenwirkungen hat Oseltamivir?",
+    "Dürfen Kinder Oseltamivir bekommen?"
+   ],
+   "faq_en": [
+    "How soon should oseltamivir be taken?",
+    "Does oseltamivir work against COVID-19 or a cold?",
+    "Does oseltamivir replace the flu jab?",
+    "What are the side effects of oseltamivir?",
+    "Can children take oseltamivir?"
+   ],
+   "related": [
+    "grippe",
+    "grippeimpfung",
+    "zanamivir",
+    "baloxavir",
+    "influenzavirus-a",
+    "nebenwirkung",
+    "stiko",
+    "covid-19"
+   ],
+   "sources": {
+    "de": [
+     "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Influenza_saisonal.html",
+     "https://gesund.bund.de/grippe-influenza",
+     "https://www.ema.europa.eu/en/documents/product-information/tamiflu-epar-product-information_en.pdf",
+     "https://www.cdc.gov/flu/treatment/whatyoushould.htm",
+     "https://medlineplus.gov/druginfo/meds/a699040.html"
+    ],
+    "en": [
+     "https://medlineplus.gov/druginfo/meds/a699040.html",
+     "https://www.cdc.gov/flu/treatment/whatyoushould.htm",
+     "https://www.ema.europa.eu/en/documents/product-information/tamiflu-epar-product-information_en.pdf",
+     "https://www.nice.org.uk/guidance/ta168/chapter/1-Guidance",
+     "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Influenza_saisonal.html"
+    ]
+   }
+  },
+  {
+   "de_slug": "hcg",
+   "en": [
+    "h",
+    "hcg-human-chorionic-gonadotropin"
+   ],
+   "type": "MedicalTest",
+   "ids": [
+    28883,
+    28891
+   ],
+   "url_de": "/medizin-lexikon/h/hcg/",
+   "url_en": "/en/medical-encyclopedia/h/hcg-human-chorionic-gonadotropin/",
+   "bytes": [
+    12650,
+    11564
+   ],
+   "title": [
+    "hCG (Schwangerschaftshormon)",
+    "hCG (pregnancy hormone)"
+   ],
+   "seo": {
+    "de": {
+     "title": "hCG-Wert: Schwangerschaftshormon einfach erklärt | Medizin Aktuell",
+     "description": "hCG-Wert verständlich: Schwangerschaftstest in Urin und Blut, Anstieg in der Frühschwangerschaft, auffällige Werte, Warnzeichen der Eileiterschwangerschaft.",
+     "focus": "hCG-Wert"
+    },
+    "en": {
+     "title": "hCG levels: the pregnancy hormone explained | Medizin Aktuell",
+     "description": "hCG levels explained: urine and blood pregnancy tests, how hCG rises in early pregnancy, what abnormal results mean and ectopic pregnancy warning signs.",
+     "focus": "hCG levels"
+    }
+   },
+   "faq_de": [
+    "Ab wann zeigt ein Schwangerschaftstest hCG an?",
+    "Wie schnell steigt hCG in der Frühschwangerschaft?",
+    "Kann ein Schwangerschaftstest falsch positiv sein?",
+    "Warum wird hCG bei Männern bestimmt?"
+   ],
+   "faq_en": [
+    "How soon can a pregnancy test detect hCG?",
+    "How fast does hCG rise in early pregnancy?",
+    "Can a pregnancy test be falsely positive?",
+    "Why is hCG measured in men?"
+   ],
+   "related": [
+    "beta-hcg",
+    "schwangerschaftstest",
+    "eileiterschwangerschaft",
+    "fehlgeburt",
+    "blasenmole",
+    "mehrlingsschwangerschaft",
+    "hodenkrebs",
+    "tumormarker"
+   ],
+   "sources": {
+    "de": [
+     "https://www.gesundheit.gv.at/labor/laborwerte/hormone-tumormarker/beta-hcg",
+     "https://www.gesundheit.gv.at/leben/eltern/schwangerschaft/untersuchungen/diagnose",
+     "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/erkrankungen-in-der-fr%C3%BChen-schwangerschaft/ektope-schwangerschaft",
+     "https://www.msdmanuals.com/home/women-s-health-issues/cancers-of-the-female-reproductive-system/molar-pregnancy",
+     "https://www.fda.gov/consumers/consumer-updates/avoid-dangerous-hcg-diet-products"
+    ],
+    "en": [
+     "https://medlineplus.gov/lab-tests/pregnancy-test/",
+     "https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/",
+     "https://www.msdmanuals.com/home/women-s-health-issues/early-pregnancy-disorders/ectopic-pregnancy",
+     "https://www.msdmanuals.com/home/women-s-health-issues/cancers-of-the-female-reproductive-system/molar-pregnancy",
+     "https://www.fda.gov/consumers/consumer-updates/avoid-dangerous-hcg-diet-products",
+     "https://www.gesundheit.gv.at/labor/laborwerte/hormone-tumormarker/beta-hcg"
+    ]
+   }
+  },
+  {
+   "de_slug": "fibrinogen",
+   "en": [
+    "f",
+    "fibrinogen"
+   ],
+   "type": "MedicalTest",
+   "ids": [
+    28899,
+    28905
+   ],
+   "url_de": "/medizin-lexikon/f/fibrinogen/",
+   "url_en": "/en/medical-encyclopedia/f/fibrinogen/",
+   "bytes": [
+    12362,
+    11854
+   ],
+   "title": [
+    "Fibrinogen (Gerinnungsfaktor I)",
+    "Fibrinogen (clotting factor I)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Fibrinogen-Wert: Bedeutung, Normbereich, Ursachen | Medizin Aktuell",
+     "description": "Fibrinogen einfach erklärt: Rolle bei der Blutgerinnung, laborabhängiger Normbereich, Ursachen hoher und niedriger Werte, Bezug zu Quick, PTT, D-Dimeren.",
+     "focus": "Fibrinogen"
+    },
+    "en": {
+     "title": "Fibrinogen test: role, normal range and causes | Medizin Aktuell",
+     "description": "Fibrinogen explained: its role in blood clotting, laboratory-dependent normal range, causes of high and low levels and its link to PT, PTT and D-dimer.",
+     "focus": "fibrinogen"
+    }
+   },
+   "faq_de": [
+    "Was ist ein normaler Fibrinogenwert?",
+    "Warum ist Fibrinogen in der Schwangerschaft erhöht?",
+    "Muss man für die Fibrinogenmessung nüchtern sein?",
+    "Was ist der Unterschied zwischen Fibrinogen und D-Dimeren?",
+    "Ist ein hoher Fibrinogenwert gefährlich?"
+   ],
+   "faq_en": [
+    "What is a normal fibrinogen level?",
+    "Why is fibrinogen higher in pregnancy?",
+    "Do I need to fast for a fibrinogen test?",
+    "What is the difference between fibrinogen and D-dimer?",
+    "Is a high fibrinogen level dangerous?"
+   ],
+   "related": [
+    "quick-wert",
+    "ptt",
+    "d-dimere",
+    "c-reaktives-protein-crp",
+    "verbrauchskoagulopathie",
+    "leberzirrhose",
+    "fibrinogen-nach-clauss",
+    "afibrinogenamie"
+   ],
+   "sources": {
+    "de": [
+     "https://www.gesundheit.gv.at/labor/laborwerte/blutgerinnung/fibrinogen.html",
+     "https://www.gesundheit.gv.at/lexikon/H/hyperfibrinogenaemie2.html",
+     "https://www.msdmanuals.com/de/heim/bluterkrankungen/blutungen-aufgrund-von-blutgerinnungsst%C3%B6rungen/verbrauchskoagulopathie-disseminierte-intravasale-gerinnung-dic",
+     "https://medlineplus.gov/ency/article/003650.htm",
+     "https://www.testing.com/tests/fibrinogen/"
+    ],
+    "en": [
+     "https://medlineplus.gov/ency/article/003650.htm",
+     "https://www.testing.com/tests/fibrinogen/",
+     "https://www.msdmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic",
+     "https://www.msdmanuals.com/home/blood-disorders/bleeding-due-to-clotting-disorders/disseminated-intravascular-coagulation-dic",
+     "https://www.gesundheit.gv.at/labor/laborwerte/blutgerinnung/fibrinogen.html"
+    ]
+   }
+  },
+  {
+   "de_slug": "schellong-test",
+   "en": [
+    "s",
+    "schellong-test"
+   ],
+   "type": "MedicalProcedure",
+   "ids": [
+    28881,
+    28889
+   ],
+   "url_de": "/medizin-lexikon/s/schellong-test/",
+   "url_en": "/en/medical-encyclopedia/s/schellong-test/",
+   "bytes": [
+    12264,
+    11167
+   ],
+   "title": [
+    "Schellong-Test (Steh-Test)",
+    "Schellong test (active stand test)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Schellong-Test: Ablauf, Werte und Bedeutung | Medizin Aktuell",
+     "description": "Schellong-Test einfach erklärt: Ablauf des Steh-Tests, Vorbereitung, Sicherheit und was ein Blutdruckabfall oder Pulsanstieg beim Aufstehen bedeuten kann.",
+     "focus": "Schellong-Test"
+    },
+    "en": {
+     "title": "Schellong Test: Procedure and Results Explained | Medizin Aktuell",
+     "description": "The Schellong test explained: how the lying and standing test works, preparation, safety, and what a fall in blood pressure or rise in pulse may mean.",
+     "focus": "Schellong test"
+    }
+   },
+   "faq_de": [
+    "Wie lange dauert ein Schellong-Test?",
+    "Muss ich für den Schellong-Test nüchtern sein?",
+    "Kann ich den Schellong-Test zu Hause machen?",
+    "Was ist der Unterschied zwischen Schellong-Test und Kipptisch?",
+    "Schließt ein normaler Schellong-Test eine Kreislaufstörung aus?"
+   ],
+   "faq_en": [
+    "How long does a Schellong test take?",
+    "Do I need to fast before a Schellong test?",
+    "Can I check lying and standing blood pressure at home?",
+    "What is the difference between a Schellong test and a tilt table test?",
+    "Does a normal result rule out a circulation problem?"
+   ],
+   "related": [
+    "orthostatische-hypotonie",
+    "hypotonie",
+    "synkope",
+    "posturales-tachykardiesyndrom",
+    "kipptisch-untersuchung",
+    "schwindel-beim-aufstehen",
+    "blutdruckmessung",
+    "dehydratation"
+   ],
+   "sources": {
+    "de": [
+     "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/symptome-kardiovaskulärer-erkrankungen/orthostatische-hypotonie",
+     "https://www.msdmanuals.com/de/heim/herz-und-gefäßkrankheiten/symptome-von-erkrankungen-des-herzens-und-der-blutgefäße/schwindel-oder-benommenheit-beim-aufstehen",
+     "https://gesund.bund.de/orthostatische-hypotonie",
+     "https://academic.oup.com/eurheartj/article/39/21/1883/5071502"
+    ],
+    "en": [
+     "https://www.msdmanuals.com/en-gb/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension",
+     "https://academic.oup.com/eurheartj/article/39/21/1883/5071502",
+     "https://www.nhs.uk/conditions/low-blood-pressure-hypotension/",
+     "https://www.nhs.uk/conditions/postural-tachycardia-syndrome/"
+    ]
+   }
+  },
+  {
+   "de_slug": "zink",
+   "en": [
+    "z",
+    "zinc"
+   ],
+   "type": "MedicalTest",
+   "ids": [
+    28897,
+    28903
+   ],
+   "url_de": "/medizin-lexikon/z/zink/",
+   "url_en": "/en/medical-encyclopedia/z/zinc/",
+   "bytes": [
+    13081,
+    11572
+   ],
+   "title": [
+    "Zink (Spurenelement und Laborwert)",
+    "Zinc (trace element and blood test)"
+   ],
+   "seo": {
+    "de": {
+     "title": "Zink: Bedarf, Mangel und Zinkwert im Blut | Medizin Aktuell",
+     "description": "Zink einfach erklärt: Tagesbedarf nach DGE, Ursachen und Zeichen eines Mangels, Aussagekraft des Zinkwerts im Blut und Risiken zu hoch dosierter Präparate.",
+     "focus": "Zink"
+    },
+    "en": {
+     "title": "Zinc: Daily Needs, Deficiency and Blood Test | Medizin Aktuell",
+     "description": "Zinc explained: how much you need, causes and signs of deficiency, what a zinc blood test can and cannot show, and the risks of high-dose supplements.",
+     "focus": "Zinc"
+    }
+   },
+   "faq_de": [
+    "Wie viel Zink braucht man am Tag?",
+    "Woran erkennt man einen Zinkmangel?",
+    "Ist der Zinkwert im Blut zuverlässig?",
+    "Kann man zu viel Zink einnehmen?",
+    "Hilft Zink gegen Erkältungen?"
+   ],
+   "faq_en": [
+    "How much zinc do I need a day?",
+    "What are the signs of zinc deficiency?",
+    "Is a zinc blood test reliable?",
+    "Can you take too much zinc?",
+    "Does zinc help with colds?"
+   ],
+   "related": [
+    "zinkmangel",
+    "spurenelemente",
+    "kupfer",
+    "morbus-wilson",
+    "akrodermatitis-enteropathica",
+    "eisenmangel",
+    "wundheilung",
+    "nahrungserganzungsmittel"
+   ],
+   "sources": {
+    "de": [
+     "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/faq/DGE-FAQ-Zink-2019.pdf",
+     "https://www.bfr.bund.de/cm/343/hoechstmengenvorschlaege-fuer-zink-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf",
+     "https://www.msdmanuals.com/de/heim/ernährungsstörungen/mineralstoffe/zinkmangel",
+     "https://www.msdmanuals.com/de/heim/ernährungsstörungen/mineralstoffe/zinküberschuss",
+     "https://cochrane.org/de/CD014914/ARI_zink-zur-vorbeugung-und-behandlung-von-erkaltungskrankheiten",
+     "https://academic.oup.com/jalm/article/11/2/368/8329328"
+    ],
+    "en": [
+     "https://www.nhs.uk/conditions/vitamins-and-minerals/others/",
+     "https://www.msdmanuals.com/en-gb/professional/nutritional-disorders/mineral-deficiency-and-toxicity/zinc-deficiency",
+     "https://www.bfr.bund.de/cm/349/proposed-maximum-levels-for-the-addition-of-zinc-to-foods-including-food-supplements.pdf",
+     "https://www.cochrane.org/CD014914/ARI_zinc-prevention-and-treatment-common-cold",
+     "https://academic.oup.com/jalm/article/11/2/368/8329328"
+    ]
+   }
+  },
+  {
+   "de_slug": "montelukast",
+   "en": [
+    "m",
+    "montelukast"
+   ],
+   "type": "Drug",
+   "ids": [
+    28879,
+    28887
+   ],
+   "url_de": "/medizin-lexikon/m/montelukast/",
+   "url_en": "/en/medical-encyclopedia/m/montelukast/",
+   "bytes": [
+    12018,
+    11343
+   ],
+   "title": [
+    "Montelukast",
+    "Montelukast"
+   ],
+   "seo": {
+    "de": {
+     "title": "Montelukast: Wirkung, Nebenwirkungen, Asthma | Medizin Aktuell",
+     "description": "Montelukast bei Asthma: wie der Leukotrien-Blocker wirkt, warum er kein Notfallmittel ist und auf welche psychischen Nebenwirkungen Sie achten sollten.",
+     "focus": "Montelukast"
+    },
+    "en": {
+     "title": "Montelukast: uses, side effects and asthma | Medizin Aktuell",
+     "description": "Montelukast for asthma: how this leukotriene blocker works, why it is not a reliever and which mental health side effects you should look out for.",
+     "focus": "montelukast"
+    }
+   },
+   "faq_de": [
+    "Wofür wird Montelukast verschrieben?",
+    "Kann Montelukast bei einem Asthmaanfall helfen?",
+    "Welche psychischen Nebenwirkungen kann Montelukast haben?",
+    "Ist Montelukast für Kinder geeignet?",
+    "Darf ich Montelukast einfach absetzen?"
+   ],
+   "faq_en": [
+    "What is montelukast prescribed for?",
+    "Can montelukast help during an asthma attack?",
+    "What mental health side effects can montelukast cause?",
+    "Is montelukast suitable for children?",
+    "Can I just stop taking montelukast?"
+   ],
+   "related": [
+    "asthma-bronchiale",
+    "salbutamol",
+    "kortison",
+    "heuschnupfen",
+    "allergie",
+    "leukotriene",
+    "eosinophile-granulomatose-mit-polyangiitis"
+   ],
+   "sources": {
+    "de": [
+     "https://www.leitlinien.de/themen/asthma",
+     "https://www.akdae.de/arzneimittelsicherheit/drug-safety-mail/newsdetail/drug-safety-mail-2019-59",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug",
+     "https://www.nhs.uk/medicines/montelukast/side-effects-of-montelukast",
+     "https://medicines.org.uk/emc/product/2710/smpc"
+    ],
+    "en": [
+     "https://www.nhs.uk/medicines/montelukast/side-effects-of-montelukast",
+     "https://medlineplus.gov/druginfo/meds/a600014.html",
+     "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requires-boxed-warning-about-serious-mental-health-side-effects-asthma-and-allergy-drug",
+     "https://www.gov.uk/drug-safety-update/montelukast-reminder-of-the-risk-of-neuropsychiatric-reactions",
+     "https://www.leitlinien.de/themen/asthma"
+    ]
+   }
+  },
+  {
+   "de_slug": "dpp-4-hemmer",
+   "en": [
+    "d",
+    "dpp-4-inhibitors"
+   ],
+   "type": "DrugClass",
+   "ids": [
+    28895,
+    28900
+   ],
+   "url_de": "/medizin-lexikon/d/dpp-4-hemmer/",
+   "url_en": "/en/medical-encyclopedia/d/dpp-4-inhibitors/",
+   "bytes": [
+    12323,
+    11841
+   ],
+   "title": [
+    "DPP-4-Hemmer (Gliptine)",
+    "DPP-4 inhibitors (gliptins)"
+   ],
+   "seo": {
+    "de": {
+     "title": "DPP-4-Hemmer (Gliptine): Wirkung, Nebenwirkungen | Medizin Aktuell",
+     "description": "DPP-4-Hemmer bei Typ-2-Diabetes: wie Gliptine wirken, welche Rolle sie laut Leitlinie spielen, welche Nebenwirkungen wichtig sind und was Sie beachten.",
+     "focus": "DPP-4-Hemmer"
+    },
+    "en": {
+     "title": "DPP-4 inhibitors (gliptins): uses and side effects | Medizin Aktuell",
+     "description": "DPP-4 inhibitors for type 2 diabetes: how gliptins work, their place in treatment guidelines, the side effects that matter and what to look out for.",
+     "focus": "DPP-4 inhibitors"
+    }
+   },
+   "faq_de": [
+    "Wie wirken DPP-4-Hemmer?",
+    "Können DPP-4-Hemmer eine Unterzuckerung auslösen?",
+    "Was ist der Unterschied zu GLP-1-Spritzen wie Semaglutid?",
+    "Welche Nebenwirkungen sind bei Gliptinen wichtig?",
+    "Darf man DPP-4-Hemmer bei Nierenschwäche nehmen?"
+   ],
+   "faq_en": [
+    "How do DPP-4 inhibitors work?",
+    "Can DPP-4 inhibitors cause a hypo?",
+    "How do they differ from GLP-1 injections such as semaglutide?",
+    "Which side effects of gliptins matter most?",
+    "Can DPP-4 inhibitors be used with kidney disease?"
+   ],
+   "related": [
+    "typ-2-diabetes",
+    "metformin",
+    "sglt2-hemmer",
+    "glp-1-rezeptoragonist",
+    "sulfonylharnstoffe",
+    "hba1c",
+    "hypoglykamie",
+    "inkretine"
+   ],
+   "sources": {
+    "de": [
+     "https://www.leitlinien.de/themen/diabetes/version-3/kapitel-5",
+     "https://www.gesundheitsinformation.de/welche-medikamente-helfen-bei-typ-2-diabetes.html",
+     "https://www.fda.gov/drugs/drugsafety/ucm459579.htm",
+     "https://www.fda.gov/drugs/drugsafety/ucm486096.htm",
+     "https://www.medicines.org.uk/emc/medicine/25000/spc"
+    ],
+    "en": [
+     "https://www.nhs.uk/medicines/sitagliptin/side-effects-of-sitagliptin/",
+     "https://medlineplus.gov/druginfo/meds/a606023.html",
+     "https://www.fda.gov/drugs/drugsafety/ucm459579.htm",
+     "https://www.fda.gov/drugs/drugsafety/ucm486096.htm",
+     "https://www.leitlinien.de/themen/diabetes/version-3/kapitel-5"
+    ]
+   }
+  }
+ ],
+ "ma_lex_more": {
+  "de": [
+   2863,
+   2845,
+   2877,
+   2846,
+   2873,
+   2837,
+   2869,
+   2851
+  ],
+  "en": [
+   5592,
+   5587,
+   5580,
+   5578,
+   5591,
+   5598,
+   5585,
+   5576
+  ],
+  "note": "EN-S 5591 und EN-M 5585 502, per dry_run als gespeichert bestaetigt"
+ },
+ "build_py": "#!/usr/bin/env python3\n\"\"\"Lauf 71 build: spec JSON -> DE/EN HTML + checks.\nUsage: python3 build.py specs/<slug>.json ...  -> writes out/<slug>.de.html, out/<slug>.en.html, prints report\n\"\"\"\nimport json, re, sys, os\nfrom html.parser import HTMLParser\n\nBASE = os.path.dirname(os.path.abspath(__file__))\nMAP = json.load(open(os.path.join(BASE, 'map.json')))\nCSS = open(os.path.join(BASE, 'css.txt')).read().rstrip('\\n')\nTODAY = '2026-12-17'\nLINK = re.compile(r'\\[\\[([a-z0-9\\-]+)\\|([^\\]]+)\\]\\]')\n\n\ndef conv(text, lang, errors):\n    def rep(m):\n        slug, label = m.group(1), m.group(2)\n        if slug not in MAP:\n            errors.append('unknown link slug: ' + slug)\n            return label\n        if lang == 'de':\n            return '<a href=\"/medizin-lexikon/%s/#%s\">%s</a>' % (slug[0], slug, label)\n        l, en = MAP[slug]\n        return '<a href=\"/en/medical-encyclopedia/%s/#%s\">%s</a>' % (l, en, label)\n    return LINK.sub(rep, text)\n\n\ndef build(spec, lang):\n    s = spec[lang]\n    errors = []\n    C = lambda t: conv(t, lang, errors)\n    if lang == 'de':\n        letter = spec['de_slug'][0]\n        crumb = '<p class=\"ma-term-crumb\"><a href=\"/medizin-lexikon/\">Medizin-Lexikon</a> › <a href=\"/medizin-lexikon/%s/\">%s</a> › %s</p>' % (letter, letter.upper(), s['crumb'])\n        warn_h, faq_h, rel_h, src_h = 'Wann zum Arzt?', 'Häufige Fragen', 'Verwandte Begriffe', 'Quellen'\n        cta = '<div class=\"ma-term-cta\"><p><strong>Wissen testen:</strong> %s</p><a class=\"ma-btn\" href=\"/medizin-quiz/\">Zum Medizin-Quiz</a></div>' % s['cta']\n        note = '<p class=\"ma-term-note\">Dieser Eintrag dient der allgemeinen Information und ersetzt keine ärztliche Beratung. Stand: Dezember 2026.</p>'\n        termset = 'https://medizin-aktuell.eu/medizin-lexikon/'\n    else:\n        letter = MAP[spec['de_slug']][0]\n        crumb = '<p class=\"ma-term-crumb\"><a href=\"/en/medical-encyclopedia/\">Medical Encyclopedia</a> › <a href=\"/en/medical-encyclopedia/%s/\">%s</a> › %s</p>' % (letter, letter.upper(), s['crumb'])\n        warn_h, faq_h, rel_h, src_h = 'When to see a doctor', 'Frequently asked questions', 'Related terms', 'Sources'\n        cta = '<div class=\"ma-term-cta\"><p><strong>Test your knowledge:</strong> %s</p><a class=\"ma-btn\" href=\"/en/medical-quiz/\">Go to the Medical Quiz</a></div>' % s['cta']\n        note = '<p class=\"ma-term-note\">This entry is for general information only and does not replace medical advice. Last updated: December 2026.</p>'\n        termset = 'https://medizin-aktuell.eu/en/medical-encyclopedia/'\n    out = ['<!-- wp:html -->', CSS, '<div class=\"ma-term\">', crumb]\n    out.append('<div class=\"ma-term-meta\"><span>%s</span><span class=\"ma-term-syn\">%s</span></div>' % (s['fach'], s['syn']))\n    out.append('<p class=\"ma-term-kurz\">%s</p>' % C(s['kurz']))\n    for h2, body in s['sections']:\n        out.append('<h2>%s</h2>' % h2)\n        out.append(C(body))\n    w = s['warn']\n    out.append('<aside class=\"ma-warn\"><p class=\"ma-warn-h\">%s</p><ul>%s</ul><p class=\"ma-warn-112\">%s</p></aside>' % (\n        warn_h, ''.join('<li>%s</li>' % C(i) for i in w['items']), C(w['p112'])))\n    faq = ''.join('<details><summary>%s</summary><p>%s</p></details>\\n' % (q, C(a)) for q, a in s['faq'])\n    out.append('<section class=\"ma-faq\"><p class=\"ma-faq-h\">%s</p>\\n%s</section>' % (faq_h, faq))\n    out.append('<h2>%s</h2>' % rel_h)\n    rel = []\n    for slug, label in s['related']:\n        if slug not in MAP:\n            errors.append('unknown related slug: ' + slug); continue\n        if lang == 'de':\n            rel.append('<li><a href=\"/medizin-lexikon/%s/#%s\">%s</a></li>' % (slug[0], slug, label))\n        else:\n            l, en = MAP[slug]\n            rel.append('<li><a href=\"/en/medical-encyclopedia/%s/#%s\">%s</a></li>' % (l, en, label))\n    out.append('<ul class=\"ma-term-rel\">%s</ul>' % ''.join(rel))\n    out.append(cta)\n    out.append('<h2>%s</h2>' % src_h)\n    out.append('<ul class=\"ma-term-src\">')\n    for url, title, meta in s['sources']:\n        out.append('<li><a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a> (%s)</li>' % (url, title, meta))\n    out.append('</ul>')\n    out.append(note)\n    out.append('</div>')\n    ld = {\"@context\": \"https://schema.org\", \"@type\": \"MedicalWebPage\", \"name\": s['ld_name'], \"inLanguage\": lang,\n          \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Medizin Aktuell\", \"url\": \"https://medizin-aktuell.eu/\"},\n          \"about\": {\"@type\": spec['type'], \"name\": s['name'], \"alternateName\": s['alt']},\n          \"mainEntity\": {\"@type\": \"DefinedTerm\", \"name\": s['name'], \"inDefinedTermSet\": termset},\n          \"lastReviewed\": TODAY}\n    out.append('<script type=\"application/ld+json\">%s</script>' % json.dumps(ld, ensure_ascii=False, separators=(',', ':')))\n    out.append('<!-- /wp:html -->')\n    return '\\n'.join(out), errors\n\n\nclass P(HTMLParser):\n    VOID = {'br', 'img', 'hr', 'meta', 'link', 'input', 'col', 'wbr'}\n\n    def __init__(s):\n        super().__init__(); s.stack = []; s.err = []; s.text = []; s.skip = 0; s.crumb = 0\n\n    def handle_starttag(s, t, a):\n        if t in s.VOID: return\n        s.stack.append(t)\n        if t in ('style', 'script'): s.skip += 1\n        if t == 'p' and ('class', 'ma-term-crumb') in a: s.crumb += 1\n\n    def handle_endtag(s, t):\n        if t in s.VOID: return\n        if not s.stack or s.stack[-1] != t:\n            s.err.append('mismatch </%s> stack %s' % (t, s.stack[-3:])); return\n        s.stack.pop()\n        if t in ('style', 'script'): s.skip -= 1\n        if t == 'p' and s.crumb: s.crumb = 0\n\n    def handle_data(s, d):\n        if not s.skip and not s.crumb: s.text.append(d)\n\n\nHWG = re.compile(r'\\b(heilt|heilen|heilbar|Heilung|abheilt|abheilen|garantiert|Wundermittel|cure[sd]?|curable|guarantee[sd]?|miracle|heal(s|ed|ing)?)\\b', re.I)\n\n\ndef check(spec, lang, page, errors):\n    rep = {}\n    body = page.replace('<!-- wp:html -->', '').replace('<!-- /wp:html -->', '')\n    p = P(); p.feed(body); p.close()\n    if p.stack: errors.append('unclosed ' + str(p.stack))\n    errors += p.err\n    words = len(' '.join(p.text).split())\n    rep['words'] = words\n    if not (650 <= words <= 900): errors.append('word count %d outside 650-900' % words)\n    if '\\\\' in page: errors.append('backslash found')\n    if page.count('<script') != 1: errors.append('script count %d' % page.count('<script'))\n    if page.count('<!-- wp:html -->') != 1: errors.append('wp:html opener count')\n    for k in ('class=\"ma-warn\"', 'class=\"ma-faq\"'):\n        if page.count(k) != 1: errors.append('missing/dup ' + k)\n    nf = page.count('<details>')\n    if not (4 <= nf <= 5): errors.append('faq count %d' % nf)\n    if len(spec[lang]['sources']) < 3: errors.append('fewer than 3 sources')\n    if not (3 <= len(spec[lang]['related']) <= 8): errors.append('related count')\n    if '[[' in page or ']]' in page: errors.append('unconverted link markup')\n    seo = spec[lang]['seo']\n    t = seo['title']\n    if '| Medizin Aktuell' not in t: errors.append('seo title missing suffix')\n    if len(t.split('|')[0].strip()) > 65: errors.append('seo title too long %d' % len(t.split('|')[0].strip()))\n    dl = len(seo['description'])\n    if not (130 <= dl <= 160): errors.append('seo description length %d' % dl)\n    if not spec[lang].get('title'): errors.append('missing page title')\n    hw = [m.group(0) for m in HWG.finditer(' '.join(p.text))]\n    hw = [h for h in hw if h.lower() not in ('health', 'healthy')]\n    if hw: rep['hwg_hits'] = hw\n    rep['bytes'] = len(page.encode('utf-8'))\n    return rep\n\n\ndef main(path):\n    spec = json.load(open(path))\n    os.makedirs(os.path.join(BASE, 'out'), exist_ok=True)\n    slug = spec['de_slug']\n    assert slug in MAP, 'de_slug not in map'\n    assert MAP[slug][1] == spec['en_slug'], 'en_slug mismatch with map: ' + MAP[slug][1]\n    allok = True\n    for lang in ('de', 'en'):\n        page, errors = build(spec, lang)\n        rep = check(spec, lang, page, errors)\n        if rep.get('hwg_hits'): errors.append('HWG hits ' + str(rep['hwg_hits']))\n        fn = os.path.join(BASE, 'out', '%s.%s.html' % (slug, lang))\n        open(fn, 'w').write(page)\n        print(lang, slug, rep, 'ERRORS:' if errors else 'OK', errors if errors else '')\n        allok &= not errors\n    return allok\n\n\nif __name__ == '__main__':\n    ok = all([main(p) for p in sys.argv[1:]])\n    sys.exit(0 if ok else 1)\n",
+ "spec_md": "# Spec-Format Lauf 71 (Medizin-Lexikon Begriffsseiten, medizin-aktuell.eu)\n\nEine Datei je Begriff: `specs/<de_slug>.json` (UTF-8, gültiges JSON). Bauen und prüfen:\n`cd /home/claude/run71 && python3 build.py specs/<de_slug>.json` → erzeugt `out/<de_slug>.de.html` und `out/<de_slug>.en.html` und meldet Wortzahl/Fehler. Erst fertig, wenn beide Sprachen „OK“ melden (650–900 Wörter sichtbarer Text, keine HWG-Treffer). Ziel: DE ca. 800–880, EN ca. 820–890 Wörter.\n\n```json\n{\n \"de_slug\": \"otalgie\",\n \"en_slug\": \"otalgia\",\n \"type\": \"MedicalSignOrSymptom\",\n \"de\": {\n  \"title\": \"Otalgie (Ohrenschmerzen)\",\n  \"crumb\": \"Otalgie\",\n  \"fach\": \"Hals, Nase &amp; Ohren\",\n  \"syn\": \"auch: Ohrenschmerzen, Ohrschmerz\",\n  \"kurz\": \"<strong>Otalgie</strong> ist ... (40–60 Wörter, beantwortet die Suchfrage direkt)\",\n  \"sections\": [[\"Überblick\", \"<p>... [[otitis-media|Mittelohrentzündung]] ...</p>\"], [\"Ursachen und Risikofaktoren\", \"<p>...</p><ul><li>...</li></ul>\"]],\n  \"warn\": {\"items\": [\"Warnzeichen 1\", \"Warnzeichen 2\"], \"p112\": \"Bei ... sofort 112 anrufen.\"},\n  \"faq\": [[\"Frage?\", \"Antwort 2–4 Sätze.\"], [\"...\", \"...\"]],\n  \"related\": [[\"otitis-media\", \"Otitis media\"], [\"gehorgangsentzundung\", \"Gehörgangsentzündung\"]],\n  \"cta\": \"Fragen zu Ohren, Hals und Nase – von Einstieg bis Examensniveau.\",\n  \"sources\": [[\"https://...\", \"Titel der Quelle\", \"Herausgeber, abgerufen Dezember 2026\"]],\n  \"ld_name\": \"Otalgie (Ohrenschmerzen) – Ursachen und Warnzeichen\",\n  \"name\": \"Otalgie\",\n  \"alt\": [\"Ohrenschmerzen\"],\n  \"seo\": {\"title\": \"Ohrenschmerzen (Otalgie): Ursachen, Hilfe | Medizin Aktuell\", \"description\": \"140–155 Zeichen ...\", \"focus\": \"Ohrenschmerzen\"}\n },\n \"en\": { gleiche Felder, britisches Englisch; \"fach\": \"Ear, Nose &amp; Throat\" usw. }\n}\n```\n\nRegeln\n- `type`: MedicalSignOrSymptom (Symptom), MedicalCondition (Krankheit), Drug (Wirkstoff), DrugClass (Medikamentengruppe), MedicalTest (Laborwert), MedicalProcedure (Untersuchung/Eingriff).\n- Fachgebiet-Labels (DE/EN): Allgemein/General, Atemwege/Respiratory System, Blut &amp; Labor/Blood &amp; Laboratory, Diagnostik/Diagnostics, Herz &amp; Kreislauf/Heart &amp; Circulation, Infektion &amp; Immunsystem/Infection &amp; Immunity, Medikamente/Medicines, Stoffwechsel &amp; Hormone/Metabolism &amp; Hormones, Frauenheilkunde/Gynaecology &amp; Obstetrics, Kinderheilkunde/Paediatrics, Notfallmedizin/Emergency Medicine.\n- Links im Text nur als `[[de-slug|Text]]` (auch in EN-Texten den DE-Slug verwenden!). Erlaubt sind nur Schlüssel aus `map.json` (build.py meldet unbekannte). Suchen: `python3 -c \"import json;m=json.load(open('map.json'));print([k for k in m if 'asthma' in k])\"`.\n- Verwandte Begriffe: 3–8 Map-Schlüssel.\n- Aufbau (H2): Überblick, Symptome/Anzeichen, Ursachen und Risikofaktoren, Diagnose, Behandlung (leitliniengerecht, ohne Heilversprechen), Vorbeugung, Verlauf/Prognose, „Alltag und Selbsthilfe“ (EN „Everyday life and self-help“) – je nach Begriff passend. Laborwerte/Untersuchungen zusätzlich „Was bedeuten auffällige Werte?“ bzw. „Was bedeuten auffällige Befunde?“ (EN „What do abnormal results mean?“) – ohne individuelle Diagnose; ma-warn wird trotzdem gebaut (auf Beschwerden/Warnzeichen formuliert, bei Medikamenten Nebenwirkungs-Warnzeichen). Tabellen erlaubt (`<table><thead>…</thead><tbody>…</tbody></table>`).\n- FAQ: 4–5 echte Suchfragen je Sprache. Keine Fragen mit „heilbar“.\n- Quellen: mind. 3 (besser 4) je Sprache, seriös (AWMF/NVL, Fachgesellschaften, RKI, STIKO, WHO, IQWiG/gesundheitsinformation.de, gesund.bund.de, gesundheit.gv.at, MSD Manual, NHS, NICE, MedlinePlus, EMA/BfArM, CDC, Embryotox). JEDE URL vorher per WebFetch oder WebSearch prüfen (existiert, passt inhaltlich). Meta-Feld mit „abgerufen Dezember 2026“ (oder Stand).\n- HWG: keine Heilversprechen; nicht „heilt/Heilung/abheilen“, sondern „klingt ab/bildet sich zurück“ (EN „resolves/settles“, nicht „heal/cure“). Keine Werbung, keine Markennamen (nur INN), kein „Medizinisch geprüft von“, keine Personennamen, keine Praxisadresse. Keine Dosierschemata für Selbstbehandlung (Verweis auf Packungsbeilage/Ärztin/Apotheke).\n- Zahlen nur, wenn durch Quelle gedeckt; Referenzbereiche als „laborabhängig“ kennzeichnen.\n- Nichts kopieren oder eng paraphrasieren (DocCheck, Pschyrembel, Wikipedia, Kliniken wie Mayo/Cleveland): selbst formulieren.\n- Keine Backslashes, kein JavaScript, keine eigenen Styles. `&` als `&amp;` in HTML. Typografische Anführungszeichen „…“ im DE-Text statt \" (JSON-sicher).\n- 112-Absatz; ärztlicher Bereitschaftsdienst DE 116 117; Giftnotruf nur allgemein („Giftinformationszentrum“).\n- SEO: Titel vor „|“ ≤ 60 Zeichen, Suchbegriff vorn, Endung „ | Medizin Aktuell“; Beschreibung 140–155 Zeichen; EN britisch.\n- EN-Texte werden ca. 10 % länger: auf ≤ 900 Wörter achten.\n"
+}
