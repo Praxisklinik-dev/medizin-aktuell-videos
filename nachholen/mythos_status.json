@@ -45,11 +45,11 @@
    "key": "mythos_kaugummi_verschluckt",
    "de_id": 18706,
    "en_id": 18708,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": null,
-   "seit": "2026-12-19T09:05:00Z",
-   "publish_at": "2026-12-19T17:00:00Z"
+   "status": "erledigt",
+   "video_id": "ITlorfa4ONE",
+   "datum": "2026-12-19",
+   "publish_at": "2026-12-19T17:00:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_karotten_augen",
