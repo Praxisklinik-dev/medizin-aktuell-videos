@@ -1,3 +1,12 @@
+# Shorts-Stil v5 (19.12.2026, Auftrag Dr. Atalay „Weg 1 starten“) – AB SOFORT STANDARD
+Gleiche Datenfelder wie v4 (data.json, beispiel_lpa.json), aber rendern mit `CBX_PY=… python3 render_v3/build_v5.py data.json out.mp4` (Vorlage short_v5.html).
+Neu automatisch in jeder Szene: leichte 3D-Kamerafahrt mit unscharfem Tiefen-Hintergrund, Zoom-Übergang mit kurzem Lichtblitz, wandernder Lichtschimmer, schwebende Lichtpunkte, Karten fliegen in 3D ein, aktives Untertitel-Wort springt, Pop-Sound bei Karten, Impact-Sound beim Urteil.
+Neue vis-Typen (bevorzugt verwenden):
+- `verdict` – Urteil-Stempel für Mythos-Checks: `"verdict":"no"|"yes"|"partly"`, optional `"word"` (eigener Stempeltext), `"note"` (Karte darunter). Ersetzt bei Mythos-Checks die alte check-Karte in Szene 2.
+- `cups` – animierte Symbole in Reihe: `"n":4,"icon":"cup"|"glass"|"drop"|"pill"`, `"big"`, `"lab"`, `"note"`.
+- `body` – Körper-Silhouette zeichnet sich, Organ leuchtet/pulsiert: `"organ":"heart"|"brain"|"kidney"|"lungs"|"stomach"|"eyes"|"skin"`, `"big"`, `"lab"`, `"note"`.
+Pro Short mindestens 2 der neuen Typen einsetzen (verdict + cups oder body), sonst hook/genes/gauge/study/cta wie bisher. Muster: Mythos „Kaffee entwässert“ (19.12.2026).
+
 # Shorts- und Titelbild-Stil v4 (freigegeben von Dr. Atalay am 15.12.2026)
 - short.html = Stil v4 (Markenfarben Hellblau/Navy, Kreuz-Logo, scharfe Fotos oben mit Farbverlauf, Infokarten in der unteren Hälfte, markiertes Schlüsselwort, 3-Wort-Untertitel mit Markierung, Quellen-Etikett, Filmkörnung). Alter Stil: short_v3_alt.html.
 - Datenfelder unverändert; Hervorhebungsfarbe in Daten: #8FD6FF (Akzent), #9FB3D1 (Vergleich), #FF6B6B (Warnung), #5EE0A8 (gut).
