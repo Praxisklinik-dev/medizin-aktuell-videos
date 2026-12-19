@@ -2302,5 +2302,23 @@
   "query": "radar antenna aircraft 1940s",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_karotte2",
+  "query": "carrots vegetable",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_karotte3",
+  "query": "carrot harvest",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_karotte_beaufighter",
+  "query": "Bristol Beaufighter",
+  "kind": "photo",
+  "n": 10
  }
 ]
