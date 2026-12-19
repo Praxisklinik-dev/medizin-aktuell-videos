@@ -2182,5 +2182,29 @@
   "query": "elderly people walking park",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_wasser_glas",
+  "query": "glass of water",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_wasser_trinken",
+  "query": "person drinking water",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_wasser_sport",
+  "query": "athlete drinking water bottle",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_wasser_gemuese",
+  "query": "watermelon cucumber slices",
+  "kind": "photo",
+  "n": 10
  }
 ]
