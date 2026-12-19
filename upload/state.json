@@ -831,7 +831,8 @@
     "video_id": "WcRcrvu7Gsk",
     "uploaded_at": "2026-12-18T12:59:38+00:00",
     "title": "Mythos-Check: Schützt Vitamin C vor Erkältung? #Shorts",
-    "publish_at": "2026-12-19T11:00:00Z"
+    "publish_at": "2026-12-19T11:00:00Z",
+    "comment_done": true
   },
   "en_mythos_10_percent_brain": {
     "video_id": "RkeRdibvoDU",
@@ -883,5 +884,11 @@
     "uploaded_at": "2026-12-19T10:17:02+00:00",
     "title": "Abnehmspritzen gegen das Altern? Was Multi-Rezeptor-Wirkstoffe können #Shorts",
     "publish_at": "2026-12-19T17:45:00Z"
+  },
+  "mythos_waermeverlust_kopf": {
+    "video_id": "YMNMXk_mJ3A",
+    "uploaded_at": "2026-12-19T12:41:49+00:00",
+    "title": "Mythos-Check: Verliert man die meiste Wärme über den Kopf? #Shorts",
+    "publish_at": "2026-12-20T11:00:00Z"
   }
 }
