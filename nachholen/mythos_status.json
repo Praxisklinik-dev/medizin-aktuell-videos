@@ -25,10 +25,11 @@
    "key": "mythos_2_liter_wasser",
    "de_id": 18225,
    "en_id": 18227,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": "2026-12-19T06:05:00Z",
-   "publish_at": "2026-12-19T08:00:00Z"
+   "status": "erledigt",
+   "video_id": "7ubBlzZ9ADk",
+   "datum": "2026-12-19",
+   "publish_at": "2026-12-19T08:00:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_schokolade_pickel",
