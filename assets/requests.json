@@ -2278,5 +2278,17 @@
   "query": "toddler",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_kaugummi_verdauung",
+  "query": "digestive system human anatomy illustration",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kaugummi_schleimhaut",
+  "query": "gastric mucosa histology",
+  "kind": "photo",
+  "n": 10
  }
 ]
