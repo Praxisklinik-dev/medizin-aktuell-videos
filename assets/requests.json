@@ -2602,5 +2602,35 @@
   "query": "dairy USDA",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_sonne_ski",
+  "query": "skiers ski slope sunny mountains",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sonne_schnee",
+  "query": "fresh snow sunshine alps",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sonne_creme",
+  "query": "applying sunscreen face",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sonne_brille",
+  "query": "ski goggles sunglasses snow",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sonne_winterstadt",
+  "query": "winter sun low city street",
+  "kind": "photo",
+  "n": 12
  }
 ]
