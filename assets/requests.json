@@ -2206,5 +2206,29 @@
   "query": "watermelon cucumber slices",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_wasser_glas2",
+  "query": "water glass",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_wasser_melone",
+  "query": "watermelon",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_wasser_flasche",
+  "query": "water bottle",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_wasser_gurke",
+  "query": "cucumber",
+  "kind": "photo",
+  "n": 10
  }
 ]
