@@ -2482,5 +2482,41 @@
   "query": "skin blood vessels",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_milch_glas",
+  "query": "glass of milk",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_milch_heiss",
+  "query": "hot milk mug",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_milch_erkaeltung",
+  "query": "cold tissues sick",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_milch_hals",
+  "query": "throat examination",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_milch_soja",
+  "query": "soy milk",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_milch_tee",
+  "query": "tea with honey",
+  "kind": "photo",
+  "n": 10
  }
 ]
