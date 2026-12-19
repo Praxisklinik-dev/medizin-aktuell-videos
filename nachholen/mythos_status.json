@@ -85,9 +85,10 @@
    "key": "mythos_sonnencreme_winter",
    "de_id": 19793,
    "en_id": 19795,
-   "status": "offen",
+   "status": "in Arbeit",
    "video_id": null,
-   "datum": null
+   "datum": null,
+   "in_arbeit_seit": "2026-12-19T21:10:00Z"
   },
   {
    "key": "mythos_kaffee_entwaessert",
