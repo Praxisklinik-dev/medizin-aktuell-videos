@@ -2230,5 +2230,29 @@
   "query": "cucumber",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_schoko_tafel",
+  "query": "chocolate bar",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_schoko_kakao",
+  "query": "cocoa powder",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_schoko_akne",
+  "query": "acne skin",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_schoko_dermatologe",
+  "query": "dermatologist examining skin",
+  "kind": "photo",
+  "n": 10
  }
 ]
