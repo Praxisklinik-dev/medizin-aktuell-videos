@@ -1,0 +1,33 @@
+{
+ "query": "applying sunscreen face",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Woman_applying_sunscreen.jpg/1920px-Woman_applying_sunscreen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Bill Branson (photographer)",
+   "source": "https://commons.wikimedia.org/wiki/File:Woman_applying_sunscreen.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Staying_safe_throughout_summer_%286696970%29.jpg/1920px-Staying_safe_throughout_summer_%286696970%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Air Force photo by Senior Airman Taylor Slater",
+   "source": "https://commons.wikimedia.org/wiki/File:Staying_safe_throughout_summer_(6696970).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Camp_Muir_Guide_Shelter_%28e1c52617-0703-4b6c-880d-f7ac2e0aa258%29.jpg/1920px-Camp_Muir_Guide_Shelter_%28e1c52617-0703-4b6c-880d-f7ac2e0aa258%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "NPS Photo",
+   "source": "https://commons.wikimedia.org/wiki/File:Camp_Muir_Guide_Shelter_(e1c52617-0703-4b6c-880d-f7ac2e0aa258).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}
