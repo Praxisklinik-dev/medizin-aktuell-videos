@@ -2332,5 +2332,41 @@
   "query": "Royal Air Force night fighter 1941",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_kopf_muetze",
+  "query": "knitted winter hat person snow",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_thermo",
+  "query": "thermography human body infrared",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_kaltwasser",
+  "query": "cold water swimming lake winter",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_schal",
+  "query": "scarf gloves winter clothing",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_thermometer",
+  "query": "thermometer cold temperature snow",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_kopf_winter",
+  "query": "people walking snow winter city",
+  "kind": "photo",
+  "n": 10
  }
 ]
