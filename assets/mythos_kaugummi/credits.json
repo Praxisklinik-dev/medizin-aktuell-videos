@@ -1,0 +1,96 @@
+{
+ "query": "chewing gum",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Chewing_Gum_on_Berlin_Wall_%283%29.JPG/1920px-Chewing_Gum_on_Berlin_Wall_%283%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Nasir Khan Saikat",
+   "source": "https://commons.wikimedia.org/wiki/File:Chewing_Gum_on_Berlin_Wall_(3).JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Chewing_Gum_on_Berlin_Wall_%281%29.JPG/1920px-Chewing_Gum_on_Berlin_Wall_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Nasir Khan Saikat",
+   "source": "https://commons.wikimedia.org/wiki/File:Chewing_Gum_on_Berlin_Wall_(1).JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Kaugummis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Pascua Theus",
+   "source": "https://commons.wikimedia.org/wiki/File:Kaugummis.jpg",
+   "license": "CC BY-SA 2.5",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mistelgau_chewing_gum_machine_4010572.jpg/1920px-Mistelgau_chewing_gum_machine_4010572.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ermell",
+   "source": "https://commons.wikimedia.org/wiki/File:Mistelgau_chewing_gum_machine_4010572.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Energy_chewing_gum_50_mg_cafein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Richardkiwi",
+   "source": "https://commons.wikimedia.org/wiki/File:Energy_chewing_gum_50_mg_cafein.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Mistelgau_chewing_gum_machine_4010561.jpg/1920px-Mistelgau_chewing_gum_machine_4010561.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ermell",
+   "source": "https://commons.wikimedia.org/wiki/File:Mistelgau_chewing_gum_machine_4010561.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ChewedPieceOfGum.png/1920px-ChewedPieceOfGum.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "ToTheDemosToTheStars",
+   "source": "https://commons.wikimedia.org/wiki/File:ChewedPieceOfGum.png",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/ChewingGumSlab.png/1920px-ChewingGumSlab.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "ToTheDemosToTheStars",
+   "source": "https://commons.wikimedia.org/wiki/File:ChewingGumSlab.png",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Panneau_colle_chewing-gums_%C3%A0_Roanne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "TCY",
+   "source": "https://commons.wikimedia.org/wiki/File:Panneau_colle_chewing-gums_%C3%A0_Roanne.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Xylitol_chewing_gum_in_a_blue_bowl.jpg/1920px-Xylitol_chewing_gum_in_a_blue_bowl.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Kotivalo",
+   "source": "https://commons.wikimedia.org/wiki/File:Xylitol_chewing_gum_in_a_blue_bowl.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
