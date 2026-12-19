@@ -2404,5 +2404,53 @@
   "query": "winter gloves",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_alk_gluehwein",
+  "query": "mulled wine",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_tee",
+  "query": "cup of tea steam",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_wein",
+  "query": "red wine glass",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_jacke",
+  "query": "winter jacket snow",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_thermometer",
+  "query": "clinical thermometer",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_hand",
+  "query": "cold hands winter",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_markt",
+  "query": "christmas market",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_alk_punsch",
+  "query": "hot drink mug",
+  "kind": "photo",
+  "n": 10
  }
 ]
