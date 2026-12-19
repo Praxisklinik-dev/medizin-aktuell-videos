@@ -2518,5 +2518,47 @@
   "query": "tea with honey",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_milch2_glas",
+  "query": "milk glass table",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch2_eingiessen",
+  "query": "pouring milk",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch2_tasse",
+  "query": "cup of hot milk",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch2_nase",
+  "query": "blowing nose handkerchief",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch2_produkte",
+  "query": "dairy products cheese yogurt",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch2_kuehl",
+  "query": "milk bottles",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_milch2_frueh",
+  "query": "breakfast milk cereal",
+  "kind": "photo",
+  "n": 12
  }
 ]
