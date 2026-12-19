@@ -1,0 +1,103 @@
+{
+ "seed": 13,
+ "root": 50,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "c1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_schoko_kakao/03.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Skin",
+   "title": [
+    {
+     "t": "Does"
+    },
+    {
+     "t": "chocolate",
+     "hl": true
+    },
+    {
+     "t": "cause"
+    },
+    {
+     "t": "acne?"
+    }
+   ],
+   "credit": "formulatehealth, CC BY 2.0",
+   "text": "Does chocolate really give you spots?",
+   "audio": "/home/claude/en/out_c1/c1.wav"
+  },
+  {
+   "id": "c2",
+   "vis": "check",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/tattoo_haut/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "IQWiG, gesundheitsinformation.de",
+   "big": "Partly true",
+   "lab": "Not the cause of acne",
+   "note": "Main drivers: hormones, genes, inflammation in the skin",
+   "credit": "Montavius Howard, CC0",
+   "text": "Our verdict: partly true. Chocolate is not the cause of acne. Hormones and your genes matter most.",
+   "audio": "/home/claude/en/out_c2/c2.wav"
+  },
+  {
+   "id": "c3",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_schoko_kakao/04.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Fulton et al., JAMA 1969",
+   "big": "1969",
+   "lab": "study: no effect of chocolate",
+   "card2": "But the comparison bar was no neutral placebo",
+   "credit": "thecakeschool, CC0",
+   "text": "A famous study from 1969 found no effect. But its comparison bar wasn't a neutral placebo.",
+   "audio": "/home/claude/en/out_c3/c3.wav"
+  },
+  {
+   "id": "c4",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/tattoo_haut/06.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Caperton 2014 · Vongraviopap 2016",
+   "big": "14 + 25 men",
+   "lab": "more spots after cocoa / dark chocolate",
+   "card2": "Very small studies – no data for women",
+   "credit": "Dr. Polona Zalar, CC0",
+   "text": "Newer studies did see more spots after a lot of cocoa or dark chocolate. But they were tiny, and only included men.",
+   "audio": "/home/claude/en/out_c4/c4.wav"
+  },
+  {
+   "id": "c5",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/05.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "American Academy of Dermatology · IQWiG",
+   "big": "Unclear",
+   "lab": "role of fast carbs &amp; skim milk",
+   "card2": "Studies small and inconsistent",
+   "credit": "Nenad Stojkovic, CC BY 2.0",
+   "text": "Sugary, fast carbs and skim milk are also under suspicion. Their role is still unclear.",
+   "audio": "/home/claude/en/out_c5/c5.wav"
+  },
+  {
+   "id": "c6",
+   "vis": "cta",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kortison_creme/01.jpg",
+   "pan": 1,
+   "items": [
+    "No chocolate ban needed",
+    "Food &amp; skin diary",
+    "Severe acne: dermatologist"
+   ],
+   "sub": "spot your own triggers",
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "So, no need to ban chocolate. If you notice a link, keep a simple food and skin diary. And with severe acne, see a dermatologist. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_c6/c6.wav"
+  }
+ ]
+}

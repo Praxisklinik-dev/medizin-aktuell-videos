@@ -1,0 +1,105 @@
+{
+ "seed": 11,
+ "root": 50,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "w1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_wasser_flasche/07.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Nutrition",
+   "title": [
+    {
+     "t": "Do you need"
+    },
+    {
+     "t": "2 litres",
+     "hl": true
+    },
+    {
+     "t": "of water"
+    },
+    {
+     "t": "a day?"
+    }
+   ],
+   "credit": "Philsacor, CC0",
+   "text": "Do you really need to drink two litres of water every day?",
+   "audio": "/home/claude/en/out_w1/w1.wav"
+  },
+  {
+   "id": "w2",
+   "vis": "check",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_wasser_trinken/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Valtin, Am J Physiol 2002",
+   "big": "Partly true",
+   "lab": "No fixed rule for everyone",
+   "note": "No scientific evidence for “8 glasses” or “2 litres” for all",
+   "credit": "Beendy234, CC0",
+   "text": "Our verdict: partly true. Getting enough fluid matters, but there's no fixed amount that's right for everyone.",
+   "audio": "/home/claude/en/out_w2/w2.wav"
+  },
+  {
+   "id": "w3",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_wasser_trinken/09.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Yamada et al., Science 2022",
+   "big": "1–6 litres",
+   "lab": "water turnover per day, incl. food",
+   "card2": "5,604 people · 26 countries",
+   "credit": "Paolo Gamba, CC BY 2.0",
+   "text": "A big study in Science measured over five thousand six hundred people. Their water turnover ranged from about one to six litres a day, including water from food.",
+   "audio": "/home/claude/en/out_w3/w3.wav"
+  },
+  {
+   "id": "w4",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_wasser_melone/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Verbraucherzentrale / DGE",
+   "count": 90,
+   "pre": "&gt; ",
+   "suf": " %",
+   "lab": "water in many fruits &amp; vegetables",
+   "card2": "Cucumber · tomato · watermelon",
+   "credit": "George Chernilevsky, CC BY 4.0",
+   "text": "Food really does count. Many fruits and vegetables, like cucumber or watermelon, are more than ninety percent water.",
+   "audio": "/home/claude/en/out_w4/w4.wav"
+  },
+  {
+   "id": "w5",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/laser_strand/02.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "German Nutrition Society (DGE)",
+   "big": "≈ 1.5 litres",
+   "lab": "from drinks per day – a rough guide",
+   "card2": "More in heat, exercise and heavy work",
+   "credit": "Ruslan Keba, CC BY 3.0",
+   "text": "As a rough guide, the German Nutrition Society suggests about one and a half litres from drinks a day. In hot weather or during exercise, you need more.",
+   "audio": "/home/claude/en/out_w5/w5.wav"
+  },
+  {
+   "id": "w6",
+   "vis": "cta",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_wasser_trinken/03.jpg",
+   "pan": 1,
+   "items": [
+    "Drink when thirsty",
+    "More in heat &amp; sport",
+    "Illness: ask your doctor"
+   ],
+   "sub": "a rough guide, not a fixed rule",
+   "credit": "Mateusz Konieczny, CC0",
+   "text": "For healthy people, thirst is usually a good guide. With a medical condition, follow your doctor's advice. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_w6/w6.wav"
+  }
+ ]
+}
