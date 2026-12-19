@@ -1,0 +1,114 @@
+{
+ "query": "milk USDA",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/USDA_Organic_milk_cap_label.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Prettwd",
+   "source": "https://commons.wikimedia.org/wiki/File:USDA_Organic_milk_cap_label.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/USDA_2026_Milk.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "U.S. Department of Health and Human Services",
+   "source": "https://commons.wikimedia.org/wiki/File:USDA_2026_Milk.png",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/20250813-USDA-RD-VA-JGP-0001_%2854721557540%29.jpg/1920px-20250813-USDA-RD-VA-JGP-0001_%2854721557540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "USDAgov",
+   "source": "https://commons.wikimedia.org/wiki/File:20250813-USDA-RD-VA-JGP-0001_(54721557540).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Changua_USDA_20241025.jpg/1920px-Changua_USDA_20241025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "U.S. Department of Agriculture",
+   "source": "https://commons.wikimedia.org/wiki/File:Changua_USDA_20241025.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Person_drinking_milk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "U.S. Department of Agriculture",
+   "source": "https://commons.wikimedia.org/wiki/File:Person_drinking_milk.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/USDA_Invests_in_Rural_Communities_to_Lower_Energy_Costs_and_Create_Jobs_in_34_States_as_Part_of_Investing_in_America_Agenda_%2820241003-USDA-RD-PA-DDB-REAP-MainStreetMilk-0005%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "USDAgov",
+   "source": "https://commons.wikimedia.org/wiki/File:USDA_Invests_in_Rural_Communities_to_Lower_Energy_Costs_and_Create_Jobs_in_34_States_as_Part_of_Investing_in_America_Agenda_(20241003-USDA-RD-PA-DDB-REAP-MainStreetMilk-0005).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Got_Milk%3F_Improvises_%288979861595%29.jpg/1920px-Got_Milk%3F_Improvises_%288979861595%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "USDAgov",
+   "source": "https://commons.wikimedia.org/wiki/File:Got_Milk%3F_Improvises_(8979861595).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/USDA_Invests_in_Rural_Communities_to_Lower_Energy_Costs_and_Create_Jobs_in_34_States_as_Part_of_Investing_in_America_Agenda_%2820241003-USDA-RD-PA-DDB-REAP-MainStreetMilk-0006%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "USDAgov",
+   "source": "https://commons.wikimedia.org/wiki/File:USDA_Invests_in_Rural_Communities_to_Lower_Energy_Costs_and_Create_Jobs_in_34_States_as_Part_of_Investing_in_America_Agenda_(20241003-USDA-RD-PA-DDB-REAP-MainStreetMilk-0006).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/USDA_Invests_in_Rural_Communities_to_Lower_Energy_Costs_and_Create_Jobs_in_34_States_as_Part_of_Investing_in_America_Agenda_%2820241003-USDA-RD-PA-DDB-REAP-MainStreetMilk-0001%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "USDAgov",
+   "source": "https://commons.wikimedia.org/wiki/File:USDA_Invests_in_Rural_Communities_to_Lower_Energy_Costs_and_Create_Jobs_in_34_States_as_Part_of_Investing_in_America_Agenda_(20241003-USDA-RD-PA-DDB-REAP-MainStreetMilk-0001).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/USDA_Invests_in_Rural_Communities_to_Lower_Energy_Costs_and_Create_Jobs_in_34_States_as_Part_of_Investing_in_America_Agenda_%2820241003-USDA-RD-PA-DDB-REAP-MainStreetMilk-0007%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "USDAgov",
+   "source": "https://commons.wikimedia.org/wiki/File:USDA_Invests_in_Rural_Communities_to_Lower_Energy_Costs_and_Create_Jobs_in_34_States_as_Part_of_Investing_in_America_Agenda_(20241003-USDA-RD-PA-DDB-REAP-MainStreetMilk-0007).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "10.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Soy-whey-protein-diet.jpg/1920px-Soy-whey-protein-diet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Peggy Greb, USDA ARS",
+   "source": "https://commons.wikimedia.org/wiki/File:Soy-whey-protein-diet.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "11.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/On_January_10%2C_2025%2C_in_the_Thomas_Jefferson_auditorium_at_the_USDA_headquarters_ceremony_for_the_USDA_Honor_Awards_program_-_60.jpg/1920px-On_January_10%2C_2025%2C_in_the_Thomas_Jefferson_auditorium_at_the_USDA_headquarters_ceremony_for_the_USDA_Honor_Awards_program_-_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "USDAgov",
+   "source": "https://commons.wikimedia.org/wiki/File:On_January_10,_2025,_in_the_Thomas_Jefferson_auditorium_at_the_USDA_headquarters_ceremony_for_the_USDA_Honor_Awards_program_-_60.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "12.jpg"
+  }
+ ]
+}
