@@ -1,0 +1,96 @@
+{
+ "query": "person drinking water",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Negro_drinking_at_%22Colored%22_water_cooler_in_streetcar_terminal%2C_Oklahoma_City%2C_Oklahoma_by_Russell_Lee.jpg/1920px-Negro_drinking_at_%22Colored%22_water_cooler_in_streetcar_terminal%2C_Oklahoma_City%2C_Oklahoma_by_Russell_Lee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Russell Lee / Adam Cuerden",
+   "source": "https://commons.wikimedia.org/wiki/File:Negro_drinking_at_%22Colored%22_water_cooler_in_streetcar_terminal,_Oklahoma_City,_Oklahoma_by_Russell_Lee.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%22Colored%22_drinking_fountain_from_mid-20th_century_with_african-american_drinking.jpg/1920px-%22Colored%22_drinking_fountain_from_mid-20th_century_with_african-american_drinking.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Russell Lee",
+   "source": "https://commons.wikimedia.org/wiki/File:%22Colored%22_drinking_fountain_from_mid-20th_century_with_african-american_drinking.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Water_flowing_from_drinking_water_tap.jpg/1920px-Water_flowing_from_drinking_water_tap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Mateusz Konieczny",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_flowing_from_drinking_water_tap.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Drinking_clean_water.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Beendy234",
+   "source": "https://commons.wikimedia.org/wiki/File:Drinking_clean_water.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Drinking_water_Water_tab_%28Osor%29.jpg/1920px-Drinking_water_Water_tab_%28Osor%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "APneunzehn74",
+   "source": "https://commons.wikimedia.org/wiki/File:Drinking_water_Water_tab_(Osor).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Drinking_water_Camping_site_Landsort_2025_june.jpg/1920px-Drinking_water_Camping_site_Landsort_2025_june.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Salgo60",
+   "source": "https://commons.wikimedia.org/wiki/File:Drinking_water_Camping_site_Landsort_2025_june.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Boy_drinking_water_in_house.jpg/1920px-Boy_drinking_water_in_house.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Debske",
+   "source": "https://commons.wikimedia.org/wiki/File:Boy_drinking_water_in_house.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/209Askal_drinking_water_in_Bulacan_and_Sitting_cats_05.jpg/1920px-209Askal_drinking_water_in_Bulacan_and_Sitting_cats_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Judgefloro",
+   "source": "https://commons.wikimedia.org/wiki/File:209Askal_drinking_water_in_Bulacan_and_Sitting_cats_05.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Drinking_water_%2844453067974%29.jpg/1920px-Drinking_water_%2844453067974%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Paolo Gamba from Paris, France",
+   "source": "https://commons.wikimedia.org/wiki/File:Drinking_water_(44453067974).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Water_tab_drinking_water_%28Nerezine%29.jpg/1920px-Water_tab_drinking_water_%28Nerezine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "APneunzehn74",
+   "source": "https://commons.wikimedia.org/wiki/File:Water_tab_drinking_water_(Nerezine).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
