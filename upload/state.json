@@ -894,7 +894,8 @@
     "video_id": "YMNMXk_mJ3A",
     "uploaded_at": "2026-12-19T12:41:49+00:00",
     "title": "Mythos-Check: Verliert man die meiste Wärme über den Kopf? #Shorts",
-    "publish_at": "2026-12-20T11:00:00Z"
+    "publish_at": "2026-12-20T11:00:00Z",
+    "comment_done": true
   },
   "mythos_kaffee_entwaessert": {
     "video_id": "5rGNORaomZQ",
@@ -944,5 +945,11 @@
     "uploaded_at": "2026-12-20T10:04:58+00:00",
     "title": "Mythos-Check: Schadet Lesen bei schlechtem Licht den Augen? #Shorts",
     "publish_at": "2026-12-21T11:00:00Z"
+  },
+  "mythos_rotwein_gesund": {
+    "video_id": "XAl_WGI9PkU",
+    "uploaded_at": "2026-12-20T11:08:35+00:00",
+    "title": "Mythos-Check: Ist ein Glas Rotwein am Tag gesund? #Shorts",
+    "publish_at": "2026-12-21T14:00:00Z"
   }
 }
