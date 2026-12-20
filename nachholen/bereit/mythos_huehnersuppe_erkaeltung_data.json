@@ -1,0 +1,127 @@
+{
+ "seed": 17,
+ "root": 48,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_huehnersuppe/03.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Erkältung",
+   "title": [
+    {
+     "t": "Hilft"
+    },
+    {
+     "t": "Hühnersuppe",
+     "hl": true
+    },
+    {
+     "t": "bei"
+    },
+    {
+     "t": "Erkältung?",
+     "hl": true
+    }
+   ],
+   "credit": "Andy Li, CC0",
+   "audio": "/home/claude/hs/out_s1/s1.wav",
+   "text": "Stimmt es, dass Hühnersuppe bei einer Erkältung hilft?"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "note": "Heilt nicht – kann Beschwerden etwas lindern",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_huehnersuppe/12.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Lucas et al., Nutrients 2025",
+   "credit": "David, Public Domain",
+   "audio": "/home/claude/hs/out_s2/s2.wav",
+   "text": "Unser Urteil: Stimmt teilweise. Heilen kann Hühnersuppe eine Erkältung nicht. Aber sie kann die Beschwerden etwas lindern.",
+   "verdict": "partly"
+  },
+  {
+   "id": "s3",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kimed_forschung/01.jpg",
+   "blur": true,
+   "pan": -1,
+   "kicker": "Laborstudie · Chest 2000",
+   "title": [
+    {
+     "t": "Suppe"
+    },
+    {
+     "t": "bremst"
+    },
+    {
+     "t": "Abwehrzellen",
+     "hl": true
+    },
+    {
+     "t": "–"
+    },
+    {
+     "t": "nur"
+    },
+    {
+     "t": "im"
+    },
+    {
+     "t": "Labor",
+     "hl": true
+    }
+   ],
+   "src": "Rennard et al., Chest 2000",
+   "credit": "CDC/James Gathany, Public Domain",
+   "audio": "/home/claude/hs/out_s3/s3.wav",
+   "text": "Im Labor bremste Hühnersuppe bestimmte Abwehrzellen, die an Entzündungen beteiligt sind. Ob das auch im Körper passiert, ist nicht geprüft."
+  },
+  {
+   "id": "s4",
+   "vis": "cups",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_tee/05.jpg",
+   "pan": 1,
+   "src": "Saketkhoo et al., Chest 1978",
+   "credit": "terri_bateman, CC BY 2.0",
+   "audio": "/home/claude/hs/out_s4/s4.wav",
+   "text": "In einer kleinen Studie mit 15 Personen floss der Nasenschleim nach heißer Hühnersuppe schneller ab. Allerdings nur kurz, und heißes Wasser half ebenfalls.",
+   "n": 3,
+   "icon": "cup",
+   "big": "15 Personen",
+   "lab": "Schleim floss kurz schneller",
+   "note": "Auch heißes Wasser half",
+   "blur": true
+  },
+  {
+   "id": "s5",
+   "vis": "body",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/patho_mikroskop/03.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Lucas et al., Nutrients 2025",
+   "credit": "City of Minneapolis Archives, CC BY 2.0",
+   "audio": "/home/claude/hs/out_s5/s5.wav",
+   "text": "Eine Übersicht von 2025 fand nur vier kleine Studien zu Suppen bei Atemwegsinfekten. Belastbare Beweise fehlen also.",
+   "organ": "lungs",
+   "big": "4 kleine Studien",
+   "lab": "342 Teilnehmende insgesamt"
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Wärmt und liefert Flüssigkeit",
+    "Ruhe und genug trinken",
+    "Hohes Fieber, Atemnot? Zum Arzt"
+   ],
+   "sub": "Kein Heilmittel, aber wohltuend",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_huehnersuppe/08.jpg",
+   "pan": 1,
+   "credit": "DsouzaSohan, CC0",
+   "audio": "/home/claude/hs/out_s6/s6.wav",
+   "text": "Hühnersuppe tut trotzdem gut, denn sie wärmt und liefert Flüssigkeit. Bei hohem Fieber oder Atemnot lassen Sie sich ärztlich untersuchen. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ]
+}
