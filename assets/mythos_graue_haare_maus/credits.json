@@ -1,0 +1,78 @@
+{
+ "query": "laboratory mouse",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Researcher_holding_a_lab_mouse_-_Crimean_Federal_University_-_ANDY7392.jpg/1920px-Researcher_holding_a_lab_mouse_-_Crimean_Federal_University_-_ANDY7392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Andrey Chernogorodov",
+   "source": "https://commons.wikimedia.org/wiki/File:Researcher_holding_a_lab_mouse_-_Crimean_Federal_University_-_ANDY7392.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mouse_in_the_Slavutich_Radioecological_Laboratory_in_the_Ukraine_%2802710034%29.jpg/1920px-Mouse_in_the_Slavutich_Radioecological_Laboratory_in_the_Ukraine_%2802710034%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "IAEA Imagebank",
+   "source": "https://commons.wikimedia.org/wiki/File:Mouse_in_the_Slavutich_Radioecological_Laboratory_in_the_Ukraine_(02710034).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%D0%A3%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B1%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D1%83%D1%81%D0%BD%D1%8B%D0%B5_%D0%BC%D1%8B%D1%88%D0%B8_nude.jpg/1920px-%D0%A3%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B1%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D1%83%D1%81%D0%BD%D1%8B%D0%B5_%D0%BC%D1%8B%D1%88%D0%B8_nude.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Irinchek05",
+   "source": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BD%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B1%D0%B5%D1%81%D1%82%D0%B8%D0%BC%D1%83%D1%81%D0%BD%D1%8B%D0%B5_%D0%BC%D1%8B%D1%88%D0%B8_nude.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Laboratory_ICR_Mouse_post-Stereotactic_surgery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Minyoung Choi from Cupertino, CA, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Laboratory_ICR_Mouse_post-Stereotactic_surgery.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Rat%C3%B3n_BALBc_con_hidrocefalia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Esequeandaahí",
+   "source": "https://commons.wikimedia.org/wiki/File:Rat%C3%B3n_BALBc_con_hidrocefalia.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Sleep_preparation_is_a_thermoregulatory_behaviour.jpg/1920px-Sleep_preparation_is_a_thermoregulatory_behaviour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Edward C. Harding ; Nicholas P. Franks ; William Wisden",
+   "source": "https://commons.wikimedia.org/wiki/File:Sleep_preparation_is_a_thermoregulatory_behaviour.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Sommeil_thermor%C3%A9gulation2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Edward C. Harding ; Nicholas P. Franks ; William Wisden",
+   "source": "https://commons.wikimedia.org/wiki/File:Sommeil_thermor%C3%A9gulation2.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Nombre_d%27utilisation_de_souris_en_exp%C3%A9rimentation_animale_sur_la_p%C3%A9riode_2015-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "One Voice",
+   "source": "https://commons.wikimedia.org/wiki/File:Nombre_d%27utilisation_de_souris_en_exp%C3%A9rimentation_animale_sur_la_p%C3%A9riode_2015-2020.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  }
+ ]
+}
