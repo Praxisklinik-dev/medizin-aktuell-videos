@@ -2686,5 +2686,17 @@
   "query": "laboratory mouse",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_huehnersuppe",
+  "query": "chicken soup",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_huehnersuppe_schnupfen",
+  "query": "woman blowing nose tissue",
+  "kind": "photo",
+  "n": 10
  }
 ]
