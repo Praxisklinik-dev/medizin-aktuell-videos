@@ -1,0 +1,127 @@
+{
+ "seed": 50,
+ "root": 48,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_senioren/03.jpg",
+   "pan": -1,
+   "kicker": "Wochenrückblick · KW 50",
+   "title": [
+    {
+     "t": "Die"
+    },
+    {
+     "t": "Woche"
+    },
+    {
+     "t": "in"
+    },
+    {
+     "t": "der"
+    },
+    {
+     "t": "Medizin",
+     "hl": true
+    }
+   ],
+   "credit": "pasja1000, CC0",
+   "text": "Was war diese Woche in der Medizin wichtig? Hier kommen die wichtigsten Meldungen.",
+   "audio": "/home/claude/w50/out_s1/s1.wav"
+  },
+  {
+   "id": "s2",
+   "vis": "genes",
+   "chip": "Pflegereform",
+   "big": "1.1.2027",
+   "lab": "Start der meisten Änderungen",
+   "card2": "Bundestag beschließt Pflegeneuordnungsgesetz (11.12.)",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/plasma_senioren/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "BMG, 11.12.2026",
+   "credit": "Rhoda Baer, Public Domain",
+   "text": "Der Bundestag hat die große Pflegereform beschlossen. Die meisten Änderungen gelten ab Januar 2027.",
+   "audio": "/home/claude/w50/out_s2/s2.wav"
+  },
+  {
+   "id": "s3",
+   "vis": "body",
+   "organ": "heart",
+   "big": "Neu",
+   "lab": "Pflegebegleitung für zu Hause",
+   "note": "ab 2029: Leistungen an die Inflation angepasst",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/plasma_senioren/02.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "BMG, 11.12.2026",
+   "credit": "National Cancer Institute, Public Domain",
+   "text": "Neu ist eine Pflegebegleitung für zu Hause. Ab 2029 sollen die Leistungen an die Inflation angepasst werden.",
+   "audio": "/home/claude/w50/out_s3/s3.wav"
+  },
+  {
+   "id": "s4",
+   "vis": "cups",
+   "n": 3,
+   "icon": "pill",
+   "big": "Orforglipron",
+   "lab": "GLP-1-Tablette bei Typ-2-Diabetes",
+   "note": "FDA-Zulassung am 11.12.2026",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/08.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Eli Lilly, 11.12.2026",
+   "credit": "Mx. Granger, CC0",
+   "text": "In den USA ist eine neue Tablette gegen Typ-2-Diabetes zugelassen. Sie wirkt ähnlich wie die bekannten Spritzen zum Abnehmen.",
+   "audio": "/home/claude/w50/out_s4/s4.wav"
+  },
+  {
+   "id": "s5",
+   "vis": "genes",
+   "count": 10,
+   "pre": "",
+   "suf": "",
+   "lab": "neue Arzneimittel von der EMA empfohlen",
+   "card2": "darunter ein mRNA-Grippeimpfstoff ab 50 Jahren",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2036_impfstoff/02.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "EMA, CHMP 7.–10.12.2026",
+   "credit": "USAID, Public Domain",
+   "text": "Die europäische Arzneimittelbehörde empfiehlt zehn neue Medikamente, darunter einen Grippe-Impfstoff für Menschen ab fünfzig.",
+   "audio": "/home/claude/w50/out_s5/s5.wav"
+  },
+  {
+   "id": "s6",
+   "vis": "cups",
+   "n": 4,
+   "icon": "drop",
+   "big": "13.037",
+   "lab": "bestätigte Ebola-Fälle im Kongo",
+   "note": "Risiko in der EU: sehr gering",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/ebola_biolabor/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "UN News / ECDC, 10.–11.12.2026",
+   "credit": "CDC/James Gathany, Public Domain",
+   "text": "Der Ebola-Ausbruch im Kongo hat die Marke von dreizehntausend bestätigten Fällen überschritten. Für Europa bleibt das Risiko sehr gering.",
+   "audio": "/home/claude/w50/out_s6/s6.wav"
+  },
+  {
+   "id": "s7",
+   "vis": "cta",
+   "items": [
+    "Pflegereform beschlossen",
+    "Neue Diabetes-Tablette in den USA",
+    "Grippefälle steigen"
+   ],
+   "sub": "Alle Meldungen mit Quellen",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/03.jpg",
+   "pan": -1,
+   "credit": "Alabama Extension, CC0",
+   "text": "Und in Deutschland steigen die Grippefälle deutlich. Alle Meldungen mit Quellen auf medizin-aktuell.eu.",
+   "audio": "/home/claude/w50/out_s7/s7.wav"
+  }
+ ]
+}
