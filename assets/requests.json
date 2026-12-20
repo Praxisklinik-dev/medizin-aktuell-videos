@@ -2710,5 +2710,17 @@
   "query": "paper tissues box",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_huehnersuppe_tasse",
+  "query": "tea cup",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_huehnersuppe_taschentuch",
+  "query": "handkerchief",
+  "kind": "photo",
+  "n": 10
  }
 ]
