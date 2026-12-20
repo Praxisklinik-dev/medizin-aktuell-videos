@@ -2800,5 +2800,29 @@
   "query": "cold compress towel",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_nasenbluten_epi",
+  "query": "epistaxis",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_nasenbluten_septum",
+  "query": "nasal septum",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_nasenbluten_eis",
+  "query": "ice pack",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_nasenbluten_nase",
+  "query": "human nose",
+  "kind": "photo",
+  "n": 12
  }
 ]
