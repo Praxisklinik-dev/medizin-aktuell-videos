@@ -118,9 +118,12 @@
       "key": "mythos_lesen_schlechtes_licht",
       "de_id": 21013,
       "en_id": 21015,
-      "status": "in Arbeit",
-      "video_id": null,
-      "datum": "2026-12-20T09:05:00Z"
+      "status": "erledigt",
+      "video_id": "lyCE1_birns",
+      "datum": "2026-12-20",
+      "publish_at": "2026-12-21T11:00:00Z",
+      "eingebettet": true,
+      "hinweis": "Gerendert v5 20.12. (verdict no + body eyes), Stimme v5 Scores 0,94–1,0; neue Fotos (Grafiken 01/02 ersetzt); data: nachholen/bereit/mythos_lesen_schlechtes_licht_data.json"
     },
     {
       "key": "mythos_rotwein_gesund",
