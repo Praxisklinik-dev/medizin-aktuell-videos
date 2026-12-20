@@ -1,0 +1,99 @@
+{
+ "seed": 11,
+ "root": 50,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "g1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaugummi/07.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Digestion",
+   "title": [
+    {
+     "t": "7 years"
+    },
+    {
+     "t": "in your"
+    },
+    {
+     "t": "stomach?",
+     "hl": true
+    }
+   ],
+   "credit": "ToTheDemosToTheStars, CC0",
+   "text": "Does swallowed gum really stay in your stomach for seven years?",
+   "audio": "/home/claude/en/out_g1/g1.wav"
+  },
+  {
+   "id": "g2",
+   "vis": "verdict",
+   "verdict": "no",
+   "note": "Gum base is not digested – but it leaves with the stool",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaugummi/08.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Mayo Clinic (2025); Barmer (2025)",
+   "credit": "ToTheDemosToTheStars, CC0",
+   "text": "Our verdict: that's false. Your body can't digest the gum itself, but it simply leaves with the stool.",
+   "audio": "/home/claude/en/out_g2/g2.wav"
+  },
+  {
+   "id": "g3",
+   "vis": "body",
+   "organ": "stomach",
+   "lab": "No sticking: a film of fluid lines the gut",
+   "note": "Gum moves through like other indigestible food",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kolo_darm/09.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Duke Health; Barmer (2025)",
+   "credit": "Alan Hoofring / National Cancer Institute, Public Domain",
+   "text": "It can't stick to your stomach, either. The lining of your gut is covered by a thin film of fluid.",
+   "audio": "/home/claude/en/out_g3/g3.wav"
+  },
+  {
+   "id": "g4",
+   "vis": "genes",
+   "big": "≤ 1 week",
+   "lab": "usual age of gum seen in endoscopies",
+   "card2": "Years-old gum: not found",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kolo_endoskop/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "D. Milov in Scientific American",
+   "credit": "Linda Bartlett / National Cancer Institute, Public Domain",
+   "text": "Doctors who look inside the stomach and bowel don't find old gum. What they see is usually no more than a week old.",
+   "audio": "/home/claude/en/out_g4/g4.wav"
+  },
+  {
+   "id": "g5",
+   "vis": "genes",
+   "big": "Rare",
+   "lab": "bowel blockage after swallowing lots of gum",
+   "card2": "Described mainly in children (Pediatrics 1998)",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kolo_endoskop/06.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Mayo Clinic; Milov et al. 1998",
+   "credit": "Yuya Tamai, CC BY 2.0",
+   "text": "Only swallowing lots of gum can, in rare cases, block the bowel. This has mainly been described in children.",
+   "audio": "/home/claude/en/out_g5/g5.wav"
+  },
+  {
+   "id": "g6",
+   "vis": "cta",
+   "items": [
+    "Spit gum out",
+    "Don’t make swallowing a habit",
+    "Toddlers: no gum"
+   ],
+   "sub": "breathing trouble after swallowing? call 112",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaugummi/10.jpg",
+   "pan": 1,
+   "credit": "Kotivalo, CC0",
+   "text": "So spit it out, and don't give gum to toddlers. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_g6/g6.wav"
+  }
+ ]
+}

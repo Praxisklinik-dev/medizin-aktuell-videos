@@ -1,0 +1,102 @@
+{
+ "seed": 17,
+ "root": 50,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "k1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_karotte3/07.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Eyes",
+   "title": [
+    {
+     "t": "Carrots"
+    },
+    {
+     "t": "for"
+    },
+    {
+     "t": "better"
+    },
+    {
+     "t": "eyes?",
+     "hl": true
+    }
+   ],
+   "credit": "woodleywonderworks, CC BY 2.0",
+   "text": "Do carrots really make your eyesight better?",
+   "audio": "/home/claude/en/out_k1/k1.wav"
+  },
+  {
+   "id": "k2",
+   "vis": "verdict",
+   "verdict": "partly",
+   "note": "Beta-carotene becomes vitamin A – needed for vision",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/er100_auge/02.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Barmer (2021); Apotheken Umschau (2023)",
+   "credit": "Kamil Saitov, CC BY 4.0",
+   "text": "Our verdict: partly true. Your body turns carrots into vitamin A, and your eyes need it to see.",
+   "audio": "/home/claude/en/out_k2/k2.wav"
+  },
+  {
+   "id": "k3",
+   "vis": "body",
+   "organ": "eyes",
+   "lab": "First sign of vitamin A deficiency: night blindness",
+   "note": "With a deficiency, carrots can help",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/er100_auge/06.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "WHO; Spektrum der Wissenschaft",
+   "credit": "Matt Ming, CC BY 2.0",
+   "text": "Without enough vitamin A, you first see worse in dim light. With a deficiency like that, carrots really can help.",
+   "audio": "/home/claude/en/out_k3/k3.wav"
+  },
+  {
+   "id": "k4",
+   "vis": "genes",
+   "big": "1 carrot",
+   "lab": "(about 60 g) covers an adult’s daily vitamin A needs",
+   "card2": "More carrots ≠ sharper vision",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_karotte3/02.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Apotheken Umschau (2023); Barmer",
+   "credit": "Chad Skeers, CC BY 2.0",
+   "text": "But if you already get enough, more carrots won't sharpen your vision. One medium carrot covers your daily needs.",
+   "audio": "/home/claude/en/out_k4/k4.wav"
+  },
+  {
+   "id": "k5",
+   "vis": "genes",
+   "big": "1940",
+   "lab": "airborne radar for RAF night fighters",
+   "card2": "The official story: carrots",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_karotte_mosquito/10.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Smithsonian Magazine; Live Science",
+   "credit": "Ministry of Aircraft Production, Public Domain",
+   "text": "The myth comes from World War Two. British night fighters had a new radar, but the story was that they ate lots of carrots.",
+   "audio": "/home/claude/en/out_k5/k5.wav"
+  },
+  {
+   "id": "k6",
+   "vis": "cta",
+   "items": [
+    "Healthy – but no glasses",
+    "Eat a varied diet",
+    "Worse vision at dusk? Eye doctor"
+   ],
+   "sub": "",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/er100_auge/10.jpg",
+   "pan": 1,
+   "credit": "Björn Markmann, CC BY 3.0",
+   "text": "Carrots are healthy, but they don't replace glasses. If you suddenly see worse in the dark, see an eye doctor. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_k6/k6.wav"
+  }
+ ]
+}
