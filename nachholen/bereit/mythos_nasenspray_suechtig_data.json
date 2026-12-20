@@ -1,0 +1,138 @@
+{
+ "seed": 21,
+ "root": 50,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenspray/09.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Schnupfen",
+   "title": [
+    {
+     "t": "Macht"
+    },
+    {
+     "t": "Nasenspray",
+     "hl": true
+    },
+    {
+     "t": "süchtig?",
+     "hl": true
+    }
+   ],
+   "credit": "NIAID, CC BY 2.0",
+   "audio": "/home/claude/ns/out_s1/s1.wav",
+   "text": "Stimmt es, dass man von Nasenspray abhängig wird?"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "note": "Nur abschwellende Sprays – bei zu langer Anwendung",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenspray/07.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Stinson & Sadofsky, Front Pharmacol 2025",
+   "credit": "Shixart1985, CC BY 2.0",
+   "audio": "/home/claude/ns/out_s2/s2.wav",
+   "text": "Unser Urteil: Stimmt teilweise. Nur abschwellende Sprays können bei zu langer Anwendung dazu führen, dass die Nase ohne Spray immer wieder zuschwillt.",
+   "verdict": "partly"
+  },
+  {
+   "id": "s3",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenspray_hno/01.jpg",
+   "blur": true,
+   "pan": -1,
+   "kicker": "Studien · gesunde Freiwillige",
+   "title": [
+    {
+     "t": "10 Tage:",
+     "hl": true
+    },
+    {
+     "t": "meist"
+    },
+    {
+     "t": "ok"
+    },
+    {
+     "t": "–"
+    },
+    {
+     "t": "30 Tage:",
+     "hl": true
+    },
+    {
+     "t": "Schwellung"
+    }
+   ],
+   "src": "Graf & Juto, zit. n. Front Pharmacol 2025",
+   "credit": "MCSN Joseph A. Boomhower/U.S. Navy, Public Domain",
+   "audio": "/home/claude/ns/out_s3/s3.wav",
+   "text": "In Studien mit Freiwilligen war die Nase nach zehn Tagen meist noch in Ordnung. Nach dreißig Tagen war sie bei den meisten verstopft."
+  },
+  {
+   "id": "s4",
+   "vis": "cups",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenspray/03.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "MHRA, Drug Safety Update 30.04.2026",
+   "credit": "Shixart1985, CC BY 2.0",
+   "audio": "/home/claude/ns/out_s4/s4.wav",
+   "text": "Seit April 2026 empfiehlt die britische Arzneimittelbehörde deshalb höchstens fünf Tage am Stück. Vorher waren es sieben.",
+   "n": 5,
+   "icon": "drop",
+   "big": "5 Tage",
+   "lab": "höchstens am Stück · vorher 7",
+   "note": "Britische Arzneimittelbehörde, April 2026"
+  },
+  {
+   "id": "s5",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/patho_mikroskop/03.jpg",
+   "blur": true,
+   "pan": -1,
+   "kicker": "Gut zu wissen",
+   "title": [
+    {
+     "t": "Kochsalz",
+     "hl": true
+    },
+    {
+     "t": "und"
+    },
+    {
+     "t": "Kortison:",
+     "hl": true
+    },
+    {
+     "t": "keine"
+    },
+    {
+     "t": "Gewöhnung"
+    }
+   ],
+   "src": "AMA 2025; Spektrum.de 2024",
+   "credit": "City of Minneapolis Archives, CC BY 2.0",
+   "audio": "/home/claude/ns/out_s5/s5.wav",
+   "text": "Kochsalz- und Kortisonsprays machen nicht abhängig. Und wer schon abhängig ist, kommt meist wieder los, auch wenn das Wochen dauern kann."
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Packungsbeilage beachten",
+    "Nach einer Woche noch zu? Beraten lassen",
+    "Kochsalzspray als Alternative"
+   ],
+   "sub": "Kurz angewendet: sicher und wirksam",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenspray/08.jpg",
+   "pan": 1,
+   "credit": "Shixart1985, CC BY 2.0",
+   "audio": "/home/claude/ns/out_s6/s6.wav",
+   "text": "Halten Sie sich also an die Packungsbeilage. Ist die Nase nach einer Woche noch zu, lassen Sie sich in der Apotheke oder ärztlich beraten. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ]
+}

@@ -171,10 +171,10 @@
       "key": "mythos_nasenspray_suechtig",
       "de_id": 22271,
       "en_id": 22273,
-      "status": "in Arbeit",
+      "status": "offen",
       "video_id": null,
       "datum": "2026-12-20",
-      "seit": "2026-12-20T18:05Z"
+      "hinweis": "Gerendert v5 20.12. (verdict partly + cups drop 5 Tage), Stimme v5 Scores 0,91–1,0; neue Fotos mythos_nasenspray 09/07/03/08 + mythos_nasenspray_hno 01, patho_mikroskop 03; Video fertig: shorts/mythos_nasenspray_suechtig.mp4 (54,8 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile im Paket schon aktualisiert, publish_at neu setzen) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 10 erreicht."
     },
     {
       "key": "mythos_nasenbluten_kopf_nacken",
