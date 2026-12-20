@@ -1,214 +1,214 @@
 {
- "quelle": "MYTHOS-CHECK-PROTOKOLL.md Tabelle 'Geprüfte Mythen' (UPLOAD OFFEN), Stand 18.12.2026",
- "eintraege": [
-  {
-   "key": "mythos_10_prozent_gehirn",
-   "de_id": 16956,
-   "en_id": 16958,
-   "status": "erledigt",
-   "video_id": "9eH6BwzdvSk",
-   "datum": "2026-12-18",
-   "publish_at": "2026-12-18T17:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_vitamin_c_erkaeltung",
-   "de_id": 17930,
-   "en_id": 17932,
-   "status": "erledigt",
-   "video_id": "WcRcrvu7Gsk",
-   "datum": "2026-12-18",
-   "publish_at": "2026-12-19T11:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_2_liter_wasser",
-   "de_id": 18225,
-   "en_id": 18227,
-   "status": "erledigt",
-   "video_id": "7ubBlzZ9ADk",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-19T08:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_schokolade_pickel",
-   "de_id": 18506,
-   "en_id": 18508,
-   "status": "erledigt",
-   "video_id": "34PGzEyy4-s",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-19T14:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_kaugummi_verschluckt",
-   "de_id": 18706,
-   "en_id": 18708,
-   "status": "erledigt",
-   "video_id": "ITlorfa4ONE",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-19T17:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_karotten_augen",
-   "de_id": 18975,
-   "en_id": 18977,
-   "status": "erledigt",
-   "video_id": "pQAeCwSqxM4",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-20T08:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_waermeverlust_kopf",
-   "de_id": 19177,
-   "en_id": 19179,
-   "status": "erledigt",
-   "video_id": "YMNMXk_mJ3A",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-20T11:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_alkohol_waermt",
-   "de_id": 19599,
-   "en_id": 19601,
-   "status": "erledigt",
-   "video_id": "Y-PePT6Ewq4",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-20T14:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_sonnencreme_winter",
-   "de_id": 19793,
-   "en_id": 19795,
-   "status": "erledigt",
-   "video_id": "GUJcunPZdoo",
-   "datum": "2026-12-20",
-   "hinweis": "Upload 20.12. 06:06 UTC, publish 20.12. 18:00 Berlin; eingebettet DE 19793 + EN 19795.",
-   "publish_at": "2026-12-20T17:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_kaffee_entwaessert",
-   "de_id": 20058,
-   "en_id": 20060,
-   "status": "erledigt",
-   "video_id": "5rGNORaomZQ",
-   "datum": "2026-12-19",
-   "hinweis": "Stil v5 Muster",
-   "publish_at": "2026-12-19T18:15:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_10000_schritte",
-   "de_id": 20716,
-   "en_id": 20718,
-   "status": "erledigt",
-   "video_id": "x1P4wh2D3dU",
-   "datum": "2026-12-20",
-   "publish_at": "2026-12-21T08:00:00Z",
-   "hinweis": "Gerendert v5 20.12. (verdict + body), Stimme v5 Scores 0,88–1,0; data: nachholen/bereit/mythos_10000_schritte_data.json",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_lesen_schlechtes_licht",
-   "de_id": 21013,
-   "en_id": 21015,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_rotwein_gesund",
-   "de_id": 21184,
-   "en_id": 21186,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_abgelaufene_medikamente",
-   "de_id": 21675,
-   "en_id": 21677,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_stress_graue_haare",
-   "de_id": 21837,
-   "en_id": 21839,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_huehnersuppe_erkaeltung",
-   "de_id": 22071,
-   "en_id": 22073,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_nasenspray_suechtig",
-   "de_id": 22271,
-   "en_id": 22273,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_nasenbluten_kopf_nacken",
-   "de_id": 22512,
-   "en_id": 22514,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_schlaf_im_alter",
-   "de_id": 22841,
-   "en_id": 22843,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_fieber_senken",
-   "de_id": 25279,
-   "en_id": 25281,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_kalt_duschen_immunsystem",
-   "de_id": 26725,
-   "en_id": 26727,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_vorbraeunen_solarium",
-   "de_id": 27987,
-   "en_id": 27989,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_eier_cholesterin",
-   "de_id": 29291,
-   "en_id": 29293,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  }
- ]
+  "quelle": "MYTHOS-CHECK-PROTOKOLL.md Tabelle 'Geprüfte Mythen' (UPLOAD OFFEN), Stand 18.12.2026",
+  "eintraege": [
+    {
+      "key": "mythos_10_prozent_gehirn",
+      "de_id": 16956,
+      "en_id": 16958,
+      "status": "erledigt",
+      "video_id": "9eH6BwzdvSk",
+      "datum": "2026-12-18",
+      "publish_at": "2026-12-18T17:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_vitamin_c_erkaeltung",
+      "de_id": 17930,
+      "en_id": 17932,
+      "status": "erledigt",
+      "video_id": "WcRcrvu7Gsk",
+      "datum": "2026-12-18",
+      "publish_at": "2026-12-19T11:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_2_liter_wasser",
+      "de_id": 18225,
+      "en_id": 18227,
+      "status": "erledigt",
+      "video_id": "7ubBlzZ9ADk",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-19T08:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_schokolade_pickel",
+      "de_id": 18506,
+      "en_id": 18508,
+      "status": "erledigt",
+      "video_id": "34PGzEyy4-s",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-19T14:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_kaugummi_verschluckt",
+      "de_id": 18706,
+      "en_id": 18708,
+      "status": "erledigt",
+      "video_id": "ITlorfa4ONE",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-19T17:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_karotten_augen",
+      "de_id": 18975,
+      "en_id": 18977,
+      "status": "erledigt",
+      "video_id": "pQAeCwSqxM4",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-20T08:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_waermeverlust_kopf",
+      "de_id": 19177,
+      "en_id": 19179,
+      "status": "erledigt",
+      "video_id": "YMNMXk_mJ3A",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-20T11:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_alkohol_waermt",
+      "de_id": 19599,
+      "en_id": 19601,
+      "status": "erledigt",
+      "video_id": "Y-PePT6Ewq4",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-20T14:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_sonnencreme_winter",
+      "de_id": 19793,
+      "en_id": 19795,
+      "status": "erledigt",
+      "video_id": "GUJcunPZdoo",
+      "datum": "2026-12-20",
+      "hinweis": "Upload 20.12. 06:06 UTC, publish 20.12. 18:00 Berlin; eingebettet DE 19793 + EN 19795.",
+      "publish_at": "2026-12-20T17:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_kaffee_entwaessert",
+      "de_id": 20058,
+      "en_id": 20060,
+      "status": "erledigt",
+      "video_id": "5rGNORaomZQ",
+      "datum": "2026-12-19",
+      "hinweis": "Stil v5 Muster",
+      "publish_at": "2026-12-19T18:15:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_10000_schritte",
+      "de_id": 20716,
+      "en_id": 20718,
+      "status": "erledigt",
+      "video_id": "x1P4wh2D3dU",
+      "datum": "2026-12-20",
+      "publish_at": "2026-12-21T08:00:00Z",
+      "hinweis": "Gerendert v5 20.12. (verdict + body), Stimme v5 Scores 0,88–1,0; data: nachholen/bereit/mythos_10000_schritte_data.json",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_lesen_schlechtes_licht",
+      "de_id": 21013,
+      "en_id": 21015,
+      "status": "in Arbeit",
+      "video_id": null,
+      "datum": "2026-12-20T09:05:00Z"
+    },
+    {
+      "key": "mythos_rotwein_gesund",
+      "de_id": 21184,
+      "en_id": 21186,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_abgelaufene_medikamente",
+      "de_id": 21675,
+      "en_id": 21677,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_stress_graue_haare",
+      "de_id": 21837,
+      "en_id": 21839,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_huehnersuppe_erkaeltung",
+      "de_id": 22071,
+      "en_id": 22073,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_nasenspray_suechtig",
+      "de_id": 22271,
+      "en_id": 22273,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_nasenbluten_kopf_nacken",
+      "de_id": 22512,
+      "en_id": 22514,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_schlaf_im_alter",
+      "de_id": 22841,
+      "en_id": 22843,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_fieber_senken",
+      "de_id": 25279,
+      "en_id": 25281,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_kalt_duschen_immunsystem",
+      "de_id": 26725,
+      "en_id": 26727,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_vorbraeunen_solarium",
+      "de_id": 27987,
+      "en_id": 27989,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_eier_cholesterin",
+      "de_id": 29291,
+      "en_id": 29293,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    }
+  ]
 }
