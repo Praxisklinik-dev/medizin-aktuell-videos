@@ -1,0 +1,89 @@
+{
+ "woche": "KW 51/2026",
+ "erstellt": "2026-12-20",
+ "de_id": 32972,
+ "en_id": 32974,
+ "de_url": "https://medizin-aktuell.eu/woche-in-der-medizin-kw-51-2026/",
+ "en_url": "https://medizin-aktuell.eu/en/this-week-in-medicine-week-51-2026/",
+ "themen": [
+  "FDA-Zulassung Glemway (CagriSema) Adipositas",
+  "Bundesrat Pflegereform PNOG",
+  "RKI: Beginn Grippewelle (KW 50)",
+  "Ebola Kongo 13.392 Fälle (ECDC 17.12.)",
+  "FDA Priority Review Plozasiran sHTG"
+ ],
+ "bewusst_weggelassen": [
+  "Verekitug (VIBRANT, nur Pressemitteilung, n fehlt)",
+  "SWiFT-Vollblutstudie (Publikation März 2026, nicht diese Woche)",
+  "Elranatamab MagnetisMM-5 (NEJM-Seite nicht abrufbar)",
+  "Minister-Zitat zur Pflegereform (nicht geprüft)"
+ ],
+ "newsletter_de": "Medizin Aktuell kompakt – KW 51/2026\n\n1. Neue Abnehmspritze in den USA: Die FDA hat Glemway (CagriSema) zugelassen – Semaglutid plus Amylin-Abkömmling Cagrilintid, einmal pro Woche. In der Studie REDEFINE 1 sank das Gewicht nach 68 Wochen um 20,4 % (Placebo 3,0 %).\n2. Pflegereform: Der Bundesrat hat das PNOG am 18. Dezember passieren lassen; die meisten Änderungen gelten ab 1. Januar 2027.\n3. Grippewelle: Das RKI sieht deutliche Hinweise auf den Beginn; die laborbestätigten Grippefälle haben sich in KW 50 etwa verdoppelt.\n4. Ebola im Kongo: 13.392 bestätigte Fälle (ECDC, 17.12.); Risiko in der EU sehr gering.\n5. Plozasiran: Die FDA prüft das Mittel gegen schwere Hypertriglyzeridämie beschleunigt (Entscheidung bis 2. Mai 2027).\n\nBegriff der Woche: Metabolisches Syndrom. Quizfrage: Ab welchem BMI beginnt Adipositas? (Antwort: 30)\n\nAlle Meldungen mit Quellen: https://medizin-aktuell.eu/woche-in-der-medizin-kw-51-2026/\nAllgemeine Information, ersetzt keine ärztliche Beratung.",
+ "newsletter_en": "Medizin Aktuell compact – Week 51/2026\n\n1. New weight-loss injection in the US: the FDA approved Glemway (CagriSema) – semaglutide plus the amylin analogue cagrilintide, once weekly. In REDEFINE 1, body weight fell by 20.4% after 68 weeks (placebo 3.0%).\n2. Care reform: Germany's Bundesrat cleared the PNOG on 18 December; most changes apply from 1 January 2027.\n3. Flu wave: the RKI sees clear signs it has begun; lab-confirmed flu cases roughly doubled in week 50.\n4. Ebola in the Congo: 13,392 confirmed cases (ECDC, 17 Dec); risk in the EU very low.\n5. Plozasiran: the FDA is fast-tracking its review for severe hypertriglyceridaemia (decision by 2 May 2027).\n\nTerm of the week: metabolic syndrome. Quiz: from which BMI does obesity start? (Answer: 30)\n\nAll the news with sources: https://medizin-aktuell.eu/en/this-week-in-medicine-week-51-2026/\nGeneral information, not a substitute for medical advice.",
+ "short_skript_de": [
+  {
+   "id": "s1",
+   "text": "Was war diese Woche in der Medizin wichtig? Hier sind die wichtigsten Meldungen."
+  },
+  {
+   "id": "s2",
+   "text": "In den USA ist eine neue Spritze zum Abnehmen zugelassen. Sie verbindet Semaglutid mit einem Sättigungshormon."
+  },
+  {
+   "id": "s3",
+   "text": "In der Zulassungsstudie verloren die Teilnehmenden in 68 Wochen im Schnitt rund zwanzig Prozent ihres Gewichts. Übelkeit war allerdings häufig."
+  },
+  {
+   "id": "s4",
+   "text": "In Deutschland hat der Bundesrat die Pflegereform passieren lassen. Die meisten Änderungen gelten ab Januar."
+  },
+  {
+   "id": "s5",
+   "text": "Die Grippewelle beginnt: Die bestätigten Grippefälle haben sich innerhalb einer Woche etwa verdoppelt."
+  },
+  {
+   "id": "s6",
+   "text": "Und im Kongo steigen die Ebola-Fälle weiter. Das Risiko in Europa bleibt sehr gering."
+  },
+  {
+   "id": "s7",
+   "text": "Alle Meldungen mit Quellen auf medizin-aktuell.eu."
+  }
+ ],
+ "short_skript_en": [
+  "What mattered in medicine this week? Here are the most important stories.",
+  "In the US, a new weight-loss injection has been approved. It combines semaglutide with a satiety hormone.",
+  "In the pivotal trial, participants lost around twenty per cent of their body weight on average over 68 weeks. Nausea, however, was common.",
+  "In Germany, the Bundesrat has cleared the long-term care reform. Most changes apply from January.",
+  "The flu wave is beginning: confirmed flu cases roughly doubled within one week.",
+  "And in the Congo, Ebola cases keep rising. The risk for Europe remains very low.",
+  "All the news with sources at medizin-aktuell.eu."
+ ],
+ "upload_queue_entry": {
+  "key": "woche_kw51_2026",
+  "publish_at": "2026-12-20T19:15:00Z",
+  "video_file": "shorts/woche_kw51_2026.mp4",
+  "title": "Die Woche in der Medizin (KW 51): Neue Abnehmspritze zugelassen #Shorts",
+  "description": "Die wichtigsten Medizin-Meldungen der Woche (KW 51/2026): Die US-Arzneimittelbehörde FDA hat am 17. Dezember Glemway (CagriSema, Semaglutid + Cagrilintid) gegen Adipositas zugelassen – in der Studie REDEFINE 1 sank das Gewicht nach 68 Wochen um 20,4 % (Placebo 3,0 %), Magen-Darm-Beschwerden waren häufig; bisher nur in den USA zugelassen. Der Bundesrat hat am 18. Dezember die Pflegereform (PNOG) passieren lassen, die meisten Änderungen gelten ab 1. Januar 2027. Laut RKI gibt es deutliche Hinweise auf den Beginn der Grippewelle. Im Kongo zählt das ECDC 13.392 bestätigte Ebola-Fälle; das Risiko für Menschen in der EU bleibt sehr gering. Außerdem: Die FDA prüft Plozasiran bei schwerer Hypertriglyzeridämie beschleunigt.\n\nAlle Meldungen mit Quellen: https://medizin-aktuell.eu/woche-in-der-medizin-kw-51-2026/\n\nQuellen:\n- AJMC, 18.12.2026: FDA Approves Glemway. https://www.ajmc.com/view/fda-approves-glemway-first-glp-1-amylin-combination-for-obesity\n- Pharmacy Times, 18.12.2026: FDA Approves Semaglutide-Cagrilintide Combination. https://www.pharmacytimes.com/view/fda-approves-semaglutide-cagrilintide-combination-for-obesity\n- apotheke adhoc, 18.12.2026: Bundesrat beschließt Pflegereform. https://www.apotheke-adhoc.de/nachrichten/detail/politik/bundesrat-beschliesst-pflegereform/\n- Robert Koch-Institut, GrippeWeb KW 50/2026. https://www.rki.de/DE/Themen/Forschung-und-Forschungsdaten/Sentinels-Surveillance-Panel/GrippeWeb/Aktueller-Wochenbericht/Wochenbericht_aktuell.html\n- ECDC, 17.12.2026: Ebola disease outbreak (Bundibugyo virus). https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17\n- HCPLive, 18.12.2026: Plozasiran Priority Review. https://www.hcplive.com/view/fda-accepts-plozasiran-snda-severe-hypertriglyceridemia-priority-review\n\nFotos: National Eye Institute (CC BY 2.0), Bricetofly (CC0), Frankincense Diala (CC0), Rhoda Baer (Public Domain), Alabama Extension (CC0), CDC/James Gathany (Public Domain), Shixart1985 (CC BY 2.0) – über Wikimedia Commons bzw. Openverse.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nWas war diese Woche in der Medizin wichtig? Hier sind die wichtigsten Meldungen. In den USA ist eine neue Spritze zum Abnehmen zugelassen. Sie verbindet Semaglutid mit einem Sättigungshormon. In der Zulassungsstudie verloren die Teilnehmenden in 68 Wochen im Schnitt rund zwanzig Prozent ihres Gewichts. Übelkeit war allerdings häufig. In Deutschland hat der Bundesrat die Pflegereform passieren lassen. Die meisten Änderungen gelten ab Januar. Die Grippewelle beginnt: Die bestätigten Grippefälle haben sich innerhalb einer Woche etwa verdoppelt. Und im Kongo steigen die Ebola-Fälle weiter. Das Risiko in Europa bleibt sehr gering. Alle Meldungen mit Quellen auf medizin-aktuell.eu.\n\n— ENGLISH —\nThis Week in Medicine (Week 51, 2026)\n\nThe FDA approved Glemway (CagriSema, semaglutide plus cagrilintide) for obesity on 17 December; in REDEFINE 1, body weight fell by 20.4% after 68 weeks (placebo 3.0%), and gastrointestinal side effects were common. It is so far approved only in the US. Germany's Bundesrat cleared the long-term care reform; most changes apply from 1 January 2027. The RKI sees clear signs that the flu wave has begun. The ECDC counts 13,392 confirmed Ebola cases in the Congo; the risk for people in the EU remains very low. Also: the FDA is fast-tracking its review of plozasiran for severe hypertriglyceridaemia.\n\nAll the news with sources: https://medizin-aktuell.eu/en/this-week-in-medicine-week-51-2026/\nGeneral information, not a substitute for medical advice. Graphics and music were created with digital assistance. Voice: AI replica of Dr. Görkem Atalay, authorised.\n\nTranscript:\nWhat mattered in medicine this week? Here are the most important stories. In the US, a new weight-loss injection has been approved. It combines semaglutide with a satiety hormone. In the pivotal trial, participants lost around twenty per cent of their body weight on average over 68 weeks. Nausea, however, was common. In Germany, the Bundesrat has cleared the long-term care reform. Most changes apply from January. The flu wave is beginning: confirmed flu cases roughly doubled within one week. And in the Congo, Ebola cases keep rising. The risk for Europe remains very low. All the news with sources at medizin-aktuell.eu.\n\n#Shorts #Medizin #Gesundheit #MedizinAktuell #Wochenrückblick",
+  "tags": [
+   "Wochenrückblick",
+   "Medizin News",
+   "Medizin Aktuell",
+   "Adipositas",
+   "Abnehmspritze",
+   "Pflegereform",
+   "Grippe",
+   "Ebola"
+  ],
+  "category_id": "27",
+  "first_comment": "Alle Meldungen mit Quellen: https://medizin-aktuell.eu/woche-in-der-medizin-kw-51-2026/ · English: https://medizin-aktuell.eu/en/this-week-in-medicine-week-51-2026/"
+ },
+ "social_queue_entry": {
+  "key": "s_woche_kw51_2026",
+  "publish_at": "2026-12-20T19:45:00Z",
+  "fb_message": "Die Woche in der Medizin (KW 51): In den USA ist mit Glemway die erste Spritze zugelassen, die Semaglutid mit dem Sättigungshormon Amylin kombiniert. Außerdem: Pflegereform passiert den Bundesrat, die Grippewelle beginnt, Ebola im Kongo und ein beschleunigtes Prüfverfahren gegen extrem hohe Blutfette.\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nAlle Meldungen mit Quellen:",
+  "link": "https://medizin-aktuell.eu/woche-in-der-medizin-kw-51-2026/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/woche_kw51_2026.mp4",
+  "ig_caption": "Die Woche in der Medizin (KW 51): neue Abnehmspritze in den USA zugelassen, Pflegereform passiert den Bundesrat, Grippewelle beginnt, Ebola im Kongo.\n\nAlle Meldungen mit Quellen: Link in der Bio (medizin-aktuell.eu).\nAllgemeine Information, ersetzt keine ärztliche Beratung. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\n#medizin #gesundheit #medizinaktuell #wochenrückblick #abnehmspritze"
+ }
+}

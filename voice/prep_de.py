@@ -3,6 +3,9 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Wochenrückblick-Lehren KW 47–51 (20.12.2026)
+    "Body-Mass-Index": "Bodi-Mass-Index", "Notfallreform": "Notfall-Reform", "Zuckergetränke": "Zucker-Getränke", "Energydrinks": "Enerdschi-Drinks", "Arzneimittelreform": "Arzneimittel-Reform", "Nachbehandlung": "Nach-Behandlung", "Rückfallrisiko": "Rückfall-Risiko", "Süßstoff": "Süß-Stoff", "Pflegereform": "Pflege-Reform", "Pflegekassen": "Pflege-Kassen", "Atemwegsinfekte": "Atemwegs-Infekte", "Lymphom-Form": "Lümfom-Form", "Pflegebegleitung": "Pflege-Begleitung", "Arzneimittelbehörde": "Arzneimittel-Behörde", "Grippefälle": "Grippe-Fälle",
+    "Grippewelle": "Grippe-Welle", "Sättigungshormon": "Sättigungs-Hormon", "Zulassungsstudie": "Zulassungs-Studie", "Ebola-Fälle": "Ebola-Fälle",
     # Longevity-Dossier Sinclair (15.12.2026)
     "Sinclair": "Sinkler", "Resveratrol": "Res-vera-trol", "Steuergene": "Steuer-Gene", "Lesezeichen": "Lese-Zeichen", "Zellversuchen": "Zell-Versuchen", "Hauptursache": "Haupt-Ursache",
     "Handchirurgie": "Hand-Chirurgie", "Lp(a)HORIZON": "El-Pe-A-Horizon", "Lp(a)": "El-Pe-A", "vs.": "gegenüber", "Lipoprotein(a)": "Lipoprotein A", "LDL": "El-De-El", "HDL": "Ha-De-El",
