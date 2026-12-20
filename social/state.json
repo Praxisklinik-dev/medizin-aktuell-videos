@@ -188,7 +188,12 @@
   "ig_id": "18080505995494615",
   "ig_at": "2026-12-19T21:40:34.769023+00:00"
  },
- "s_mythos_alkohol_waermt": {},
+ "s_mythos_alkohol_waermt": {
+  "fb_id": "938767812985764_1485625943746752",
+  "fb_at": "2026-12-20T17:10:13.051810+00:00",
+  "ig_id": "17936268105163455",
+  "ig_at": "2026-12-20T17:10:13.051810+00:00"
+ },
  "s_mythos_milch_schleim": {
   "fb_id": "938767812985764_1484899113819435",
   "fb_at": "2026-12-20T00:50:23.594241+00:00",
@@ -200,5 +205,6 @@
  "s_mythos_lesen_schlechtes_licht": {},
  "s_mythos_rotwein_gesund": {},
  "s_mythos_abgelaufene_medikamente": {},
- "s_mythos_stress_graue_haare": {}
+ "s_mythos_stress_graue_haare": {},
+ "s_woche_kw51_2026": {}
 }
