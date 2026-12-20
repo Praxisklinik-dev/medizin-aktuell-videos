@@ -171,9 +171,10 @@
       "key": "mythos_nasenspray_suechtig",
       "de_id": 22271,
       "en_id": 22273,
-      "status": "offen",
+      "status": "in Arbeit",
       "video_id": null,
-      "datum": null
+      "datum": "2026-12-20",
+      "seit": "2026-12-20T18:05Z"
     },
     {
       "key": "mythos_nasenbluten_kopf_nacken",

@@ -2758,5 +2758,23 @@
   "query": "doctor stethoscope",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_nasenspray",
+  "query": "nasal spray",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_nasenspray_nase",
+  "query": "nose congestion",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_nasenspray_hno",
+  "query": "otolaryngology nose examination",
+  "kind": "photo",
+  "n": 10
  }
 ]
