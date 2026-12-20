@@ -1,0 +1,128 @@
+{
+ "seed": 8,
+ "root": 45,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_rotwein_glas/01.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Herz",
+   "title": [
+    {
+     "t": "Ist"
+    },
+    {
+     "t": "Rotwein"
+    },
+    {
+     "t": "gesund",
+     "hl": true
+    },
+    {
+     "t": "fürs"
+    },
+    {
+     "t": "Herz?"
+    }
+   ],
+   "credit": "Fabio Ingrosso, CC BY 2.0",
+   "audio": "/home/claude/vorot/out_s1/s1.wav",
+   "text": "Stimmt es, dass ein Glas Rotwein am Tag gesund fürs Herz ist?"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "note": "Ursprung: „französisches Paradox“, US-Fernsehen 1991 – nie bestätigt",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_rotwein_trinken/02.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "CBS News 2016; Live Science 2010",
+   "credit": "Serge Esteve, CC0",
+   "audio": "/home/claude/vorot/out_s2/s2.wav",
+   "text": "Unser Urteil: Stimmt nicht. Der Mythos geht vor allem auf eine amerikanische Fernsehsendung von 1991 über das französische Paradox zurück.",
+   "verdict": "no"
+  },
+  {
+   "id": "s3",
+   "vis": "study",
+   "head": "107 Studien · über 4,8 Mio. Menschen",
+   "groups": [
+    {
+     "lab": "Relatives Sterberisiko bei wenig Alkohol (Nichttrinker = 1,0)",
+     "bars": [
+      [
+       "Ohne Korrektur",
+       85,
+       100,
+       "#9FB3D1",
+       "0,85"
+      ],
+      [
+       "Nach Korrektur",
+       93,
+       100,
+       "#F4D03F",
+       "0,93"
+      ]
+     ]
+    },
+    {
+     "lab": "Nach Korrektur: kein gesicherter Vorteil",
+     "bars": []
+    }
+   ],
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kimed_forschung/03.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Zhao et al., JAMA Netw Open 2023",
+   "credit": "NIAID, Public Domain",
+   "audio": "/home/claude/vorot/out_s3/s3.wav",
+   "text": "Eine Auswertung von 107 Studien zeigt: Wer wenig trinkt, schien länger zu leben. Doch nach Korrektur von Verzerrungen blieb kein gesicherter Vorteil."
+  },
+  {
+   "id": "s4",
+   "vis": "check",
+   "big": "Schiefer Vergleich",
+   "lab": "Ehemalige Trinker in der Nichttrinker-Gruppe",
+   "note": "Wenig-Trinker leben oft insgesamt gesünder",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/ekg_herz/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Zhao 2023; Biddinger et al., JAMA Netw Open 2022",
+   "credit": "NIAID/Ryan Kissinger, Public Domain",
+   "audio": "/home/claude/vorot/out_s4/s4.wav",
+   "text": "Denn unter den Nichttrinkern waren oft Menschen, die wegen Krankheit aufgehört hatten. Und wer wenig trinkt, lebt oft insgesamt gesünder."
+  },
+  {
+   "id": "s5",
+   "vis": "body",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_rotwein_glas/11.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "WHO Europa 2023; DGE 2024",
+   "credit": "Sam Howzit, CC BY 2.0",
+   "audio": "/home/claude/vorot/out_s5b/s5.wav",
+   "text": "Gleichzeitig kann Alkohol mindestens sieben Arten von Krebs auslösen, zum Beispiel im Darm und in der Brust. Eine Menge ganz ohne Risiko gibt es laut WHO nicht.",
+   "organ": "stomach",
+   "big": "7+ Krebsarten",
+   "lab": "darunter Darm- und Brustkrebs",
+   "note": "WHO: keine Menge ohne Risiko"
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Wein ist keine Medizin",
+    "Bewegung",
+    "Rauchfrei leben"
+   ],
+   "sub": "DGE: am besten kein Alkohol",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/04.jpg",
+   "pan": 1,
+   "credit": "NPS Photo, Public Domain",
+   "audio": "/home/claude/vorot/out_s6/s6.wav",
+   "text": "Wein ist also ein Genussmittel, keine Medizin. Ihrem Herzen helfen vor allem Bewegung und ein rauchfreies Leben. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ]
+}
