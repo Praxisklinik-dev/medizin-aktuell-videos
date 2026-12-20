@@ -107,12 +107,12 @@
    "key": "mythos_10000_schritte",
    "de_id": 20716,
    "en_id": 20718,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": null,
-   "in_arbeit_seit": "2026-12-20T06:10:00Z",
+   "status": "erledigt",
+   "video_id": "x1P4wh2D3dU",
+   "datum": "2026-12-20",
    "publish_at": "2026-12-21T08:00:00Z",
-   "hinweis": "Gerendert v5 20.12. (verdict + body), Stimme v5 Scores 0,88–1,0; data: nachholen/bereit/mythos_10000_schritte_data.json"
+   "hinweis": "Gerendert v5 20.12. (verdict + body), Stimme v5 Scores 0,88–1,0; data: nachholen/bereit/mythos_10000_schritte_data.json",
+   "eingebettet": true
   },
   {
    "key": "mythos_lesen_schlechtes_licht",
