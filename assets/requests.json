@@ -2662,5 +2662,17 @@
   "query": "school recess children",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_rotwein_glas",
+  "query": "red wine glass",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_rotwein_trinken",
+  "query": "wine glass table dinner",
+  "kind": "photo",
+  "n": 12
  }
 ]
