@@ -2632,5 +2632,23 @@
   "query": "winter sun low city street",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_lesen_lampe",
+  "query": "reading book lamp night",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_lesen_draussen",
+  "query": "children playing outdoors schoolyard",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_lesen_buch",
+  "query": "person reading book",
+  "kind": "photo",
+  "n": 12
  }
 ]
