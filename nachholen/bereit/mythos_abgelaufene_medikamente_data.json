@@ -1,0 +1,119 @@
+{
+ "seed": 9,
+ "root": 45,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/01.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Medikamente",
+   "title": [
+    {
+     "t": "Sind"
+    },
+    {
+     "t": "abgelaufene",
+     "hl": true
+    },
+    {
+     "t": "Medikamente"
+    },
+    {
+     "t": "gefährlich?"
+    }
+   ],
+   "credit": "Pöllö, CC BY 3.0",
+   "audio": "/home/claude/voabg/out_s1/s1.wav",
+   "text": "Stimmt es, dass abgelaufene Medikamente gefährlich oder wirkungslos sind?"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "note": "Giftig: nur sehr selten – aber nach Ablauf keine Garantie auf Wirkung",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/suess_apotheke/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Stiftung Warentest 2022; FDA 2024",
+   "credit": "MatthewHoobin, CC0",
+   "audio": "/home/claude/voabg/out_s2/s2.wav",
+   "text": "Unser Urteil: Stimmt teilweise. Giftig werden sie nur sehr selten. Aber nach dem Verfallsdatum garantiert niemand mehr ihre Wirkung.",
+   "verdict": "partly"
+  },
+  {
+   "id": "s3",
+   "vis": "study",
+   "head": "122 Arzneimittel · 3.005 Chargen",
+   "groups": [
+    {
+     "lab": "Haltbarkeit um mind. 1 Jahr verlängert",
+     "bars": [
+      [
+       "Proben",
+       88,
+       100,
+       "#F4D03F",
+       "88 %"
+      ]
+     ]
+    },
+    {
+     "lab": "Im Schnitt +66 Monate – bei idealer Lagerung",
+     "bars": []
+    }
+   ],
+   "photo": "/home/claude/medizin-aktuell-videos/assets/plaque_tabletten/04.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Lyon et al., J Pharm Sci 2006",
+   "credit": "epSos .de, CC BY 2.0",
+   "audio": "/home/claude/voabg/out_s3/s3.wav",
+   "text": "In einem Programm der US-Arzneimittelbehörde ließ sich bei 88 Prozent der geprüften Proben die Haltbarkeit um mindestens ein Jahr verlängern. Allerdings bei idealer Lagerung."
+  },
+  {
+   "id": "s4",
+   "vis": "cups",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/08.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Cantrell et al., Arch Intern Med 2012",
+   "credit": "Mx. Granger, CC0",
+   "audio": "/home/claude/voabg/out_s4/s4.wav",
+   "text": "Selbst Tabletten, die seit Jahrzehnten abgelaufen waren, enthielten meist noch mindestens 90 Prozent ihres Wirkstoffs. Ob sie sicher sind, wurde aber nicht geprüft.",
+   "n": 4,
+   "icon": "pill",
+   "big": "11 von 14",
+   "lab": "Wirkstoffen noch bei mind. 90 %",
+   "note": "28–40 Jahre abgelaufen · Sicherheit nicht geprüft"
+  },
+  {
+   "id": "s5",
+   "vis": "body",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_tabletten/06.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "FDA 2024; Stiftung Warentest 2022",
+   "credit": "NIAID, CC BY 2.0",
+   "audio": "/home/claude/voabg/out_s5/s5.wav",
+   "text": "Heikel sind vor allem Säfte, Tropfen und geöffnete Augentropfen. Und zu schwache Antibiotika können Resistenzen fördern.",
+   "organ": "eyes",
+   "lab": "Heikel: Säfte, Tropfen, Augentropfen",
+   "note": "Schwache Antibiotika: Resistenzgefahr"
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Abgelaufenes aussortieren",
+    "Anbruchdatum notieren",
+    "Nie über die Toilette entsorgen"
+   ],
+   "sub": "Meist Restmüll – manche Apotheken nehmen zurück",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/plaque_tabletten/01.jpg",
+   "pan": 1,
+   "credit": "Pöllö, CC BY 3.0",
+   "audio": "/home/claude/voabg/out_s6/s6.wav",
+   "text": "Sortieren Sie Abgelaufenes also aus, und entsorgen Sie es nie über die Toilette. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ]
+}
