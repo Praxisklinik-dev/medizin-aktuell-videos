@@ -151,9 +151,10 @@
       "key": "mythos_stress_graue_haare",
       "de_id": 21837,
       "en_id": 21839,
-      "status": "offen",
+      "status": "in Arbeit",
       "video_id": null,
-      "datum": null
+      "datum": null,
+      "seit": "2026-12-20T13:00:00Z"
     },
     {
       "key": "mythos_huehnersuppe_erkaeltung",
