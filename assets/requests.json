@@ -2650,5 +2650,17 @@
   "query": "person reading book",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_lesen_spielplatz",
+  "query": "children playground",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_lesen_schulhof",
+  "query": "school recess children",
+  "kind": "photo",
+  "n": 12
  }
 ]
