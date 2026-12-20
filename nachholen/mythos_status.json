@@ -151,12 +151,12 @@
       "key": "mythos_stress_graue_haare",
       "de_id": 21837,
       "en_id": 21839,
-      "status": "in Arbeit",
-      "video_id": null,
-      "datum": null,
-      "seit": "2026-12-20T13:00:00Z",
+      "status": "erledigt",
+      "video_id": "lVb-grJf50U",
+      "datum": "2026-12-20",
       "publish_at": "2026-12-22T08:00:00Z",
-      "hinweis": "Gerendert v5 20.12. (verdict partly + body skin), Stimme v5 Scores 0,93–1,0; neue Fotos mythos_graue_haare(_maus); data: nachholen/bereit; publish 22.12. 09:00 Berlin"
+      "hinweis": "Gerendert v5 20.12. (verdict partly + body skin), Stimme v5 Scores 0,93–1,0; neue Fotos mythos_graue_haare(_maus); data: nachholen/bereit; publish 22.12. 09:00 Berlin; Upload 20.12. 13:36 UTC; eingebettet DE 21837 + EN 21839.",
+      "eingebettet": true
     },
     {
       "key": "mythos_huehnersuppe_erkaeltung",
