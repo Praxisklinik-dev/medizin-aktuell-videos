@@ -162,9 +162,10 @@
       "key": "mythos_huehnersuppe_erkaeltung",
       "de_id": 22071,
       "en_id": 22073,
-      "status": "offen",
+      "status": "in Arbeit",
       "video_id": null,
-      "datum": null
+      "datum": "2026-12-20",
+      "in_arbeit_seit": "2026-12-20T15:06:00Z"
     },
     {
       "key": "mythos_nasenspray_suechtig",
