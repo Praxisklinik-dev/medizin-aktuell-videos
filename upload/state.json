@@ -934,7 +934,8 @@
     "video_id": "GUJcunPZdoo",
     "uploaded_at": "2026-12-20T06:06:05+00:00",
     "title": "Mythos-Check: Braucht man im Winter keine Sonnencreme? #Shorts",
-    "publish_at": "2026-12-20T17:00:00Z"
+    "publish_at": "2026-12-20T17:00:00Z",
+    "comment_done": true
   },
   "mythos_10000_schritte": {
     "video_id": "x1P4wh2D3dU",
@@ -977,5 +978,11 @@
     "uploaded_at": "2026-12-20T15:39:36+00:00",
     "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
     "publish_at": "2026-12-21T19:30:00Z"
+  },
+  "woche_kw51_2026": {
+    "video_id": "GPIzyN_eUsI",
+    "uploaded_at": "2026-12-20T17:07:07+00:00",
+    "title": "Die Woche in der Medizin (KW 51): Neue Abnehmspritze zugelassen #Shorts",
+    "publish_at": "2026-12-20T19:15:00Z"
   }
 }
