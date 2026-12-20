@@ -1,0 +1,114 @@
+{
+ "query": "chicken soup",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Chicken_Soup_with_Carrot_and_Fresh_Coriander.jpg/1920px-Chicken_Soup_with_Carrot_and_Fresh_Coriander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Nayan j Nath",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_Soup_with_Carrot_and_Fresh_Coriander.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Chicken_soup_with_kreplach.jpg/1920px-Chicken_soup_with_kreplach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "stu_spivack",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_soup_with_kreplach.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Chicken_with_Noodles_Soup_-_Noodles_Soup_2023-10-24.jpg/1920px-Chicken_with_Noodles_Soup_-_Noodles_Soup_2023-10-24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Andy Li",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_with_Noodles_Soup_-_Noodles_Soup_2023-10-24.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Liat_Portal_for_Foodie_Disorder_-_Chicken_Soup_with_Rice_Noodles.jpg/1920px-Liat_Portal_for_Foodie_Disorder_-_Chicken_Soup_with_Rice_Noodles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "HaJunkiyada",
+   "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Chicken_Soup_with_Rice_Noodles.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Yeziji_Hainanese_coconut_chicken_soup.jpg/1920px-Yeziji_Hainanese_coconut_chicken_soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Jpatokal",
+   "source": "https://commons.wikimedia.org/wiki/File:Yeziji_Hainanese_coconut_chicken_soup.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%E7%94%B0%E4%B8%83%E6%B4%8B%E5%8F%82%E7%82%96%E8%80%81%E9%B8%A1_Tianqi_and_Ginseng_Chicken_Double-boiled_Soup_-_First_Taste.jpg/1920px-%E7%94%B0%E4%B8%83%E6%B4%8B%E5%8F%82%E7%82%96%E8%80%81%E9%B8%A1_Tianqi_and_Ginseng_Chicken_Double-boiled_Soup_-_First_Taste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Alpha",
+   "source": "https://commons.wikimedia.org/wiki/File:%E7%94%B0%E4%B8%83%E6%B4%8B%E5%8F%82%E7%82%96%E8%80%81%E9%B8%A1_Tianqi_and_Ginseng_Chicken_Double-boiled_Soup_-_First_Taste.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Sup_Manuk_%28Chicken_Soup%29.jpg/1920px-Sup_Manuk_%28Chicken_Soup%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Dreameryonmae",
+   "source": "https://commons.wikimedia.org/wiki/File:Sup_Manuk_(Chicken_Soup).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Chicken_Manchow_Soup.jpg/1920px-Chicken_Manchow_Soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "DsouzaSohan",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_Manchow_Soup.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/1920px-Chicken_Noodle_Soup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Hoyabird8",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Chicken_soup_3%2C.JPG/1920px-Chicken_soup_3%2C.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Claus Ableiter",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_soup_3,.JPG",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Thai_chicken_soup%2C_Dortmund.jpg/1920px-Thai_chicken_soup%2C_Dortmund.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Gerda Arendt",
+   "source": "https://commons.wikimedia.org/wiki/File:Thai_chicken_soup,_Dortmund.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "11.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Southern_Chinese_style_chicken_soup_with_mushrooms_and_corn.jpg/1920px-Southern_Chinese_style_chicken_soup_with_mushrooms_and_corn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "David",
+   "source": "https://commons.wikimedia.org/wiki/File:Southern_Chinese_style_chicken_soup_with_mushrooms_and_corn.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "12.jpg"
+  }
+ ]
+}
