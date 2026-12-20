@@ -915,7 +915,8 @@
     "video_id": "xjBnv5LhppE",
     "uploaded_at": "2026-12-19T16:06:51+00:00",
     "title": "Myth Check: Do You Need to Drink 2 Litres of Water a Day? #Shorts",
-    "publish_at": "2026-12-20T15:30:00Z"
+    "publish_at": "2026-12-20T15:30:00Z",
+    "comment_done": true
   },
   "en_mythos_chocolate_acne": {
     "video_id": "If-EtuUQrfY",
@@ -964,5 +965,17 @@
     "uploaded_at": "2026-12-20T13:36:48+00:00",
     "title": "Mythos-Check: Macht Stress graue Haare? #Shorts",
     "publish_at": "2026-12-22T08:00:00Z"
+  },
+  "en_mythos_swallowed_gum": {
+    "video_id": "oKM_MvOIbik",
+    "uploaded_at": "2026-12-20T15:39:35+00:00",
+    "title": "Myth Check: Does Swallowed Gum Stay in Your Stomach for 7 Years? #Shorts",
+    "publish_at": "2026-12-21T15:30:00Z"
+  },
+  "en_mythos_carrots_eyes": {
+    "video_id": "yi-RS5IyVMw",
+    "uploaded_at": "2026-12-20T15:39:36+00:00",
+    "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
+    "publish_at": "2026-12-21T19:30:00Z"
   }
 }
