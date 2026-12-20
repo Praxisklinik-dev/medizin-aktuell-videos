@@ -85,12 +85,12 @@
    "key": "mythos_sonnencreme_winter",
    "de_id": 19793,
    "en_id": 19795,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": null,
-   "hinweis": "Video fertig gerendert (v5) 19.12. 22 Uhr: shorts/mythos_sonnencreme_winter.mp4 + nachholen/bereit/mythos_sonnencreme_winter.json – nur noch Upload, Social, Einbetten. Upload ausgesetzt (19.12. schon 11 Uploads).",
-   "in_arbeit_seit": "2026-12-20T06:06:00Z",
-   "publish_at": "2026-12-20T17:00:00Z"
+   "status": "erledigt",
+   "video_id": "GUJcunPZdoo",
+   "datum": "2026-12-20",
+   "hinweis": "Upload 20.12. 06:06 UTC, publish 20.12. 18:00 Berlin; eingebettet DE 19793 + EN 19795.",
+   "publish_at": "2026-12-20T17:00:00Z",
+   "eingebettet": true
   },
   {
    "key": "mythos_kaffee_entwaessert",
