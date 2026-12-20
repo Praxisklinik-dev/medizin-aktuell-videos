@@ -1,0 +1,122 @@
+{
+ "seed": 5,
+ "root": 48,
+ "scenes": [
+  {
+   "id": "s1",
+   "audio": "/home/claude/vo10k/out_s1/s1.wav",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/altern_gehen/04.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Bewegung",
+   "title": [
+    {
+     "t": "Braucht"
+    },
+    {
+     "t": "man"
+    },
+    {
+     "t": "10.000",
+     "hl": true
+    },
+    {
+     "t": "Schritte?"
+    }
+   ],
+   "credit": "bluesbby, CC BY 2.0",
+   "text": "Stimmt es, dass man 10.000 Schritte am Tag gehen muss, um gesund zu bleiben?"
+  },
+  {
+   "id": "s2",
+   "audio": "/home/claude/vo10k/out_s2/s2.wav",
+   "vis": "verdict",
+   "note": "Die Zahl 10.000 stammt aus der Werbung für einen japanischen Schrittzähler (1960er)",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Harvard Health 2019; Paluch et al., Lancet Public Health 2022",
+   "credit": "NPS Photo, Public Domain",
+   "text": "Unser Urteil: Stimmt teilweise. Mehr Schritte sind gesund. Aber die Zahl 10.000 stammt aus der Werbung für einen japanischen Schrittzähler.",
+   "verdict": "partly"
+  },
+  {
+   "id": "s3",
+   "audio": "/home/claude/vo10k/out_s3/s3.wav",
+   "vis": "study",
+   "head": "57 Studien · Lancet Public Health 2025",
+   "groups": [
+    {
+     "lab": "Sterberisiko",
+     "bars": [
+      [
+       "2.000 Schritte",
+       100,
+       100,
+       "#9FB3D1",
+       "100 %"
+      ],
+      [
+       "7.000 Schritte",
+       53,
+       100,
+       "#F4D03F",
+       "−47 %"
+      ]
+     ]
+    }
+   ],
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/05.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Ding et al., Lancet Public Health 2025",
+   "credit": "Rick Obst, CC BY 2.0",
+   "text": "Eine große Auswertung von 57 Studien zeigt: Schon mit etwa 7.000 Schritten am Tag war das Sterberisiko um 47 Prozent niedriger als mit 2.000 Schritten."
+  },
+  {
+   "id": "s4",
+   "audio": "/home/claude/vo10k/out_s4/s4.wav",
+   "vis": "genes",
+   "big": "6.000–8.000",
+   "lab": "Schritte: Nutzen flachte ab (über 60)",
+   "card2": "Unter 60 Jahren: bei 8.000–10.000",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/hundelang_hundspaziergang/07.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Paluch et al., Lancet Public Health 2022",
+   "credit": "sarah n, CC BY 2.0",
+   "text": "Darüber wird der zusätzliche Nutzen meist kleiner. Bei Menschen über 60 flachte er in einer Analyse schon bei 6.000 bis 8.000 Schritten ab.",
+   "top2": 1060
+  },
+  {
+   "id": "s5",
+   "audio": "/home/claude/vo10k/out_s5/s5.wav",
+   "vis": "body",
+   "big": "Jede Bewegung",
+   "lab": "ist besser als keine",
+   "note": "Beobachtungsstudien: Zusammenhang, kein Beweis",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/ekgki_uhr/12.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "WHO Fact Sheet Physical activity, 2026",
+   "credit": "Tyler Hendy, CC0",
+   "text": "Die Studien zeigen allerdings Zusammenhänge, keinen Beweis. Klar ist aber: Jede Bewegung ist besser als keine.",
+   "organ": "heart"
+  },
+  {
+   "id": "s6",
+   "audio": "/home/claude/vo10k/out_s6/s6.wav",
+   "vis": "cta",
+   "items": [
+    "Spaziergang am Mittag",
+    "Treppe statt Aufzug",
+    "Schritt für Schritt steigern"
+   ],
+   "sub": "realistisches Ziel: rund 7.000–8.000",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/06.jpg",
+   "pan": 1,
+   "credit": "NPS Photo, Public Domain",
+   "text": "Steigern Sie sich also Schritt für Schritt, zum Beispiel mit einem Spaziergang in der Mittagspause. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ]
+}
