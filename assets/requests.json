@@ -2674,5 +2674,17 @@
   "query": "wine glass table dinner",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_graue_haare",
+  "query": "grey hair",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_graue_haare_maus",
+  "query": "laboratory mouse",
+  "kind": "photo",
+  "n": 10
  }
 ]
