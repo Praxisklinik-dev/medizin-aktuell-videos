@@ -1,0 +1,126 @@
+{
+ "seed": 27,
+ "root": 50,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenbluten_nase/08.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Erste Hilfe",
+   "title": [
+    {
+     "t": "Nasenbluten:"
+    },
+    {
+     "t": "Kopf",
+     "hl": true
+    },
+    {
+     "t": "in den"
+    },
+    {
+     "t": "Nacken?",
+     "hl": true
+    }
+   ],
+   "credit": "Urbano_RRK, CC BY 2.0",
+   "audio": "/home/claude/nb/out_s1/s1.wav",
+   "text": "Stimmt es, dass man bei Nasenbluten den Kopf in den Nacken legen sollte?"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "verdict": "no",
+   "note": "Blut läuft in den Rachen – kann Übelkeit auslösen",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenbluten_nase/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "NHS; ADAC 2026",
+   "credit": "Faceofwiki, Public Domain",
+   "audio": "/home/claude/nb/out_s2/s2.wav",
+   "text": "Unser Urteil: Stimmt nicht. Das Blut läuft dann nur unbemerkt in den Rachen und wird geschluckt. Das kann Übelkeit und Erbrechen auslösen."
+  },
+  {
+   "id": "s3",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenspray_nase/02.jpg",
+   "blur": true,
+   "pan": -1,
+   "kicker": "Nasenscheidewand",
+   "title": [
+    {
+     "t": "90–95 %",
+     "hl": true
+    },
+    {
+     "t": "ganz"
+    },
+    {
+     "t": "vorn",
+     "hl": true
+    }
+   ],
+   "src": "ADAC, 22.01.2026",
+   "credit": "Rollcloud, CC0",
+   "audio": "/home/claude/nb/out_s3/s3.wav",
+   "text": "Meist blutet es ganz vorn an der Nasenscheidewand. Genau dort hilft Druck von außen am besten."
+  },
+  {
+   "id": "s4",
+   "vis": "cups",
+   "n": 3,
+   "icon": "drop",
+   "big": "10–15 Min.",
+   "lab": "Nasenflügel fest zusammendrücken",
+   "note": "Aufrecht sitzen, Kopf leicht nach vorn",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_taschentuch/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "NHS; Leitlinie AAO-HNS 2020",
+   "credit": "Fougasse/Wellcome Collection, CC BY 4.0",
+   "audio": "/home/claude/nb/out_s4/s4.wav",
+   "text": "Besser: Setzen Sie sich aufrecht hin, und beugen Sie den Kopf leicht nach vorn. Drücken Sie dann die weichen Nasenflügel zehn bis fünfzehn Minuten lang fest zusammen."
+  },
+  {
+   "id": "s5",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenbluten_epi/12.jpg",
+   "blur": true,
+   "pan": -1,
+   "kicker": "Kälte im Nacken?",
+   "title": [
+    {
+     "t": "Nicht"
+    },
+    {
+     "t": "sicher",
+     "hl": true
+    },
+    {
+     "t": "belegt",
+     "hl": true
+    }
+   ],
+   "src": "Teymoortash 2003; Scheibe 2006; Berry 2021",
+   "credit": "Honoré Daumier/Wellcome Collection, CC BY 4.0",
+   "audio": "/home/claude/nb/out_s5/s5.wav",
+   "text": "Und der kalte Lappen im Nacken? Ob er hilft, ist nicht sicher belegt. Kleine Studien kamen zu unterschiedlichen Ergebnissen."
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Kopf leicht nach vorn",
+    "Nasenflügel 10–15 Min. drücken",
+    "Nach 20 Min. (Kinder: 10) ärztliche Hilfe"
+   ],
+   "sub": "Blut ausspucken, nicht schlucken",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_nasenspray_hno/01.jpg",
+   "pan": 1,
+   "credit": "MCSN Joseph A. Boomhower/U.S. Navy, Public Domain",
+   "audio": "/home/claude/nb/out_s6/s6.wav",
+   "text": "Hört die Blutung nach zwanzig Minuten nicht auf, bei Kindern schon nach etwa zehn, holen Sie ärztliche Hilfe. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ]
+}
