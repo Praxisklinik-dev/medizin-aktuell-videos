@@ -2722,5 +2722,41 @@
   "query": "handkerchief",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "woche_kw51_spritze",
+  "query": "injection pen",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "woche_kw51_waage",
+  "query": "bathroom scale",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "woche_kw51_pflege",
+  "query": "elderly care hands",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "woche_kw51_labor",
+  "query": "laboratory microscope",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "woche_kw51_fieber",
+  "query": "thermometer",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "woche_kw51_arzt",
+  "query": "doctor stethoscope",
+  "kind": "photo",
+  "n": 10
  }
 ]
