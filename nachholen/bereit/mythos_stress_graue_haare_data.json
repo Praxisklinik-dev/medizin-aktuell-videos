@@ -1,0 +1,137 @@
+{
+ "seed": 11,
+ "root": 46,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/altern_denken/04.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Haut & Haare",
+   "title": [
+    {
+     "t": "Macht"
+    },
+    {
+     "t": "Stress",
+     "hl": true
+    },
+    {
+     "t": "graue"
+    },
+    {
+     "t": "Haare?",
+     "hl": true
+    }
+   ],
+   "credit": "K. S. Kajan, CC BY 4.0",
+   "audio": "/home/claude/vogh/out_s1/s1.wav",
+   "text": "Stimmt es, dass Stress graue Haare macht?"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "note": "Hauptursache: Gene und Alter – Stress kann beschleunigen",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/haarentf_makro/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Barmer 2026; Zhang et al., Nature 2020",
+   "credit": "Speednat, CC BY 4.0",
+   "audio": "/home/claude/vogh/out_s2/s2.wav",
+   "text": "Unser Urteil: Stimmt teilweise. Wann wir grau werden, bestimmen vor allem die Gene und das Alter. Stress kann das Ergrauen aber offenbar beschleunigen.",
+   "verdict": "partly"
+  },
+  {
+   "id": "s3",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_graue_haare_maus/03.jpg",
+   "blur": true,
+   "pan": -1,
+   "kicker": "Studie an Mäusen · Nature 2020",
+   "title": [
+    {
+     "t": "Noradrenalin"
+    },
+    {
+     "t": "→"
+    },
+    {
+     "t": "Pigment-Stammzellen",
+     "hl": true
+    },
+    {
+     "t": "in"
+    },
+    {
+     "t": "Tagen"
+    },
+    {
+     "t": "verbraucht"
+    }
+   ],
+   "src": "Zhang et al., Nature 2020",
+   "credit": "Irinchek05, CC BY 4.0",
+   "audio": "/home/claude/vogh/out_s3/s3.wav",
+   "text": "Bei Mäusen schütteten Nerven bei Stress einen Botenstoff an den Haarwurzeln aus. Nach wenigen Tagen waren alle Pigment-Stammzellen verbraucht, und zwar dauerhaft."
+  },
+  {
+   "id": "s4",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_graue_haare/08.jpg",
+   "pan": 1,
+   "src": "Rosenberg et al., eLife 2021",
+   "credit": "CSIRO, CC BY 3.0",
+   "audio": "/home/claude/vogh/out_s4/s4.wav",
+   "text": "Beim Menschen gibt es bisher nur eine kleine Studie mit 14 Personen. Bei einer Person wurden einzelne graue Haare im Urlaub sogar wieder dunkel.",
+   "kicker": "14 Personen · eLife 2021",
+   "title": [
+    {
+     "t": "Einzelne"
+    },
+    {
+     "t": "graue"
+    },
+    {
+     "t": "Haare"
+    },
+    {
+     "t": "wieder"
+    },
+    {
+     "t": "dunkel",
+     "hl": true
+    }
+   ],
+   "blur": true
+  },
+  {
+   "id": "s5",
+   "vis": "body",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/altern_denken/07.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Navarini & Nobbe 2009; Nahm et al. 2013",
+   "credit": "Ane Marie Hansen, Public Domain",
+   "audio": "/home/claude/vogh/out_s5/s5.wav",
+   "text": "Über Nacht ergrauen kann man aber nicht. Dahinter steckt meist ein Haarausfall, bei dem vor allem die dunklen Haare ausfallen.",
+   "organ": "skin",
+   "lab": "Über Nacht ergrauen: nicht möglich",
+   "note": "Meist Haarausfall – dunkle Haare fallen aus"
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Graue Haare: meist normal",
+    "Sehr früh grau? Abklären lassen",
+    "Plötzlich viel Haarausfall? Zum Arzt"
+   ],
+   "sub": "Stress abbauen tut trotzdem gut",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/04.jpg",
+   "pan": 1,
+   "credit": "NPS Photo, Public Domain",
+   "audio": "/home/claude/vogh/out_s6/s6.wav",
+   "text": "Graue Haare sind meist ganz normal. Ergrauen Sie sehr früh, oder verlieren Sie plötzlich viele Haare, lassen Sie das ärztlich abklären. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ]
+}

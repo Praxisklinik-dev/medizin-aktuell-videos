@@ -154,7 +154,9 @@
       "status": "in Arbeit",
       "video_id": null,
       "datum": null,
-      "seit": "2026-12-20T13:00:00Z"
+      "seit": "2026-12-20T13:00:00Z",
+      "publish_at": "2026-12-22T08:00:00Z",
+      "hinweis": "Gerendert v5 20.12. (verdict partly + body skin), Stimme v5 Scores 0,93–1,0; neue Fotos mythos_graue_haare(_maus); data: nachholen/bereit; publish 22.12. 09:00 Berlin"
     },
     {
       "key": "mythos_huehnersuppe_erkaeltung",
