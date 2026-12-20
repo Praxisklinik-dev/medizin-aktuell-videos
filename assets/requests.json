@@ -2782,5 +2782,23 @@
   "query": "saline nasal spray",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_nasenbluten",
+  "query": "nosebleed first aid",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_nasenbluten_anatomie",
+  "query": "nasal septum anatomy",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_nasenbluten_kalt",
+  "query": "cold compress towel",
+  "kind": "photo",
+  "n": 10
  }
 ]
