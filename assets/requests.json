@@ -2776,5 +2776,11 @@
   "query": "otolaryngology nose examination",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_nasenspray_salz",
+  "query": "saline nasal spray",
+  "kind": "photo",
+  "n": 10
  }
 ]
