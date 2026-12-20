@@ -2698,5 +2698,17 @@
   "query": "woman blowing nose tissue",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_huehnersuppe_dampf",
+  "query": "steaming hot soup bowl",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_huehnersuppe_tuch",
+  "query": "paper tissues box",
+  "kind": "photo",
+  "n": 10
  }
 ]
