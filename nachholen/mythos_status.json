@@ -107,9 +107,10 @@
    "key": "mythos_10000_schritte",
    "de_id": 20716,
    "en_id": 20718,
-   "status": "offen",
+   "status": "in Arbeit",
    "video_id": null,
-   "datum": null
+   "datum": null,
+   "in_arbeit_seit": "2026-12-20T06:10:00Z"
   },
   {
    "key": "mythos_lesen_schlechtes_licht",
