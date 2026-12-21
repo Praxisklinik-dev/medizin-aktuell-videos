@@ -949,7 +949,8 @@
     "video_id": "lyCE1_birns",
     "uploaded_at": "2026-12-20T10:04:58+00:00",
     "title": "Mythos-Check: Schadet Lesen bei schlechtem Licht den Augen? #Shorts",
-    "publish_at": "2026-12-21T11:00:00Z"
+    "publish_at": "2026-12-21T11:00:00Z",
+    "comment_done": true
   },
   "mythos_rotwein_gesund": {
     "video_id": "XAl_WGI9PkU",
@@ -992,7 +993,8 @@
     "video_id": "5OltmAhhxGs",
     "uploaded_at": "2026-12-20T17:58:15+00:00",
     "title": "Die Woche in der Medizin (KW 50): Pflegereform beschlossen #Shorts",
-    "publish_at": "2026-12-21T11:00:00Z"
+    "publish_at": "2026-12-21T11:00:00Z",
+    "comment_done": true
   },
   "mythos_huehnersuppe_erkaeltung": {
     "video_id": "Gqcz8prePYI",
@@ -1017,5 +1019,11 @@
     "uploaded_at": "2026-12-21T09:49:34+00:00",
     "title": "Mythos-Check: Braucht man im Alter weniger Schlaf? #Shorts",
     "publish_at": "2026-12-23T08:00:00Z"
+  },
+  "mythos_fieber_senken": {
+    "video_id": "_gZjdlKHwrM",
+    "uploaded_at": "2026-12-21T12:46:19+00:00",
+    "title": "Mythos-Check: Muss man Fieber immer senken? #Shorts",
+    "publish_at": "2026-12-23T11:00:00Z"
   }
 }
