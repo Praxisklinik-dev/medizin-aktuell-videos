@@ -18,7 +18,7 @@
   },
   {
    "id": "s4",
-   "text": "Auch Fieberkrämpfe lassen sich so nicht verhindern. Das zeigt eine Übersicht von 32 Studien mit über 4.000 Kindern."
+   "text": "Auch vor Fieberkrämpfen schützen Fiebermittel nicht. Das zeigt eine Übersicht von 32 Studien mit über 4.000 Kindern."
   },
   {
    "id": "s5",
@@ -36,9 +36,8 @@
    {
     "id": "s1",
     "vis": "hook",
-    "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/03.jpg",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_thermo2/07.jpg",
     "pan": -1,
-    "blur": true,
     "kicker": "Mythos-Check · Medikamente",
     "title": [
      {
@@ -56,29 +55,27 @@
       "hl": true
      }
     ],
-    "credit": "Alabama Extension, CC0",
+    "credit": "Shixart1985, CC BY 2.0",
     "text": "Stimmt es, dass man Fieber immer sofort senken muss?",
-    "audio": "/home/claude/short/out_s1/s1.wav"
+    "audio": "/home/claude/fs/out_s1/s1.wav"
    },
    {
     "id": "s2",
-    "vis": "check",
-    "big": "Stimmt nicht",
-    "lab": "Fieber ist meist Abwehr",
-    "note": "Klingt meist von selbst wieder ab",
-    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_fieber_grafik/01.jpg",
+    "vis": "verdict",
+    "verdict": "no",
+    "note": "Fieber ist meist Abwehr – und klingt von selbst ab",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/03.jpg",
     "blur": true,
     "pan": 1,
     "src": "S3-Leitlinie DGKJ 2025",
-    "credit": "Grafik: Medizin Aktuell",
-    "bad": true,
+    "credit": "Alabama Extension, CC0",
     "text": "Unser Urteil: Stimmt nicht. Fieber ist meist eine sinnvolle Abwehrreaktion des Körpers und klingt von selbst wieder ab.",
-    "audio": "/home/claude/short/out_s2/s2.wav"
+    "audio": "/home/claude/fs/out_s2/s2.wav"
    },
    {
     "id": "s3",
     "vis": "hook",
-    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_fieber_grafik/02.jpg",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_thermometer/08.jpg",
     "pan": -1,
     "blur": true,
     "kicker": "Leitlinie 2025",
@@ -99,39 +96,30 @@
      }
     ],
     "src": "S3-Leitlinie DGKJ 2025; NICE NG143",
-    "credit": "Grafik: Medizin Aktuell",
+    "credit": "Shixart1985, CC BY 2.0",
     "text": "Die neue deutsche Leitlinie zu Fieber bei Kindern sagt: Ein Fiebermittel nicht nur wegen der Temperatur geben, sondern wenn das Kind leidet oder Schmerzen hat.",
-    "audio": "/home/claude/short/out_s3/s3.wav"
+    "audio": "/home/claude/fs/out_s3/s3.wav"
    },
    {
     "id": "s4",
-    "vis": "hook",
+    "vis": "cups",
+    "n": 4,
+    "icon": "pill",
+    "big": "32 Studien",
+    "lab": "4.431 Kinder",
+    "note": "Fiebermittel beugen Fieberkrämpfen nicht vor",
     "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/06.jpg",
-    "pan": 1,
     "blur": true,
-    "kicker": "Fieberkrämpfe",
-    "title": [
-     {
-      "t": "32 Studien,",
-      "hl": true
-     },
-     {
-      "t": "4.431 Kinder:"
-     },
-     {
-      "t": "kein Schutz",
-      "hl": true
-     }
-    ],
+    "pan": 1,
     "src": "Cochrane-Review 2021",
     "credit": "ajay_suresh, CC BY 2.0",
-    "text": "Auch Fieberkrämpfe lassen sich so nicht verhindern. Das zeigt eine Übersicht von 32 Studien mit über 4.000 Kindern.",
-    "audio": "/home/claude/short/out_s4/s4.wav"
+    "text": "Auch vor Fieberkrämpfen schützen Fiebermittel nicht. Das zeigt eine Übersicht von 32 Studien mit über 4.000 Kindern.",
+    "audio": "/home/claude/fs/out_s4/s4.wav"
    },
    {
     "id": "s5",
     "vis": "hook",
-    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_fieber_grafik/03.jpg",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/babykj_neugeborenes/02.jpg",
     "pan": -1,
     "blur": true,
     "kicker": "Wann zum Arzt?",
@@ -152,9 +140,9 @@
      }
     ],
     "src": "Elternleitlinie DGKJ 2025",
-    "credit": "Grafik: Medizin Aktuell",
+    "credit": "U.S. DoD/DVIC, Public Domain",
     "text": "Wichtig: Babys unter drei Monaten mit Fieber gehören immer zum Arzt. Ebenso Fieber über drei Tage oder ein Kind, das schwer krank wirkt.",
-    "audio": "/home/claude/short/out_s5/s5.wav"
+    "audio": "/home/claude/fs/out_s5/s5.wav"
    },
    {
     "id": "s6",
@@ -165,20 +153,20 @@
      "Warnzeichen kennen"
     ],
     "sub": "Nicht das Thermometer behandeln",
-    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_fieber_grafik/04.jpg",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_wasser_trinken/04.jpg",
     "pan": 1,
-    "credit": "Grafik: Medizin Aktuell",
+    "credit": "Beendy234, CC0",
     "text": "Achten Sie also mehr auf das Befinden als auf das Thermometer, und bieten Sie viel zu trinken an. Mehr dazu auf medizin-aktuell.eu.",
-    "audio": "/home/claude/short/out_s6/s6.wav"
+    "audio": "/home/claude/fs/out_s6/s6.wav"
    }
   ]
  },
  "upload_queue_entry": {
   "key": "mythos_fieber_senken",
-  "publish_at": "2026-12-14T19:45:00Z",
+  "publish_at": "2026-12-23T11:00:00Z",
   "video_file": "shorts/mythos_fieber_senken.mp4",
   "title": "Mythos-Check: Muss man Fieber immer senken? #Shorts",
-  "description": "Muss man Fieber immer sofort senken? Nein. Fieber ist meist eine sinnvolle Abwehrreaktion und klingt von selbst ab. Die erste deutsche S3-Leitlinie zum Fiebermanagement bei Kindern (DGKJ 2025) und die britische NICE-Leitlinie raten: Fiebermittel nicht allein zur Temperatursenkung geben, sondern wenn das Kind leidet oder Schmerzen hat. Fieberkrämpfe lassen sich damit nicht verhindern (Cochrane-Review 2021: 32 Studien, 4.431 Kinder). Babys unter 3 Monaten mit Fieber, Fieber über 3 Tage oder ein schwer krank wirkendes Kind: ärztlich abklären. Unser Urteil: Stimmt nicht.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-fieber-senken/\n\nQuellen:\n- DGKJ, S3-Leitlinie Fiebermanagement bei Kindern und Jugendlichen (AWMF 027-074, 2025): https://register.awmf.org/assets/guidelines/027-074l_S3_Fiebermanagement-Kinder-Jugendliche_2025-07.pdf\n- Niehues T et al., Dtsch Arztebl Int 2026;123:226–230: https://di.aerzteblatt.de/int/archive/article/249395\n- aponet.de, Elternleitlinie der DGKJ (11.09.2025): https://www.aponet.de/artikel/neue-leitlinie-fieber-bei-kindern-muss-man-nicht-immer-senken-32182\n- NICE NG143, Fever in under 5s: https://www.nice.org.uk/guidance/ng143/chapter/Recommendations\n- AAP Clinical Report 2011 (Zusammenfassung AFP 2012): https://www.aafp.org/pubs/afp/issues/2012/0301/p518.html\n- Offringa M et al., Cochrane Review CD003031 (2021): https://www.cochrane.org/evidence/CD003031_prophylactic-drug-management-febrile-seizures-children\n- Schmitt BD, Am J Dis Child 1980: https://jamanetwork.com/journals/jamapediatrics/fullarticle/509031\n- NHS, High temperature (fever) in adults: https://www.nhs.uk/symptoms/fever-in-adults\n\nFotos (Wikimedia Commons): Alabama Extension (CC0), ajay_suresh (CC BY 2.0). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man Fieber immer sofort senken muss? Unser Urteil: Stimmt nicht. Fieber ist meist eine sinnvolle Abwehrreaktion des Körpers und klingt von selbst wieder ab. Die neue deutsche Leitlinie zu Fieber bei Kindern sagt: Ein Fiebermittel nicht nur wegen der Temperatur geben, sondern wenn das Kind leidet oder Schmerzen hat. Auch Fieberkrämpfe lassen sich so nicht verhindern. Das zeigt eine Übersicht von 32 Studien mit über 4.000 Kindern. Wichtig: Babys unter drei Monaten mit Fieber gehören immer zum Arzt. Ebenso Fieber über drei Tage oder ein Kind, das schwer krank wirkt. Achten Sie also mehr auf das Befinden als auf das Thermometer, und bieten Sie viel zu trinken an. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Do you always have to bring down a fever? No – fever is usually a useful defence reaction. Guidelines advise giving fever medicine when a child is distressed or in pain, not just because of the number. It doesn't prevent febrile seizures. Our verdict: false.\nFull article: https://medizin-aktuell.eu/en/myth-check-bring-down-fever/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that you always have to bring a fever down straight away? Our verdict: false. Fever is usually a useful defence reaction of the body and settles on its own. The new German guideline on fever in children says: don't give a fever medicine just because of the temperature, but when the child is suffering or in pain. Febrile seizures can't be prevented this way either. That's shown by a review of 32 studies with more than 4,000 children. Important: babies under three months with a fever should always see a doctor. The same goes for a fever lasting more than three days or a child who seems seriously ill. So pay more attention to how the person is doing than to the thermometer, and offer plenty to drink. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Fieber #Kindergesundheit #MedizinAktuell",
+  "description": "Muss man Fieber immer sofort senken? Nein. Fieber ist meist eine sinnvolle Abwehrreaktion und klingt von selbst ab. Die erste deutsche S3-Leitlinie zum Fiebermanagement bei Kindern (DGKJ 2025) und die britische NICE-Leitlinie raten: Fiebermittel nicht allein zur Temperatursenkung geben, sondern wenn das Kind leidet oder Schmerzen hat. Fieberkrämpfe lassen sich damit nicht verhindern (Cochrane-Review 2021: 32 Studien, 4.431 Kinder). Babys unter 3 Monaten mit Fieber, Fieber über 3 Tage oder ein schwer krank wirkendes Kind: ärztlich abklären. Unser Urteil: Stimmt nicht.\n\nGanzer Beitrag: https://medizin-aktuell.eu/mythos-check-fieber-senken/\n\nQuellen:\n- DGKJ, S3-Leitlinie Fiebermanagement bei Kindern und Jugendlichen (AWMF 027-074, 2025): https://register.awmf.org/assets/guidelines/027-074l_S3_Fiebermanagement-Kinder-Jugendliche_2025-07.pdf\n- Niehues T et al., Dtsch Arztebl Int 2026;123:226–230: https://di.aerzteblatt.de/int/archive/article/249395\n- aponet.de, Elternleitlinie der DGKJ (11.09.2025): https://www.aponet.de/artikel/neue-leitlinie-fieber-bei-kindern-muss-man-nicht-immer-senken-32182\n- NICE NG143, Fever in under 5s: https://www.nice.org.uk/guidance/ng143/chapter/Recommendations\n- AAP Clinical Report 2011 (Zusammenfassung AFP 2012): https://www.aafp.org/pubs/afp/issues/2012/0301/p518.html\n- Offringa M et al., Cochrane Review CD003031 (2021): https://www.cochrane.org/evidence/CD003031_prophylactic-drug-management-febrile-seizures-children\n- Schmitt BD, Am J Dis Child 1980: https://jamanetwork.com/journals/jamapediatrics/fullarticle/509031\n- NHS, High temperature (fever) in adults: https://www.nhs.uk/symptoms/fever-in-adults\n\nFotos (Wikimedia Commons): Shixart1985 (CC BY 2.0), Alabama Extension (CC0), ajay_suresh (CC BY 2.0), U.S. Department of Defense/DVIC (Public Domain), Beendy234 (CC0).\n\nAllgemeine Information, ersetzt keine ärztliche Beratung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nStimmt es, dass man Fieber immer sofort senken muss? Unser Urteil: Stimmt nicht. Fieber ist meist eine sinnvolle Abwehrreaktion des Körpers und klingt von selbst wieder ab. Die neue deutsche Leitlinie zu Fieber bei Kindern sagt: Ein Fiebermittel nicht nur wegen der Temperatur geben, sondern wenn das Kind leidet oder Schmerzen hat. Auch vor Fieberkrämpfen schützen Fiebermittel nicht. Das zeigt eine Übersicht von 32 Studien mit über 4.000 Kindern. Wichtig: Babys unter drei Monaten mit Fieber gehören immer zum Arzt. Ebenso Fieber über drei Tage oder ein Kind, das schwer krank wirkt. Achten Sie also mehr auf das Befinden als auf das Thermometer, und bieten Sie viel zu trinken an. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: Do you always have to bring down a fever? No – fever is usually a useful defence reaction. Guidelines advise giving fever medicine when a child is distressed or in pain, not just because of the number. It doesn't prevent febrile seizures. Our verdict: false.\nFull article: https://medizin-aktuell.eu/en/myth-check-bring-down-fever/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\nTranscript: Is it true that you always have to bring a fever down straight away? Our verdict: false. Fever is usually a useful defence reaction of the body and settles on its own. The new German guideline on fever in children says: don't give a fever medicine just because of the temperature, but when the child is suffering or in pain. Fever medicines don't protect against febrile seizures either. That's shown by a review of 32 studies with more than 4,000 children. Important: babies under three months with a fever should always see a doctor. The same goes for a fever lasting more than three days or a child who seems seriously ill. So pay more attention to how the person is doing than to the thermometer, and offer plenty to drink. More at medizin-aktuell.eu.\n\n#Shorts #MythosCheck #Gesundheit #Fieber #Kindergesundheit #MedizinAktuell",
   "tags": [
    "Mythos-Check",
    "Fieber",
@@ -193,12 +181,12 @@
  },
  "social_queue_entry": {
   "key": "s_mythos_fieber_senken",
-  "publish_at": "2026-12-14T20:15:00Z",
+  "publish_at": "2026-12-23T11:30:00Z",
   "fb_message": "Mythos-Check: Muss man Fieber immer senken?\n\nNein. Fieber ist meist eine sinnvolle Abwehrreaktion. Laut neuer Leitlinie gibt man Fiebermittel, wenn jemand leidet oder Schmerzen hat, nicht wegen der Zahl auf dem Thermometer. Fieberkrämpfe verhindern sie nicht. Unser Urteil: Stimmt nicht.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
   "link": "https://medizin-aktuell.eu/mythos-check-fieber-senken/",
   "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/mythos_fieber_senken.mp4",
   "ig_caption": "Mythos-Check: Muss man Fieber immer senken?\n\nNein! Fiebermittel bei Leiden oder Schmerzen, nicht wegen der Zahl. Babys unter 3 Monaten mit Fieber immer zum Arzt. Unser Urteil: Stimmt nicht.\n\nLink in Bio\n\n#MythosCheck #Gesundheit #Fieber #Kindergesundheit #MedizinAktuell\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
  },
- "transcript_en": "Is it true that you always have to bring a fever down straight away? Our verdict: false. Fever is usually a useful defence reaction of the body and settles on its own. The new German guideline on fever in children says: don't give a fever medicine just because of the temperature, but when the child is suffering or in pain. Febrile seizures can't be prevented this way either. That's shown by a review of 32 studies with more than 4,000 children. Important: babies under three months with a fever should always see a doctor. The same goes for a fever lasting more than three days or a child who seems seriously ill. So pay more attention to how the person is doing than to the thermometer, and offer plenty to drink. More at medizin-aktuell.eu.",
- "hinweis": "Fotos: antib_fieber 03 (Alabama Extension, CC0), antib_fieber 06 (ajay_suresh, CC BY 2.0); Szenen 2, 3, 5, 6 eigene Grafiken (Medizin Aktuell; nur lokal assets/mythos_fieber_grafik/01–04.jpg, Generator: Thermometer/Schild/Herz/Tropfen/Bett wie Titelbild 25278 hochkant – beim Nachholen neu erstellen). Video 52,1 s. Scores s1 1.0, s2 1.0, s3 1.0, s4 0.947, s5 1.0, s6 0.936. render_v3/short.html: check-Karte mit Option \"bad\": true (rotes X) erneut eingebaut – nur lokaler Commit 6324002. publish_at beim Nachholen neu setzen."
+ "transcript_en": "Is it true that you always have to bring a fever down straight away? Our verdict: false. Fever is usually a useful defence reaction of the body and settles on its own. The new German guideline on fever in children says: don't give a fever medicine just because of the temperature, but when the child is suffering or in pain. Fever medicines don't protect against febrile seizures either. That's shown by a review of 32 studies with more than 4,000 children. Important: babies under three months with a fever should always see a doctor. The same goes for a fever lasting more than three days or a child who seems seriously ill. So pay more attention to how the person is doing than to the thermometer, and offer plenty to drink. More at medizin-aktuell.eu.",
+ "hinweis": "Fotos: antib_fieber 03 (Alabama Extension, CC0), antib_fieber 06 (ajay_suresh, CC BY 2.0); Szenen 2, 3, 5, 6 eigene Grafiken (Medizin Aktuell; nur lokal assets/mythos_fieber_grafik/01–04.jpg, Generator: Thermometer/Schild/Herz/Tropfen/Bett wie Titelbild 25278 hochkant – beim Nachholen neu erstellen). Video 52,1 s. Scores s1 1.0, s2 1.0, s3 1.0, s4 0.947, s5 1.0, s6 0.936. render_v3/short.html: check-Karte mit Option \"bad\": true (rotes X) erneut eingebaut – nur lokaler Commit 6324002. publish_at beim Nachholen neu setzen. | Nachgeholt 21.12.2026 im Stil v5: verdict no + cups pill (32 Studien); Grafiken durch Fotos ersetzt (mythos_kopf_thermo2 07, antib_fieber 03/06, mythos_alk_thermometer 08, babykj_neugeborenes 02, mythos_wasser_trinken 04); s4 umformuliert; Scores 1,0/1,0/1,0/0,944/1,0/0,936; Video 52,5 s."
 }

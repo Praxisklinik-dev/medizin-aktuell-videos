@@ -1,0 +1,132 @@
+{
+ "seed": 31,
+ "root": 50,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_thermo2/07.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Medikamente",
+   "title": [
+    {
+     "t": "Fieber"
+    },
+    {
+     "t": "immer",
+     "hl": true
+    },
+    {
+     "t": "sofort"
+    },
+    {
+     "t": "senken?",
+     "hl": true
+    }
+   ],
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "Stimmt es, dass man Fieber immer sofort senken muss?",
+   "audio": "/home/claude/fs/out_s1/s1.wav"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "verdict": "no",
+   "note": "Fieber ist meist Abwehr – und klingt von selbst ab",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/03.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "S3-Leitlinie DGKJ 2025",
+   "credit": "Alabama Extension, CC0",
+   "text": "Unser Urteil: Stimmt nicht. Fieber ist meist eine sinnvolle Abwehrreaktion des Körpers und klingt von selbst wieder ab.",
+   "audio": "/home/claude/fs/out_s2/s2.wav"
+  },
+  {
+   "id": "s3",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_thermometer/08.jpg",
+   "pan": -1,
+   "blur": true,
+   "kicker": "Leitlinie 2025",
+   "title": [
+    {
+     "t": "Fiebermittel"
+    },
+    {
+     "t": "bei Leiden,",
+     "hl": true
+    },
+    {
+     "t": "nicht wegen"
+    },
+    {
+     "t": "der Zahl",
+     "hl": true
+    }
+   ],
+   "src": "S3-Leitlinie DGKJ 2025; NICE NG143",
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "Die neue deutsche Leitlinie zu Fieber bei Kindern sagt: Ein Fiebermittel nicht nur wegen der Temperatur geben, sondern wenn das Kind leidet oder Schmerzen hat.",
+   "audio": "/home/claude/fs/out_s3/s3.wav"
+  },
+  {
+   "id": "s4",
+   "vis": "cups",
+   "n": 4,
+   "icon": "pill",
+   "big": "32 Studien",
+   "lab": "4.431 Kinder",
+   "note": "Fiebermittel beugen Fieberkrämpfen nicht vor",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/06.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Cochrane-Review 2021",
+   "credit": "ajay_suresh, CC BY 2.0",
+   "text": "Auch vor Fieberkrämpfen schützen Fiebermittel nicht. Das zeigt eine Übersicht von 32 Studien mit über 4.000 Kindern.",
+   "audio": "/home/claude/fs/out_s4/s4.wav"
+  },
+  {
+   "id": "s5",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/babykj_neugeborenes/02.jpg",
+   "pan": -1,
+   "blur": true,
+   "kicker": "Wann zum Arzt?",
+   "title": [
+    {
+     "t": "Baby"
+    },
+    {
+     "t": "unter 3 Monaten,",
+     "hl": true
+    },
+    {
+     "t": "Fieber"
+    },
+    {
+     "t": "über 3 Tage",
+     "hl": true
+    }
+   ],
+   "src": "Elternleitlinie DGKJ 2025",
+   "credit": "U.S. DoD/DVIC, Public Domain",
+   "text": "Wichtig: Babys unter drei Monaten mit Fieber gehören immer zum Arzt. Ebenso Fieber über drei Tage oder ein Kind, das schwer krank wirkt.",
+   "audio": "/home/claude/fs/out_s5/s5.wav"
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Auf das Befinden achten",
+    "Viel zu trinken anbieten",
+    "Warnzeichen kennen"
+   ],
+   "sub": "Nicht das Thermometer behandeln",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_wasser_trinken/04.jpg",
+   "pan": 1,
+   "credit": "Beendy234, CC0",
+   "text": "Achten Sie also mehr auf das Befinden als auf das Thermometer, und bieten Sie viel zu trinken an. Mehr dazu auf medizin-aktuell.eu.",
+   "audio": "/home/claude/fs/out_s6/s6.wav"
+  }
+ ]
+}

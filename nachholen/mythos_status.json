@@ -209,7 +209,9 @@
       "status": "in Arbeit",
       "video_id": null,
       "datum": null,
-      "seit": "2026-12-21T12:05:31Z"
+      "seit": "2026-12-21T12:05:31Z",
+      "publish_at": "2026-12-23T11:00:00Z",
+      "hinweis": "Gerendert v5 21.12. (verdict no + cups pill), Stimme v5 Scores 0,94–1,0; data: nachholen/bereit; publish 23.12. 12:00 Berlin."
     },
     {
       "key": "mythos_kalt_duschen_immunsystem",
