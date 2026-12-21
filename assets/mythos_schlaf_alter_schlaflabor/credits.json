@@ -1,0 +1,96 @@
+{
+ "query": "sleep laboratory",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/FOTO_DOCTOR_WALTER_AVDALOFF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Astorquizart",
+   "source": "https://commons.wikimedia.org/wiki/File:FOTO_DOCTOR_WALTER_AVDALOFF.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Temporary_Sleep_Station.jpg/1920px-Temporary_Sleep_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:Temporary_Sleep_Station.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Wired_up_for_a_sleep_study_02A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Joe Mabel",
+   "source": "https://commons.wikimedia.org/wiki/File:Wired_up_for_a_sleep_study_02A.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Wired_up_for_a_sleep_study_01A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Joe Mabel",
+   "source": "https://commons.wikimedia.org/wiki/File:Wired_up_for_a_sleep_study_01A.jpg",
+   "license": "CC BY-SA 3.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Sleeping_Bear_Dunes%2C_North_Bar_Lake_%288741875482%29.jpg/1920px-Sleeping_Bear_Dunes%2C_North_Bar_Lake_%288741875482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "NOAA Great Lakes Environmental Research Laboratory",
+   "source": "https://commons.wikimedia.org/wiki/File:Sleeping_Bear_Dunes,_North_Bar_Lake_(8741875482).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Amphitheatrum_sapientiae_aeternae_-_Alchemist%27s_Laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Hans Vredeman de Vries",
+   "source": "https://commons.wikimedia.org/wiki/File:Amphitheatrum_sapientiae_aeternae_-_Alchemist%27s_Laboratory.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/FMIB_48202_Exterior_of_the_laboratory_at_Wellfleet%2C_showing_the_hatching_tubs_This_building%2C_formerly_an_oyster_house_situated_on_the.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "State of Massachusetts Fish and Game Commission",
+   "source": "https://commons.wikimedia.org/wiki/File:FMIB_48202_Exterior_of_the_laboratory_at_Wellfleet,_showing_the_hatching_tubs_This_building,_formerly_an_oyster_house_situated_on_the.jpeg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Sleeping_Bear_Point_Trail_%288740756167%29.jpg/1920px-Sleeping_Bear_Point_Trail_%288740756167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "NOAA Great Lakes Environmental Research Laboratory",
+   "source": "https://commons.wikimedia.org/wiki/File:Sleeping_Bear_Point_Trail_(8740756167).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Sleeping_Bear_Dunes_National_Lakeshore_%2821421696521%29.jpg/1920px-Sleeping_Bear_Dunes_National_Lakeshore_%2821421696521%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "NOAA Great Lakes Environmental Research Laboratory",
+   "source": "https://commons.wikimedia.org/wiki/File:Sleeping_Bear_Dunes_National_Lakeshore_(21421696521).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sleeping_Bear_Dunes_National_Lakeshore_%2821387029306%29.jpg/1920px-Sleeping_Bear_Dunes_National_Lakeshore_%2821387029306%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "NOAA Great Lakes Environmental Research Laboratory",
+   "source": "https://commons.wikimedia.org/wiki/File:Sleeping_Bear_Dunes_National_Lakeshore_(21387029306).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "10.jpg"
+  }
+ ]
+}
