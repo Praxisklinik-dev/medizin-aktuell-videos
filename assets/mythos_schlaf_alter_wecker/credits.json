@@ -1,0 +1,24 @@
+{
+ "query": "alarm clock bedside night",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/20260210_Radiowecker_Kuba_Sweet-clock_R27_%281970%29_Deutsches_Technikmuseum_Berlin_anagoria.jpg/1920px-20260210_Radiowecker_Kuba_Sweet-clock_R27_%281970%29_Deutsches_Technikmuseum_Berlin_anagoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "anagoria",
+   "source": "https://commons.wikimedia.org/wiki/File:20260210_Radiowecker_Kuba_Sweet-clock_R27_(1970)_Deutsches_Technikmuseum_Berlin_anagoria.jpg",
+   "license": "CC BY 3.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/The_use_of_Nightstand.jpg/1920px-The_use_of_Nightstand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Brad Coy",
+   "source": "https://commons.wikimedia.org/wiki/File:The_use_of_Nightstand.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}
