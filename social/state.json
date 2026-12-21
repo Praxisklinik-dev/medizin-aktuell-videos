@@ -211,7 +211,12 @@
   "ig_id": "18028682741949894",
   "ig_at": "2026-12-20T17:43:32.981568+00:00"
  },
- "s_mythos_10000_schritte": {},
+ "s_mythos_10000_schritte": {
+  "fb_id": "938767812985764_1486232903686056",
+  "fb_at": "2026-12-21T09:10:18.062847+00:00",
+  "ig_id": "18122686568329169",
+  "ig_at": "2026-12-21T09:10:18.062847+00:00"
+ },
  "s_mythos_lesen_schlechtes_licht": {},
  "s_mythos_rotwein_gesund": {},
  "s_mythos_abgelaufene_medikamente": {},
@@ -224,5 +229,6 @@
  },
  "s_woche_kw50_2026": {},
  "s_mythos_huehnersuppe_erkaeltung": {},
- "s_mythos_nasenspray_suechtig": {}
+ "s_mythos_nasenspray_suechtig": {},
+ "s_mythos_nasenbluten_kopf_nacken": {}
 }
