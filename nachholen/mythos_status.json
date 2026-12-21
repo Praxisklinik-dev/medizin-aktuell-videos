@@ -195,10 +195,12 @@
    "key": "mythos_schlaf_im_alter",
    "de_id": 22841,
    "en_id": 22843,
-   "status": "in Arbeit",
-   "video_id": null,
-   "datum": null,
-   "in_arbeit_seit": "2026-12-21T09:15:00Z"
+   "status": "erledigt",
+   "video_id": "GN8_aikz9vQ",
+   "datum": "2026-12-21",
+   "publish_at": "2026-12-23T08:00:00Z",
+   "eingebettet": true,
+   "hinweis": "Stil v5 (verdict partly + body brain), Stimme v5 Scores s1 1,0/s2 1,0/s3 1,0 (check mit Ziffern)/s4 0,909/s5 1,0/s6 0,864; Fotos mythos_schlaf_alter_schlafen 03 (Lievens, CC0), mythos_schlaf_alter_wecker 02/01, altern_denken 07, patho_mikroskop 03, plasma_senioren 01; data: nachholen/bereit/mythos_schlaf_im_alter_data.json; eingebettet DE 22841 + EN 22843."
   },
   {
    "key": "mythos_fieber_senken",
