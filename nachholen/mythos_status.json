@@ -195,9 +195,10 @@
    "key": "mythos_schlaf_im_alter",
    "de_id": 22841,
    "en_id": 22843,
-   "status": "offen",
+   "status": "in Arbeit",
    "video_id": null,
-   "datum": null
+   "datum": null,
+   "in_arbeit_seit": "2026-12-21T09:15:00Z"
   },
   {
    "key": "mythos_fieber_senken",
