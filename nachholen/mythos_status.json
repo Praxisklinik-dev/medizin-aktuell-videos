@@ -162,10 +162,11 @@
    "key": "mythos_huehnersuppe_erkaeltung",
    "de_id": 22071,
    "en_id": 22073,
-   "status": "offen",
+   "status": "in Arbeit",
    "video_id": null,
    "datum": "2026-12-20",
-   "hinweis": "Gerendert v5 20.12. (verdict partly + cups cup + body lungs), Stimme v5 Scores 0,94–1,0; neue Fotos mythos_huehnersuppe 03/08/12 + kimed_forschung 01, mythos_alk_tee 05, patho_mikroskop 03; Video fertig: shorts/mythos_huehnersuppe_erkaeltung.mp4 (56,3 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile der Beschreibung ersetzen: Andy Li (CC0), David (Public Domain), CDC/James Gathany (Public Domain), terri_bateman (CC BY 2.0), City of Minneapolis Archives (CC BY 2.0), DsouzaSohan (CC0)) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 8 erreicht."
+   "hinweis": "Gerendert v5 20.12. (verdict partly + cups cup + body lungs), Stimme v5 Scores 0,94–1,0; neue Fotos mythos_huehnersuppe 03/08/12 + kimed_forschung 01, mythos_alk_tee 05, patho_mikroskop 03; Video fertig: shorts/mythos_huehnersuppe_erkaeltung.mp4 (56,3 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile der Beschreibung ersetzen: Andy Li (CC0), David (Public Domain), CDC/James Gathany (Public Domain), terri_bateman (CC BY 2.0), City of Minneapolis Archives (CC BY 2.0), DsouzaSohan (CC0)) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 8 erreicht.",
+   "in_arbeit_seit": "2026-12-21T06:10:00Z"
   },
   {
    "key": "mythos_nasenspray_suechtig",
