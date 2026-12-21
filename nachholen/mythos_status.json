@@ -184,10 +184,11 @@
    "key": "mythos_nasenbluten_kopf_nacken",
    "de_id": 22512,
    "en_id": 22514,
-   "status": "offen",
+   "status": "in Arbeit",
    "video_id": null,
    "datum": "2026-12-20",
-   "hinweis": "Gerendert v5 20.12. (verdict no + cups drop 10–15 Min.), Stimme v5 Scores 0,85–1,0 (s4 0,906, s6 0,851, Text korrekt erkannt); Fotos mythos_nasenbluten_nase 04/08, mythos_nasenspray_nase 02, antib_taschentuch 01, mythos_nasenbluten_epi 12 (Daumier), mythos_nasenspray_hno 01; Video fertig: shorts/mythos_nasenbluten_kopf_nacken.mp4 (52,7 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile im Paket schon aktualisiert, publish_at neu setzen) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 10 erreicht."
+   "hinweis": "Gerendert v5 20.12. (verdict no + cups drop 10–15 Min.), Stimme v5 Scores 0,85–1,0 (s4 0,906, s6 0,851, Text korrekt erkannt); Fotos mythos_nasenbluten_nase 04/08, mythos_nasenspray_nase 02, antib_taschentuch 01, mythos_nasenbluten_epi 12 (Daumier), mythos_nasenspray_hno 01; Video fertig: shorts/mythos_nasenbluten_kopf_nacken.mp4 (52,7 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile im Paket schon aktualisiert, publish_at neu setzen) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 10 erreicht.",
+   "in_arbeit_seit": "2026-12-21T09:06:00Z"
   },
   {
    "key": "mythos_schlaf_im_alter",
