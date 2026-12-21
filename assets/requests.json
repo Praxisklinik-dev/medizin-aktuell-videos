@@ -2824,5 +2824,23 @@
   "query": "human nose",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_schlaf_alter_bett",
+  "query": "elderly person sleeping bed",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schlaf_alter_wecker",
+  "query": "alarm clock bedside night",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_schlaf_alter_labor",
+  "query": "polysomnography sleep study",
+  "kind": "photo",
+  "n": 10
  }
 ]
