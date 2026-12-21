@@ -1,238 +1,239 @@
 {
- "quelle": "MYTHOS-CHECK-PROTOKOLL.md Tabelle 'Geprüfte Mythen' (UPLOAD OFFEN), Stand 18.12.2026",
- "eintraege": [
-  {
-   "key": "mythos_10_prozent_gehirn",
-   "de_id": 16956,
-   "en_id": 16958,
-   "status": "erledigt",
-   "video_id": "9eH6BwzdvSk",
-   "datum": "2026-12-18",
-   "publish_at": "2026-12-18T17:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_vitamin_c_erkaeltung",
-   "de_id": 17930,
-   "en_id": 17932,
-   "status": "erledigt",
-   "video_id": "WcRcrvu7Gsk",
-   "datum": "2026-12-18",
-   "publish_at": "2026-12-19T11:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_2_liter_wasser",
-   "de_id": 18225,
-   "en_id": 18227,
-   "status": "erledigt",
-   "video_id": "7ubBlzZ9ADk",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-19T08:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_schokolade_pickel",
-   "de_id": 18506,
-   "en_id": 18508,
-   "status": "erledigt",
-   "video_id": "34PGzEyy4-s",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-19T14:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_kaugummi_verschluckt",
-   "de_id": 18706,
-   "en_id": 18708,
-   "status": "erledigt",
-   "video_id": "ITlorfa4ONE",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-19T17:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_karotten_augen",
-   "de_id": 18975,
-   "en_id": 18977,
-   "status": "erledigt",
-   "video_id": "pQAeCwSqxM4",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-20T08:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_waermeverlust_kopf",
-   "de_id": 19177,
-   "en_id": 19179,
-   "status": "erledigt",
-   "video_id": "YMNMXk_mJ3A",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-20T11:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_alkohol_waermt",
-   "de_id": 19599,
-   "en_id": 19601,
-   "status": "erledigt",
-   "video_id": "Y-PePT6Ewq4",
-   "datum": "2026-12-19",
-   "publish_at": "2026-12-20T14:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_sonnencreme_winter",
-   "de_id": 19793,
-   "en_id": 19795,
-   "status": "erledigt",
-   "video_id": "GUJcunPZdoo",
-   "datum": "2026-12-20",
-   "hinweis": "Upload 20.12. 06:06 UTC, publish 20.12. 18:00 Berlin; eingebettet DE 19793 + EN 19795.",
-   "publish_at": "2026-12-20T17:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_kaffee_entwaessert",
-   "de_id": 20058,
-   "en_id": 20060,
-   "status": "erledigt",
-   "video_id": "5rGNORaomZQ",
-   "datum": "2026-12-19",
-   "hinweis": "Stil v5 Muster",
-   "publish_at": "2026-12-19T18:15:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_10000_schritte",
-   "de_id": 20716,
-   "en_id": 20718,
-   "status": "erledigt",
-   "video_id": "x1P4wh2D3dU",
-   "datum": "2026-12-20",
-   "publish_at": "2026-12-21T08:00:00Z",
-   "hinweis": "Gerendert v5 20.12. (verdict + body), Stimme v5 Scores 0,88–1,0; data: nachholen/bereit/mythos_10000_schritte_data.json",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_lesen_schlechtes_licht",
-   "de_id": 21013,
-   "en_id": 21015,
-   "status": "erledigt",
-   "video_id": "lyCE1_birns",
-   "datum": "2026-12-20",
-   "publish_at": "2026-12-21T11:00:00Z",
-   "eingebettet": true,
-   "hinweis": "Gerendert v5 20.12. (verdict no + body eyes), Stimme v5 Scores 0,94–1,0; neue Fotos (Grafiken 01/02 ersetzt); data: nachholen/bereit/mythos_lesen_schlechtes_licht_data.json"
-  },
-  {
-   "key": "mythos_rotwein_gesund",
-   "de_id": 21184,
-   "en_id": 21186,
-   "status": "erledigt",
-   "video_id": "XAl_WGI9PkU",
-   "datum": "2026-12-20",
-   "publish_at": "2026-12-21T14:00:00Z",
-   "eingebettet": true,
-   "hinweis": "Gerendert v5 20.12. (verdict no + body stomach), Stimme v5 Scores 0,93–1,0 (s5 umformuliert: „sieben Arten von Krebs … im Darm und in der Brust“); neue Fotos statt Grafiken; data: nachholen/bereit/mythos_rotwein_gesund_data.json"
-  },
-  {
-   "key": "mythos_abgelaufene_medikamente",
-   "de_id": 21675,
-   "en_id": 21677,
-   "status": "erledigt",
-   "video_id": "N8bOXlgfvtU",
-   "datum": "2026-12-20",
-   "publish_at": "2026-12-21T17:00:00Z",
-   "hinweis": "Gerendert v5 20.12. (verdict partly + cups pill + body eyes), Stimme v5 Scores 0,92–1,0; data: nachholen/bereit; publish 21.12. 18:00 Berlin; Upload 20.12. 12:59 UTC; eingebettet DE 21675 + EN 21677.",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_stress_graue_haare",
-   "de_id": 21837,
-   "en_id": 21839,
-   "status": "erledigt",
-   "video_id": "lVb-grJf50U",
-   "datum": "2026-12-20",
-   "publish_at": "2026-12-22T08:00:00Z",
-   "hinweis": "Gerendert v5 20.12. (verdict partly + body skin), Stimme v5 Scores 0,93–1,0; neue Fotos mythos_graue_haare(_maus); data: nachholen/bereit; publish 22.12. 09:00 Berlin; Upload 20.12. 13:36 UTC; eingebettet DE 21837 + EN 21839.",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_huehnersuppe_erkaeltung",
-   "de_id": 22071,
-   "en_id": 22073,
-   "status": "erledigt",
-   "video_id": "Gqcz8prePYI",
-   "datum": "2026-12-21",
-   "hinweis": "Upload 21.12. 06:07 UTC, publish 22.12. 12:00 Berlin; eingebettet DE 22071 + EN 22073.",
-   "publish_at": "2026-12-22T11:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_nasenspray_suechtig",
-   "de_id": 22271,
-   "en_id": 22273,
-   "status": "erledigt",
-   "video_id": "w8YytREQQMs",
-   "datum": "2026-12-21",
-   "hinweis": "Upload 21.12. 06:07 UTC, publish 22.12. 15:00 Berlin; eingebettet DE 22271 + EN 22273.",
-   "publish_at": "2026-12-22T14:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_nasenbluten_kopf_nacken",
-   "de_id": 22512,
-   "en_id": 22514,
-   "status": "erledigt",
-   "video_id": "AdB2r--LVRY",
-   "datum": "2026-12-21",
-   "hinweis": "Gerendert v5 20.12. (verdict no + cups drop 10–15 Min.), Stimme v5 Scores 0,85–1,0 (s4 0,906, s6 0,851, Text korrekt erkannt); Fotos mythos_nasenbluten_nase 04/08, mythos_nasenspray_nase 02, antib_taschentuch 01, mythos_nasenbluten_epi 12 (Daumier), mythos_nasenspray_hno 01; Video fertig: shorts/mythos_nasenbluten_kopf_nacken.mp4 (52,7 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile im Paket schon aktualisiert, publish_at neu setzen) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 10 erreicht. Hochgeladen 21.12. (AdB2r--LVRY), eingebettet DE 22512 + EN 22514.",
-   "publish_at": "2026-12-22T17:00:00Z",
-   "eingebettet": true
-  },
-  {
-   "key": "mythos_schlaf_im_alter",
-   "de_id": 22841,
-   "en_id": 22843,
-   "status": "erledigt",
-   "video_id": "GN8_aikz9vQ",
-   "datum": "2026-12-21",
-   "publish_at": "2026-12-23T08:00:00Z",
-   "eingebettet": true,
-   "hinweis": "Stil v5 (verdict partly + body brain), Stimme v5 Scores s1 1,0/s2 1,0/s3 1,0 (check mit Ziffern)/s4 0,909/s5 1,0/s6 0,864; Fotos mythos_schlaf_alter_schlafen 03 (Lievens, CC0), mythos_schlaf_alter_wecker 02/01, altern_denken 07, patho_mikroskop 03, plasma_senioren 01; data: nachholen/bereit/mythos_schlaf_im_alter_data.json; eingebettet DE 22841 + EN 22843."
-  },
-  {
-   "key": "mythos_fieber_senken",
-   "de_id": 25279,
-   "en_id": 25281,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_kalt_duschen_immunsystem",
-   "de_id": 26725,
-   "en_id": 26727,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_vorbraeunen_solarium",
-   "de_id": 27987,
-   "en_id": 27989,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  },
-  {
-   "key": "mythos_eier_cholesterin",
-   "de_id": 29291,
-   "en_id": 29293,
-   "status": "offen",
-   "video_id": null,
-   "datum": null
-  }
- ]
+  "quelle": "MYTHOS-CHECK-PROTOKOLL.md Tabelle 'Geprüfte Mythen' (UPLOAD OFFEN), Stand 18.12.2026",
+  "eintraege": [
+    {
+      "key": "mythos_10_prozent_gehirn",
+      "de_id": 16956,
+      "en_id": 16958,
+      "status": "erledigt",
+      "video_id": "9eH6BwzdvSk",
+      "datum": "2026-12-18",
+      "publish_at": "2026-12-18T17:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_vitamin_c_erkaeltung",
+      "de_id": 17930,
+      "en_id": 17932,
+      "status": "erledigt",
+      "video_id": "WcRcrvu7Gsk",
+      "datum": "2026-12-18",
+      "publish_at": "2026-12-19T11:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_2_liter_wasser",
+      "de_id": 18225,
+      "en_id": 18227,
+      "status": "erledigt",
+      "video_id": "7ubBlzZ9ADk",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-19T08:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_schokolade_pickel",
+      "de_id": 18506,
+      "en_id": 18508,
+      "status": "erledigt",
+      "video_id": "34PGzEyy4-s",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-19T14:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_kaugummi_verschluckt",
+      "de_id": 18706,
+      "en_id": 18708,
+      "status": "erledigt",
+      "video_id": "ITlorfa4ONE",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-19T17:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_karotten_augen",
+      "de_id": 18975,
+      "en_id": 18977,
+      "status": "erledigt",
+      "video_id": "pQAeCwSqxM4",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-20T08:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_waermeverlust_kopf",
+      "de_id": 19177,
+      "en_id": 19179,
+      "status": "erledigt",
+      "video_id": "YMNMXk_mJ3A",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-20T11:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_alkohol_waermt",
+      "de_id": 19599,
+      "en_id": 19601,
+      "status": "erledigt",
+      "video_id": "Y-PePT6Ewq4",
+      "datum": "2026-12-19",
+      "publish_at": "2026-12-20T14:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_sonnencreme_winter",
+      "de_id": 19793,
+      "en_id": 19795,
+      "status": "erledigt",
+      "video_id": "GUJcunPZdoo",
+      "datum": "2026-12-20",
+      "hinweis": "Upload 20.12. 06:06 UTC, publish 20.12. 18:00 Berlin; eingebettet DE 19793 + EN 19795.",
+      "publish_at": "2026-12-20T17:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_kaffee_entwaessert",
+      "de_id": 20058,
+      "en_id": 20060,
+      "status": "erledigt",
+      "video_id": "5rGNORaomZQ",
+      "datum": "2026-12-19",
+      "hinweis": "Stil v5 Muster",
+      "publish_at": "2026-12-19T18:15:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_10000_schritte",
+      "de_id": 20716,
+      "en_id": 20718,
+      "status": "erledigt",
+      "video_id": "x1P4wh2D3dU",
+      "datum": "2026-12-20",
+      "publish_at": "2026-12-21T08:00:00Z",
+      "hinweis": "Gerendert v5 20.12. (verdict + body), Stimme v5 Scores 0,88–1,0; data: nachholen/bereit/mythos_10000_schritte_data.json",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_lesen_schlechtes_licht",
+      "de_id": 21013,
+      "en_id": 21015,
+      "status": "erledigt",
+      "video_id": "lyCE1_birns",
+      "datum": "2026-12-20",
+      "publish_at": "2026-12-21T11:00:00Z",
+      "eingebettet": true,
+      "hinweis": "Gerendert v5 20.12. (verdict no + body eyes), Stimme v5 Scores 0,94–1,0; neue Fotos (Grafiken 01/02 ersetzt); data: nachholen/bereit/mythos_lesen_schlechtes_licht_data.json"
+    },
+    {
+      "key": "mythos_rotwein_gesund",
+      "de_id": 21184,
+      "en_id": 21186,
+      "status": "erledigt",
+      "video_id": "XAl_WGI9PkU",
+      "datum": "2026-12-20",
+      "publish_at": "2026-12-21T14:00:00Z",
+      "eingebettet": true,
+      "hinweis": "Gerendert v5 20.12. (verdict no + body stomach), Stimme v5 Scores 0,93–1,0 (s5 umformuliert: „sieben Arten von Krebs … im Darm und in der Brust“); neue Fotos statt Grafiken; data: nachholen/bereit/mythos_rotwein_gesund_data.json"
+    },
+    {
+      "key": "mythos_abgelaufene_medikamente",
+      "de_id": 21675,
+      "en_id": 21677,
+      "status": "erledigt",
+      "video_id": "N8bOXlgfvtU",
+      "datum": "2026-12-20",
+      "publish_at": "2026-12-21T17:00:00Z",
+      "hinweis": "Gerendert v5 20.12. (verdict partly + cups pill + body eyes), Stimme v5 Scores 0,92–1,0; data: nachholen/bereit; publish 21.12. 18:00 Berlin; Upload 20.12. 12:59 UTC; eingebettet DE 21675 + EN 21677.",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_stress_graue_haare",
+      "de_id": 21837,
+      "en_id": 21839,
+      "status": "erledigt",
+      "video_id": "lVb-grJf50U",
+      "datum": "2026-12-20",
+      "publish_at": "2026-12-22T08:00:00Z",
+      "hinweis": "Gerendert v5 20.12. (verdict partly + body skin), Stimme v5 Scores 0,93–1,0; neue Fotos mythos_graue_haare(_maus); data: nachholen/bereit; publish 22.12. 09:00 Berlin; Upload 20.12. 13:36 UTC; eingebettet DE 21837 + EN 21839.",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_huehnersuppe_erkaeltung",
+      "de_id": 22071,
+      "en_id": 22073,
+      "status": "erledigt",
+      "video_id": "Gqcz8prePYI",
+      "datum": "2026-12-21",
+      "hinweis": "Upload 21.12. 06:07 UTC, publish 22.12. 12:00 Berlin; eingebettet DE 22071 + EN 22073.",
+      "publish_at": "2026-12-22T11:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_nasenspray_suechtig",
+      "de_id": 22271,
+      "en_id": 22273,
+      "status": "erledigt",
+      "video_id": "w8YytREQQMs",
+      "datum": "2026-12-21",
+      "hinweis": "Upload 21.12. 06:07 UTC, publish 22.12. 15:00 Berlin; eingebettet DE 22271 + EN 22273.",
+      "publish_at": "2026-12-22T14:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_nasenbluten_kopf_nacken",
+      "de_id": 22512,
+      "en_id": 22514,
+      "status": "erledigt",
+      "video_id": "AdB2r--LVRY",
+      "datum": "2026-12-21",
+      "hinweis": "Gerendert v5 20.12. (verdict no + cups drop 10–15 Min.), Stimme v5 Scores 0,85–1,0 (s4 0,906, s6 0,851, Text korrekt erkannt); Fotos mythos_nasenbluten_nase 04/08, mythos_nasenspray_nase 02, antib_taschentuch 01, mythos_nasenbluten_epi 12 (Daumier), mythos_nasenspray_hno 01; Video fertig: shorts/mythos_nasenbluten_kopf_nacken.mp4 (52,7 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile im Paket schon aktualisiert, publish_at neu setzen) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 10 erreicht. Hochgeladen 21.12. (AdB2r--LVRY), eingebettet DE 22512 + EN 22514.",
+      "publish_at": "2026-12-22T17:00:00Z",
+      "eingebettet": true
+    },
+    {
+      "key": "mythos_schlaf_im_alter",
+      "de_id": 22841,
+      "en_id": 22843,
+      "status": "erledigt",
+      "video_id": "GN8_aikz9vQ",
+      "datum": "2026-12-21",
+      "publish_at": "2026-12-23T08:00:00Z",
+      "eingebettet": true,
+      "hinweis": "Stil v5 (verdict partly + body brain), Stimme v5 Scores s1 1,0/s2 1,0/s3 1,0 (check mit Ziffern)/s4 0,909/s5 1,0/s6 0,864; Fotos mythos_schlaf_alter_schlafen 03 (Lievens, CC0), mythos_schlaf_alter_wecker 02/01, altern_denken 07, patho_mikroskop 03, plasma_senioren 01; data: nachholen/bereit/mythos_schlaf_im_alter_data.json; eingebettet DE 22841 + EN 22843."
+    },
+    {
+      "key": "mythos_fieber_senken",
+      "de_id": 25279,
+      "en_id": 25281,
+      "status": "in Arbeit",
+      "video_id": null,
+      "datum": null,
+      "seit": "2026-12-21T12:05:31Z"
+    },
+    {
+      "key": "mythos_kalt_duschen_immunsystem",
+      "de_id": 26725,
+      "en_id": 26727,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_vorbraeunen_solarium",
+      "de_id": 27987,
+      "en_id": 27989,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    },
+    {
+      "key": "mythos_eier_cholesterin",
+      "de_id": 29291,
+      "en_id": 29293,
+      "status": "offen",
+      "video_id": null,
+      "datum": null
+    }
+  ]
 }
