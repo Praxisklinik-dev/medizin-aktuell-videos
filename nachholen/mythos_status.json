@@ -166,16 +166,19 @@
    "video_id": null,
    "datum": "2026-12-20",
    "hinweis": "Gerendert v5 20.12. (verdict partly + cups cup + body lungs), Stimme v5 Scores 0,94–1,0; neue Fotos mythos_huehnersuppe 03/08/12 + kimed_forschung 01, mythos_alk_tee 05, patho_mikroskop 03; Video fertig: shorts/mythos_huehnersuppe_erkaeltung.mp4 (56,3 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile der Beschreibung ersetzen: Andy Li (CC0), David (Public Domain), CDC/James Gathany (Public Domain), terri_bateman (CC BY 2.0), City of Minneapolis Archives (CC BY 2.0), DsouzaSohan (CC0)) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 8 erreicht.",
-   "in_arbeit_seit": "2026-12-21T06:10:00Z"
+   "in_arbeit_seit": "2026-12-21T06:20:00Z",
+   "publish_at": "2026-12-22T11:00:00Z"
   },
   {
    "key": "mythos_nasenspray_suechtig",
    "de_id": 22271,
    "en_id": 22273,
-   "status": "offen",
+   "status": "in Arbeit",
    "video_id": null,
    "datum": "2026-12-20",
-   "hinweis": "Gerendert v5 20.12. (verdict partly + cups drop 5 Tage), Stimme v5 Scores 0,91–1,0; neue Fotos mythos_nasenspray 09/07/03/08 + mythos_nasenspray_hno 01, patho_mikroskop 03; Video fertig: shorts/mythos_nasenspray_suechtig.mp4 (54,8 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile im Paket schon aktualisiert, publish_at neu setzen) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 10 erreicht."
+   "hinweis": "Gerendert v5 20.12. (verdict partly + cups drop 5 Tage), Stimme v5 Scores 0,91–1,0; neue Fotos mythos_nasenspray 09/07/03/08 + mythos_nasenspray_hno 01, patho_mikroskop 03; Video fertig: shorts/mythos_nasenspray_suechtig.mp4 (54,8 s), data: nachholen/bereit. NICHT neu rendern – nur Upload (Queue-/Social-Eintrag aus Paket, Fotozeile im Paket schon aktualisiert, publish_at neu setzen) + Einbettung offen. Upload 20.12. ausgesetzt: Tageszähler 10 erreicht.",
+   "in_arbeit_seit": "2026-12-21T06:20:00Z",
+   "publish_at": "2026-12-22T14:00:00Z"
   },
   {
    "key": "mythos_nasenbluten_kopf_nacken",
