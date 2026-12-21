@@ -2842,5 +2842,29 @@
   "query": "polysomnography sleep study",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_schlaf_alter_schlafen",
+  "query": "sleeping man",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schlaf_alter_kissen",
+  "query": "bed pillow bedroom",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schlaf_alter_schlaflabor",
+  "query": "sleep laboratory",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_schlaf_alter_eeg",
+  "query": "electroencephalography",
+  "kind": "photo",
+  "n": 10
  }
 ]
