@@ -970,7 +970,8 @@
     "video_id": "lVb-grJf50U",
     "uploaded_at": "2026-12-20T13:36:48+00:00",
     "title": "Mythos-Check: Macht Stress graue Haare? #Shorts",
-    "publish_at": "2026-12-22T08:00:00Z"
+    "publish_at": "2026-12-22T08:00:00Z",
+    "comment_done": true
   },
   "en_mythos_swallowed_gum": {
     "video_id": "oKM_MvOIbik",
@@ -1004,13 +1005,15 @@
     "video_id": "Gqcz8prePYI",
     "uploaded_at": "2026-12-21T06:07:34+00:00",
     "title": "Mythos-Check: Hilft Hühnersuppe bei Erkältung? #Shorts",
-    "publish_at": "2026-12-22T11:00:00Z"
+    "publish_at": "2026-12-22T11:00:00Z",
+    "comment_done": true
   },
   "mythos_nasenspray_suechtig": {
     "video_id": "w8YytREQQMs",
     "uploaded_at": "2026-12-21T06:07:36+00:00",
     "title": "Mythos-Check: Macht Nasenspray süchtig? #Shorts",
-    "publish_at": "2026-12-22T14:00:00Z"
+    "publish_at": "2026-12-22T14:00:00Z",
+    "comment_done": true
   },
   "mythos_nasenbluten_kopf_nacken": {
     "video_id": "AdB2r--LVRY",
