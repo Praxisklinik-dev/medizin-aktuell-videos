@@ -1,16 +1,16 @@
 {
- "stand": "2026-12-21T15:07Z",
+ "stand": "2026-12-22T13:58Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 8,
- "aufrufe_gesamt": 9070,
- "videos_gesamt": 94,
+ "aufrufe_gesamt": 10282,
+ "videos_gesamt": 99,
  "videos": [
   {
    "id": "ITlorfa4ONE",
    "title": "Mythos-Check: Bleibt verschluckter Kaugummi 7 Jahre im Magen? #Shorts",
    "published": "2026-12-19T17:00:00Z",
    "privacy": "public",
-   "views": 601,
+   "views": 602,
    "likes": 5,
    "comments": 1
   },
@@ -28,8 +28,17 @@
    "title": "Mythos-Check: Schützt Vitamin C vor Erkältung? #Shorts",
    "published": "2026-12-19T11:00:08Z",
    "privacy": "public",
-   "views": 493,
+   "views": 492,
    "likes": 4,
+   "comments": 1
+  },
+  {
+   "id": "Y-PePT6Ewq4",
+   "title": "Mythos-Check: Wärmt Alkohol bei Kälte? #Shorts",
+   "published": "2026-12-20T14:00:09Z",
+   "privacy": "public",
+   "views": 454,
+   "likes": 3,
    "comments": 1
   },
   {
@@ -37,17 +46,17 @@
    "title": "Mythos-Check: Muss man 2 Liter Wasser am Tag trinken? #Shorts",
    "published": "2026-12-19T08:00:20Z",
    "privacy": "public",
-   "views": 428,
+   "views": 429,
    "likes": 9,
    "comments": 2
   },
   {
-   "id": "Y-PePT6Ewq4",
-   "title": "Mythos-Check: Wärmt Alkohol bei Kälte? #Shorts",
-   "published": "2026-12-20T14:00:09Z",
+   "id": "GPIzyN_eUsI",
+   "title": "Die Woche in der Medizin (KW 51): Neue Abnehmspritze zugelassen #Shorts",
+   "published": "2026-12-20T19:15:03Z",
    "privacy": "public",
-   "views": 336,
-   "likes": 2,
+   "views": 329,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -73,8 +82,17 @@
    "title": "Mythos-Check: Nutzen wir nur 10 % unseres Gehirns? #Shorts",
    "published": "2026-12-18T17:00:14Z",
    "privacy": "public",
-   "views": 312,
+   "views": 311,
    "likes": 4,
+   "comments": 1
+  },
+  {
+   "id": "N8bOXlgfvtU",
+   "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
+   "published": "2026-12-21T17:00:23Z",
+   "privacy": "public",
+   "views": 268,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -100,7 +118,7 @@
    "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
    "published": "2026-12-01T18:30:07Z",
    "privacy": "public",
-   "views": 239,
+   "views": 240,
    "likes": 5,
    "comments": 1
   },
@@ -114,6 +132,15 @@
    "comments": 1
   },
   {
+   "id": "XAl_WGI9PkU",
+   "title": "Mythos-Check: Ist ein Glas Rotwein am Tag gesund? #Shorts",
+   "published": "2026-12-21T14:00:22Z",
+   "privacy": "public",
+   "views": 218,
+   "likes": 4,
+   "comments": 1
+  },
+  {
    "id": "z0NFyM7eEpg",
    "title": "Diagnose ohne Arzt? KI prüft die Netzhaut bei Diabetes #Shorts",
    "published": "2026-12-05T12:30:25Z",
@@ -123,21 +150,21 @@
    "comments": 1
   },
   {
+   "id": "ztB1sbm7HYo",
+   "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
+   "published": "2026-12-04T15:30:35Z",
+   "privacy": "public",
+   "views": 209,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "4LSjXKge7iY",
    "title": "Ärzte ohne Grenzen saß in Bonn – und wie man heute mitarbeitet #Shorts",
    "published": "2026-12-05T18:30:09Z",
    "privacy": "public",
    "views": 208,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "ztB1sbm7HYo",
-   "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
-   "published": "2026-12-04T15:30:35Z",
-   "privacy": "public",
-   "views": 208,
-   "likes": 2,
    "comments": 1
   },
   {
@@ -262,7 +289,7 @@
    "title": "Mythos-Check: Verlängern Multivitamine das Leben? #Shorts",
    "published": "2026-12-18T19:45:01Z",
    "privacy": "public",
-   "views": 114,
+   "views": 115,
    "likes": 1,
    "comments": 1
   },
@@ -280,7 +307,7 @@
    "title": "Mythos-Check: Verliert man die meiste Wärme über den Kopf? #Shorts",
    "published": "2026-12-20T11:00:07Z",
    "privacy": "public",
-   "views": 111,
+   "views": 110,
    "likes": 0,
    "comments": 2
   },
@@ -298,7 +325,7 @@
    "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
    "published": "2026-11-25T12:30:11Z",
    "privacy": "public",
-   "views": 106,
+   "views": 107,
    "likes": 2,
    "comments": 1
   },
@@ -307,16 +334,7 @@
    "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
    "published": "2026-11-23T12:30:12Z",
    "privacy": "public",
-   "views": 105,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "GPIzyN_eUsI",
-   "title": "Die Woche in der Medizin (KW 51): Neue Abnehmspritze zugelassen #Shorts",
-   "published": "2026-12-20T19:15:03Z",
-   "privacy": "public",
-   "views": 103,
+   "views": 106,
    "likes": 0,
    "comments": 1
   },
@@ -325,7 +343,7 @@
    "title": "Mythos-Check: Braucht man im Winter keine Sonnencreme? #Shorts",
    "published": "2026-12-20T17:00:01Z",
    "privacy": "public",
-   "views": 97,
+   "views": 104,
    "likes": 1,
    "comments": 1
   },
@@ -345,6 +363,15 @@
    "privacy": "unlisted",
    "views": 96,
    "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "lyCE1_birns",
+   "title": "Mythos-Check: Schadet Lesen bei schlechtem Licht den Augen? #Shorts",
+   "published": "2026-12-21T11:00:38Z",
+   "privacy": "public",
+   "views": 95,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -420,6 +447,15 @@
    "comments": 1
   },
   {
+   "id": "oKM_MvOIbik",
+   "title": "Myth Check: Does Swallowed Gum Stay in Your Stomach for 7 Years? #Shorts",
+   "published": "2026-12-21T15:30:01Z",
+   "privacy": "public",
+   "views": 70,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "EVik4YMCAfA",
    "title": "Sind Süßstoffe harmlos für den Darm? 39 Süßstoffe im Labortest #Shorts",
    "published": "2026-11-11T17:03:58Z",
@@ -456,15 +492,6 @@
    "comments": 1
   },
   {
-   "id": "lyCE1_birns",
-   "title": "Mythos-Check: Schadet Lesen bei schlechtem Licht den Augen? #Shorts",
-   "published": "2026-12-21T11:00:38Z",
-   "privacy": "public",
-   "views": 57,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "ZPfencLG988",
    "title": "Mythos-Check: Hilft ein Antibiotikum gegen Erkältung? #Shorts",
    "published": "2026-11-22T15:30:34Z",
@@ -483,11 +510,29 @@
    "comments": 0
   },
   {
+   "id": "Gqcz8prePYI",
+   "title": "Mythos-Check: Hilft Hühnersuppe bei Erkältung? #Shorts",
+   "published": "2026-12-22T11:00:22Z",
+   "privacy": "public",
+   "views": 55,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "Ed-FgJ2rkyA",
    "title": "Laser-Heimgerät so gut wie die Praxis? Laser-Mythen (4) #Shorts",
    "published": "2026-11-21T18:30:19Z",
    "privacy": "public",
    "views": 55,
+   "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "x1P4wh2D3dU",
+   "title": "Mythos-Check: Braucht man 10.000 Schritte am Tag? #Shorts",
+   "published": "2026-12-21T08:00:36Z",
+   "privacy": "public",
+   "views": 54,
    "likes": 2,
    "comments": 1
   },
@@ -537,11 +582,29 @@
    "comments": 0
   },
   {
+   "id": "5OltmAhhxGs",
+   "title": "Die Woche in der Medizin (KW 50): Pflegereform beschlossen #Shorts",
+   "published": "2026-12-21T11:00:15Z",
+   "privacy": "public",
+   "views": 50,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "XcGzufP_C5Y",
    "title": "Laser-Haarentfernung für immer? Laser-Mythen im Check #Shorts",
    "published": "2026-11-18T11:30:01Z",
    "privacy": "unlisted",
    "views": 50,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "qDkWvKV3SLg",
+   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
+   "published": "2026-11-24T15:30:19Z",
+   "privacy": "public",
+   "views": 48,
    "likes": 1,
    "comments": 1
   },
@@ -573,12 +636,12 @@
    "comments": 1
   },
   {
-   "id": "qDkWvKV3SLg",
-   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
-   "published": "2026-11-24T15:30:19Z",
+   "id": "CwgyZB6JXJ4",
+   "title": "Pigmentflecken weglasern? Was vorher und nachher wirklich zählt #Shorts",
+   "published": "2026-11-24T12:30:06Z",
    "privacy": "public",
    "views": 44,
-   "likes": 1,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -618,12 +681,12 @@
    "comments": 0
   },
   {
-   "id": "CwgyZB6JXJ4",
-   "title": "Pigmentflecken weglasern? Was vorher und nachher wirklich zählt #Shorts",
-   "published": "2026-11-24T12:30:06Z",
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
    "privacy": "public",
    "views": 41,
-   "likes": 0,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -642,15 +705,6 @@
    "privacy": "unlisted",
    "views": 41,
    "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 40,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -726,6 +780,15 @@
    "comments": 1
   },
   {
+   "id": "lVb-grJf50U",
+   "title": "Mythos-Check: Macht Stress graue Haare? #Shorts",
+   "published": "2026-12-22T08:00:09Z",
+   "privacy": "public",
+   "views": 32,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "klkqOQGULfQ",
    "title": "Arztbesuch 2031: Was sich in 5 Jahren ändert – und was nicht #Shorts",
    "published": "2026-11-29T12:30:01Z",
@@ -753,12 +816,12 @@
    "comments": 0
   },
   {
-   "id": "x1P4wh2D3dU",
-   "title": "Mythos-Check: Braucht man 10.000 Schritte am Tag? #Shorts",
-   "published": "2026-12-21T08:00:36Z",
+   "id": "xjBnv5LhppE",
+   "title": "Myth Check: Do You Need to Drink 2 Litres of Water a Day? #Shorts",
+   "published": "2026-12-20T15:30:13Z",
    "privacy": "public",
    "views": 31,
-   "likes": 0,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -798,6 +861,24 @@
    "comments": 1
   },
   {
+   "id": "yi-RS5IyVMw",
+   "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
+   "published": "2026-12-21T19:30:11Z",
+   "privacy": "public",
+   "views": 27,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "GG9lvQt5E_0",
+   "title": "Can Ageing Be Reversed? David Sinclair's Theory Checked #Shorts",
+   "published": "2026-12-17T19:30:15Z",
+   "privacy": "public",
+   "views": 27,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "B9_s2Z8z4S8",
    "title": "Fleck weglasern? Warum KI die Hautärztin nicht ersetzt #Shorts",
    "published": "2026-11-30T18:30:25Z",
@@ -812,15 +893,6 @@
    "published": "2026-11-30T12:30:23Z",
    "privacy": "public",
    "views": 27,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "GG9lvQt5E_0",
-   "title": "Can Ageing Be Reversed? David Sinclair's Theory Checked #Shorts",
-   "published": "2026-12-17T19:30:15Z",
-   "privacy": "public",
-   "views": 26,
    "likes": 1,
    "comments": 1
   },
@@ -861,6 +933,24 @@
    "comments": 1
   },
   {
+   "id": "If-EtuUQrfY",
+   "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
+   "published": "2026-12-20T19:30:39Z",
+   "privacy": "public",
+   "views": 24,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "QRBxawNKu9c",
+   "title": "Wie viel Krafttraining verlängert das Leben? 90 Minuten pro Woche #Shorts",
+   "published": "2026-11-28T09:30:25Z",
+   "privacy": "public",
+   "views": 24,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "1Sw54r-KVI0",
    "title": "Nur winzige Punkte behandeln – fraktionierte Laser und die Gegenwart #Shorts",
    "published": "2026-11-11T11:32:05Z",
@@ -870,27 +960,9 @@
    "comments": 0
   },
   {
-   "id": "xjBnv5LhppE",
-   "title": "Myth Check: Do You Need to Drink 2 Litres of Water a Day? #Shorts",
-   "published": "2026-12-20T15:30:13Z",
-   "privacy": "public",
-   "views": 23,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "hmb6PIMXIEI",
    "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
    "published": "2026-11-29T15:30:04Z",
-   "privacy": "public",
-   "views": 23,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "QRBxawNKu9c",
-   "title": "Wie viel Krafttraining verlängert das Leben? 90 Minuten pro Woche #Shorts",
-   "published": "2026-11-28T09:30:25Z",
    "privacy": "public",
    "views": 23,
    "likes": 1,
@@ -904,15 +976,6 @@
    "views": 23,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "5OltmAhhxGs",
-   "title": "Die Woche in der Medizin (KW 50): Pflegereform beschlossen #Shorts",
-   "published": "2026-12-21T11:00:15Z",
-   "privacy": "public",
-   "views": 22,
-   "likes": 0,
-   "comments": 1
   },
   {
    "id": "r-SqnsR4zGA",
@@ -942,6 +1005,15 @@
    "comments": 0
   },
   {
+   "id": "9MfWAF1seOU",
+   "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
+   "published": "2026-12-01T15:30:12Z",
+   "privacy": "public",
+   "views": 19,
+   "likes": 3,
+   "comments": 1
+  },
+  {
    "id": "vaPjGQy5d1U",
    "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
    "published": "2026-11-26T09:30:11Z",
@@ -966,15 +1038,6 @@
    "privacy": "public",
    "views": 18,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "9MfWAF1seOU",
-   "title": "1961: Der erste Laser am Menschen – ein Lichtblitz ins Auge #Shorts",
-   "published": "2026-12-01T15:30:12Z",
-   "privacy": "public",
-   "views": 18,
-   "likes": 3,
    "comments": 1
   },
   {
@@ -1041,15 +1104,6 @@
    "comments": 1
   },
   {
-   "id": "If-EtuUQrfY",
-   "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
-   "published": "2026-12-20T19:30:39Z",
-   "privacy": "public",
-   "views": 13,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "wNSmHkzgLXw",
    "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
    "published": "2026-11-17T18:45:30Z",
@@ -1104,6 +1158,15 @@
    "comments": 1
   },
   {
+   "id": "UanpEg4uaM4",
+   "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
+   "published": "2026-12-15T17:45:25Z",
+   "privacy": "public",
+   "views": 11,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "pUnuLpzMxvI",
    "title": "Darf ich ChatGPT nach Symptomen fragen? Was eine Oxford-Studie zeigt #Shorts",
    "published": "2026-11-27T09:30:22Z",
@@ -1145,24 +1208,6 @@
    "published": "2026-11-18T17:00:27Z",
    "privacy": "unlisted",
    "views": 10,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "XAl_WGI9PkU",
-   "title": "Mythos-Check: Ist ein Glas Rotwein am Tag gesund? #Shorts",
-   "published": "2026-12-21T14:00:22Z",
-   "privacy": "public",
-   "views": 9,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "UanpEg4uaM4",
-   "title": "Kann man Altern umkehren? David Sinclairs Theorie im Check #Shorts",
-   "published": "2026-12-15T17:45:25Z",
-   "privacy": "public",
-   "views": 9,
    "likes": 0,
    "comments": 1
   },
@@ -1278,51 +1323,6 @@
    "id": "w8YytREQQMs",
    "title": "Mythos-Check: Macht Nasenspray süchtig? #Shorts",
    "published": "2026-12-21T06:07:34Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "Gqcz8prePYI",
-   "title": "Mythos-Check: Hilft Hühnersuppe bei Erkältung? #Shorts",
-   "published": "2026-12-21T06:07:32Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "yi-RS5IyVMw",
-   "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
-   "published": "2026-12-20T15:39:35Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "oKM_MvOIbik",
-   "title": "Myth Check: Does Swallowed Gum Stay in Your Stomach for 7 Years? #Shorts",
-   "published": "2026-12-20T15:39:32Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "lVb-grJf50U",
-   "title": "Mythos-Check: Macht Stress graue Haare? #Shorts",
-   "published": "2026-12-20T13:36:46Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "N8bOXlgfvtU",
-   "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
-   "published": "2026-12-20T12:59:41Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
