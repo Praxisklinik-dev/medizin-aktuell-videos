@@ -1,0 +1,120 @@
+{
+ "seed": 37,
+ "root": 50,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaltdusche_brause/05.jpg",
+   "pan": -1,
+   "blur": false,
+   "kicker": "Mythos-Check · Alltag",
+   "title": [
+    {
+     "t": "Stärkt"
+    },
+    {
+     "t": "kalt duschen",
+     "hl": true
+    },
+    {
+     "t": "das"
+    },
+    {
+     "t": "Immunsystem?",
+     "hl": true
+    }
+   ],
+   "credit": "JovanCormac, CC BY 2.0",
+   "text": "Stimmt es, dass kaltes Duschen das Immunsystem stärkt?",
+   "audio": "/home/claude/kd/out_s1/s1.wav"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "verdict": "partly",
+   "note": "Schutz vor Erkältung nicht belegt – ein kleiner Effekt aber schon",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaltdusche_brause/11.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Buijze et al., PLOS ONE 2016; Cain et al., PLOS ONE 2025",
+   "credit": "Andrevruas, CC BY 3.0",
+   "text": "Unser Urteil: Stimmt teilweise. Einen Schutz vor Erkältungen konnte keine Studie belegen. Einen kleinen Effekt gab es aber.",
+   "audio": "/home/claude/kd/out_s2/s2.wav"
+  },
+  {
+   "id": "s3",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaltdusche_immun/07.jpg",
+   "pan": -1,
+   "blur": true,
+   "kicker": "Studie · 3.018 Erwachsene",
+   "title": [
+    {
+     "t": "30 Tage"
+    },
+    {
+     "t": "kalt duschen:",
+     "hl": true
+    },
+    {
+     "t": "gleich viele"
+    },
+    {
+     "t": "Krankheitstage",
+     "hl": true
+    }
+   ],
+   "src": "Buijze et al., PLOS ONE 2016",
+   "credit": "NIAID, CC BY 2.0",
+   "text": "In einer Studie mit über 3.000 Erwachsenen duschten viele einen Monat lang zum Schluss kalt. Krank waren sie aber genauso viele Tage wie die anderen.",
+   "audio": "/home/claude/kd/out_s3/s3.wav"
+  },
+  {
+   "id": "s4",
+   "vis": "genes",
+   "count": 29,
+   "pre": "− ",
+   "suf": " %",
+   "lab": "seltener krankgemeldet",
+   "card2": "nach eigenen Angaben, ohne Verblindung",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kaltdusche_immun/10.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Buijze et al., PLOS ONE 2016",
+   "credit": "NIAID, CC BY 2.0",
+   "text": "Bei der Arbeit fehlten sie trotzdem 29 Prozent seltener, nach eigenen Angaben. Vielleicht fühlten sich die Beschwerden schwächer an.",
+   "audio": "/home/claude/kd/out_s4/s4.wav"
+  },
+  {
+   "id": "s5",
+   "vis": "body",
+   "organ": "heart",
+   "big": "Abwehr",
+   "lab": "keine gesicherte Wirkung (11 Studien)",
+   "note": "Kälte belastet kurz Herz und Kreislauf",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/ekg_herz/04.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Cain et al., PLOS ONE 2025; DAK 2026",
+   "credit": "NIAID/Ryan Kissinger, Public Domain",
+   "text": "Eine Übersicht von 2025 mit elf Studien fand keine gesicherte Wirkung auf die Abwehr. Und die Kälte belastet kurz Herz und Kreislauf.",
+   "audio": "/home/claude/kd/out_s5/s5.wav"
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Gesund? Ausprobieren erlaubt",
+    "Herzprobleme: lieber nicht",
+    "Fieber, Schwangerschaft: verzichten"
+   ],
+   "sub": "Kein Ersatz für Schlaf, Bewegung, Impfungen",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2031_joggen/03.jpg",
+   "pan": 1,
+   "credit": "European Commission, CC BY 4.0",
+   "text": "Wer gesund ist, kann es also ruhig ausprobieren. Bei Herzproblemen, Fieber oder in der Schwangerschaft lieber verzichten. Mehr dazu auf medizin-aktuell.eu.",
+   "audio": "/home/claude/kd/out_s6/s6.wav"
+  }
+ ]
+}
