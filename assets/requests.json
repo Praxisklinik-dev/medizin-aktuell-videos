@@ -2902,5 +2902,23 @@
   "query": "sunburn skin shoulder",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_solarium_bank2",
+  "query": "tanning bed",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_solarium_brand2",
+  "query": "sunburn",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_solarium_bank3",
+  "query": "sunbed",
+  "kind": "photo",
+  "n": 12
  }
 ]
