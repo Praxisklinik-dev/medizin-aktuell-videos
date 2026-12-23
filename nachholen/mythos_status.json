@@ -228,10 +228,12 @@
       "key": "mythos_vorbraeunen_solarium",
       "de_id": 27987,
       "en_id": 27989,
-      "status": "in Arbeit",
-      "video_id": null,
+      "status": "erledigt",
+      "video_id": "F3N8lLmSNWg",
       "datum": "2026-12-23",
-      "in_arbeit_seit": "2026-12-23T09:05:00Z"
+      "publish_at": "2026-12-23T17:00:00Z",
+      "eingebettet": true,
+      "hinweis": "Gerendert v5 23.12. (verdict no + body skin), Stimme v5 Scores 0,87–1,0; neue Solarium-Fotos (assets/mythos_solarium_bank2 07/01/11 statt lokaler Grafiken); data: nachholen/bereit; eingebettet DE 27987 + EN 27989."
     },
     {
       "key": "mythos_eier_cholesterin",
