@@ -1,0 +1,107 @@
+{
+ "seed": 29,
+ "root": 45,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "a1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_gluehwein2/01.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Cold",
+   "title": [
+    {
+     "t": "Does"
+    },
+    {
+     "t": "alcohol"
+    },
+    {
+     "t": "keep"
+    },
+    {
+     "t": "you"
+    },
+    {
+     "t": "warm?",
+     "hl": true
+    }
+   ],
+   "credit": "Angela Huster, CC0",
+   "text": "Does a mulled wine really warm you up from the inside?",
+   "audio": "/home/claude/en/out_a1/a1.wav"
+  },
+  {
+   "id": "a2",
+   "vis": "verdict",
+   "verdict": "no",
+   "note": "Only a feeling of warmth",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_gluehwein2/02.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Cleveland Clinic (2024)",
+   "credit": "Wheeler Cowperthwaite, CC BY 2.0",
+   "text": "Our verdict: that's false. Alcohol widens the blood vessels in your skin. That feels warm, but it's an illusion.",
+   "audio": "/home/claude/en/out_a2/a2.wav"
+  },
+  {
+   "id": "a3",
+   "vis": "body",
+   "organ": "skin",
+   "lab": "Wider skin vessels → more heat lost",
+   "note": "Body temperature does not rise",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_jacke/06.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Cleveland Clinic; BZgA",
+   "credit": "Evan Kirby, CC0",
+   "text": "Through your skin, your body loses more heat to the outside. Your temperature doesn't rise. It can even fall.",
+   "audio": "/home/claude/en/out_a3/a3.wav"
+  },
+  {
+   "id": "a4",
+   "vis": "genes",
+   "big": "Weaker",
+   "lab": "natural defence against cold",
+   "card2": "Duller sense of cold",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_thermometer/08.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "CDC: Preventing Hypothermia",
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "Alcohol also weakens your body's natural defence against cold, and it dulls your sense of how cold you really are.",
+   "audio": "/home/claude/en/out_a4/a4.wav"
+  },
+  {
+   "id": "a5",
+   "vis": "cups",
+   "n": 3,
+   "icon": "glass",
+   "big": "Risk group",
+   "lab": "heavy drinkers – for hypothermia",
+   "note": "US Centers for Disease Control (CDC)",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_jacke/07.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "CDC, MMWR 2003",
+   "credit": "Sergei Solovev, CC0",
+   "text": "That's why the US health agency, the CDC, lists people who drink heavily among the risk groups for hypothermia.",
+   "audio": "/home/claude/en/out_a5/a5.wav"
+  },
+  {
+   "id": "a6",
+   "vis": "cta",
+   "items": [
+    "Hot drinks without alcohol",
+    "Warm, dry layers",
+    "Change out of wet clothes"
+   ],
+   "sub": "",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_tee/05.jpg",
+   "pan": 1,
+   "credit": "terri_bateman, CC BY 2.0",
+   "text": "Warm up with hot tea or alcohol-free punch, and warm, dry clothes instead. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_a6/a6.wav"
+  }
+ ]
+}

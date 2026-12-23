@@ -1,0 +1,124 @@
+{
+ "seed": 23,
+ "root": 48,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "h1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_beanie/05.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Cold",
+   "title": [
+    {
+     "t": "Most"
+    },
+    {
+     "t": "heat"
+    },
+    {
+     "t": "lost"
+    },
+    {
+     "t": "via"
+    },
+    {
+     "t": "the"
+    },
+    {
+     "t": "head?",
+     "hl": true
+    }
+   ],
+   "credit": "Allef Vinicius, CC0",
+   "text": "Do you really lose most of your body heat through your head?",
+   "audio": "/home/claude/en/out_h1/h1.wav"
+  },
+  {
+   "id": "h2",
+   "vis": "verdict",
+   "verdict": "no",
+   "note": "Heat loss depends on uncovered skin area",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_winter/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Vreeman & Carroll, BMJ 2008",
+   "credit": "Wil540 art, CC BY 4.0",
+   "text": "Our verdict: that's false. Any uncovered skin gives off heat, roughly in proportion to its size.",
+   "audio": "/home/claude/en/out_h2/h2.wav"
+  },
+  {
+   "id": "h3",
+   "vis": "body",
+   "organ": "skin",
+   "big": "≈ 7 %",
+   "lab": "of the body's surface is the head",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_thermo2/06.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Pretorius et al., J Appl Physiol 2006",
+   "credit": "Badie, Public Domain",
+   "text": "Your head makes up only about seven percent of your body's surface.",
+   "audio": "/home/claude/en/out_h3/h3.wav"
+  },
+  {
+   "id": "h4",
+   "vis": "genes",
+   "big": "1970",
+   "lab": "US Army survival manual: “40–45 %”",
+   "card2": "Not based on a measurement",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_thermo2/03.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Vreeman & Carroll, BMJ 2008",
+   "credit": "Abraham, CC BY 4.0",
+   "text": "The often-quoted forty to forty-five percent comes from a US Army manual from nineteen seventy.",
+   "audio": "/home/claude/en/out_h4/h4.wav"
+  },
+  {
+   "id": "h5",
+   "vis": "study",
+   "head": "8 men · water at 17 °C",
+   "groups": [
+    {
+     "lab": "Extra heat loss with the head under water",
+     "bars": [
+      [
+       "Heat loss",
+       10,
+       100,
+       "#F4D03F",
+       "+10 %"
+      ]
+     ]
+    },
+    {
+     "lab": "But core temperature fell faster",
+     "bars": []
+    }
+   ],
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_winter/08.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Pretorius et al., J Appl Physiol 2006",
+   "credit": "Pekka Vyhtinen, CC BY 4.0",
+   "text": "In a cold-water study, putting the head under water raised total heat loss by only about ten percent. But the body's core cooled faster.",
+   "audio": "/home/claude/en/out_h5/h5.wav"
+  },
+  {
+   "id": "h6",
+   "vis": "cta",
+   "items": [
+    "A hat: yes",
+    "Gloves and scarf, too",
+    "Cover as much skin as possible"
+   ],
+   "sub": "",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_winter/09.jpg",
+   "pan": 1,
+   "credit": "zoetnet, CC BY 2.0",
+   "text": "So do wear a hat in winter, but gloves and a scarf just as much. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_h6/h6.wav"
+  }
+ ]
+}
