@@ -1,0 +1,114 @@
+{
+ "query": "egg yolk",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Egg_yolk_in_kitchen_bowl_with_butter.jpg/1920px-Egg_yolk_in_kitchen_bowl_with_butter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Marc-Lautenbacher",
+   "source": "https://commons.wikimedia.org/wiki/File:Egg_yolk_in_kitchen_bowl_with_butter.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Raw_egg.jpg/1920px-Raw_egg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "by jefras a.k.a Joăo Estęvăo A. de Freitas. \"There are no usage restrictions for this photo.\"",
+   "source": "https://commons.wikimedia.org/wiki/File:Raw_egg.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Double_and_single_yolk_hen_eggs.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "WhatamIdoing",
+   "source": "https://commons.wikimedia.org/wiki/File:Double_and_single_yolk_hen_eggs.png",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Egg_yolk_pastry.jpg/1920px-Egg_yolk_pastry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Fumikas Sagisavas",
+   "source": "https://commons.wikimedia.org/wiki/File:Egg_yolk_pastry.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Broken_egg_on_black_surface.jpg/1920px-Broken_egg_on_black_surface.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Balise42",
+   "source": "https://commons.wikimedia.org/wiki/File:Broken_egg_on_black_surface.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Yolks.jpg/1920px-Yolks.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Paul Goyette",
+   "source": "https://commons.wikimedia.org/wiki/File:Yolks.jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Mochi_with_mugwort%2C_egg_yolk_and_pork_floss.jpg/1920px-Mochi_with_mugwort%2C_egg_yolk_and_pork_floss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Fumikas Sagisavas",
+   "source": "https://commons.wikimedia.org/wiki/File:Mochi_with_mugwort,_egg_yolk_and_pork_floss.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Egg_yolk-1460404.jpg/1920px-Egg_yolk-1460404.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Aline Ponce",
+   "source": "https://commons.wikimedia.org/wiki/File:Egg_yolk-1460404.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "08.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Salted_duck_egg_yolk.jpg/1920px-Salted_duck_egg_yolk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Fumikas Sagisavas",
+   "source": "https://commons.wikimedia.org/wiki/File:Salted_duck_egg_yolk.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "09.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Egg_yolk_pastry_%2820240913%29.jpg/1920px-Egg_yolk_pastry_%2820240913%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Fumikas Sagisavas",
+   "source": "https://commons.wikimedia.org/wiki/File:Egg_yolk_pastry_(20240913).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "10.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Egg_yolk_%2826156600826%29.jpg/1920px-Egg_yolk_%2826156600826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Kumpei Shiraishi from Tokyo, Japan",
+   "source": "https://commons.wikimedia.org/wiki/File:Egg_yolk_(26156600826).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "11.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Egg_Yolk_%285443172980%29.jpg/1920px-Egg_Yolk_%285443172980%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "saecker",
+   "source": "https://commons.wikimedia.org/wiki/File:Egg_Yolk_(5443172980).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "12.jpg"
+  }
+ ]
+}
