@@ -246,5 +246,10 @@
       "eingebettet": true,
       "hinweis": "Upload 23.12. 13:16 UTC, publish 24.12. 09:00 Berlin; eingebettet DE 29291 + EN 29293. Paket neu aus DE-Beitrag erstellt (nachholen/bereit/mythos_eier_cholesterin_data.json)."
     }
-  ]
+  ],
+  "abgeschlossen": {
+    "datum": "2026-12-23",
+    "gemeldet": true,
+    "hinweis": "Alle 23 Einträge erledigt; Abschlussmeldung „Mythos-Rückstand vollständig nachgeholt“ am 23.12.2026 gesendet. Künftige Läufe sofort beenden."
+  }
 }
