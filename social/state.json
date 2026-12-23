@@ -279,8 +279,18 @@
   "ig_id": "18124818761284017",
   "ig_at": "2026-12-22T20:35:13.344328+00:00"
  },
- "s_mythos_nasenspray_suechtig": {},
- "s_mythos_nasenbluten_kopf_nacken": {},
+ "s_mythos_nasenspray_suechtig": {
+  "fb_id": "938767812985764_1488134863495860",
+  "fb_at": "2026-12-23T00:46:02.781098+00:00",
+  "ig_id": "18113713411942183",
+  "ig_at": "2026-12-23T00:46:02.781098+00:00"
+ },
+ "s_mythos_nasenbluten_kopf_nacken": {
+  "fb_id": "938767812985764_1488135796829100",
+  "fb_at": "2026-12-23T00:46:02.781098+00:00",
+  "ig_id": "18086292137451838",
+  "ig_at": "2026-12-23T00:46:02.781098+00:00"
+ },
  "s_mythos_schlaf_im_alter": {},
  "s_mythos_fieber_senken": {}
 }
