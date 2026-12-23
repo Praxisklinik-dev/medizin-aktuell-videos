@@ -2920,5 +2920,29 @@
   "query": "sunbed",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_eier_gekocht",
+  "query": "boiled egg",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_eier_eigelb",
+  "query": "egg yolk",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_eier_fruehstueck",
+  "query": "breakfast eggs",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_eier_karton",
+  "query": "eggs carton",
+  "kind": "photo",
+  "n": 12
  }
 ]
