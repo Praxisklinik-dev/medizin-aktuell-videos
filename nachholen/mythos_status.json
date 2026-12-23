@@ -239,10 +239,12 @@
       "key": "mythos_eier_cholesterin",
       "de_id": 29291,
       "en_id": 29293,
-      "status": "in Arbeit",
-      "video_id": null,
-      "datum": null,
-      "seit": "2026-12-23T12:04:00Z"
+      "status": "erledigt",
+      "video_id": "P3ADvmGxBWk",
+      "datum": "2026-12-23",
+      "publish_at": "2026-12-24T08:00:00Z",
+      "eingebettet": true,
+      "hinweis": "Upload 23.12. 13:16 UTC, publish 24.12. 09:00 Berlin; eingebettet DE 29291 + EN 29293. Paket neu aus DE-Beitrag erstellt (nachholen/bereit/mythos_eier_cholesterin_data.json)."
     }
   ]
 }
