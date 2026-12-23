@@ -111,7 +111,7 @@ LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht
     "Neu5Gc": "Neu-fünf-Ge-Ze", "Typ-2-Diabetes": "Typ-zwei-Diabetes", "Lammfleisch": "Lamm-Fleisch", "Rindfleisch": "Rind-Fleisch", "Insulinresistenz": "Insulin-Resistenz", "Hülsenfrüchte": "Hülsen-Früchte", "Säugetiere": "Säuge-Tiere",
     "Hautärzte": "Haut-Ärzte", "Lasereinstellungen": "Laser-Einstellungen", "Pulsdauer": "Puls-Dauer", "Laser-Roboter": "Laser-Roboter", "KI-Laser": "Ka-I-Laser",
     # Mythos Sonnencreme im Winter (19.12.2026)
-    "UV-Index": "U-Vau-Index", "UV-Strahlung": "U-Vau-Strahlung", "UV-Schutz": "U-Vau-Schutz", "Höhenmeter": "Höhen-Meter", "Lichtschutzfaktor": "Licht-Schutz-Faktor", "Sonnencreme": "Sonnen-Creme", "Sonnenbrille": "Sonnen-Brille",
+    "UV-A-Strahlung": "U-Vau-A-Strahlung", "UV-Index": "U-Vau-Index", "UV-Strahlung": "U-Vau-Strahlung", "UV-Schutz": "U-Vau-Schutz", "Höhenmeter": "Höhen-Meter", "Lichtschutzfaktor": "Licht-Schutz-Faktor", "Sonnencreme": "Sonnen-Creme", "Sonnenbrille": "Sonnen-Brille",
 }
 
 def year(m):

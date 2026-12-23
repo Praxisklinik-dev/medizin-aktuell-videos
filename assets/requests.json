@@ -2890,5 +2890,17 @@
   "query": "lymphocyte scanning electron micrograph",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_solarium_sonnenbank",
+  "query": "tanning bed solarium",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_solarium_sonnenbrand",
+  "query": "sunburn skin shoulder",
+  "kind": "photo",
+  "n": 12
  }
 ]
