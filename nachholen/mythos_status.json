@@ -217,12 +217,12 @@
       "key": "mythos_kalt_duschen_immunsystem",
       "de_id": 26725,
       "en_id": 26727,
-      "status": "in Arbeit",
-      "video_id": null,
-      "datum": null,
-      "seit": "2026-12-23T06:05:08Z",
+      "status": "erledigt",
+      "video_id": "i2FyDG_-vBk",
+      "datum": "2026-12-23",
       "publish_at": "2026-12-23T14:00:00Z",
-      "hinweis": "Gerendert v5 23.12. (verdict partly + body heart), Stimme v5 Scores 0,93–1,0; neue Fotos mythos_kaltdusche_brause 05/11, mythos_kaltdusche_immun 07/10, ekg_herz 04, m2031_joggen 03; data: nachholen/bereit; publish 23.12. 15:00 Berlin."
+      "hinweis": "Gerendert v5 23.12. (verdict partly + body heart), Stimme v5 Scores 0,93–1,0; neue Fotos mythos_kaltdusche_brause 05/11, mythos_kaltdusche_immun 07/10, ekg_herz 04, m2031_joggen 03; data: nachholen/bereit; publish 23.12. 15:00 Berlin. Upload 2026-12-23T06:51 UTC; eingebettet DE 26725 + EN 26727.",
+      "eingebettet": true
     },
     {
       "key": "mythos_vorbraeunen_solarium",
