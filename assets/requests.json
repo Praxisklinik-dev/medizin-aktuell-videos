@@ -2866,5 +2866,29 @@
   "query": "electroencephalography",
   "kind": "photo",
   "n": 10
+ },
+ {
+  "key": "mythos_kaltdusche_brause",
+  "query": "shower head water",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kaltdusche_kneipp",
+  "query": "Kneipp",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kaltdusche_dusche",
+  "query": "shower bathroom water drops",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kaltdusche_immun",
+  "query": "lymphocyte scanning electron micrograph",
+  "kind": "photo",
+  "n": 10
  }
 ]
