@@ -228,9 +228,10 @@
       "key": "mythos_vorbraeunen_solarium",
       "de_id": 27987,
       "en_id": 27989,
-      "status": "offen",
+      "status": "in Arbeit",
       "video_id": null,
-      "datum": null
+      "datum": "2026-12-23",
+      "in_arbeit_seit": "2026-12-23T09:05:00Z"
     },
     {
       "key": "mythos_eier_cholesterin",
