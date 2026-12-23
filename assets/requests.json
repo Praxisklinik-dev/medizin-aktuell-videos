@@ -2944,5 +2944,41 @@
   "query": "eggs carton",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_antialk_kapseln",
+  "query": "antibiotic capsules",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_antialk_tabletten",
+  "query": "pills tablets blister",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_antialk_wein",
+  "query": "wine glass red",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_antialk_bier",
+  "query": "beer glass",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_antialk_apotheke",
+  "query": "pharmacist pharmacy medicine",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_antialk_wasser",
+  "query": "glass of water",
+  "kind": "photo",
+  "n": 12
  }
 ]
