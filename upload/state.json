@@ -1040,7 +1040,8 @@
     "video_id": "i2FyDG_-vBk",
     "uploaded_at": "2026-12-23T06:51:16+00:00",
     "title": "Mythos-Check: Stärkt kalt duschen das Immunsystem? #Shorts",
-    "publish_at": "2026-12-23T14:00:00Z"
+    "publish_at": "2026-12-23T14:00:00Z",
+    "comment_done": true
   },
   "mythos_vorbraeunen_solarium": {
     "video_id": "F3N8lLmSNWg",
@@ -1053,5 +1054,17 @@
     "uploaded_at": "2026-12-23T13:16:34+00:00",
     "title": "Mythos-Check: Erhöhen Eier das Cholesterin? #Shorts",
     "publish_at": "2026-12-24T08:00:00Z"
+  },
+  "en_mythos_heat_loss_head": {
+    "video_id": "fCtKfv9Uw6I",
+    "uploaded_at": "2026-12-23T15:46:36+00:00",
+    "title": "Myth Check: Do You Lose Most Body Heat Through Your Head? #Shorts",
+    "publish_at": "2026-12-24T15:30:00Z"
+  },
+  "en_mythos_alcohol_warm": {
+    "video_id": "-rwQQpmfB3U",
+    "uploaded_at": "2026-12-23T15:46:37+00:00",
+    "title": "Myth Check: Does Alcohol Keep You Warm in the Cold? #Shorts",
+    "publish_at": "2026-12-24T19:30:00Z"
   }
 }
