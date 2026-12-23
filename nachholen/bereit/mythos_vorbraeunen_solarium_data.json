@@ -1,0 +1,123 @@
+{
+ "seed": 37,
+ "root": 50,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_solarium_bank2/07.jpg",
+   "pan": -1,
+   "kicker": "Mythos-Check · Haut",
+   "title": [
+    {
+     "t": "Vorbräunen"
+    },
+    {
+     "t": "im Solarium",
+     "hl": true
+    },
+    {
+     "t": "gegen"
+    },
+    {
+     "t": "Sonnenbrand?",
+     "hl": true
+    }
+   ],
+   "credit": "pixel2008, CC0",
+   "text": "Stimmt es, dass Vorbräunen im Solarium vor Sonnenbrand schützt?",
+   "audio": "/home/claude/vs/out_s1/s1.wav"
+  },
+  {
+   "id": "s2",
+   "vis": "verdict",
+   "verdict": "no",
+   "note": "Bräune ≈ höchstens LSF 3–4 · empfohlen: LSF 30–50",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_solarium_bank2/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Deutsche Krebshilfe 2025; CDC 2014",
+   "credit": "Evil Erin, CC BY 2.0",
+   "text": "Unser Urteil: Stimmt nicht. Selbst eine echte Sonnenbräune wirkt höchstens wie Lichtschutzfaktor drei bis vier.",
+   "audio": "/home/claude/vs/out_s2/s2.wav"
+  },
+  {
+   "id": "s3",
+   "vis": "body",
+   "organ": "skin",
+   "big": "UV-A",
+   "lab": "Solariumbräune schützt meist weniger",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_solarium_bank2/11.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "BAG Schweiz; Scientific American",
+   "credit": "Miran Rijavec, CC BY 2.0",
+   "text": "Solarien bräunen vor allem mit UV-A-Strahlung. Diese Bräune schützt meist noch schlechter.",
+   "audio": "/home/claude/vs/out_s3/s3.wav"
+  },
+  {
+   "id": "s4",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/laser_strand/02.jpg",
+   "pan": 1,
+   "blur": true,
+   "kicker": "Melanom-Risiko",
+   "title": [
+    {
+     "t": "Start vor 30:"
+    },
+    {
+     "t": "+75 %",
+     "hl": true
+    }
+   ],
+   "src": "IARC/WHO 2009",
+   "credit": "Ruslan Keba, CC BY 3.0",
+   "text": "Dafür steigt das Risiko für Hautkrebs. Wer vor dem dreißigsten Lebensjahr mit Solarien beginnt, hat ein um 75 Prozent höheres Risiko für schwarzen Hautkrebs.",
+   "audio": "/home/claude/vs/out_s4/s4.wav"
+  },
+  {
+   "id": "s5",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/laser_strand/04.jpg",
+   "pan": -1,
+   "blur": true,
+   "kicker": "WHO-Krebsagentur",
+   "title": [
+    {
+     "t": "Solarien:"
+    },
+    {
+     "t": "krebserregend",
+     "hl": true
+    },
+    {
+     "t": "· unter 18"
+    },
+    {
+     "t": "verboten",
+     "hl": true
+    }
+   ],
+   "src": "IARC 2009; § 4 NiSG",
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "Die WHO stuft Solarien als krebserregend ein. In Deutschland sind sie für Minderjährige verboten.",
+   "audio": "/home/claude/vs/out_s5/s5.wav"
+  },
+  {
+   "id": "s6",
+   "vis": "cta",
+   "items": [
+    "Schatten suchen",
+    "Kleidung und Hut",
+    "Hoher Lichtschutzfaktor"
+   ],
+   "sub": "Kein Vorbräunen",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/lp3_suncream/05.jpg",
+   "pan": 1,
+   "credit": "National Cancer Institute, Public Domain",
+   "text": "Suchen Sie lieber Schatten, tragen Sie Kleidung, und cremen Sie sich mit hohem Lichtschutzfaktor ein. Mehr dazu auf medizin-aktuell.eu.",
+   "audio": "/home/claude/vs/out_s6/s6.wav"
+  }
+ ]
+}
