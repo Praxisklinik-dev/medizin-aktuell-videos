@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-23T13:40Z",
+ "stand": "2026-12-24T13:46Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 8,
- "aufrufe_gesamt": 11070,
- "videos_gesamt": 103,
+ "aufrufe_gesamt": 11631,
+ "videos_gesamt": 107,
  "videos": [
   {
    "id": "ITlorfa4ONE",
@@ -55,7 +55,7 @@
    "title": "Die Woche in der Medizin (KW 51): Neue Abnehmspritze zugelassen #Shorts",
    "published": "2026-12-20T19:15:03Z",
    "privacy": "public",
-   "views": 330,
+   "views": 331,
    "likes": 1,
    "comments": 1
   },
@@ -87,11 +87,20 @@
    "comments": 1
   },
   {
+   "id": "Gqcz8prePYI",
+   "title": "Mythos-Check: Hilft Hühnersuppe bei Erkältung? #Shorts",
+   "published": "2026-12-22T11:00:22Z",
+   "privacy": "public",
+   "views": 296,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "N8bOXlgfvtU",
    "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
    "published": "2026-12-21T17:00:23Z",
    "privacy": "public",
-   "views": 293,
+   "views": 292,
    "likes": 2,
    "comments": 1
   },
@@ -118,7 +127,7 @@
    "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
    "published": "2026-12-04T09:30:22Z",
    "privacy": "public",
-   "views": 258,
+   "views": 260,
    "likes": 1,
    "comments": 1
   },
@@ -132,20 +141,11 @@
    "comments": 1
   },
   {
-   "id": "Gqcz8prePYI",
-   "title": "Mythos-Check: Hilft Hühnersuppe bei Erkältung? #Shorts",
-   "published": "2026-12-22T11:00:22Z",
-   "privacy": "public",
-   "views": 236,
-   "likes": 2,
-   "comments": 1
-  },
-  {
    "id": "SQEO76wQRsw",
    "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
    "published": "2026-12-06T17:30:25Z",
    "privacy": "public",
-   "views": 220,
+   "views": 221,
    "likes": 1,
    "comments": 1
   },
@@ -267,11 +267,20 @@
    "comments": 0
   },
   {
+   "id": "GN8_aikz9vQ",
+   "title": "Mythos-Check: Braucht man im Alter weniger Schlaf? #Shorts",
+   "published": "2026-12-23T08:00:34Z",
+   "privacy": "public",
+   "views": 140,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "GuXlh1Hf4MQ",
    "title": "Was verrät ein EKG mit KI? Herzschwäche & Vorhofflimmern #Shorts",
    "published": "2026-11-21T12:30:02Z",
    "privacy": "public",
-   "views": 128,
+   "views": 129,
    "likes": 1,
    "comments": 1
   },
@@ -285,12 +294,30 @@
    "comments": 1
   },
   {
+   "id": "8t2Rgze2OCE",
+   "title": "Mythos-Check: Antibiotika und Alkohol – niemals? #Shorts",
+   "published": "2026-12-23T19:45:31Z",
+   "privacy": "public",
+   "views": 121,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "34PGzEyy4-s",
    "title": "Mythos-Check: Bekommt man von Schokolade Pickel? #Shorts",
    "published": "2026-12-19T14:00:39Z",
    "privacy": "public",
    "views": 118,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "E75VnT62-qo",
+   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
+   "published": "2026-11-25T12:30:11Z",
+   "privacy": "public",
+   "views": 117,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -312,12 +339,12 @@
    "comments": 1
   },
   {
-   "id": "E75VnT62-qo",
-   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
-   "published": "2026-11-25T12:30:11Z",
+   "id": "lVb-grJf50U",
+   "title": "Mythos-Check: Macht Stress graue Haare? #Shorts",
+   "published": "2026-12-22T08:00:09Z",
    "privacy": "public",
-   "views": 112,
-   "likes": 2,
+   "views": 111,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -348,15 +375,6 @@
    "comments": 1
   },
   {
-   "id": "lVb-grJf50U",
-   "title": "Mythos-Check: Macht Stress graue Haare? #Shorts",
-   "published": "2026-12-22T08:00:09Z",
-   "privacy": "public",
-   "views": 104,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "GUJcunPZdoo",
    "title": "Mythos-Check: Braucht man im Winter keine Sonnencreme? #Shorts",
    "published": "2026-12-20T17:00:01Z",
@@ -366,11 +384,29 @@
    "comments": 1
   },
   {
+   "id": "w8YytREQQMs",
+   "title": "Mythos-Check: Macht Nasenspray süchtig? #Shorts",
+   "published": "2026-12-22T14:00:14Z",
+   "privacy": "public",
+   "views": 102,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "lyCE1_birns",
    "title": "Mythos-Check: Schadet Lesen bei schlechtem Licht den Augen? #Shorts",
    "published": "2026-12-21T11:00:38Z",
    "privacy": "public",
    "views": 101,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "AdB2r--LVRY",
+   "title": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken? #Shorts",
+   "published": "2026-12-22T17:00:03Z",
+   "privacy": "public",
+   "views": 98,
    "likes": 1,
    "comments": 1
   },
@@ -393,15 +429,6 @@
    "comments": 1
   },
   {
-   "id": "AdB2r--LVRY",
-   "title": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken? #Shorts",
-   "published": "2026-12-22T17:00:03Z",
-   "privacy": "public",
-   "views": 93,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "QWOaZuI1oe8",
    "title": "Kann KI Krebs im Gewebe erkennen? KI in der Pathologie #Shorts",
    "published": "2026-11-08T17:07:18Z",
@@ -409,15 +436,6 @@
    "views": 87,
    "likes": 0,
    "comments": 0
-  },
-  {
-   "id": "w8YytREQQMs",
-   "title": "Mythos-Check: Macht Nasenspray süchtig? #Shorts",
-   "published": "2026-12-22T14:00:14Z",
-   "privacy": "public",
-   "views": 83,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "VhWFVGMUcIo",
@@ -460,7 +478,7 @@
    "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
    "published": "2026-11-24T18:30:31Z",
    "privacy": "public",
-   "views": 77,
+   "views": 78,
    "likes": 0,
    "comments": 1
   },
@@ -474,11 +492,38 @@
    "comments": 1
   },
   {
+   "id": "i2FyDG_-vBk",
+   "title": "Mythos-Check: Stärkt kalt duschen das Immunsystem? #Shorts",
+   "published": "2026-12-23T14:00:13Z",
+   "privacy": "public",
+   "views": 74,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "p0JaOuVv9hk",
+   "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
+   "published": "2026-11-21T15:30:19Z",
+   "privacy": "public",
+   "views": 73,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "soQgBKySNzw",
    "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
    "published": "2026-11-19T21:53:33Z",
    "privacy": "public",
    "views": 73,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "_gZjdlKHwrM",
+   "title": "Mythos-Check: Muss man Fieber immer senken? #Shorts",
+   "published": "2026-12-23T11:00:10Z",
+   "privacy": "public",
+   "views": 67,
    "likes": 1,
    "comments": 1
   },
@@ -523,7 +568,7 @@
    "title": "Die Woche in der Medizin (KW 50): Pflegereform beschlossen #Shorts",
    "published": "2026-12-21T11:00:15Z",
    "privacy": "public",
-   "views": 59,
+   "views": 61,
    "likes": 0,
    "comments": 1
   },
@@ -534,15 +579,6 @@
    "privacy": "public",
    "views": 59,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "ZPfencLG988",
-   "title": "Mythos-Check: Hilft ein Antibiotikum gegen Erkältung? #Shorts",
-   "published": "2026-11-22T15:30:34Z",
-   "privacy": "public",
-   "views": 58,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -609,6 +645,15 @@
    "comments": 0
   },
   {
+   "id": "qDkWvKV3SLg",
+   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
+   "published": "2026-11-24T15:30:19Z",
+   "privacy": "public",
+   "views": 50,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "XcGzufP_C5Y",
    "title": "Laser-Haarentfernung für immer? Laser-Mythen im Check #Shorts",
    "published": "2026-11-18T11:30:01Z",
@@ -618,9 +663,18 @@
    "comments": 1
   },
   {
-   "id": "qDkWvKV3SLg",
-   "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
-   "published": "2026-11-24T15:30:19Z",
+   "id": "P3ADvmGxBWk",
+   "title": "Mythos-Check: Erhöhen Eier das Cholesterin? #Shorts",
+   "published": "2026-12-24T08:00:10Z",
+   "privacy": "public",
+   "views": 49,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "F3N8lLmSNWg",
+   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
+   "published": "2026-12-23T17:00:27Z",
    "privacy": "public",
    "views": 48,
    "likes": 1,
@@ -726,21 +780,21 @@
    "comments": 1
   },
   {
+   "id": "hgEkAIFhqaQ",
+   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
+   "published": "2026-12-02T18:30:07Z",
+   "privacy": "public",
+   "views": 39,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "RkeRdibvoDU",
    "title": "Myth Check: Do We Only Use 10% of Our Brains? #Shorts",
    "published": "2026-12-18T19:30:22Z",
    "privacy": "public",
    "views": 38,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "hgEkAIFhqaQ",
-   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
-   "published": "2026-12-02T18:30:07Z",
-   "privacy": "public",
-   "views": 38,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -751,6 +805,15 @@
    "views": 37,
    "likes": 1,
    "comments": 0
+  },
+  {
+   "id": "xjBnv5LhppE",
+   "title": "Myth Check: Do You Need to Drink 2 Litres of Water a Day? #Shorts",
+   "published": "2026-12-20T15:30:13Z",
+   "privacy": "public",
+   "views": 36,
+   "likes": 1,
+   "comments": 1
   },
   {
    "id": "4Nukwn3XuUA",
@@ -769,15 +832,6 @@
    "views": 35,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "xjBnv5LhppE",
-   "title": "Myth Check: Do You Need to Drink 2 Litres of Water a Day? #Shorts",
-   "published": "2026-12-20T15:30:13Z",
-   "privacy": "public",
-   "views": 34,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "lPKaNqOdtmU",
@@ -804,15 +858,6 @@
    "privacy": "public",
    "views": 33,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "GN8_aikz9vQ",
-   "title": "Mythos-Check: Braucht man im Alter weniger Schlaf? #Shorts",
-   "published": "2026-12-23T08:00:34Z",
-   "privacy": "public",
-   "views": 32,
-   "likes": 0,
    "comments": 1
   },
   {
@@ -847,7 +892,7 @@
    "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
    "published": "2026-12-21T19:30:11Z",
    "privacy": "public",
-   "views": 30,
+   "views": 31,
    "likes": 1,
    "comments": 1
   },
@@ -888,12 +933,12 @@
    "comments": 1
   },
   {
-   "id": "_gZjdlKHwrM",
-   "title": "Mythos-Check: Muss man Fieber immer senken? #Shorts",
-   "published": "2026-12-23T11:00:10Z",
+   "id": "9ETFlnxaBiE",
+   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
+   "published": "2026-11-30T12:30:23Z",
    "privacy": "public",
-   "views": 27,
-   "likes": 0,
+   "views": 28,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -915,29 +960,20 @@
    "comments": 1
   },
   {
+   "id": "KxfJroG0XNQ",
+   "title": "Augenlasern begann mit einem Truthahn – die verrückte Geschichte #Shorts",
+   "published": "2026-12-03T15:30:17Z",
+   "privacy": "public",
+   "views": 27,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "B9_s2Z8z4S8",
    "title": "Fleck weglasern? Warum KI die Hautärztin nicht ersetzt #Shorts",
    "published": "2026-11-30T18:30:25Z",
    "privacy": "public",
    "views": 27,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "9ETFlnxaBiE",
-   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
-   "published": "2026-11-30T12:30:23Z",
-   "privacy": "public",
-   "views": 27,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "KxfJroG0XNQ",
-   "title": "Augenlasern begann mit einem Truthahn – die verrückte Geschichte #Shorts",
-   "published": "2026-12-03T15:30:17Z",
-   "privacy": "public",
-   "views": 26,
    "likes": 1,
    "comments": 1
   },
@@ -1329,27 +1365,27 @@
    "comments": 0
   },
   {
-   "id": "P3ADvmGxBWk",
-   "title": "Mythos-Check: Erhöhen Eier das Cholesterin? #Shorts",
-   "published": "2026-12-23T13:16:31Z",
+   "id": "iQaVoechkyk",
+   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
+   "published": "2026-12-24T12:41:55Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
    "comments": 0
   },
   {
-   "id": "F3N8lLmSNWg",
-   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
-   "published": "2026-12-23T10:16:14Z",
+   "id": "-rwQQpmfB3U",
+   "title": "Myth Check: Does Alcohol Keep You Warm in the Cold? #Shorts",
+   "published": "2026-12-23T15:46:36Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
    "comments": 0
   },
   {
-   "id": "i2FyDG_-vBk",
-   "title": "Mythos-Check: Stärkt kalt duschen das Immunsystem? #Shorts",
-   "published": "2026-12-23T06:51:13Z",
+   "id": "fCtKfv9Uw6I",
+   "title": "Myth Check: Do You Lose Most Body Heat Through Your Head? #Shorts",
+   "published": "2026-12-23T15:46:34Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
