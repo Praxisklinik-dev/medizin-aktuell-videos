@@ -3,6 +3,8 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Folge 7 Zukunft der Medizin (24.12.2026)
+    "HER2": "Her-zwei", "Querschnittlähmung": "Querschnitt-Lähmung", "Eindhoven": "Eind-hofen", "Forschungswerkzeug": "Forschungs-Werkzeug",
     # Wochenrückblick-Lehren KW 47–51 (20.12.2026)
     "Body-Mass-Index": "Bodi-Mass-Index", "Notfallreform": "Notfall-Reform", "Zuckergetränke": "Zucker-Getränke", "Energydrinks": "Enerdschi-Drinks", "Arzneimittelreform": "Arzneimittel-Reform", "Nachbehandlung": "Nach-Behandlung", "Rückfallrisiko": "Rückfall-Risiko", "Süßstoff": "Süß-Stoff", "Pflegereform": "Pflege-Reform", "Pflegekassen": "Pflege-Kassen", "Atemwegsinfekte": "Atemwegs-Infekte", "Lymphom-Form": "Lümfom-Form", "Pflegebegleitung": "Pflege-Begleitung", "Arzneimittelbehörde": "Arzneimittel-Behörde", "Grippefälle": "Grippe-Fälle",
     "Grippewelle": "Grippe-Welle", "Sättigungshormon": "Sättigungs-Hormon", "Zulassungsstudie": "Zulassungs-Studie", "Ebola-Fälle": "Ebola-Fälle",
