@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Efsane kontrolü: Yaşlandıkça daha az uykuya mı ihtiyaç duyarız?",
+  "slug": "yaslilikta-daha-az-uyku",
+  "seo_title": "Yaşlılar daha az mı uyur? Efsane kontrolü | Medizin Aktuell",
+  "seo_desc": "Yaşlılar daha az uykuya mı ihtiyaç duyar? 65 yaşından sonra hâlâ 7–8 saat öneriliyor. Araştırmalar ne gösteriyor, ne zaman doktora gitmeli?",
+  "focus": "yaşlılıkta uyku, yaşlılar daha az uyur mu",
+  "excerpt": "Yaşlılar daha az uykuya mı ihtiyaç duyar? Çok az: 65 yaşından itibaren 7–8 saat öneriliyor. Uyku hafifler ve kısalır, ama ihtiyaç neredeyse hiç azalmaz. Sonucumuz: kısmen doğru.",
+  "sha": "2907746b9000e4156ee82ef0e7907daf623d781e8a498c627da9f15d78fb3813",
+  "bytes": 11875,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/schlaf/tr.html"
+ },
+ "es": {
+  "title": "Mito o realidad: ¿Las personas mayores necesitan dormir menos?",
+  "slug": "mayores-necesitan-dormir-menos",
+  "seo_title": "¿Los mayores necesitan dormir menos? | Medizin Aktuell",
+  "seo_desc": "¿Necesitan dormir menos los mayores? A partir de los 65 se siguen recomendando 7–8 horas. Qué muestran los estudios y cuándo consultar al médico.",
+  "focus": "dormir menos en la vejez, personas mayores sueño",
+  "excerpt": "¿Necesitan dormir menos las personas mayores? Solo un poco: a partir de los 65 se recomiendan 7–8 horas. El sueño se vuelve más ligero y corto, pero la necesidad apenas baja. Nuestro veredicto: parcialmente cierto.",
+  "sha": "2cf4d818de36c1b440395844f7d5fe52a650b2f17d8cddbf566ccaab227b3e20",
+  "bytes": 12083,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/schlaf/es.html"
+ },
+ "fr": {
+  "title": "Vrai ou faux : les personnes âgées ont-elles besoin de moins de sommeil ?",
+  "slug": "personnes-agees-moins-de-sommeil",
+  "seo_title": "Seniors : moins de sommeil ? Vrai ou faux | Medizin Aktuell",
+  "seo_desc": "Les seniors ont-ils besoin de moins dormir ? Dès 65 ans, 7 à 8 heures restent recommandées. Ce que montrent les études et quand consulter.",
+  "focus": "sommeil personnes âgées, seniors moins de sommeil",
+  "excerpt": "Les personnes âgées ont-elles besoin de moins de sommeil ? À peine : dès 65 ans, 7 à 8 heures sont recommandées. Le sommeil devient plus léger et plus court, mais le besoin ne baisse presque pas. Notre verdict : partiellement vrai.",
+  "sha": "418ffc5c69db593f2a8b9ad8d7f50340405a15c4370e0736cda167f128740a65",
+  "bytes": 12510,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/schlaf/fr.html"
+ },
+ "it": {
+  "title": "Mito o realtà: gli anziani hanno bisogno di dormire meno?",
+  "slug": "anziani-dormire-meno",
+  "seo_title": "Gli anziani dormono meno? Mito o realtà | Medizin Aktuell",
+  "seo_desc": "Gli anziani hanno bisogno di meno sonno? Dopo i 65 anni si consigliano ancora 7–8 ore. Cosa dicono gli studi e quando rivolgersi al medico.",
+  "focus": "sonno anziani, anziani dormono meno",
+  "excerpt": "Gli anziani hanno bisogno di dormire meno? Solo di poco: dai 65 anni si consigliano 7–8 ore. Il sonno diventa più leggero e più breve, ma il fabbisogno cala appena. Il nostro verdetto: parzialmente vero.",
+  "sha": "5a4b541afd349f6fb39196bf8c6e05b6df033cb92b18fedceb14130147237f1d",
+  "bytes": 11659,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/schlaf/it.html"
+ },
+ "fi": {
+  "title": "Myyttitarkistus: Tarvitsevatko ikääntyneet vähemmän unta?",
+  "slug": "ikaantyneet-vahemman-unta",
+  "seo_title": "Tarvitsevatko ikääntyneet vähemmän unta? | Medizin Aktuell",
+  "seo_desc": "Tarvitsevatko ikääntyneet vähemmän unta? 65 vuotta täyttäneille suositellaan yhä 7–8 tuntia. Mitä tutkimukset osoittavat ja milloin lääkäriin.",
+  "focus": "ikääntyneiden uni, tarvitsevatko vanhukset vähemmän unta",
+  "excerpt": "Tarvitsevatko ikääntyneet vähemmän unta? Vain vähän: 65 vuotta täyttäneille suositellaan 7–8 tuntia. Uni kevenee ja lyhenee, mutta tarve tuskin vähenee. Tuomiomme: osittain totta.",
+  "sha": "76dad3ef39098ac1dd5903d58e37e5f5ce1f6c891a7190a2bd6e063deec3834f",
+  "bytes": 11509,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/schlaf/fi.html"
+ },
+ "da": {
+  "title": "Mytetjek: Har ældre brug for mindre søvn?",
+  "slug": "aeldre-mindre-soevn",
+  "seo_title": "Har ældre brug for mindre søvn? Mytetjek | Medizin Aktuell",
+  "seo_desc": "Har ældre brug for mindre søvn? Fra 65 år anbefales stadig 7–8 timer. Hvad studierne viser, og hvornår søvnproblemer bør undersøges af en læge.",
+  "focus": "søvn hos ældre, ældre mindre søvn",
+  "excerpt": "Har ældre brug for mindre søvn? Kun lidt: fra 65 år anbefales 7–8 timer. Søvnen bliver lettere og kortere, men behovet falder næsten ikke. Vores dom: delvist rigtigt.",
+  "sha": "523a236accd54be68ad398dce576a6f3ac4001764fc478b09253dd5925a7600a",
+  "bytes": 11033,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/schlaf/da.html"
+ },
+ "nb": {
+  "title": "Mytesjekk: Trenger eldre mindre søvn?",
+  "slug": "eldre-mindre-sovn",
+  "seo_title": "Trenger eldre mindre søvn? Mytesjekk | Medizin Aktuell",
+  "seo_desc": "Trenger eldre mindre søvn? Fra 65 år anbefales fortsatt 7–8 timer. Hva studiene viser, og når søvnproblemer bør undersøkes av lege.",
+  "focus": "søvn hos eldre, eldre mindre søvn",
+  "excerpt": "Trenger eldre mindre søvn? Bare litt: fra 65 år anbefales 7–8 timer. Søvnen blir lettere og kortere, men behovet synker nesten ikke. Vår dom: delvis riktig.",
+  "sha": "05236e78b7a36c6a7b415dbf20065cae00a6aae47f6ac7b3acea96bb2dc78b5b",
+  "bytes": 10860,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/schlaf/nb.html"
+ },
+ "sv": {
+  "title": "Mytkoll: Behöver äldre mindre sömn?",
+  "slug": "aldre-mindre-somn",
+  "seo_title": "Behöver äldre mindre sömn? Mytkoll | Medizin Aktuell",
+  "seo_desc": "Behöver äldre mindre sömn? Från 65 år rekommenderas fortfarande 7–8 timmar. Vad studierna visar och när sömnproblem bör undersökas av läkare.",
+  "focus": "sömn hos äldre, äldre mindre sömn",
+  "excerpt": "Behöver äldre mindre sömn? Bara lite: från 65 år rekommenderas 7–8 timmar. Sömnen blir lättare och kortare, men behovet minskar knappt. Vårt omdöme: delvis sant.",
+  "sha": "693874f8ab7bda2be4b339e9093f1a78dfa3d1e3e3a2b818a8af726bbbac7c46",
+  "bytes": 11117,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/schlaf/sv.html"
+ }
+}
