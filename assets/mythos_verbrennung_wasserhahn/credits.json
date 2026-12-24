@@ -1,0 +1,60 @@
+{
+ "query": "hand under running tap water",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/In_Rwanda_build_where_everyone_can_wash_hand_in_prevention_of_covid-19.jpg/1920px-In_Rwanda_build_where_everyone_can_wash_hand_in_prevention_of_covid-19.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Davyimage",
+   "source": "https://commons.wikimedia.org/wiki/File:In_Rwanda_build_where_everyone_can_wash_hand_in_prevention_of_covid-19.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/A_boy_observing_covid19_safeguard_measures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Lucius Onye",
+   "source": "https://commons.wikimedia.org/wiki/File:A_boy_observing_covid19_safeguard_measures.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Saving_life.jpg/1920px-Saving_life.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Daljit2245",
+   "source": "https://commons.wikimedia.org/wiki/File:Saving_life.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Poha%2C_a_snack_made_of_flattened_rice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "rovingI",
+   "source": "https://commons.wikimedia.org/wiki/File:Poha,_a_snack_made_of_flattened_rice.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Spanish_War_Family_Fight_in_the_Daily_News_of_New_York_City%2C_New_York_on_January_31%2C_1937%2C_part_2.jpg/1920px-Spanish_War_Family_Fight_in_the_Daily_News_of_New_York_City%2C_New_York_on_January_31%2C_1937%2C_part_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Sloan Taylor",
+   "source": "https://commons.wikimedia.org/wiki/File:Spanish_War_Family_Fight_in_the_Daily_News_of_New_York_City,_New_York_on_January_31,_1937,_part_2.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/IOW-8E7B71_Roman_Radiate_Hoard._Treasure_case_no._2011_T74_%28FindID_429174%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "The Portable Antiquities Scheme, Frank Basford, 2012-06-06 13:32:56",
+   "source": "https://commons.wikimedia.org/wiki/File:IOW-8E7B71_Roman_Radiate_Hoard._Treasure_case_no._2011_T74_(FindID_429174).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  }
+ ]
+}
