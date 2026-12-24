@@ -1,0 +1,66 @@
+{
+ "tr": {
+  "title": "Nasıl çalışıyoruz",
+  "slug": "nasil-calisiyoruz",
+  "seo_title": "Nasıl çalışıyoruz: kaynaklar ve yapay zekâ | Medizin Aktuell",
+  "seo_desc": "Medizin Aktuell nasıl çalışır: kılavuzlar ve çalışmalar temel, kaynaklarla karşılaştırılan yapay zekâ desteği, kanıt değerlendirmesi, bağımsızlık.",
+  "kw": "nasıl çalışıyoruz",
+  "chars": 2865
+ },
+ "es": {
+  "title": "Cómo trabajamos",
+  "slug": "como-trabajamos",
+  "seo_title": "Cómo trabajamos: fuentes, IA y rigor | Medizin Aktuell",
+  "seo_desc": "Cómo trabaja Medizin Aktuell: guías y estudios como base, apoyo de IA cotejado con las fuentes, valoración de la evidencia e independencia.",
+  "kw": "cómo trabajamos",
+  "chars": 2982
+ },
+ "fr": {
+  "title": "Notre méthode de travail",
+  "slug": "notre-methode",
+  "seo_title": "Notre méthode : sources, IA, indépendance | Medizin Aktuell",
+  "seo_desc": "Comment travaille Medizin Aktuell : recommandations et études comme base, IA vérifiée par rapport aux sources, évaluation des preuves, indépendance.",
+  "kw": "notre méthode de travail",
+  "chars": 3299
+ },
+ "it": {
+  "title": "Come lavoriamo",
+  "slug": "come-lavoriamo",
+  "seo_title": "Come lavoriamo: fonti, IA, indipendenza | Medizin Aktuell",
+  "seo_desc": "Come lavora Medizin Aktuell: linee guida e studi come base, supporto dell’IA verificato con le fonti, valutazione delle prove e indipendenza.",
+  "kw": "come lavoriamo",
+  "chars": 2963
+ },
+ "fi": {
+  "title": "Näin työskentelemme",
+  "slug": "nain-tyoskentelemme",
+  "seo_title": "Näin työskentelemme: lähteet, tekoäly | Medizin Aktuell",
+  "seo_desc": "Näin Medizin Aktuell työskentelee: hoitosuositukset ja tutkimukset perustana, lähteistä tarkistettu tekoälyapu, näytön arviointi, riippumattomuus.",
+  "kw": "näin työskentelemme",
+  "chars": 2913
+ },
+ "da": {
+  "title": "Sådan arbejder vi",
+  "slug": "saadan-arbejder-vi",
+  "seo_title": "Sådan arbejder vi: kilder og AI | Medizin Aktuell",
+  "seo_desc": "Sådan arbejder Medizin Aktuell: retningslinjer og studier som grundlag, AI-støtte kontrolleret mod kilderne, vurdering af evidens, uafhængighed.",
+  "kw": "sådan arbejder vi",
+  "chars": 2765
+ },
+ "nb": {
+  "title": "Slik arbeider vi",
+  "slug": "slik-arbeider-vi",
+  "seo_title": "Slik arbeider vi: kilder og KI | Medizin Aktuell",
+  "seo_desc": "Slik arbeider Medizin Aktuell: retningslinjer og studier som grunnlag, KI-støtte kontrollert mot kildene, vurdering av evidens og uavhengighet.",
+  "kw": "slik arbeider vi",
+  "chars": 2729
+ },
+ "sv": {
+  "title": "Så arbetar vi",
+  "slug": "sa-arbetar-vi",
+  "seo_title": "Så arbetar vi: källor, AI, oberoende | Medizin Aktuell",
+  "seo_desc": "Så arbetar Medizin Aktuell: riktlinjer och studier som grund, AI-stöd kontrollerat mot källorna, bedömning av evidens, oberoende och rättelse av fel.",
+  "kw": "så arbetar vi",
+  "chars": 2756
+ }
+}
