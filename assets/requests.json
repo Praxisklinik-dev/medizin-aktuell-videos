@@ -2980,5 +2980,53 @@
   "query": "glass of water",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_verbrennung_wasserhahn",
+  "query": "hand under running tap water",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_verbrennung_kerze",
+  "query": "candle flame close-up",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_verbrennung_pfanne",
+  "query": "hot frying pan stove cooking",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_verbrennung_butter",
+  "query": "butter",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_verbrennung_zahnpasta",
+  "query": "toothpaste tube",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_verbrennung_eiswuerfel",
+  "query": "ice cubes",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_verbrennung_verband",
+  "query": "sterile gauze bandage first aid",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_verbrennung_wasserkocher",
+  "query": "kettle steam boiling water",
+  "kind": "photo",
+  "n": 12
  }
 ]
