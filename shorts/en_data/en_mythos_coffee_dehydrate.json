@@ -1,0 +1,125 @@
+{
+ "seed": 29,
+ "root": 50,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "c1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/04.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Nutrition",
+   "title": [
+    {
+     "t": "Does"
+    },
+    {
+     "t": "coffee"
+    },
+    {
+     "t": "dehydrate",
+     "hl": true
+    },
+    {
+     "t": "you?"
+    }
+   ],
+   "credit": "shixugang, CC0",
+   "text": "Does coffee really dehydrate you? Does every cup need a glass of water on the side?",
+   "audio": "/home/claude/en/out_c1/c1.wav"
+  },
+  {
+   "id": "c2",
+   "vis": "verdict",
+   "verdict": "no",
+   "note": "Caffeine is only a mild diuretic",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/03.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Killer et al., PLOS ONE 2014",
+   "credit": "Evan Swigart, CC BY 2.0",
+   "text": "Our verdict: that's false. Caffeine is only a mild diuretic, and the fluid in your cup more than makes up for it.",
+   "audio": "/home/claude/en/out_c2/c2.wav"
+  },
+  {
+   "id": "c3",
+   "vis": "study",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/hyaluron_glas/06.jpg",
+   "blur": true,
+   "pan": -1,
+   "head": "Study · 50 men, 3 days each",
+   "groups": [
+    {
+     "lab": "Urine output in 24 hours",
+     "bars": [
+      [
+       "Coffee",
+       2409,
+       3000,
+       "#F4D03F",
+       "2.41 L"
+      ],
+      [
+       "Water",
+       2428,
+       3000,
+       "#7CC6E8",
+       "2.43 L"
+      ]
+     ]
+    }
+   ],
+   "src": "Killer et al., PLOS ONE 2014",
+   "credit": "Derek Jensen (Tysto), Public Domain",
+   "text": "In one study, fifty men drank four cups of coffee a day for three days, and the same amount of water on three other days. Their body water stayed practically the same.",
+   "audio": "/home/claude/en/out_c3/c3.wav"
+  },
+  {
+   "id": "c4",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/05.jpg",
+   "blur": true,
+   "pan": 1,
+   "count": 109,
+   "pre": "+",
+   "suf": " ml",
+   "lab": "more urine after caffeine, on average",
+   "card2": "16 studies · 379 adults",
+   "src": "Zhang et al., J Sci Med Sport 2015",
+   "credit": "Nenad Stojkovic, CC BY 2.0",
+   "text": "A review of sixteen studies found that after caffeine, the body produces only about a hundred millilitres more urine on average.",
+   "audio": "/home/claude/en/out_c4/c4.wav"
+  },
+  {
+   "id": "c5",
+   "vis": "cups",
+   "n": 4,
+   "icon": "cup",
+   "big": "400 mg",
+   "lab": "caffeine a day is considered safe for healthy adults",
+   "note": "About 4 cups of filter coffee · pregnant: max. 200 mg",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/suess_kaffee/02.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "EFSA 2015; BfR",
+   "credit": "Evan Swigart, CC BY 2.0",
+   "text": "So coffee counts towards your daily fluids. What matters more is the caffeine: up to four cups a day is considered safe for healthy adults.",
+   "audio": "/home/claude/en/out_c5/c5.wav"
+  },
+  {
+   "id": "c6",
+   "vis": "cta",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/hyaluron_glas/04.jpg",
+   "pan": 1,
+   "items": [
+    "Coffee counts towards your fluids",
+    "Best thirst quencher: water",
+    "Max. 400 mg caffeine a day"
+   ],
+   "sub": "",
+   "credit": "Kurt Kaiser, CC0",
+   "text": "So go ahead and count your coffee. Water is still the best thirst quencher. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_c6/c6.wav"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "seed": 23,
+ "root": 50,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "u1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_creme/01.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Skin",
+   "title": [
+    {
+     "t": "No"
+    },
+    {
+     "t": "sunscreen",
+     "hl": true
+    },
+    {
+     "t": "in winter?"
+    }
+   ],
+   "credit": "Bill Branson, NCI, Public Domain",
+   "text": "Is it true that you don't need sunscreen in winter?",
+   "audio": "/home/claude/en/out_u1/u1.wav"
+  },
+  {
+   "id": "u2",
+   "vis": "verdict",
+   "verdict": "partly",
+   "note": "Everyday life: usually no UV protection needed – mountains and snow: yes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_winterstadt/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Federal Office for Radiation Protection (BfS) 2026",
+   "credit": "Александр Б., CC BY 2.0",
+   "text": "Our verdict: partly true. In everyday life here in Germany, the winter sun is usually too weak to burn your skin.",
+   "audio": "/home/claude/en/out_u2/u2.wav"
+  },
+  {
+   "id": "u3",
+   "vis": "genes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_kopf_winter/04.jpg",
+   "blur": true,
+   "pan": -1,
+   "big": "UV index 3",
+   "lab": "sun protection recommended from here",
+   "card2": "in the lowlands in winter <b style=\"color:#5EE0A8\">almost never</b> reached",
+   "src": "BfS; Öko-Test 2023",
+   "credit": "Wil540 art, CC BY 4.0",
+   "text": "Sun protection is recommended from a UV index of three. In the lowlands, the winter sun almost never gets that strong.",
+   "audio": "/home/claude/en/out_u3/u3.wav"
+  },
+  {
+   "id": "u4",
+   "vis": "body",
+   "organ": "skin",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_creme/03.jpg",
+   "blur": true,
+   "pan": 1,
+   "big": "+10 %",
+   "lab": "more UV per 1,000 m of altitude",
+   "src": "WHO: UV radiation",
+   "credit": "NPS Photo, Public Domain",
+   "text": "The mountains are a different story. For every thousand metres of altitude, UV radiation rises by about ten percent.",
+   "audio": "/home/claude/en/out_u4/u4.wav"
+  },
+  {
+   "id": "u5",
+   "vis": "body",
+   "organ": "eyes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_ski/03.jpg",
+   "blur": true,
+   "pan": -1,
+   "big": "up to 90 %",
+   "lab": "of UV is reflected by fresh snow",
+   "src": "BfS 2026",
+   "credit": "Guilhem Vellut, CC BY 2.0",
+   "text": "And fresh snow reflects up to ninety percent of it back at you. That can even inflame your eyes.",
+   "audio": "/home/claude/en/out_u5/u5.wav"
+  },
+  {
+   "id": "u6",
+   "vis": "cta",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_sonne_creme/02.jpg",
+   "pan": 1,
+   "items": [
+    "SPF 30, better 50",
+    "Reapply after 2 hours at the latest",
+    "Sunglasses labelled UV400"
+   ],
+   "sub": "When skiing or hiking in the snow",
+   "credit": "U.S. Air Force/Taylor Slater, Public Domain",
+   "text": "So when you go skiing, use sunscreen with a high SPF and sunglasses with UV protection. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_u6/u6.wav"
+  }
+ ]
+}
