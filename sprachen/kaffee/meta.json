@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Efsane kontrolü: Kahve vücuttan su kaybına mı yol açar?",
+  "slug": "kahve-su-kaybina-yol-acar-mi",
+  "seo_title": "Kahve su kaybı yapar mı? Efsane kontrolü | Medizin Aktuell",
+  "seo_desc": "Kahve vücudu susuz bırakır mı? Kafein hafif idrar söktürücüdür, ama kahve günlük sıvı alımına sayılır. Araştırmalar ne diyor? Sonuç: yanlış.",
+  "focus": "kahve su kaybı, kahve vücuttan su atar mı",
+  "excerpt": "Kafeinin hafif idrar söktürücü etkisi var, ama kahve vücudu kurutmaz ve günlük sıvı alımına sayılır. Sonucumuz: yanlış.",
+  "sha": "ef443b500b5ad6b8f67e59d919f84ddb0b288a7659b8fbccf0844ed703cf64a6",
+  "bytes": 18804,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaffee/tr.html"
+ },
+ "es": {
+  "title": "Mito o realidad: ¿El café deshidrata?",
+  "slug": "el-cafe-deshidrata",
+  "seo_title": "¿El café deshidrata? Mito o realidad | Medizin Aktuell",
+  "seo_desc": "¿El café deshidrata? La cafeína es un diurético leve, pero el café no seca el cuerpo y cuenta para la ingesta diaria de líquidos. Veredicto: falso.",
+  "focus": "el café deshidrata, café deshidratación",
+  "excerpt": "La cafeína tiene un efecto diurético leve, pero el café no deshidrata y cuenta para la ingesta diaria de líquidos. Nuestro veredicto: falso.",
+  "sha": "e5d7f2af841eff8a559db90738d8081871a521718f1e4c480ff9d00f46918507",
+  "bytes": 18993,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaffee/es.html"
+ },
+ "fr": {
+  "title": "Vrai ou faux : le café déshydrate-t-il ?",
+  "slug": "le-cafe-deshydrate-t-il",
+  "seo_title": "Le café déshydrate-t-il ? Vrai ou faux | Medizin Aktuell",
+  "seo_desc": "Le café déshydrate-t-il ? La caféine est un diurétique léger, mais le café n’assèche pas le corps et compte dans l’apport en liquides. Verdict : faux.",
+  "focus": "le café déshydrate, café déshydratation",
+  "excerpt": "La caféine a un léger effet diurétique, mais le café ne déshydrate pas et compte dans l’apport quotidien en liquides. Notre verdict : faux.",
+  "sha": "b8d848a33f350c9241cf160c6ec8d5790fa0d8b648a17c50a3aa9dc807f09011",
+  "bytes": 20060,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaffee/fr.html"
+ },
+ "it": {
+  "title": "Mito o realtà: il caffè disidrata?",
+  "slug": "il-caffe-disidrata",
+  "seo_title": "Il caffè disidrata? Mito o realtà | Medizin Aktuell",
+  "seo_desc": "Il caffè disidrata? La caffeina è un diuretico leggero, ma il caffè non secca il corpo e conta nell’apporto giornaliero di liquidi. Verdetto: falso.",
+  "focus": "il caffè disidrata, caffè disidratazione",
+  "excerpt": "La caffeina ha un lieve effetto diuretico, ma il caffè non disidrata e conta nell’apporto giornaliero di liquidi. Il nostro verdetto: falso.",
+  "sha": "f4a53a82f91c5369907358a6ed15ade00b04e8526d817c15fd1e1a7537adc14d",
+  "bytes": 18860,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaffee/it.html"
+ },
+ "fi": {
+  "title": "Myyttitarkistus: Kuivattaako kahvi elimistöä?",
+  "slug": "kuivattaako-kahvi",
+  "seo_title": "Kuivattaako kahvi? Myyttitarkistus | Medizin Aktuell",
+  "seo_desc": "Kuivattaako kahvi? Kofeiini on lievästi virtsaneritystä lisäävä, mutta kahvi ei kuivata elimistöä ja se lasketaan päivän nestemäärään. Tulos: väärin.",
+  "focus": "kuivattaako kahvi, kahvi nestetasapaino",
+  "excerpt": "Kofeiinilla on lievä virtsaneritystä lisäävä vaikutus, mutta kahvi ei kuivata elimistöä ja se lasketaan päivittäiseen nestemäärään. Tuloksemme: väärin.",
+  "sha": "125b9d6a06c78e84803d9e036f1dfcffedd58cf5d943e55ea9a15fee962d571a",
+  "bytes": 18638,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaffee/fi.html"
+ },
+ "da": {
+  "title": "Mytetjek: Dehydrerer kaffe kroppen?",
+  "slug": "dehydrerer-kaffe",
+  "seo_title": "Dehydrerer kaffe kroppen? Mytetjek | Medizin Aktuell",
+  "seo_desc": "Dehydrerer kaffe? Koffein er mildt vanddrivende, men kaffe udtørrer ikke kroppen og tæller med i dagens væskeindtag. Hvad siger forskningen? Dom: falsk.",
+  "focus": "dehydrerer kaffe, kaffe væskebalance",
+  "excerpt": "Koffein har en mild vanddrivende virkning, men kaffe udtørrer ikke kroppen og tæller med i det daglige væskeindtag. Vores dom: falsk.",
+  "sha": "05d2a5c48ec82cc80d3f04bc46a5b4d3eb9af3b55d6d3985425ed22b32e80a1c",
+  "bytes": 17505,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaffee/da.html"
+ },
+ "nb": {
+  "title": "Mytesjekk: Dehydrerer kaffe kroppen?",
+  "slug": "dehydrerer-kaffe-kroppen",
+  "seo_title": "Dehydrerer kaffe kroppen? Mytesjekk | Medizin Aktuell",
+  "seo_desc": "Dehydrerer kaffe? Koffein er mildt vanndrivende, men kaffe tørker ikke ut kroppen og teller med i dagens væskeinntak. Hva sier forskningen? Dom: feil.",
+  "focus": "dehydrerer kaffe, kaffe væskebalanse",
+  "excerpt": "Koffein har en mild vanndrivende virkning, men kaffe tørker ikke ut kroppen og teller med i det daglige væskeinntaket. Vår dom: feil.",
+  "sha": "755f80f3526d3770a6ddd040f78911a864a4c90e3b5d947ed82c6a637ca43d62",
+  "bytes": 17454,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaffee/nb.html"
+ },
+ "sv": {
+  "title": "Mytkoll: Är kaffe vätskedrivande och torkar ut kroppen?",
+  "slug": "kaffe-vatskedrivande",
+  "seo_title": "Torkar kaffe ut kroppen? Mytkoll | Medizin Aktuell",
+  "seo_desc": "Torkar kaffe ut kroppen? Koffein är milt vätskedrivande, men kaffe dehydrerar inte och räknas in i dagens vätskeintag. Vad säger forskningen? Dom: falskt.",
+  "focus": "kaffe vätskedrivande, torkar kaffe ut kroppen",
+  "excerpt": "Koffein har en mild vätskedrivande effekt, men kaffe torkar inte ut kroppen och räknas in i det dagliga vätskeintaget. Vår dom: falskt.",
+  "sha": "d5478d8a2ca3566a6761dddce091a3adadd5e2ea4fc48dabf80e6de7d3c2abff",
+  "bytes": 17885,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaffee/sv.html"
+ }
+}
