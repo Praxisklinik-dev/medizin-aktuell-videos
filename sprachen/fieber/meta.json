@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Efsane kontrolü: Ateş her zaman düşürülmeli mi?",
+  "slug": "ates-her-zaman-dusurulmeli-mi",
+  "seo_title": "Ateş hep düşürülmeli mi? Efsane kontrolü | Medizin Aktuell",
+  "seo_desc": "Ateş her zaman düşürülmeli mi? Hayır: ateş genellikle yararlı bir savunma tepkisidir. Ateş düşürücüler ne zaman mantıklı, ne zaman doktora gidilmeli?",
+  "focus": "ateş düşürülmeli mi, ateş düşürücü ne zaman verilir",
+  "excerpt": "Ateş hemen düşürülmeli mi? Efsane kontrolümüz gösteriyor: ateş çoğunlukla yararlı bir savunma tepkisidir. Ateş düşürücüler rahatsızlık ve ağrıda yardımcı olur, ama ateşli havaleyi önlemez.",
+  "sha": "e83761471048bc53d1e90d1bef87116dc7453d300e7c9c15373b1938f2c08ea3",
+  "bytes": 12598,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/fieber/tr.html"
+ },
+ "es": {
+  "title": "Mito o realidad: ¿Hay que bajar la fiebre siempre?",
+  "slug": "hay-que-bajar-la-fiebre-siempre",
+  "seo_title": "¿Bajar la fiebre siempre? Mito o realidad | Medizin Aktuell",
+  "seo_desc": "¿Hay que bajar la fiebre siempre? No: la fiebre suele ser una reacción de defensa útil. Cuándo tienen sentido los antitérmicos y cuándo acudir al médico.",
+  "focus": "bajar la fiebre, cuándo dar antitérmicos",
+  "excerpt": "¿Hay que bajar la fiebre siempre y de inmediato? Nuestro análisis muestra que la fiebre suele ser una reacción de defensa útil. Los antitérmicos alivian el malestar y el dolor, pero no evitan las convulsiones febriles.",
+  "sha": "e0577f5058b1b49436ac45bbea56e11d9b2f7ed2015fe6e6fe2fa47685874861",
+  "bytes": 12522,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/fieber/es.html"
+ },
+ "fr": {
+  "title": "Vrai ou faux : faut-il toujours faire baisser la fièvre ?",
+  "slug": "faut-il-toujours-faire-baisser-la-fievre",
+  "seo_title": "Faire baisser la fièvre ? Vrai ou faux | Medizin Aktuell",
+  "seo_desc": "Faut-il toujours faire baisser la fièvre ? Non : elle est le plus souvent une défense utile. Quand les antipyrétiques ont un sens, quand consulter.",
+  "focus": "faire baisser la fièvre, quand donner un antipyrétique",
+  "excerpt": "Faut-il toujours faire baisser la fièvre tout de suite ? Notre vérification montre que la fièvre est le plus souvent une réaction de défense utile. Les antipyrétiques soulagent l’inconfort et la douleur, mais n’empêchent pas les convulsions fébriles.",
+  "sha": "58cff677127216797d5487bfd43a716cd278f1b28c89eb65e9e752083c78d5dc",
+  "bytes": 13492,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/fieber/fr.html"
+ },
+ "it": {
+  "title": "Mito o realtà: la febbre va sempre abbassata?",
+  "slug": "la-febbre-va-sempre-abbassata",
+  "seo_title": "Febbre: va sempre abbassata? Mito o realtà | Medizin Aktuell",
+  "seo_desc": "La febbre va sempre abbassata? No: di solito è una reazione di difesa utile. Quando gli antipiretici hanno senso e quando rivolgersi al medico.",
+  "focus": "abbassare la febbre, quando dare l’antipiretico",
+  "excerpt": "La febbre va abbassata sempre e subito? Il nostro controllo mostra che la febbre è di solito una reazione di difesa utile. Gli antipiretici alleviano malessere e dolore, ma non prevengono le convulsioni febbrili.",
+  "sha": "4662959c5c35658a27f519c0e5d04bb76df02a9f974b9cc2358d1b750187de0e",
+  "bytes": 12337,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/fieber/it.html"
+ },
+ "fi": {
+  "title": "Myyttitarkistus: Pitääkö kuume aina alentaa?",
+  "slug": "pitaako-kuume-aina-alentaa",
+  "seo_title": "Pitääkö kuume alentaa? Myyttitarkistus | Medizin Aktuell",
+  "seo_desc": "Pitääkö kuume aina alentaa? Ei: kuume on yleensä hyödyllinen puolustusreaktio. Milloin kuumelääke on järkevä ja milloin pitää hakeutua lääkäriin.",
+  "focus": "kuumeen alentaminen, milloin kuumelääke",
+  "excerpt": "Pitääkö kuume aina alentaa heti? Myyttitarkistuksemme osoittaa: kuume on yleensä hyödyllinen puolustusreaktio. Kuumelääkkeet auttavat huonoon oloon ja kipuun, mutta eivät estä kuumekouristuksia.",
+  "sha": "6ef78aa48b75ec197aee50c68a58a129da77e07ee1843f662145acef42d12cb8",
+  "bytes": 12027,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/fieber/fi.html"
+ },
+ "da": {
+  "title": "Mytetjek: Skal feber altid sænkes?",
+  "slug": "skal-feber-altid-saenkes",
+  "seo_title": "Skal feber altid sænkes? Mytetjek | Medizin Aktuell",
+  "seo_desc": "Skal feber altid sænkes? Nej: feber er som regel en nyttig forsvarsreaktion. Hvornår febernedsættende medicin giver mening, og hvornår du skal søge læge.",
+  "focus": "skal feber sænkes, hvornår febernedsættende medicin",
+  "excerpt": "Skal feber altid sænkes med det samme? Vores mytetjek viser: feber er som regel en nyttig forsvarsreaktion. Febernedsættende medicin hjælper mod ubehag og smerter, men forebygger ikke feberkramper.",
+  "sha": "7c461254e17588f0d417ce1172a83ffc9b4b278f426a89d94fcb70c3207c9a10",
+  "bytes": 11871,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/fieber/da.html"
+ },
+ "nb": {
+  "title": "Mytesjekk: Må feber alltid senkes?",
+  "slug": "ma-feber-alltid-senkes",
+  "seo_title": "Må feber alltid senkes? Mytesjekk | Medizin Aktuell",
+  "seo_desc": "Må feber alltid senkes? Nei: feber er som regel en nyttig forsvarsreaksjon. Når febernedsettende medisin gir mening, og når du bør kontakte lege.",
+  "focus": "må feber senkes, når febernedsettende medisin",
+  "excerpt": "Må feber alltid senkes med en gang? Mytesjekken vår viser: feber er som regel en nyttig forsvarsreaksjon. Febernedsettende medisin hjelper mot ubehag og smerter, men forebygger ikke feberkramper.",
+  "sha": "c410215f6a27b62c9caf8d64a3571362a2fe43385704ee346ce691f3d19f6f42",
+  "bytes": 11808,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/fieber/nb.html"
+ },
+ "sv": {
+  "title": "Mytkoll: Måste feber alltid sänkas?",
+  "slug": "maste-feber-alltid-sankas",
+  "seo_title": "Måste feber alltid sänkas? Mytkoll | Medizin Aktuell",
+  "seo_desc": "Måste feber alltid sänkas? Nej: feber är oftast en nyttig försvarsreaktion. När febernedsättande läkemedel är rimliga och när du bör söka vård.",
+  "focus": "måste feber sänkas, när febernedsättande",
+  "excerpt": "Måste feber alltid sänkas direkt? Vår mytkoll visar: feber är oftast en nyttig försvarsreaktion. Febernedsättande läkemedel hjälper mot obehag och smärta, men förebygger inte feberkramper.",
+  "sha": "d85d7f1811a47d318e7503563f677cb940a187de8508fcc0b25d2dfc1d08402e",
+  "bytes": 11843,
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/fieber/sv.html"
+ }
+}
