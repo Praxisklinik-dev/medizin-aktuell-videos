@@ -1068,7 +1068,8 @@
     "video_id": "-rwQQpmfB3U",
     "uploaded_at": "2026-12-23T15:46:37+00:00",
     "title": "Myth Check: Does Alcohol Keep You Warm in the Cold? #Shorts",
-    "publish_at": "2026-12-24T19:30:00Z"
+    "publish_at": "2026-12-24T19:30:00Z",
+    "comment_done": true
   },
   "mythos_antibiotika_alkohol": {
     "video_id": "8t2Rgze2OCE",
@@ -1081,13 +1082,15 @@
     "video_id": "iQaVoechkyk",
     "uploaded_at": "2026-12-24T12:41:57+00:00",
     "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
-    "publish_at": "2026-12-24T17:30:00Z"
+    "publish_at": "2026-12-24T17:30:00Z",
+    "comment_done": true
   },
   "mythos_butter_zahnpasta_verbrennung": {
     "video_id": "CjucSMsedpE",
     "uploaded_at": "2026-12-24T16:15:41+00:00",
     "title": "Mythos-Check: Butter oder Zahnpasta bei Verbrennungen? #Shorts",
-    "publish_at": "2026-12-24T19:45:00Z"
+    "publish_at": "2026-12-24T19:45:00Z",
+    "comment_done": true
   },
   "en_mythos_coffee_dehydrate": {
     "video_id": "qSarmP2hNV0",
