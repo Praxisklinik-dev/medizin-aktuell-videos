@@ -3028,5 +3028,95 @@
   "query": "kettle steam boiling water",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_brand_kerze",
+  "query": "candle",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_kerzenflamme",
+  "query": "candle flame",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_pfanne",
+  "query": "frying pan",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_butter",
+  "query": "butter",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_butterstueck",
+  "query": "butter dish",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_zahnpasta",
+  "query": "toothpaste",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_zahnbuerste",
+  "query": "toothbrush toothpaste",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_eis",
+  "query": "ice cubes",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_verband",
+  "query": "bandage",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_wasserkocher",
+  "query": "kettle",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_herd",
+  "query": "stove",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_fondue",
+  "query": "fondue",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_hand",
+  "query": "hand burn",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_wasser",
+  "query": "running water",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_brand_tap",
+  "query": "water tap",
+  "kind": "photo",
+  "n": 12
  }
 ]
