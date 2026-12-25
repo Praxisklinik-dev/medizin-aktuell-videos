@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Gen tedavisi ve gen düzenleme 2026: Genel bakış",
+  "seo_title": "Gen Tedavisi ve Gen Düzenleme 2026: Özet | Medizin Aktuell",
+  "seo_desc": "Gen tedavisi ve gen düzenleme 2026: CRISPR/Cas9, AB’de ruhsatlı tedaviler, klinik çalışmalar, riskler ve maliyetler – anlaşılır bir dille genel bakış.",
+  "focus": "gen tedavisi",
+  "slug": "gen-tedavisi-ve-gen-duzenleme-2026",
+  "excerpt": "Gen tedavisi ve gen düzenleme artık bilim kurgu değil: İlk tedaviler Avrupa’da ruhsat aldı. Bu genel bakış, yöntemlerin nasıl çalıştığını, bugün nelerin mümkün olduğunu ve sınırların nerede olduğunu anlaşılır bir dille açıklıyor.",
+  "sha": "c4e3668712976d3e5e1d898e274d67701270102c082124a5f6e09b666a2cb449",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/gentherapie/tr.html",
+  "bytes": 18129
+ },
+ "es": {
+  "title": "Terapia génica y edición genética 2026: el panorama completo",
+  "seo_title": "Terapia génica y edición genética 2026 | Medizin Aktuell",
+  "seo_desc": "Terapia génica y edición genética 2026: cómo funcionan CRISPR y las terapias génicas, qué está aprobado en la UE, límites y riesgos. En lenguaje sencillo.",
+  "focus": "terapia génica",
+  "slug": "terapia-genica-edicion-genetica-2026",
+  "excerpt": "La terapia génica y la edición genética ya no son ciencia ficción: los primeros tratamientos están aprobados en Europa. Esta visión general explica en lenguaje sencillo cómo funcionan los métodos, qué es posible ya y dónde están los límites.",
+  "sha": "7fec688a9f810741113b20d93d6c0b3e580ca5200e3981d9c3e953d1fdf1a1c9",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/gentherapie/es.html",
+  "bytes": 18773
+ },
+ "fr": {
+  "title": "Thérapie génique et édition génomique 2026 : la vue d’ensemble",
+  "seo_title": "Thérapie génique & édition génomique 2026 | Medizin Aktuell",
+  "seo_desc": "Thérapie génique et édition génomique en 2026 : méthodes, traitements autorisés dans l’UE, essais en cours, risques et coûts – expliqués simplement.",
+  "focus": "thérapie génique",
+  "slug": "therapie-genique-edition-genomique-2026",
+  "excerpt": "La thérapie génique et l’édition génomique ne relèvent plus de la science-fiction : les premiers traitements sont autorisés en Europe. Cette vue d’ensemble explique simplement comment fonctionnent les méthodes, ce qui est déjà possible et où se situent les limites.",
+  "sha": "bbdfcbd8cbc4dfa436a96891849901356f8a2ce83b4ee7620e3f44feb818842a",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/gentherapie/fr.html",
+  "bytes": 19902
+ },
+ "it": {
+  "title": "Terapia genica ed editing genomico 2026: la panoramica",
+  "seo_title": "Terapia genica ed editing genomico 2026 | Medizin Aktuell",
+  "seo_desc": "Terapia genica ed editing genomico spiegati in modo semplice: come funzionano CRISPR, AAV, ex vivo e in vivo, che cosa è già approvato nell’UE e i limiti.",
+  "focus": "terapia genica",
+  "slug": "terapia-genica-editing-genomico-2026",
+  "excerpt": "Terapia genica ed editing genomico non sono più fantascienza: i primi trattamenti sono approvati in Europa. Questa panoramica spiega in modo comprensibile come funzionano i metodi, che cosa è già possibile e dove stanno i limiti.",
+  "sha": "66256d93afd9a4bb12bdc1e29125cf3014aa5272e51783c00cefb3049857be2b",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/gentherapie/it.html",
+  "bytes": 18387
+ },
+ "fi": {
+  "title": "Geeniterapia ja geenimuokkaus 2026: yleiskatsaus",
+  "seo_title": "Geeniterapia ja geenimuokkaus 2026 | Medizin Aktuell",
+  "seo_desc": "Miten geeniterapia ja geenimuokkaus toimivat, mitkä hoidot on hyväksytty EU:ssa, mitä tutkitaan ja missä rajat kulkevat – yleistajuinen katsaus 2026.",
+  "focus": "geeniterapia",
+  "slug": "geeniterapia-ja-geenimuokkaus-2026",
+  "excerpt": "Geeniterapia ja geenimuokkaus eivät ole enää tieteiskuvitelmaa: ensimmäiset hoidot on hyväksytty Euroopassa. Tämä katsaus selittää yleistajuisesti, miten menetelmät toimivat, mitä on jo mahdollista ja missä rajat kulkevat.",
+  "sha": "abb30b292561e9019a67b3a6eaae53252c02fa58b250b69e8950943cc04b2a8e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/gentherapie/fi.html",
+  "bytes": 17640
+ },
+ "da": {
+  "title": "Genterapi og genredigering 2026: Det store overblik",
+  "seo_title": "Genterapi & genredigering 2026: Overblik | Medizin Aktuell",
+  "seo_desc": "Genterapi og genredigering 2026: Sådan virker metoderne, hvad der er godkendt i EU, hvad der testes i forsøg, risici – og svar på hyppige spørgsmål.",
+  "focus": "genterapi",
+  "slug": "genterapi-og-genredigering-oversigt",
+  "excerpt": "Genterapi og genredigering er ikke længere science fiction: De første behandlinger er godkendt i Europa, og flere er på vej. Dette overblik forklarer letforståeligt, hvordan metoderne virker, hvad der allerede er muligt, og hvor grænserne går.",
+  "sha": "197a710732c46958b39bee704e3ccfd80193d5d6905715ce25b36443c616c7e5",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/gentherapie/da.html",
+  "bytes": 16729
+ },
+ "nb": {
+  "title": "Genterapi og genredigering 2026: Oversikten",
+  "seo_title": "Genterapi og genredigering 2026: Oversikt | Medizin Aktuell",
+  "seo_desc": "Genterapi og genredigering 2026: Slik virker metodene, hva som er godkjent i EU, hva som testes i studier – og hvor grensene går. Forståelig forklart.",
+  "focus": "genterapi",
+  "slug": "genterapi-og-genredigering-oversikt",
+  "excerpt": "Genterapi og genredigering er ikke lenger science fiction: De første behandlingene er godkjent i Europa. Denne oversikten forklarer forståelig hvordan metodene virker, hva som allerede er mulig og hvor grensene går.",
+  "sha": "46260fb5a2a6539a71ac085dfb61036bd56c9d3568971bfa98c830af73fcb454",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/gentherapie/nb.html",
+  "bytes": 16641
+ },
+ "sv": {
+  "title": "Genterapi och genredigering 2026: En översikt",
+  "seo_title": "Genterapi & genredigering 2026: Översikt | Medizin Aktuell",
+  "seo_desc": "Genterapi och genredigering 2026: så fungerar CRISPR, vad som är godkänt i EU, vad som testas i studier, risker och kostnader – enkelt förklarat.",
+  "focus": "genterapi",
+  "slug": "genterapi-och-genredigering-oversikt",
+  "excerpt": "Genterapi och genredigering är inte längre science fiction: de första behandlingarna är godkända i Europa. Den här översikten förklarar enkelt hur metoderna fungerar, vad som redan är möjligt och var gränserna går.",
+  "sha": "74fd43fe2ea79c985b3b116a7f57b4924a521c62d799df63d3febdfb8d64876a",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/gentherapie/sv.html",
+  "bytes": 17059
+ }
+}
