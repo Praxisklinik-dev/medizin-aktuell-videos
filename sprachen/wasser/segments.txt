@@ -1,0 +1,61 @@
+s1	“Drink at least two litres of water a day – or your body will dry out.” Few health rules are as well known: water bottles with litre markings, reminder apps and advice to finish eight glasses every day. But does every single person really need to drink two litres of water a day?
+s2	Verdict
+s3	Partly true
+s4	Short answer:
+s5	Getting enough fluid matters – but there is no rigid two-litre rule that applies to everyone. The German Nutrition Society (DGE) gives around 1.5 litres from drinks as a rough guide for adults. Food also supplies part of our water. How much a person needs depends heavily on heat, physical activity, body size and health.
+s6	At a glance
+s7	There is no scientific evidence for a rigid “eight glasses or two litres for everyone” rule.
+s8	Around 1.5 litres from drinks per day is a rough guide for adults.
+s9	Food supplies water too – many fruits and vegetables are more than 90 percent water.
+s10	Heat, exercise and heavy physical work raise your needs considerably.
+s11	Older people often feel thirst less strongly and should drink consciously.
+s12	Where the myth comes from
+s13	One frequently cited trail leads to the US: in 1945, the Food and Nutrition Board suggested a rule of thumb of about one millilitre of water per kilocalorie of food – around two litres for a diet of roughly 2,000 kilocalories. In the same context, however, it noted that most of this quantity is already contained in prepared foods. That second sentence was apparently often overlooked.
+s14	In 2002, physiologist Heinz Valtin of Dartmouth Medical School investigated the rule in a review in the American Journal of Physiology. His conclusion: he found no scientific proof that absolutely every person must drink at least eight glasses of water a day. He applied this to healthy adults in a temperate climate leading a largely sedentary life.
+s15	What the research shows
+s16	Needs vary widely.
+s17	The largest measurement study of water turnover to date was published in the journal Science in 2022. An international team led by Yosuke Yamada studied 5,604 people from 26 countries, aged 8 days to 96 years. Instead of questionnaires, the researchers used a laboratory method with labelled water that measures how much water the body actually turns over. On average, turnover ranged from about one to six litres per day, depending on the person.
+s18	Important: measured water turnover is not the same as the amount you drink. It also includes water from food and water produced inside the body during metabolism. For a 20-year-old, 70-kilogram man who is not an athlete, the researchers calculated a turnover of about 3.2 litres per day; for a 20-year-old woman weighing 60 kilograms, about 2.7 litres. Athletes turned over around one litre more. Physical activity, body weight, climate and humidity had a clear influence. Co-author Dale Schoeller of the University of Wisconsin–Madison said the science has never supported the old eight-glasses rule.
+s19	For healthy people, thirst is usually a good guide.
+s20	In 2004, the US Food and Nutrition Board set an adequate total water intake of about 2.7 litres for women and 3.7 litres for men – explicitly from all sources, including food. At the same time, the panel concluded that the vast majority of healthy people meet their needs by letting thirst be their guide.
+s21	Too much is not good either.
+s22	In rare cases, excessive drinking can become dangerous, for example in endurance athletes who drink very large amounts in a short time. This can lead to so-called water intoxication, in which the salt level in the blood falls too low. More water is not automatically better.
+s23	What this means for you
+s24	As a guide for healthy adults, the German consumer advice centre (Verbraucherzentrale) cites a rough DGE value of at least 1.5 litres of drinks per day. On hot days, during exercise or heavy physical work, needs can rise several-fold. Fruits and vegetables such as cucumber, tomato or watermelon also contribute. Drinking “in advance”, on the other hand, does not help.
+s25	Older people should pay particular attention, because the sense of thirst declines with age. For certain medical conditions, a doctor may set a different fluid intake – sometimes more, sometimes less. That advice always takes priority over any general rule. By the way, why you can safely go swimming after a meal is explained in our
+s26	myth check on swimming after eating
+s27	; what vitamin C does for colds is covered in our
+s28	vitamin C myth check
+s29	Frequently asked questions
+s30	How much water should you drink a day?
+s31	For healthy adults, around 1.5 litres of drinks per day is a rough guide from the German Nutrition Society. In heat, during exercise or heavy work, the body needs considerably more. Actual needs differ from person to person.
+s32	Do coffee and tea count?
+s33	According to the German consumer advice centre, about three cups of coffee a day are not a problem. Water is the best thirst quencher; sugary drinks are not a good choice for that.
+s34	Can you drink too much water?
+s35	Yes, but it is rare. Very large amounts in a short time, for example during long endurance events, can lower the salt level in the blood dangerously. In everyday life: drink when thirsty and a little more in heat or during exercise.
+s36	Who should drink more?
+s37	People who are out in the heat, exercise or do heavy physical work need more fluid in particular. Long flights can also increase needs. Older people often feel thirst less strongly and benefit from regular drinking times. With medical conditions, follow the fluid intake your doctor recommends.
+s38	How reliable is the study?
+s39	Moderate reliability
+s40	Studied in
+s41	Humans (5,604 people from 26 countries, aged 8 days to 96 years)
+s42	Study type
+s43	Large observational study: water turnover measured with labelled water (isotope method), pooled analysis of an international database; not an intervention study
+s44	Duration
+s45	A single measurement per person
+s46	This rating refers to the Science study by Yamada and colleagues. It measures how much water the body turns over – not how much a person needs to drink. A fixed daily drinking amount cannot be derived from it directly.
+s47	This article is for general information only and does not replace medical advice.
+s48	The key points in one minute – our short on YouTube (Voice: AI recreation of Dr. Görkem Atalay, authorised).
+s49	Sources
+s50	Yamada Y et al.: Variation in human water turnover associated with environmental and lifestyle factors. Science 2022;378(6622):909–915.
+s51	pmc.ncbi.nlm.nih.gov
+s52	University of Wisconsin–Madison: Stop counting cups. There’s an ocean of difference in our water needs (24 Nov 2022).
+s53	news.wisc.edu
+s54	Valtin H: “Drink at least eight glasses of water a day.” Really? Is there scientific evidence for “8 x 8”? American Journal of Physiology, 2002.
+s55	pubmed.ncbi.nlm.nih.gov
+s56	Dartmouth Medical School: “Drink at Least 8 Glasses of Water a Day” – Really? (press release, 8 Aug 2002).
+s57	geiselmed.dartmouth.edu
+s58	Verbraucherzentrale: Wie viel sollte man am Tag trinken? (as of 9 Mar 2026, in German).
+s59	verbraucherzentrale.de
+s60	Scientific American: Fact or Fiction?: You Must Drink 8 Glasses of Water Daily.
+s61	scientificamerican.com
