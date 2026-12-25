@@ -3598,5 +3598,89 @@
   "query": "moisturizer cream Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_akne2_wash",
+  "query": "washing face",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_facewash",
+  "query": "face wash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_soap",
+  "query": "soap Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_skincare",
+  "query": "skincare Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_acne",
+  "query": "acne face",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_bathroom",
+  "query": "bathroom Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_shower",
+  "query": "shower Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_woman",
+  "query": "woman face Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_cosmetics",
+  "query": "cosmetics Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_derma",
+  "query": "dermatology examination",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_water",
+  "query": "water splash Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_man",
+  "query": "man face Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_cleansing",
+  "query": "cleansing skin",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne2_comedo",
+  "query": "comedones",
+  "kind": "photo",
+  "n": 12
  }
 ]
