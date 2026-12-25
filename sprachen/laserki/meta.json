@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Lazer ve Yapay Zekâ (2): Görüntüleri okumak – yapay zekâ lazer öncesi hekim tanısının yerini neden tutamaz",
+  "seo_title": "Lazer öncesi yapay zekâ cilt tanısı | Medizin Aktuell",
+  "seo_desc": "Pigment lekeleri lazerden önce neden hekim tarafından değerlendirilmeli, yapay zekâ dermatoskopisi ne başarıyor ve koyu tende neden daha zayıf kalıyor.",
+  "focus": "yapay zekâ dermatoskopi",
+  "slug": "lazer-oncesi-yapay-zeka-cilt-tanisi",
+  "excerpt": "Her pigment lekesi lazerden önce neden hekim tarafından değerlendirilmeli, yapay zekâ dermatoskopisi çalışmalarda ne başarıyor, koyu tende nerede yetersiz kalıyor ve onaylı sistemler ne için tasarlandı. „Lazer ve Yapay Zekâ“ dizisinin 2. bölümü.",
+  "sha": "a9b0eb01c42200c6fb475e52e66eb0b92e491a8fa18295ba261f05cb0e53fde5",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/laserki/tr.html",
+  "bytes": 20951
+ },
+ "es": {
+  "title": "Láser e IA (2): Leer imágenes – por qué la IA no sustituye al diagnóstico médico antes del tratamiento láser",
+  "seo_title": "IA y diagnóstico de piel antes del láser | Medizin Aktuell",
+  "seo_desc": "Por qué un médico debe valorar las manchas pigmentadas antes del láser, qué logra la dermatoscopia con IA y por qué falla más en la piel oscura.",
+  "focus": "IA dermatoscopia",
+  "slug": "ia-diagnostico-piel-antes-del-laser",
+  "excerpt": "Por qué toda mancha pigmentada debe ser valorada por un médico antes del láser, qué logra la dermatoscopia con IA en los estudios, dónde falla en la piel oscura y para qué están pensados los sistemas autorizados. Parte 2 de la serie «Láser e IA».",
+  "sha": "a90c2f977ce5c9ff3f88546cf8980053dcefd4de654648cef5e87dab09ae7017",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/laserki/es.html",
+  "bytes": 21200
+ },
+ "fr": {
+  "title": "Laser et IA (2) : Lire les images – pourquoi l’IA ne remplace pas le diagnostic médical avant un traitement au laser",
+  "seo_title": "IA et diagnostic cutané avant le laser | Medizin Aktuell",
+  "seo_desc": "Pourquoi un médecin doit évaluer les taches pigmentées avant le laser, ce que réussit la dermatoscopie par IA et pourquoi elle échoue plus sur peau foncée.",
+  "focus": "IA dermatoscopie",
+  "slug": "ia-diagnostic-peau-avant-laser",
+  "excerpt": "Pourquoi chaque tache pigmentée doit être évaluée par un médecin avant le laser, ce que la dermatoscopie par IA réussit dans les études, où elle échoue sur peau foncée et à quoi servent les systèmes homologués. Partie 2 de la série « Laser et IA ».",
+  "sha": "149a48878bdc0ad40be5abd566e484c37816332757e1372de46bfa97b77ed76d",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/laserki/fr.html",
+  "bytes": 22341
+ },
+ "it": {
+  "title": "Laser e IA (2): Leggere le immagini – perché l’IA non sostituisce la diagnosi medica prima del trattamento laser",
+  "seo_title": "IA e diagnosi della pelle prima del laser | Medizin Aktuell",
+  "seo_desc": "Perché un medico deve valutare le macchie pigmentate prima del laser, cosa ottiene la dermatoscopia con IA e perché rende meno sulla pelle scura.",
+  "focus": "IA dermatoscopia",
+  "slug": "ia-diagnosi-pelle-prima-del-laser",
+  "excerpt": "Perché ogni macchia pigmentata deve essere valutata da un medico prima del laser, cosa ottiene la dermatoscopia con IA negli studi, dove fallisce sulla pelle scura e a cosa servono i sistemi approvati. Parte 2 della serie «Laser e IA».",
+  "sha": "4fd4acd67f84224aac963606d47002c3f4a9a7d313412d9e52ea697ba9026276",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/laserki/it.html",
+  "bytes": 20971
+ },
+ "fi": {
+  "title": "Laser ja tekoäly (2): Kuvien lukeminen – miksi tekoäly ei korvaa lääkärin diagnoosia ennen laserhoitoa",
+  "seo_title": "Tekoäly ja ihodiagnoosi ennen laseria | Medizin Aktuell",
+  "seo_desc": "Miksi lääkärin on arvioitava pigmenttiläiskät ennen laserhoitoa, mitä tekoälydermatoskopia saavuttaa ja miksi se toimii heikommin tummalla iholla.",
+  "focus": "tekoäly dermatoskopia",
+  "slug": "tekoaly-ihodiagnoosi-ennen-laseria",
+  "excerpt": "Miksi jokainen pigmenttiläiskä on arvioitava lääkärin toimesta ennen laserhoitoa, mitä tekoälydermatoskopia saavuttaa tutkimuksissa, missä se epäonnistuu tummalla iholla ja mihin hyväksytyt järjestelmät on tarkoitettu. Sarjan ”Laser ja tekoäly” osa 2.",
+  "sha": "2406de6e65f8bb4fa12d583c01547c3859948a5215f0f309fb7021ee75d1c559",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/laserki/fi.html",
+  "bytes": 20392
+ },
+ "da": {
+  "title": "Laser og AI (2): At læse billeder – hvorfor AI ikke erstatter lægens diagnose før laserbehandling",
+  "seo_title": "AI-huddiagnose før laserbehandling | Medizin Aktuell",
+  "seo_desc": "Hvorfor en læge skal vurdere pigmentpletter før laserbehandling, hvad AI-dermatoskopi kan, og hvorfor den klarer sig dårligere på mørk hud.",
+  "focus": "AI dermatoskopi",
+  "slug": "ai-huddiagnose-foer-laser",
+  "excerpt": "Hvorfor enhver pigmentplet skal vurderes af en læge før laserbehandling, hvad AI-dermatoskopi kan i studier, hvor den svigter på mørk hud, og hvad godkendte systemer er beregnet til. Del 2 af serien »Laser og AI«.",
+  "sha": "27f4472abfe8c7bc9e0486d8b904f2411d122746a51bbfd63e430ec84d93c710",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/laserki/da.html",
+  "bytes": 19480
+ },
+ "nb": {
+  "title": "Laser og KI (2): Å lese bilder – hvorfor KI ikke erstatter legens diagnose før laserbehandling",
+  "seo_title": "KI-huddiagnose før laserbehandling | Medizin Aktuell",
+  "seo_desc": "Hvorfor en lege må vurdere pigmentflekker før laserbehandling, hva KI-dermatoskopi får til, og hvorfor den gjør det dårligere på mørk hud.",
+  "focus": "KI dermatoskopi",
+  "slug": "ki-huddiagnose-for-laser",
+  "excerpt": "Hvorfor enhver pigmentflekk må vurderes av lege før laserbehandling, hva KI-dermatoskopi får til i studier, hvor den svikter på mørk hud, og hva godkjente systemer er ment for. Del 2 av serien «Laser og KI».",
+  "sha": "62341960465d2df41f47e930e18dc3766222fc937135f130408cff84eda78547",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/laserki/nb.html",
+  "bytes": 19176
+ },
+ "sv": {
+  "title": "Laser och AI (2): Att läsa bilder – varför AI inte ersätter läkarens diagnos före laserbehandling",
+  "seo_title": "AI-huddiagnos före laserbehandling | Medizin Aktuell",
+  "seo_desc": "Varför en läkare måste bedöma pigmentfläckar före laserbehandling, vad AI-dermatoskopi klarar och varför den fungerar sämre på mörk hud.",
+  "focus": "AI dermatoskopi",
+  "slug": "ai-huddiagnos-fore-laser",
+  "excerpt": "Varför varje pigmentfläck måste bedömas av läkare före laserbehandling, vad AI-dermatoskopi klarar i studier, var den brister på mörk hud och vad godkända system är avsedda för. Del 2 av serien ”Laser och AI”.",
+  "sha": "0591ce0cb91b07f3cff082e1b899b54967ab03f6cefbd58ecf3f6436d0dcd95d",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/laserki/sv.html",
+  "bytes": 19539
+ }
+}
