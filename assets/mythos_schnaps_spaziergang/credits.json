@@ -1,0 +1,33 @@
+{
+ "query": "winter walk Unsplash",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Winter_walk_in_New_York_%28Unsplash%29.jpg/1920px-Winter_walk_in_New_York_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ross Sokolovski ross_sokolovski",
+   "source": "https://commons.wikimedia.org/wiki/File:Winter_walk_in_New_York_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Woman_with_umbrella_%28Unsplash%29.jpg/1920px-Woman_with_umbrella_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Nicklas Bajema nrbthe1st",
+   "source": "https://commons.wikimedia.org/wiki/File:Woman_with_umbrella_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Architecture_walk_on_a_snowy_day_%28Unsplash%29.jpg/1920px-Architecture_walk_on_a_snowy_day_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Ashim D’Silva randomlies",
+   "source": "https://commons.wikimedia.org/wiki/File:Architecture_walk_on_a_snowy_day_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}
