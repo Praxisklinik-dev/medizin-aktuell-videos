@@ -1,0 +1,15 @@
+{
+ "query": "white towel Unsplash",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/White_towel_in_tiled_bathroom_%28Unsplash%29.jpg/1920px-White_towel_in_tiled_bathroom_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "David Cohen dcp",
+   "source": "https://commons.wikimedia.org/wiki/File:White_towel_in_tiled_bathroom_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  }
+ ]
+}
