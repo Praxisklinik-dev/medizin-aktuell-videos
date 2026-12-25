@@ -1096,7 +1096,8 @@
     "video_id": "qSarmP2hNV0",
     "uploaded_at": "2026-12-24T16:23:17+00:00",
     "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
-    "publish_at": "2026-12-25T15:30:00Z"
+    "publish_at": "2026-12-25T15:30:00Z",
+    "comment_done": true
   },
   "en_mythos_sunscreen_winter": {
     "video_id": "YVqf32Bajr8",
@@ -1109,5 +1110,17 @@
     "uploaded_at": "2026-12-25T10:16:25+00:00",
     "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
     "publish_at": "2026-12-25T19:45:00Z"
+  },
+  "en_mythos_10000_steps": {
+    "video_id": "gqLH91Uhkjg",
+    "uploaded_at": "2026-12-25T16:08:18+00:00",
+    "title": "Myth Check: Do You Need 10,000 Steps a Day? #Shorts",
+    "publish_at": "2026-12-26T15:30:00Z"
+  },
+  "en_mythos_reading_dim_light": {
+    "video_id": "kcbGuoaovDA",
+    "uploaded_at": "2026-12-25T16:08:20+00:00",
+    "title": "Myth Check: Does Reading in Dim Light Damage Your Eyes? #Shorts",
+    "publish_at": "2026-12-26T19:30:00Z"
   }
 }
