@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Kolonoskopide yapay zekâ: Daha fazla polip bulundu – ve şaşırtıcı bir yan etki",
+  "seo_title": "Kolonoskopide yapay zekâ: Yarar ve riskler | Medizin Aktuell",
+  "seo_desc": "Yapay zekâ kolonoskopide daha fazla polip buluyor. Ancak bir çalışma endoskopistlerde olası bir beceri kaybına da işaret ediyor. Bunun anlamı ne?",
+  "focus": "kolonoskopi yapay zekâ",
+  "slug": "kolonoskopide-yapay-zeka-polip-deskilling",
+  "excerpt": "Yapay zekâ sistemleri, kolonoskopi sırasında bağırsak kanserinin gelişebileceği poliplerin saptanmasına yardımcı oluyor. Ancak Polonya’dan bir çalışma bir riski de ortaya koyuyor: yapay zekâya alışanlar, onsuz daha az bulabiliyor.",
+  "sha": "befd4390e5ab6da266c5929c9f22eff5f570d29b83f5dbf81c97f33de6babe4a",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/darm/tr.html",
+  "bytes": 14938
+ },
+ "es": {
+  "title": "IA en la colonoscopia: más pólipos detectados – y un efecto secundario sorprendente",
+  "seo_title": "IA en la colonoscopia: ventajas y riesgos | Medizin Aktuell",
+  "seo_desc": "La IA detecta más pólipos en la colonoscopia. Pero un estudio también apunta a una posible pérdida de habilidad de los endoscopistas. Qué significa esto.",
+  "focus": "IA colonoscopia",
+  "slug": "ia-colonoscopia-polipos-perdida-de-habilidad",
+  "excerpt": "Los sistemas de IA ayudan a detectar pólipos durante la colonoscopia, a partir de los cuales puede desarrollarse un cáncer colorrectal. Pero un estudio de Polonia también revela un riesgo: quien se acostumbra a la IA puede encontrar menos sin ella.",
+  "sha": "17698790184533d3d3b6e43d80250412460e5b6d545453c1f818484386d6b322",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/darm/es.html",
+  "bytes": 14922
+ },
+ "fr": {
+  "title": "L’IA en coloscopie : plus de polypes détectés – et un effet secondaire surprenant",
+  "seo_title": "IA en coloscopie : bénéfices et deskilling | Medizin Aktuell",
+  "seo_desc": "L’IA détecte plus de polypes lors d’une coloscopie. Mais une étude suggère aussi une possible perte de compétence des endoscopistes. Ce que cela signifie.",
+  "focus": "IA coloscopie",
+  "slug": "ia-coloscopie-polypes-perte-de-competence",
+  "excerpt": "Les systèmes d’IA aident à détecter, lors d’une coloscopie, les polypes à partir desquels un cancer colorectal peut se développer. Mais une étude menée en Pologne révèle aussi un risque : ceux qui s’habituent à l’IA pourraient en trouver moins sans elle.",
+  "sha": "9cdb86630f4f249240fedc027d77137c62f92424b79ff85cda99c79af205436f",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/darm/fr.html",
+  "bytes": 15511
+ },
+ "it": {
+  "title": "IA nella colonscopia: più polipi individuati – e un effetto collaterale sorprendente",
+  "seo_title": "IA in colonscopia: benefici e deskilling | Medizin Aktuell",
+  "seo_desc": "L’IA trova più polipi durante la colonscopia. Ma uno studio suggerisce anche una possibile perdita di abilità degli endoscopisti. Cosa significa.",
+  "focus": "IA colonscopia",
+  "slug": "ia-colonscopia-polipi-perdita-di-abilita",
+  "excerpt": "I sistemi di IA aiutano a individuare durante la colonscopia i polipi, da cui può svilupparsi il tumore del colon-retto. Ma uno studio dalla Polonia rivela anche un rischio: chi si abitua all’IA potrebbe trovare meno senza di essa.",
+  "sha": "0910fa4562e46047cbc6eb8a528ca6d945dc1f1644585a5ecb1818edc5857f32",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/darm/it.html",
+  "bytes": 14738
+ },
+ "fi": {
+  "title": "Tekoäly kolonoskopiassa: enemmän polyyppeja löytyy – ja yllättävä sivuvaikutus",
+  "seo_title": "Tekoäly kolonoskopiassa: hyödyt ja riskit | Medizin Aktuell",
+  "seo_desc": "Tekoäly löytää kolonoskopiassa enemmän polyyppeja. Tutkimus viittaa kuitenkin myös endoskopistien taitojen heikkenemiseen. Mitä tämä tarkoittaa.",
+  "focus": "tekoäly kolonoskopia",
+  "slug": "tekoaly-kolonoskopia-polyypit-taitojen-heikkeneminen",
+  "excerpt": "Tekoälyjärjestelmät auttavat havaitsemaan kolonoskopiassa polyyppeja, joista voi kehittyä suolistosyöpä. Puolalainen tutkimus paljastaa kuitenkin myös riskin: tekoälyyn tottuneet saattavat löytää ilman sitä vähemmän.",
+  "sha": "da7087d97d6a317c986c47db864e5db2154a2d4efb621c926f72d976585de7ce",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/darm/fi.html",
+  "bytes": 14541
+ },
+ "da": {
+  "title": "AI ved koloskopi: flere polypper fundet – og en overraskende bivirkning",
+  "seo_title": "AI ved koloskopi: gevinst og deskilling | Medizin Aktuell",
+  "seo_desc": "AI finder flere polypper under koloskopi. Men et studie tyder også på et muligt tab af færdigheder hos endoskopører. Hvad det betyder.",
+  "focus": "AI koloskopi",
+  "slug": "ai-koloskopi-polypper-tab-af-faerdigheder",
+  "excerpt": "AI-systemer hjælper med at opdage polypper under koloskopi, som tarmkræft kan udvikle sig fra. Men et studie fra Polen afslører også en risiko: Den, der vænner sig til AI, finder måske mindre uden den.",
+  "sha": "cbbbbb3ba2af5d1b5e05e8f8ab2ea00878f63587debf3811e00119290988e670",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/darm/da.html",
+  "bytes": 13568
+ },
+ "nb": {
+  "title": "KI i koloskopi: flere polypper funnet – og en overraskende bivirkning",
+  "seo_title": "KI i koloskopi: nytte og ferdighetstap | Medizin Aktuell",
+  "seo_desc": "KI finner flere polypper under koloskopi. Men en studie tyder også på at endoskopører kan miste ferdigheter. Hva dette betyr.",
+  "focus": "KI koloskopi",
+  "slug": "ki-koloskopi-polypper-tap-av-ferdigheter",
+  "excerpt": "KI-systemer hjelper til med å oppdage polypper under koloskopi, som tarmkreft kan utvikle seg fra. Men en studie fra Polen avdekker også en risiko: De som venner seg til KI, kan finne mindre uten den.",
+  "sha": "389a52bac4f147db6d6a49c757121a0670f25e27c7bb0c01d5694431986cd386",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/darm/nb.html",
+  "bytes": 13432
+ },
+ "sv": {
+  "title": "AI vid koloskopi: fler polyper hittas – och en överraskande bieffekt",
+  "seo_title": "AI vid koloskopi: nytta och deskilling | Medizin Aktuell",
+  "seo_desc": "AI hittar fler polyper vid koloskopi. Men en studie tyder också på att endoskopister kan tappa färdighet. Vad det betyder.",
+  "focus": "AI koloskopi",
+  "slug": "ai-koloskopi-polyper-forlust-av-fardighet",
+  "excerpt": "AI-system hjälper till att upptäcka polyper vid koloskopi – förstadier som tarmcancer kan utvecklas ur. Men en studie från Polen visar också en risk: den som vänjer sig vid AI kan hitta mindre utan den.",
+  "sha": "0d847e68a02f90d19546c825f1c6b01e0853a70c5d2d0af4beba9e8a4cea9aea",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/darm/sv.html",
+  "bytes": 13788
+ }
+}
