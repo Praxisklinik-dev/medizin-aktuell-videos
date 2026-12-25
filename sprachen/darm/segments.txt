@@ -1,0 +1,71 @@
+s1	Bowel cancer usually develops over years from polyps, in particular from so-called adenomas. If they are detected and removed during a colonoscopy, cancer can be prevented. This is exactly where one of the best-studied AI applications in medicine comes in.
+s2	In brief:
+s3	AI systems mark suspicious areas during colonoscopy and have been shown to help find more adenomas. Whether this means fewer people develop bowel cancer in the long term has not yet been proven, and a study from Poland points to a risk of skill loss. Screening colonoscopy remains a worthwhile examination – with or without AI.
+s4	How AI helps during colonoscopy
+s5	In computer-aided detection (CADe), software analyses the colonoscopy video image in real time. If it detects a suspicious structure, a coloured box appears on the monitor. The doctor then decides whether it is a polyp and whether it should be removed.
+s6	An important quality measure is the adenoma detection rate (ADR): the proportion of examinations in which at least one adenoma is found. Studies show that the higher it is, the less often the people examined later develop bowel cancer. Numerous randomised trials show that CADe increases the ADR. A meta-analysis by Hassan and colleagues (2021) found an average ADR of 36.6 per cent with AI compared with 25.2 per cent without.
+s7	The downside: loss of skill
+s8	In August 2025,
+s9	The Lancet Gastroenterology &amp; Hepatology
+s10	published an observational study from four endoscopy centres in Poland. The researchers compared colonoscopies performed
+s11	without
+s12	AI before and after the technology was introduced. The result: after the doctors had worked regularly with AI for a few months, their ADR in examinations without AI fell from 28.4 to 22.4 per cent.
+s13	The authors speak of possible “deskilling”: those who become used to the software pointing out abnormalities may search less attentively without it. This is an observational study that does not prove a definite cause-and-effect relationship. Nevertheless, it is one of the first studies to put numbers on this long-suspected risk – with implications far beyond colonoscopy.
+s14	Further open questions
+s15	Small polyps:
+s16	some of the additionally detected adenomas are very small. Whether removing them noticeably reduces the risk of cancer has not been conclusively established.
+s17	Experienced endoscopists:
+s18	those who already have a very high ADR may benefit less.
+s19	Long-term benefit:
+s20	long-term studies are needed to show whether CADe reduces the number of bowel cancer cases and deaths.
+s21	What this means for patients
+s22	Colonoscopy remains one of the most effective cancer screening examinations – with or without AI. In Germany, people with statutory health insurance are entitled to a screening colonoscopy from the age of 50, which can be repeated once after ten years at the earliest (if the first examination takes place at 65 or older, one examination is covered). Alternatively, there are stool tests for hidden blood. Good bowel preparation and experienced endoscopists are crucial for quality. If you wish, you can ask during the preliminary consultation whether an AI system will be used.
+s23	How professional societies assess AI support
+s24	In spring 2025, three panels published recommendations on AI-assisted polyp detection based on the same body of evidence – and reached different conclusions. The European Society of Gastrointestinal Endoscopy (ESGE) issued a weak recommendation in favour of its use in screening and surveillance colonoscopies: in the panel’s view, most well-informed patients would probably opt for AI support. In the expert panel, 13 of 19 members voted in favour and six against. The recommendation is weak because, according to the available data and modelling, the benefit for bowel cancer cases and deaths is small and uncertain, and AI support can also place a burden on patients.
+s25	A panel from the BMJ Rapid Recommendations initiative, by contrast, issued a weak recommendation against routine use, while the American Gastroenterological Association (AGA) made no recommendation either way. It acknowledges a higher adenoma detection rate (on average about eight percentage points) but considers the evidence on the outcomes that matter most to be very uncertain. At the end of 2025, ESGE also presented a curriculum on how endoscopists should learn to use AI safely while maintaining their own skills – partly a response to the debate about deskilling.
+s26	More polyps, more follow-up: the trade-off in numbers
+s27	The AGA panel used modelling to estimate what a higher adenoma detection rate might mean for patients. According to these calculations, among 10,000 people whose colonoscopy is performed with AI support there might be about 11 fewer cases of bowel cancer and 2 fewer deaths from bowel cancer. On the other side are around 635 additional surveillance colonoscopies: people who have more adenomas removed are, under the usual rules, called back for follow-up sooner. Every additional colonoscopy means another bowel preparation, more time and a small risk of complications such as bleeding or injury to the bowel wall. The AGA rated the overall certainty of the evidence as very low, not least because these estimates are based on models rather than on observed disease outcomes. One of the guideline authors said he was confident that AI will lead to more polyps being removed and more colonoscopies being performed; the society therefore considers it necessary to reassess the recommendations on follow-up intervals.
+s28	Limits of current knowledge
+s29	Most studies of AI support measure how many adenomas are found – not how many people later develop or die from bowel cancer. That would require follow-up over many years. In addition, trials often involve particularly committed centres. Further research is needed to show whether the results carry over into everyday practice and how large the observed loss of skill really is. More on polyps and how they are classified in our encyclopaedia:
+s30	Colorectal polyp (bowel polyp)
+s31	Conclusion
+s32	Colonoscopy exemplifies both sides of medical AI: measurably better detection, but also new risks when people rely too heavily on the technology. Professional societies are therefore discussing how training and continuing education can be designed so that clinicians' own skills are maintained.
+s33	More on this topic:
+s34	Risks of AI in medicine
+s35	How reliable is the study?
+s36	Moderate reliability
+s37	Studied in
+s38	1,443 colonoscopies without AI (795 before, 648 after AI was introduced), performed by 19 experienced endoscopists at four centres in Poland
+s39	Study type
+s40	Observational study, analysed retrospectively (before-and-after comparison)
+s41	Duration
+s42	about 3 months each before and after AI was introduced (September 2021 to March 2022)
+s43	Funding
+s44	European Commission and Japan Society for the Promotion of Science
+s45	Refers to the deskilling study: other influences cannot be ruled out, and only highly experienced endoscopists were included.
+s46	Frequently asked questions
+s47	Does AI really find more polyps during colonoscopy?
+s48	Yes, many randomised trials have shown this. However, some of the additionally detected adenomas are very small. Whether removing them noticeably lowers the risk of cancer is still unclear.
+s49	Can I ask whether AI will be used in my examination?
+s50	Yes. Not every practice or hospital has such a system, and this can be clarified at the preliminary consultation. Thorough bowel preparation and an experienced endoscopist are at least as important for the quality of the examination.
+s51	What does “deskilling” mean?
+s52	It refers to the possible loss of one’s own skills when becoming used to technical assistance. In a study from Poland, experienced doctors found fewer adenomas without AI after working with AI for a few months. This does not prove a causal link, however.
+s53	When should I seek medical advice regardless of screening?
+s54	If you notice blood in your stool, a lasting change in bowel habits, unintended weight loss or unexplained anaemia. Such symptoms are investigated regardless of age and of your next screening appointment.
+s55	Will I need follow-up more often after a colonoscopy with AI?
+s56	That depends on the findings, not on the technology. When the next colonoscopy makes sense is based on the number, size and tissue type of the polyps removed. Because AI tends to find more small adenomas, the recommended interval may become shorter – this should be explained at the follow-up consultation.
+s57	Note: This article is for general information only and does not replace medical advice. As of: December 2026.
+s58	Video on this article
+s59	Watch on YouTube
+s60	Subscribe to the channel
+s61	Sources
+s62	HMP Global: AI Exposure May Reduce Polyp Detection Skills of Endoscopists (Lancet Gastroenterology &amp; Hepatology, 2025)
+s63	The Lancet Gastroenterology &amp; Hepatology 2025: Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy: a multicentre, observational study
+s64	American College of Gastroenterology, Evidence-Based GI: summary of the study by Budzyń et al. (17.09.2025)
+s65	Hassan C et al.: Performance of artificial intelligence in colonoscopy for adenoma and polyp detection: a systematic review and meta-analysis. Gastrointestinal Endoscopy 2021
+s66	German Guideline Programme in Oncology: German S3 guideline on colorectal cancer („S3-Leitlinie Kolorektales Karzinom“) (in German)
+s67	Federal Joint Committee (G-BA): directive on organised cancer screening programmes („Richtlinie für organisierte Krebsfrüherkennungsprogramme“) (in German)
+s68	ESGE Position Statement: Use of computer-assisted detection (CADe) colonoscopy in colorectal cancer screening and surveillance. Endoscopy 2025
+s69	AGA Living Clinical Practice Guideline on Computer-Aided Detection-Assisted Colonoscopy. Gastroenterology 2025
+s70	ESGE Position Statement: Curriculum for safe and effective use of artificial intelligence in endoscopy. Endoscopy 2026
+s71	News-Medical: AGA issues new recommendations on AI-assisted colonoscopy technology (20 March 2025)
