@@ -1,0 +1,48 @@
+s1	Your nose is running, your throat is scratchy, and after a few days the mucus turns yellow or green. That is when many people think: I need an antibiotic to get over this cold faster. But do antibiotics really help against a cold? We checked what the research says.
+s2	Verdict
+s3	False
+s4	Where the myth comes from
+s5	The belief in antibiotics as a cure-all has understandable roots. Antibiotics are among the most important inventions in medicine: they turned pneumonia, wound infections and many other bacterial diseases from often fatal into mostly treatable conditions. Anyone who has seen how quickly an antibiotic can work, for example in a bladder infection, easily applies that experience to other infections.
+s6	There is also an everyday reasoning error: a cold almost always clears up on its own. If you start an antibiotic on day five or six and feel better two days later, you credit the medicine, even though you would have recovered anyway. And many people see coloured mucus as a sign of a “bacterial” infection. That is a misconception: the US Centers for Disease Control and Prevention (CDC) explicitly lists colds and runny noses as viral infections that antibiotics do not treat, even if the mucus is thick, yellow or green.
+s7	What the research shows
+s8	Colds are usually caused by viruses. Antibiotics only work against bacteria; they have nothing to act on in a virus. The German government health portal gesund.bund.de makes the same point: taking antibiotics for a simple cold is not useful.
+s9	The best summary of the evidence is a systematic Cochrane review, updated in November 2025. For the common cold, the authors pooled six studies with 1,147 participants. Result: people who received an antibiotic did not recover faster than people given a dummy pill (placebo). For persistent purulent rhinitis (a runny nose with pus-like discharge), the researchers also found no proven benefit. Their conclusion: there is no evidence that antibiotics help with the common cold in children or adults, and routine use is not recommended.
+s10	Side effects, on the other hand, were more common in the antibiotic group, about 1.8 times as often as with placebo across all participants, mainly diarrhoea. Based on the same research, the German health insurer Techniker Krankenkasse reports that about 1 in 10 people who took antibiotics noticed side effects, mostly digestive complaints.
+s11	There is a second, less visible cost: every unnecessary course encourages resistant bacteria. The World Health Organization (WHO) names the misuse and overuse of antibiotics, for example taking them when they are not needed, as one of the main drivers of antimicrobial resistance. According to the WHO, bacterial resistance was associated with more than 4.7 million deaths worldwide in 2021. Resistance develops in bacteria, not in people, but resistant bacteria can spread and affect others too.
+s12	An important caveat: these findings apply to the simple cold. If a bacterial complication develops, such as pneumonia, an antibiotic may well be needed. According to gesund.bund.de, however, such complications are very rare with a cold. Only a medical examination can tell whether one is present.
+s13	What this means for you
+s14	A cold usually clears up on its own within one to two weeks; in adults a cough can last around 18 days on average. An antibiotic does not shorten this. What can ease symptoms is rest, enough fluids and, if needed, remedies for pain or fever, ideally after asking a pharmacist.
+s15	You should seek medical advice if warning signs appear:
+s16	high fever
+s17	severe or worsening symptoms
+s18	chest pain
+s19	shortness of breath or difficulty breathing
+s20	If a doctor has prescribed an antibiotic, take it as agreed and do not stop on your own. Do not take leftovers from earlier packs on a hunch.
+s21	Frequently asked questions
+s22	Does green mucus mean I need an antibiotic?
+s23	No. Yellow or green mucus also occurs in purely viral colds. The CDC explicitly lists colds, even with thick, yellow or green mucus, as infections antibiotics do not help. What matters is how the illness develops and whether warning signs appear, not the colour.
+s24	How long does a cold last without antibiotics?
+s25	It usually clears up on its own within about one to two weeks. A cough can linger longer, on average about 18 days in adults.
+s26	When are antibiotics useful for respiratory infections?
+s27	When a bacterial infection is present or very likely, for example bacterial pneumonia. This needs a medical assessment. It is not the case with a simple cold.
+s28	Is it harmful to take an antibiotic “just to be safe”?
+s29	For a cold it brings no benefit but can cause side effects such as diarrhoea. In addition, every unnecessary course helps bacteria become resistant, so antibiotics may work less well later.
+s30	How reliable is the study?
+s31	High reliability
+s32	Studied in
+s33	Humans: 6 trials with 1,147 children and adults with a cold, plus 5 trials with 791 participants with purulent rhinitis
+s34	Study type
+s35	Cochrane review with meta-analysis of randomised, placebo-controlled trials (Kenealy and Arroll, updated 2025)
+s36	Duration
+s37	varies by trial; participants had had symptoms for less than seven days when enrolled
+s38	Funding
+s39	not stated
+s40	A systematic review is the highest level of evidence, but with caveats: the authors rate the risk of bias as moderate, because some trials reported their methods incompletely and some participants probably already had chest or sinus infections. The direction is still clear: no proven benefit, but more side effects.
+s41	This article is for general information only and does not replace medical advice.
+s42	The key points in one minute – our short on YouTube (Voice: AI replica of Dr. Görkem Atalay, authorised).
+s43	Sources
+s44	Kenealy T, Arroll B. Antibiotics for the common cold. Cochrane Database of Systematic Reviews 2025, CD000247 (summary)
+s45	gesund.bund.de (German Federal Ministry of Health): Erkältung (in German)
+s46	Techniker Krankenkasse: Erkältung – Antibiotika nehmen oder nicht? (in German)
+s47	World Health Organization (WHO): Antimicrobial resistance – fact sheet
+s48	CDC: Healthy Habits – Antibiotic Do’s and Don’ts
