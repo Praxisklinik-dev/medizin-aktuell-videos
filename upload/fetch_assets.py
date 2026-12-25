@@ -64,8 +64,12 @@ def commons(q, kind, n):
         return []
     p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6,
          "gsrlimit": 20, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600}
-    time.sleep(1.5)
-    d = json.loads(get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
+    d = {}
+    for versuch in range(4):  # Commons-Suche meldet oft "too busy" -> mit Pause erneut versuchen
+        time.sleep(2 + 6 * versuch)
+        d = json.loads(get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
+        if "error" not in d:
+            break
     if "error" in d or not d.get("query"):
         print("Commons-Antwort ohne Treffer:", q, str(d)[:200])
     out = []
