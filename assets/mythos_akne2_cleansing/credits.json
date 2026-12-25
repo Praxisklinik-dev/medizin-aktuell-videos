@@ -1,0 +1,33 @@
+{
+ "query": "cleansing skin",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Sweet_Georgia_Brown_skin_bleaching_cream_advertisement_1930s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Sweet Georgia Brown",
+   "source": "https://commons.wikimedia.org/wiki/File:Sweet_Georgia_Brown_skin_bleaching_cream_advertisement_1930s.jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Facial_Cleansing_toners.jpg/1920px-Facial_Cleansing_toners.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Kolobetsoo",
+   "source": "https://commons.wikimedia.org/wiki/File:Facial_Cleansing_toners.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Air_Raid_Precautions_on_the_British_Home_Front-_the_work_of_the_Gas_Cleansing_Centre%2C_Wandsworth%2C_London%2C_England%2C_1941_D3919.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Ministry of Information Photo Division Photographer",
+   "source": "https://commons.wikimedia.org/wiki/File:Air_Raid_Precautions_on_the_British_Home_Front-_the_work_of_the_Gas_Cleansing_Centre,_Wandsworth,_London,_England,_1941_D3919.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "03.jpg"
+  }
+ ]
+}

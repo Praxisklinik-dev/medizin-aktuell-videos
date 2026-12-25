@@ -1,0 +1,42 @@
+{
+ "query": "washing face",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Chimps_Washing_Faces_%2816835847854%29.jpg/1920px-Chimps_Washing_Faces_%2816835847854%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Eric Kilby from Somerville, MA, USA",
+   "source": "https://commons.wikimedia.org/wiki/File:Chimps_Washing_Faces_(16835847854).jpg",
+   "license": "CC BY-SA 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/A_boy_patting_his_face_dry_after_washing._Engraving_by_J._Eg_Wellcome_V0019947.jpg/1920px-A_boy_patting_his_face_dry_after_washing._Engraving_by_J._Eg_Wellcome_V0019947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_boy_patting_his_face_dry_after_washing._Engraving_by_J._Eg_Wellcome_V0019947.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Man_washing_face_Cambodia_2016.JPG/1920px-Man_washing_face_Cambodia_2016.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Marcin Białek",
+   "source": "https://commons.wikimedia.org/wiki/File:Man_washing_face_Cambodia_2016.JPG",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Nude_woman_washing_face_%28rbm-QP301M8-1887-413%29.jpg/1920px-Nude_woman_washing_face_%28rbm-QP301M8-1887-413%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Muybridge, Eadweard, 1830-1904",
+   "source": "https://commons.wikimedia.org/wiki/File:Nude_woman_washing_face_(rbm-QP301M8-1887-413).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "04.jpg"
+  }
+ ]
+}
