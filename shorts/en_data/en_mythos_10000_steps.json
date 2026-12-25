@@ -1,0 +1,120 @@
+{
+ "seed": 27,
+ "root": 48,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "p1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/altern_gehen/04.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Exercise",
+   "title": [
+    {
+     "t": "Do you need"
+    },
+    {
+     "t": "10,000",
+     "hl": true
+    },
+    {
+     "t": "steps?"
+    }
+   ],
+   "credit": "bluesbby, CC BY 2.0",
+   "text": "Do you really need ten thousand steps a day to stay healthy? Your fitness tracker certainly seems to think so.",
+   "audio": "/home/claude/en/out_p1/p1.wav"
+  },
+  {
+   "id": "p2",
+   "vis": "verdict",
+   "verdict": "partly",
+   "note": "The 10,000 figure comes from 1960s advertising for a Japanese pedometer",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Harvard Health 2019; Paluch et al., Lancet Public Health 2022",
+   "credit": "NPS Photo, Public Domain",
+   "text": "Our verdict: partly true. More steps are clearly good for you. But the number ten thousand? That came from an advert for a Japanese pedometer in the nineteen sixties.",
+   "audio": "/home/claude/en/out_p2/p2.wav"
+  },
+  {
+   "id": "p3",
+   "vis": "study",
+   "head": "57 studies · Lancet Public Health 2025",
+   "groups": [
+    {
+     "lab": "Risk of death",
+     "bars": [
+      [
+       "2,000 steps",
+       100,
+       100,
+       "#9FB3D1",
+       "100 %"
+      ],
+      [
+       "7,000 steps",
+       53,
+       100,
+       "#F4D03F",
+       "−47 %"
+      ]
+     ]
+    }
+   ],
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/05.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Ding et al., Lancet Public Health 2025",
+   "credit": "Rick Obst, CC BY 2.0",
+   "text": "A huge analysis of fifty-seven studies found that around seven thousand steps a day went with a forty-seven percent lower risk of death, compared with two thousand.",
+   "audio": "/home/claude/en/out_p3/p3.wav"
+  },
+  {
+   "id": "p4",
+   "vis": "genes",
+   "big": "6,000–8,000",
+   "lab": "steps: benefit levelled off (over 60)",
+   "card2": "Under 60: at 8,000–10,000",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/hundelang_hundspaziergang/07.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Paluch et al., Lancet Public Health 2022",
+   "credit": "sarah n, CC BY 2.0",
+   "text": "Beyond that, the extra benefit gets smaller. In people over sixty, one analysis found it levelled off at six to eight thousand steps.",
+   "audio": "/home/claude/en/out_p4/p4.wav",
+   "top2": 1060
+  },
+  {
+   "id": "p5",
+   "vis": "body",
+   "organ": "heart",
+   "big": "Any movement",
+   "lab": "is better than none",
+   "note": "Observational studies: a link, not proof",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/ekgki_uhr/12.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "WHO fact sheet Physical activity, 2026",
+   "credit": "Tyler Hendy, CC0",
+   "text": "Keep in mind, these are observational studies. They show a link, not proof. What is clear though: any movement is better than none.",
+   "audio": "/home/claude/en/out_p5/p5.wav"
+  },
+  {
+   "id": "p6",
+   "vis": "cta",
+   "items": [
+    "A walk at lunchtime",
+    "Stairs instead of the lift",
+    "Build up step by step"
+   ],
+   "sub": "realistic goal: around 7,000–8,000",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/06.jpg",
+   "pan": 1,
+   "credit": "NPS Photo, Public Domain",
+   "text": "So build up step by step. A walk at lunchtime, or the stairs instead of the lift. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_p6/p6.wav"
+  }
+ ]
+}

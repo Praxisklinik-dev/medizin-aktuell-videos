@@ -1,0 +1,119 @@
+{
+ "seed": 28,
+ "root": 47,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "r1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_lesen_buch/01.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Eyes",
+   "title": [
+    {
+     "t": "Does"
+    },
+    {
+     "t": "dim light",
+     "hl": true
+    },
+    {
+     "t": "ruin your eyes?"
+    }
+   ],
+   "credit": "Nenad Stojkovic, CC BY 4.0",
+   "text": "Is it true that reading in dim light ruins your eyes? Many of us heard that as kids, with a torch under the blanket.",
+   "audio": "/home/claude/en/out_r1/r1.wav"
+  },
+  {
+   "id": "r2",
+   "vis": "verdict",
+   "verdict": "no",
+   "note": "Tiring, but no lasting damage to the eyes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/er100_auge/02.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Vreeman & Carroll, BMJ 2007",
+   "credit": "Kamil Saitov, CC BY 4.0",
+   "text": "Our verdict: that's false. Reading in poor light is tiring. But as far as we know today, it does not damage your eyes permanently.",
+   "audio": "/home/claude/en/out_r2/r2.wav"
+  },
+  {
+   "id": "r3",
+   "vis": "body",
+   "organ": "eyes",
+   "big": "Temporary",
+   "lab": "Tired, dry eyes, headaches",
+   "note": "Blinking less often dries out the eyes",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_lesen_buch/07.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Vreeman & Carroll, BMJ 2007; dpa 2026",
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "Your eyes may feel tired or dry, because you blink less when you concentrate. Some people get a headache. After a break, it's gone.",
+   "audio": "/home/claude/en/out_r3/r3.wav"
+  },
+  {
+   "id": "r4",
+   "vis": "check",
+   "big": "Unclear",
+   "lab": "Children: does close-up work cause short-sightedness?",
+   "note": "No clear proof",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/augstein_spaltlampe/07.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Correctiv 2024; Apotheken Umschau",
+   "credit": "U.S. Navy, Public Domain",
+   "text": "What about children? Whether lots of close-up reading in dim light makes them short-sighted is not settled. There is no clear proof.",
+   "audio": "/home/claude/en/out_r4/r4.wav"
+  },
+  {
+   "id": "r5",
+   "vis": "study",
+   "head": "12 schools · Guangzhou · 3 years",
+   "groups": [
+    {
+     "lab": "Newly short-sighted",
+     "bars": [
+      [
+       "Usual school day",
+       39.5,
+       50,
+       "#9FB3D1",
+       "39.5 %"
+      ],
+      [
+       "+40 min outdoors per school day",
+       30.4,
+       50,
+       "#F4D03F",
+       "30.4 %"
+      ]
+     ]
+    }
+   ],
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_lesen_schulhof/01.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "He et al., JAMA 2015",
+   "credit": "Jack Corn (NARA), Public Domain",
+   "text": "Daylight, on the other hand, is well supported. In a trial in China, children with forty extra minutes outdoors each school day became short-sighted less often. Around thirty instead of nearly forty percent.",
+   "audio": "/home/claude/en/out_r5/r5.wav"
+  },
+  {
+   "id": "r6",
+   "vis": "cta",
+   "items": [
+    "Good light",
+    "Breaks while reading",
+    "Children outdoors every day"
+   ],
+   "sub": "DOG: about 2 hours outdoors a day",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_lesen_buch/10.jpg",
+   "pan": 1,
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "So keep reading, ideally in good light and with breaks. And kids should get outside every day. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_r6/r6.wav"
+  }
+ ]
+}
