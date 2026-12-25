@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Lazer ve Yapay Zekâ (4): Kurallar, sorumluluk, veri koruma – lazer tıbbında yapay zekâ için neler geçerli",
+  "seo_title": "Lazerde yapay zekâ: AI Act, MDR, GDPR | Medizin Aktuell",
+  "seo_desc": "Yapay Zekâ Tüzüğü’nün 2028 takvimi, MDR, Almanya’da lazerde hekim şartı, yazılımda ürün sorumluluğu, cilt fotoğrafları için GDPR: hastalar ne sormalı?",
+  "focus": "lazerde yapay zekâ kuralları",
+  "slug": "lazerde-yapay-zeka-ai-act-mdr-gdpr",
+  "excerpt": "Yapay Zekâ Tüzüğü’nün 2028’den itibaren geçerli yeni takvimi, Tıbbi Cihaz Tüzüğü, Almanya’da lazerler için hekim şartı, yazılımda ürün sorumluluğu ve cilt fotoğrafları için GDPR: lazer tıbbında yapay zekâ için neler geçerli ve hastalar neler sormalı. „Lazer ve Yapay Zekâ“ dizisinin 4. bölümü (durum: Aralık 2026).",
+  "sha": "d73c42364bf14b2ac366cabc1ea562ae8c1d832115ccd16009c3df44edd50a22",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser4/tr.html",
+  "bytes": 22424
+ },
+ "es": {
+  "title": "Láser e IA (4): Normas, responsabilidad, protección de datos – qué se aplica a la IA en la medicina láser",
+  "seo_title": "IA y láser: Reglamento de IA, MDR, RGPD | Medizin Aktuell",
+  "seo_desc": "Reglamento de IA desde 2028, MDR, reserva a los médicos en Alemania, responsabilidad por software y RGPD para fotos de piel: qué rige para la IA en láser.",
+  "focus": "IA medicina láser normas",
+  "slug": "ia-laser-reglamento-ia-mdr-rgpd",
+  "excerpt": "El nuevo calendario del Reglamento de IA a partir de 2028, el Reglamento sobre los productos sanitarios, la reserva a los médicos para el láser en Alemania, la responsabilidad por productos para el software y el RGPD para las fotos de piel: qué se aplica a la IA en la medicina láser y qué deberían preguntar los pacientes. Parte 4 de la serie «Láser e IA» (estado: diciembre de 2026).",
+  "sha": "110bc5b8476594e67fcfd75e87c27fa011f3c6780665a97a7e33d3d89501b4f1",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser4/es.html",
+  "bytes": 23016
+ },
+ "fr": {
+  "title": "Laser et IA (4) : Règles, responsabilité, protection des données – ce qui s’applique à l’IA en médecine laser",
+  "seo_title": "IA et médecine laser : AI Act, MDR, RGPD | Medizin Aktuell",
+  "seo_desc": "AI Act reporté à 2028, règlement sur les dispositifs médicaux, actes réservés aux médecins, responsabilité, RGPD : quelles règles pour l’IA au laser.",
+  "focus": "IA médecine laser AI Act",
+  "slug": "ia-medecine-laser-ai-act-mdr-rgpd",
+  "excerpt": "Le nouveau calendrier de l’AI Act à partir de 2028, le règlement sur les dispositifs médicaux, les actes au laser réservés aux médecins en Allemagne, la responsabilité du fait des logiciels et le RGPD pour les photos de peau : ce qui s’applique à l’IA en médecine laser et ce que les patients devraient demander. Partie 4 de la série « Laser et IA » (état : décembre 2026).",
+  "sha": "9eaebd0d3801cc73430b8b1c482f2160d945e31b956cd67a6d132822db3d7e91",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser4/fr.html",
+  "bytes": 24510
+ },
+ "it": {
+  "title": "Laser e IA (4): Regole, responsabilità, protezione dei dati – cosa vale per l’IA nella medicina laser",
+  "seo_title": "IA nella medicina laser: quali regole | Medizin Aktuell",
+  "seo_desc": "AI Act dal 2028, regolamento sui dispositivi medici, riserva ai medici in Germania, responsabilità per il software e GDPR per le foto: cosa vale per l’IA.",
+  "focus": "IA medicina laser regole",
+  "slug": "ia-laser-ai-act-mdr-gdpr",
+  "excerpt": "Il nuovo calendario dell’AI Act dal 2028, il regolamento sui dispositivi medici, la riserva ai medici tedesca per i laser, la responsabilità da prodotto per il software e il GDPR per le foto della pelle: cosa vale per l’IA nella medicina laser e cosa possono chiedere i pazienti. Parte 4 della serie «Laser e IA» (stato dicembre 2026).",
+  "sha": "5c065dbb4d1abd63adcad74d16be5ea86ac0968c3cf9aa95744042ace27b73ab",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser4/it.html",
+  "bytes": 22558
+ },
+ "fi": {
+  "title": "Laser ja tekoäly (4): Säännöt, vastuu, tietosuoja – mikä koskee tekoälyä laserlääketieteessä",
+  "seo_title": "Tekoäly ja laser: tekoälyasetus, MDR, GDPR | Medizin Aktuell",
+  "seo_desc": "Tekoälyasetuksen uusi aikataulu vuodesta 2028, lääkinnällisten laitteiden asetus, NiSV, tuotevastuu ja GDPR: mikä koskee tekoälyä laserlääketieteessä.",
+  "focus": "tekoälyasetus laser",
+  "slug": "tekoaly-laser-tekoalyasetus-mdr-gdpr",
+  "excerpt": "Tekoälyasetuksen uusi aikataulu vuodesta 2028, lääkinnällisten laitteiden asetus, Saksan lääkärivaatimus lasereille, ohjelmistojen tuotevastuu ja tietosuoja-asetus ihokuville: mikä koskee tekoälyä laserlääketieteessä ja mitä potilaiden kannattaa kysyä. Sarjan ”Laser ja tekoäly” osa 4 (tilanne joulukuu 2026).",
+  "sha": "767ef3ff605c3032fd2a73f4101d6cde79f097200f7c81d4c807499a1a52c675",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser4/fi.html",
+  "bytes": 22271
+ },
+ "da": {
+  "title": "Laser og AI (4): Regler, ansvar, databeskyttelse – hvad gælder for AI i lasermedicin",
+  "seo_title": "AI i lasermedicin: AI Act, MDR, GDPR | Medizin Aktuell",
+  "seo_desc": "AI-forordningens tidsplan fra 2028, MDR, Tysklands lægeforbehold, produktansvar for software og GDPR for hudfotos: hvad gælder, og hvad bør du spørge om?",
+  "focus": "AI-forordningen lasermedicin",
+  "slug": "ai-laser-ai-forordning-mdr-gdpr",
+  "excerpt": "AI-forordningens nye tidsplan fra 2028, forordningen om medicinsk udstyr, Tysklands lægeforbehold for lasere, produktansvar for software og GDPR for hudfotos: hvad gælder for AI i lasermedicin, og hvad bør patienter spørge om. Del 4 af serien »Laser og AI« (status december 2026).",
+  "sha": "a6bff78021f9ff2de9d284f02381293d2f689a53ef13e44de3009688d5c320e9",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser4/da.html",
+  "bytes": 20964
+ },
+ "nb": {
+  "title": "Laser og KI (4): Regler, ansvar, personvern – hva som gjelder for KI i lasermedisin",
+  "seo_title": "KI i lasermedisin: AI Act, MDR, GDPR | Medizin Aktuell",
+  "seo_desc": "KI-forordningens tidsplan fra 2028, MDR, Tysklands legeforbehold for laser, produktansvar for programvare, GDPR for hudbilder: hva pasienter bør spørre om.",
+  "focus": "KI lasermedisin regler",
+  "slug": "ki-laser-ai-act-mdr-gdpr",
+  "excerpt": "KI-forordningens nye tidsplan fra 2028, forordningen om medisinsk utstyr, Tysklands legeforbehold for laser, produktansvar for programvare og GDPR for hudbilder: hva som gjelder for KI i lasermedisin, og hva pasienter bør spørre om. Del 4 av serien «Laser og KI» (status desember 2026).",
+  "sha": "13a2653dd7c01f9ab3b6c648644a5cc9df28b882857f0f11bbec7f6d391265d2",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser4/nb.html",
+  "bytes": 20684
+ },
+ "sv": {
+  "title": "Laser och AI (4): Regler, ansvar, dataskydd – vad som gäller för AI i lasermedicinen",
+  "seo_title": "AI i lasermedicin: vilka regler gäller? | Medizin Aktuell",
+  "seo_desc": "AI-förordningens tidsplan från 2028, MDR, Tysklands läkarförbehåll, produktansvar för programvara och GDPR för hudfoton: vad gäller för AI i lasermedicin?",
+  "focus": "AI lasermedicin regler",
+  "slug": "ai-lasermedicin-regler-mdr-gdpr",
+  "excerpt": "AI-förordningens nya tidsplan från 2028, förordningen om medicintekniska produkter, Tysklands läkarförbehåll för laser, produktansvar för programvara och GDPR för hudfoton: vad gäller för AI i lasermedicinen och vad bör patienter fråga? Del 4 av serien ”Laser och AI” (läget december 2026).",
+  "sha": "f17d4f30bb33591d480ec5ff65edc109f3314d86e5fa08c3cf8ce33d30f64fe0",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser4/sv.html",
+  "bytes": 21243
+ }
+}
