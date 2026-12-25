@@ -1,0 +1,149 @@
+s1	"Radiation" – the word makes many people think straight away of X-rays, nuclear power and cancer. And because a laser also "emits radiation", the worry is obvious: can laser treatment cause cancer? The short answer is that laser light is a completely different kind of radiation from X-rays. That does not make it harmless, though. The real risks lie elsewhere – and one of them really does have to do with cancer, just not in the way people think. Part 2 of our series "Laser myths checked".
+s2	At a glance
+s3	X-rays and gamma rays are ionising: they carry enough energy to alter atoms and molecules. Laser light belongs to non-ionising optical radiation.
+s4	"Non-ionising" does not automatically mean harmless: UV radiation is also non-ionising and is nevertheless classified as carcinogenic.
+s5	The real risks of lasers are mainly eye damage, burns, scars and pigment changes.
+s6	The most important cancer issue: if an unrecognised skin cancer is lasered, its diagnosis can be delayed. Pigmented skin lesions should therefore be assessed by a doctor first.
+s7	What many people believe
+s8	The idea is understandable. Lasers, X-rays, mobile networks, the sun – in everyday language all of this is "radiation". Because X-rays are known to be able to damage genetic material, many people transfer that concern to every kind of beam. Some conclude that laser treatments are inherently dangerous. Others conclude the opposite: if it is not "real" radiation, nothing can go wrong. Both views fall short.
+s9	Ionising or not: the crucial difference
+s10	Germany's Federal Office for Radiation Protection (BfS) distinguishes two large groups. Radiation whose energy is sufficient to ionise atoms and molecules – that is, to knock out electrons – is called ionising radiation. It includes X-rays and gamma rays. If the energy is not sufficient for this, it is called non-ionising radiation. Examples are radio waves, microwaves and light.
+s11	Laser light is optical radiation. This range extends from around 100 nanometres in the ultraviolet to one millimetre in the far infrared. Most lasers in dermatology work with visible light or in the near infrared, for example at 755, 810 or 1064 nanometres. That is why, in Germany, their use on people for cosmetic purposes is not governed by the radiation protection rules for X-rays but by a separate ordinance: the Ordinance on Protection against the Harmful Effects of Non-ionising Radiation, known as the NiSV.
+s12	Why "non-ionising" does not mean "harmless"
+s13	A counter-example shows that this classification alone is not enough: ultraviolet radiation is also non-ionising. Even so, in 2009 the International Agency for Research on Cancer (IARC) placed UV radiation and sunbeds in its highest group, "carcinogenic to humans". UV light can damage genetic material photochemically. So what matters is not only whether radiation ionises, but also which wavelength, energy and exposure time are involved.
+s14	With the typical skin and hair lasers in the visible and infrared range, on the other hand, heat is the main factor. Their effect is based on exactly that – and so are their risks.
+s15	The following overview places the main types of radiation in context:
+s16	Radiation
+s17	Examples
+s18	Ionising?
+s19	What is known about cancer
+s20	X-rays and gamma rays
+s21	X-ray images, CT, radiotherapy
+s22	yes
+s23	can damage DNA directly; hence strict radiation protection
+s24	UV radiation
+s25	sun, sunbeds
+s26	no
+s27	classified by the IARC as carcinogenic (Group 1, 2009)
+s28	Visible light and near infrared
+s29	hair removal and vascular lasers (e.g. 755, 810, 1064 nm), IPL
+s30	no
+s31	acts through heat; no evidence that it causes cancer
+s32	Far infrared
+s33	CO2 laser (10,600 nm) for resurfacing skin
+s34	no
+s35	acts through heat and vaporisation; no evidence that it causes cancer, but laser smoke (see below)
+s36	The real risks: eyes, skin, pigment
+s37	Eyes:
+s38	light between 400 and 1400 nanometres is focused by the lens of the eye onto the retina. According to the Austrian accident insurance institution AUVA, retinal damage from lasers cannot be repaired. A review in the Journal of Clinical and Aesthetic Dermatology analysed 21 case reports of eye injuries during cosmetic laser treatments of the face. The most frequent cause was hair removal around the eyes. In 13 of the 21 cases, eye protection was missing or was removed during treatment. The authors stress that closed eyelids do not protect reliably.
+s39	Skin:
+s40	too much energy, an unsuitable device or a lack of cooling can cause burns, blisters and scars. Light or dark pigment patches are also possible and may be permanent.
+s41	Smoke:
+s42	when tissue is vaporised, laser smoke is produced. It can contain harmful substances. This mainly affects staff, which is why extraction and respiratory protection are part of occupational safety.
+s43	The real cancer point: assess pigmented spots first
+s44	There is one link between lasers and cancer that genuinely matters: a laser can conceal a malignant skin tumour. If a dark spot is treated without first establishing what it is, the pigment on the surface may disappear. The cells deeper down, however, may remain. Later the lesion is harder to assess, even under the microscope.
+s45	A case series in the Journal of Dermatology described eleven people in whom melanoma was found in skin areas that had previously been lasered. In nine of them, no tissue sample had been taken before treatment. Four patients went on to develop metastases in other organs. A letter in the Medical Journal of Australia notes that lasers have not been shown to cause melanoma. The risk of a delayed diagnosis remains real, however.
+s46	The German guideline on laser therapy of the skin (AWMF 013-095) draws clear conclusions from this. Before pigmented lesions are treated, a dermatologist should confirm that they are benign. Lasering pigmented moles is generally not recommended, with exceptions only in justified cases after malignancy has been ruled out. The NiSV stipulates that in Germany only doctors with the relevant further or continuing training may treat pigmented skin lesions.
+s47	What this means for you
+s48	Laser light is not X-ray radiation. For typical skin and hair lasers there is no evidence that they cause cancer.
+s49	Still, take the real risks seriously: insist on eye protection that matches the wavelength being used.
+s50	Have every dark spot that is to be treated examined by a doctor first, ideally with a dermatoscope.
+s51	At later skin cancer checks, mention which areas were lasered in the past.
+s52	You can read more about wavelengths and laser classes on the page
+s53	How lasers work
+s54	and about the legal requirements under
+s55	Laser safety: who may treat?
+s56	That lasers are also used deliberately to treat the eye is shown on the page
+s57	Laser eye surgery
+s58	Before an appointment, the
+s59	Treatment companion
+s60	can help.
+s61	Laser smoke: what measurements show
+s62	Part of the cancer worry concerns not the light but the smoke. During laser hair removal, hairs burn, there is a smell of burning and a plume of smoke is often visible. A team led by dermatologist Gary Chuang analysed this plume (JAMA Dermatology, 2016). In the laboratory, hairs from two adult volunteers were lasered in sealed chambers and 30 seconds of plume were captured. Chemical analysis identified 377 compounds, including 13 known or suspected carcinogens such as benzene and more than 20 known environmental toxins.
+s63	In a clinic, the researchers also measured ultrafine particles – particles smaller than one micrometre that can reach deep into the lungs. During a treatment their concentration was about eight times higher than in the room air beforehand, even though a smoke evacuator was running a few centimetres from the treatment site. When the evacuator was switched off for 30 seconds, the level rose 26-fold. A follow-up study from the same group (Environmental Health, 2017) likewise measured high particle levels in the treatment room across twelve procedures.
+s64	An important point for context: these measurements show which substances are present in the plume. They do not show that anyone developed cancer as a result. Those mainly affected are staff, who spend many hours a day in the treatment room. The experts therefore recommend smoke extraction, good ventilation and respiratory protection. How the much shorter exposure of patients affects them has not been studied. A properly working smoke evacuator is still a sensible quality feature you can ask about.
+s65	Tattoo removal: when the laser breaks down pigments
+s66	One area where experts are seriously investigating the cancer question is tattoo removal. Here the laser does not target hair or blood vessels but the colour pigments in the skin. Ultra-short, very high-energy pulses shatter them into smaller fragments, which the body then partly clears away. Many colourful tattoo inks, however, contain industrial pigments that were never developed for use in people.
+s67	Laboratory experiments show that new substances can form in the process. As early as 2004, two widely used red azo pigments broke down under laser light into fragments, some of which are considered toxic or carcinogenic. In 2018, a team at Germany’s Federal Institute for Risk Assessment (BfR) irradiated an orange azo pigment in the laboratory and in tattooed pig skin. Among other things, this produced 3,3′-dichlorobenzidine, a carcinogen that caused DNA strand breaks in human skin cells. A review found similar breakdown products when azo pigments were exposed to sunlight or laser light.
+s68	Whether people actually develop cancer more often after tattoo removal has not been studied; population data are lacking. The findings are therefore a warning sign for research and a reason to have tattoos removed only by doctors with suitable equipment, as Germany’s NiSV regulation requires. They are not evidence of a specific cancer risk. Read more about tattoo removal in
+s69	part 5 of our series
+s70	Lasers against precancerous skin lesions
+s71	Lasers are even used to prevent skin cancer. The German S3 guideline on actinic keratosis and cutaneous squamous cell carcinoma (2023 update) lists ablative lasers such as the CO2 or erbium:YAG laser as one option for treating actinic keratoses. These are precancerous lesions caused by years of sun exposure. They may also be used for sun damage to the lips (actinic cheilitis). According to the guideline, the evidence is not sufficient for non-ablative lasers. Unclear, progressing or treatment-resistant lesions, and any suspicion of squamous cell carcinoma, are first checked with a biopsy. The page
+s72	Actinic keratosis or basal cell carcinoma?
+s73	explains how the two differ.
+s74	Claim and reality
+s75	Claim
+s76	What is true
+s77	"Lasers are radiation like X-rays."
+s78	No. Laser light is optical, non-ionising radiation and does not knock electrons out of atoms.
+s79	"Non-ionising means harmless."
+s80	No. UV light is also non-ionising and carcinogenic; lasers can seriously damage the eyes and skin.
+s81	"A lasered mole turns into cancer."
+s82	Not proven. The problem is a different one: an undetected skin cancer can be masked and diagnosed too late.
+s83	"Tattoo removal releases toxins."
+s84	Partly true. Laboratory studies find carcinogenic breakdown products of some pigments; the effects in people are unknown.
+s85	"Laser smoke is just a smell."
+s86	No. It contains harmful substances and ultrafine particles; staff are mainly affected.
+s87	When to see a doctor
+s88	A spot that was lasered before becomes darker again, grows or changes shape or colour.
+s89	A mole or spot itches, bleeds or weeps for no obvious reason.
+s90	After laser treatment on the face you see spots, shadows or blurred vision – have your eyes checked promptly.
+s91	Blisters, open areas or increasing, painful redness develop after treatment.
+s92	If you suddenly lose vision, go to an eye hospital immediately or call 112 (EU emergency number). Outside surgery hours in Germany, the on-call medical service is available on 116 117.
+s93	Limits of the evidence
+s94	Whether laser treatments change cancer risk over decades could only be answered by large long-term studies comparing treated and untreated people. We are not aware of such studies for typical skin and hair lasers. The melanoma case series shows individual delayed diagnoses, but not how often this happens. The smoke measurements come from laboratory experiments and a small number of treatments. That there is no evidence that skin and hair lasers cause cancer is therefore a statement about today’s data, not a final acquittal. How melanoma differs from other skin cancers is explained in our article
+s95	Basal cell carcinoma or melanoma?
+s96	Frequently asked questions
+s97	Is laser smoke dangerous?
+s98	It can contain harmful substances and ultrafine particles. This mainly affects staff who work with it every day. Smoke extraction, ventilation and respiratory protection reduce exposure. Patients are exposed for much shorter periods, and long-term data on this are lacking.
+s99	Is laser radiation radioactive?
+s100	No. Laser light is optical, non-ionising radiation. It does not make anything radioactive and leaves no radiation behind in the body.
+s101	Can laser hair removal cause skin cancer?
+s102	There is no evidence for this. Hair removal lasers work in the visible or infrared range and act through heat. Long-term data are limited, however, so the rule is: only with a suitable indication and proper expertise.
+s103	Why can't a mole simply be lasered away?
+s104	Because the laser can make a malignant tumour invisible on the surface without reliably removing it. That can delay the diagnosis. A doctor therefore checks beforehand whether the lesion is benign.
+s105	Is it enough to close your eyes during treatment?
+s106	No. The eyelids are thin and do not provide reliable protection. You need goggles or an eye shield that matches the wavelength.
+s107	Is laser tattoo removal carcinogenic?
+s108	That is not proven. However, laboratory studies show that some colourful pigments can break down into substances considered carcinogenic when lasered. How this affects people has not been studied. Removal therefore belongs in the hands of doctors.
+s109	Are lasers also used against skin cancer?
+s110	To a limited extent, yes. According to the German S3 guideline, ablative lasers such as CO2 or erbium:YAG lasers may be offered to treat actinic keratoses, which are precancerous skin lesions. If skin cancer is suspected, however, a biopsy comes first.
+s111	How reliable is the study?
+s112	Low reliability
+s113	Studied in
+s114	Humans (11 patients with melanoma in previously lasered skin areas, diagnosed between 2007 and 2014)
+s115	Study type
+s116	Retrospective case series without a comparison group
+s117	Duration
+s118	Time between laser treatment and melanoma diagnosis ranged from less than 1 to 10 years
+s119	The rating refers to the case series in the Journal of Dermatology (2017). It shows that laser treatment can delay the diagnosis of melanoma, but not how often this happens. It does not show that lasers cause melanoma.
+s120	Series "Laser myths checked":
+s121	Back to Part 1: "Laser hair removal is forever"
+s122	· Part 2: "Lasers cause cancer" (this article) ·
+s123	Continue to Part 3: "Never have laser treatment in summer"
+s124	More laser series:
+s125	History of the laser
+s126	Lasers &amp; AI
+s127	Read more:
+s128	Laser medicine overview
+s129	How lasers work
+s130	Laser eye surgery
+s131	Vascular laser
+s132	General information, not a substitute for medical advice. Last updated: December 2026.
+s133	Sources
+s134	MDedge: Consider plumes from laser hair removal a biohazard – on Chuang GS et al., JAMA Dermatol 152(12), 1320–1326 (2016)
+s135	Eshleman EJ et al.: Occupational exposures and determinants of ultrafine particle concentrations during laser hair removal procedures. Environ Health 16, 30 (2017)
+s136	Federal Office for Radiation Protection (BfS): Strahlung und Strahlenschutz (brochure, July 2018; in German)
+s137	AUVA: Leaflet M 080 – Grundlagen der Lasersicherheit (new edition 2023; in German)
+s138	ecancer: UV tanning beds and UV radiation moved up to highest cancer risk category by IARC (29 July 2009; Lancet Oncology Special Report)
+s139	Huang A, Phillips A, Adar T, Hui A: Ocular Injury in Cosmetic Laser Treatments of the Face. J Clin Aesthet Dermatol 11(2), 15–18 (2018)
+s140	Melanoma diagnosed in lesions previously treated by laser therapy. Journal of Dermatology 44(1), 23–28 (2017), PMID 27345456
+s141	Bala HR, Pan Y, Nixon RL: The dangers of non-medical laser therapy for pigmented lesions. Medical Journal of Australia 206(5), 229 (2017)
+s142	AWMF guideline 013-095: S2k guideline laser therapy of the skin (as of 11 Jan 2022, valid until 10 Jan 2027; in German)
+s143	NiSV Section 5: expertise requirements and doctors-only applications (gesetze-im-internet.de; in German)
+s144	Hering H et al.: Laser Irradiation of Organic Tattoo Pigments Releases Carcinogens with 3,3′-Dichlorobenzidine Inducing DNA Strand Breaks in Human Skin Cells. J Invest Dermatol 2018 (BfR)
+s145	Vasold R et al.: Tattoo pigments are cleaved by laser light – the chemical analysis in vitro provide evidence for hazardous compounds. Photochem Photobiol 2004;80(2):185–190 (PubMed)
+s146	Hauri U, Hohl C: Photostability and breakdown products of pigments currently used in tattoo inks. Curr Probl Dermatol 2015;48:164–169 (PubMed)
+s147	Bolt HM, Hengstler JG: Tattoo toxicology, an upcoming complex scientific issue. Arch Toxicol 2020;94:2273–2274 (PMC)
+s148	German Guideline Programme in Oncology: S3 guideline actinic keratosis and cutaneous squamous cell carcinoma, version 2.0 (AWMF 032-022OL, December 2022; in German)
+s149	Deutsches Ärzteblatt: Actinic keratoses – there are no fixed treatment sequences (in German)
