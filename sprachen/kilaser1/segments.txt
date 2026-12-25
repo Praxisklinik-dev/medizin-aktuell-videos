@@ -1,0 +1,100 @@
+s1	Eighteen dermatologists versus four AI chatbots: in a study published in December 2025, both sides were asked to choose the right laser treatment for 25 skin findings. On the basic question of “laser or no laser”, humans and machines were surprisingly close. On the diagnosis, however, the programs were wrong far more often – and they could not name specific laser settings at all. The result shows fairly precisely where artificial intelligence (AI) stands in laser medicine today: promising, but still a long way from autopilot.
+s2	In short:
+s3	In laser medicine, artificial intelligence can analyse images, estimate skin types and distribute light pulses more evenly. Little has been proven so far: in a comparative study, general-purpose chatbots made far more wrong diagnoses than dermatologists and could not name laser settings. Robotic lasers are prototypes. Diagnosis, settings and responsibility remain medical tasks.
+s4	At a glance
+s5	AI can analyse images, estimate skin types, recognise treatment areas and distribute light pulses evenly. Much of this is still research.
+s6	In a comparative study, general-purpose AI chatbots made only 57 per cent of diagnoses correctly, dermatologists 75.6 per cent. The programs could not specify laser settings.
+s7	In small studies, robotic prototypes distributed laser pulses more evenly than humans but worked more slowly.
+s8	AI models often perform worse on dark skin because their training data mostly show light skin.
+s9	Diagnosis, indication and responsibility remain medical tasks. In Germany, the NiSV ordinance defines who may perform which laser treatment.
+s10	This episode opens our four-part series “Lasers &amp; AI”. It gives an overview: where can AI usefully support laser treatment, what has already been tested, and where are the limits? The following parts look more closely at skin diagnostics, eye and stone lasers, and law and data protection. How lasers work in principle is explained on our page
+s11	How do medical lasers work?
+s12	What “AI” actually means for lasers
+s13	Here, AI almost always means machine learning. A computer program is trained on many examples, such as thousands of skin photos with their diagnoses. It then recognises patterns in new images. The program does not “understand” skin. It calculates probabilities based on what it has seen.
+s14	One distinction matters: many laser devices have used sensors and fixed control technology for years, for example skin cooling, temperature measurement or scanners that place spots of light in a grid. That is automation, but not learning AI. Marketing copy likes to blur this difference.
+s15	Four areas of use at a glance
+s16	1. Recognising skin and findings
+s17	Before a laser is used, it must be clear what is being treated and how sensitive the skin is. This is where image-analysis programs come in: they are meant to distinguish pigmented spots, blood vessels or scars and to estimate the Fitzpatrick skin type. Skin type is central to laser medicine because the skin pigment melanin absorbs a lot of laser light. In dark skin, the risk of burns and pigment changes is therefore higher.
+s18	This is exactly where a weakness shows: a large research dataset of around 16,500 clinical images labelled by skin type was published in 2021 precisely because darker skin types hardly appear in the usual image collections. A Stanford study showed in 2022 that established skin-cancer models performed considerably worse on a diverse image set, especially on dark skin. More on this in part 2 of the series.
+s19	2. Treatment suggestions and settings
+s20	The idea sounds tempting: the AI looks at a photo and suggests wavelength, energy and pulse duration. The study by Junge and colleagues (2025/2026) tested general-purpose chatbots on 25 image-based cases. In choosing the type of laser, the programs did not differ significantly overall from 18 dermatologists. But the chatbots’ diagnoses were correct in only 57 per cent of cases, the specialists’ in 75.6 per cent. For rare findings, the programs’ hit rate fell to almost zero. The systems were unable to specify treatment parameters such as wavelength, fluence or pulse duration. The authors explicitly advise against using such tools for diagnostic or laser decisions without medical supervision.
+s21	Specialised systems that adjust themselves during treatment are described in review articles as a future prospect. Robust clinical studies are still lacking. A review from 2024 itself calls real-time adaptation “still a challenge”.
+s22	3. Analysing images before and after treatment
+s23	Whether a port-wine stain becomes lighter or a scar flatter is still mostly judged by eye and from photographs. Standardised photography, image software and methods such as high-frequency ultrasound or optical coherence tomography are meant to make this more objective. AI programs that automatically outline lesions on photos exist in research. A 2024 review on port-wine stains notes, however, that such segmentation networks are not yet widely used to assess treatment success. For patients, this means that comparison photos remain important; an “AI score” is not proof of success.
+s24	4. Robotics and automated scanners
+s25	Guiding a laser evenly by hand over a large area is difficult. Some spots receive too much energy, others too little. Robotic arms with cameras are meant to help:
+s26	In a Korean study, a robot with a laser distance sensor and camera treated one thigh of each of six men for hair removal, while a doctor treated the other. The robot achieved hair reduction of 49 per cent, the doctors 29.5 per cent. But it needed just over 18 minutes instead of just over three, and the doctors had delivered far fewer pulses.
+s27	A prototype from China and Hong Kong with a 3D camera and temperature sensor treated one half of the face of each of 17 volunteers with a Q-switched Nd:YAG laser. It covered more area (60 versus 44 per cent) but was slower. After one month, skin measurements showed no difference. The work was published as a preprint and was partly funded by a company involved.
+s28	A research system at Duke University coupled a 3D camera with a CO2 laser scalpel. On plastic models, the mean targeting error was below one millimetre.
+s29	These are feasibility studies with few participants. The 2025/2026 study mentioned above concludes that a lack of safety data has so far prevented robot-assisted laser treatment from being used in practice.
+s30	Can software determine skin type for laser treatment?
+s31	The Fitzpatrick skin type originally describes how skin reacts to the sun: whether it burns quickly or tends to tan. Skin colour in a photo is only part of this. A study from the Technical University of Munich (npj Digital Medicine, 2025) illustrates the point. A program calculated a skin colour value from 3D whole-body images of 214 patients. On a pure skin-tone scale (the Monk scale), its classification matched the assessment of trained raters in around 89 per cent (face) and 92 per cent (forearm) of cases. For the Fitzpatrick skin type, by contrast, agreement was only around 20 per cent for the face and below one per cent for the arm. The authors consider the method not clinically useful for Fitzpatrick types, partly because features such as tanning behaviour and eye and hair colour are missing from the colour value. It was also tested only on data from one clinic.
+s32	A 2022 study led by Matthew Groh at MIT came to a similar conclusion: on 460 images, such a colour-angle approach agreed considerably less well with three board-certified dermatologists than they did with each other. How AI programs for skin cancer detection perform on dark skin is described in our article
+s33	AI in skin cancer detection
+s34	For laser treatment, this means that skin type is determined in the consultation and examination, supplemented by a test treatment on a small area if in doubt. A fresh tan, self-tanner and pigmented spots can change the assessment. Our article
+s35	Laser myths checked (3): laser treatment in summer
+s36	explains why.
+s37	The limits: data, responsibility, expectations
+s38	Data gaps:
+s39	models only learn what is in their training data. Rare findings and dark skin types are often under-represented.
+s40	Black box:
+s41	many models cannot explain why they reach a result. That makes informed consent harder.
+s42	Missing context:
+s43	a photo does not show previous illnesses, medication, a fresh tan or a tendency to scar. All of this helps determine the right treatment.
+s44	Law:
+s45	in Germany, the Ordinance on Protection against Non-Ionising Radiation (NiSV) reserves, among other things, ablative laser treatments, the treatment of vascular and pigmented lesions and tattoo removal for licensed physicians with appropriate training. No software changes that. Details on our page
+s46	Laser safety: who may treat?
+s47	What this means for you
+s48	In future, AI may help make laser treatments more even, better documented and safer. Today it is mainly a research topic with individual tools in practice. If a provider advertises an “AI-controlled laser”, you are entitled to ask: what exactly does the software do? Is it approved as a medical device? And who checks the result? Our
+s49	treatment companion
+s50	offers guidance for the consultation before treatment.
+s51	If you would like to understand how a physics experiment from 1960 became a medical tool, you will find the background in our series
+s52	“History of the laser”
+s53	Frequently asked questions
+s54	Are there already lasers that treat on their own using AI?
+s55	In research, there are robotic prototypes that distribute laser pulses automatically. According to current literature, robust safety data for widespread use are lacking. In practice, treatment is controlled by people, who are responsible for it.
+s56	Can an app determine my skin type for laser treatment?
+s57	Apps can estimate skin type, but their accuracy is uncertain, particularly for dark skin. Skin type should be determined in a medical consultation, often supplemented by a test treatment on a small area.
+s58	Is an “AI laser” automatically better?
+s59	No. What matters are the correct diagnosis, the right wavelength, the experience of the person treating and good aftercare. Whether software contributes to this has to be demonstrated for each product.
+s60	Can I ask an AI chatbot for laser advice?
+s61	General information can be helpful. General-purpose chatbots are not suitable for diagnoses and treatment decisions; one study found considerably more misdiagnoses with them than with dermatologists.
+s62	Who is responsible if AI software makes a mistake during laser treatment?
+s63	Responsibility for the treatment remains with the doctor who performs or orders it. If the software itself is defective, the manufacturer may also be liable. Part 4 of our series explains the details.
+s64	How reliable is the study?
+s65	Low reliability
+s66	Studied in
+s67	25 image-based cases from open-access sources, assessed by 18 dermatologists (6 residents, 6 board-certified dermatologists and 6 laser specialists) and 4 AI chatbots (ChatGPT-4o, Claude Sonnet 4, Gemini 2.5 Flash, Grok-3); no patients
+s68	Study type
+s69	Comparative study using an online questionnaire, one university hospital (Inselspital Bern), convenience sample
+s70	Duration
+s71	Survey from February to June 2025
+s72	Funding
+s73	No external funding; the authors declare no conflicts of interest
+s74	This rating refers to the study by Junge et al. Photos are no substitute for an examination, and the results apply only to the program versions tested. The study says nothing about treatment outcomes in real patients.
+s75	Read more:
+s76	Laser medicine overview
+s77	How lasers work
+s78	Laser safety: who may treat?
+s79	Vascular lasers
+s80	Laser scar treatment
+s81	Treatment companion
+s82	Series “Lasers &amp; AI”:
+s83	Part 1 (this article) ·
+s84	Part 2: Reading images – AI-assisted diagnosis before laser treatment
+s85	Part 3: AI in laser eye surgery and stone lasers
+s86	Part 4: Rules, liability, data protection
+s87	General information, not a substitute for medical advice. This article does not advertise any particular device, treatment or provider. Last updated: December 2026.
+s88	The key points in under a minute – our YouTube Short (in German; English transcript in the video description; AI-generated voice-over).
+s89	Sources
+s90	Junge A. et al.: Artificial Intelligence in Cosmetic Dermatology with Regard to Laser Treatments: A Comparative Analysis of AI and Dermatologists’ Decision-Making. Cosmetics 2026;13(1):5 (online December 2025)
+s91	Haykal D.: Emerging and Pioneering AI Technologies in Aesthetic Dermatology. Cosmetics 2024;11(6):206
+s92	Lim H. W. et al.: Comparison of efficacy between novel robot-assisted laser hair removal and physician-directed hair removal. Photomedicine and Laser Surgery 2015 (PubMed)
+s93	Chan S. U. et al.: A Split-face Study of Novel Robotic Prototype vs Human Operator in Skin Rejuvenation Using Q-switched Nd:YAG Laser. arXiv 2021 (preprint)
+s94	Ma G. et al.: A novel laser scalpel system for computer-assisted laser surgery. IEEE ICRA 2019
+s95	Groh M. et al.: Evaluating Deep Neural Networks Trained on Clinical Images in Dermatology with the Fitzpatrick 17k Dataset. CVPR Workshops 2021
+s96	Daneshjou R. et al.: Disparities in dermatology AI performance on a diverse, curated clinical image set. Science Advances 2022 (preprint version on arXiv)
+s97	Tian R. et al.: Non-invasive efficacy assessment of pulsed dye laser and photodynamic therapy for port-wine stain. Indian J Dermatol Venereol Leprol 2024
+s98	Ordinance on Protection against the Harmful Effects of Non-Ionising Radiation in Applications on Humans (NiSV), section 5 (German)
+s99	Sitaru S. et al.: Beyond Fitzpatrick: automated artificial intelligence-based skin tone analysis in dermatological patients. npj Digital Medicine 2025
+s100	Groh M. et al.: Towards Transparency in Dermatology Image Datasets with Skin Tone Annotations by Experts, Crowds, and an Algorithm. CSCW 2022 (arXiv)

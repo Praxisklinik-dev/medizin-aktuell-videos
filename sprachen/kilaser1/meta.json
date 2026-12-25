@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Lazer ve Yapay Zekâ (1): Yapay zekâ lazer tedavisini nasıl değiştirebilir",
+  "seo_title": "Lazerde yapay zekâ: neler yapabilir? | Medizin Aktuell",
+  "seo_desc": "Cilt tipini tanıma, ayar önerisi, robotla lazer atımı: yapay zekâ lazer tıbbında bugün ne yapabiliyor, ne hâlâ araştırma – ve ne hekim görevi kalıyor.",
+  "focus": "lazer tıbbında yapay zekâ",
+  "slug": "lazer-ve-yapay-zeka-1-lazer-tedavisi",
+  "excerpt": "Cilt tiplerini tanımak, ayar önermek, lazer atımlarını robotla dağıtmak: yapay zekâ lazer tıbbında bugün neler yapabiliyor, neler hâlâ araştırma aşamasında – ve tanı neden hekim görevi olarak kalıyor. „Lazer ve Yapay Zekâ“ dizisinin 1. bölümü.",
+  "sha": "7b874ac496729bcf98d6b1afc68e114e529b5ccbdbbd669ebf56d7d7c8a88f02",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser1/tr.html",
+  "bytes": 20314
+ },
+ "es": {
+  "title": "Láser e IA (1): Cómo la inteligencia artificial podría cambiar el tratamiento láser",
+  "seo_title": "Láser e IA: cómo la IA cambia el láser | Medizin Aktuell",
+  "seo_desc": "Tipos de piel, ajustes, pulsos láser por robot: qué puede hacer hoy la IA en la medicina láser, qué es aún investigación y qué sigue siendo tarea médica.",
+  "focus": "IA medicina láser",
+  "slug": "laser-e-ia-1-como-la-ia-cambia-el-laser",
+  "excerpt": "Reconocer tipos de piel, proponer ajustes, distribuir pulsos láser por robot: qué puede hacer hoy la inteligencia artificial en la medicina láser, qué sigue siendo investigación – y por qué el diagnóstico sigue siendo una tarea médica. Parte 1 de la serie «Láser e IA».",
+  "sha": "c1f5101cbae19b6a18f3759915f77cd4dd9a9a17c6949dc3cefb6cbcb1658018",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser1/es.html",
+  "bytes": 20676
+ },
+ "fr": {
+  "title": "Laser et IA (1) : Comment l’intelligence artificielle pourrait changer le traitement au laser",
+  "seo_title": "Laser et IA : comment l’IA change le laser | Medizin Aktuell",
+  "seo_desc": "Reconnaître les types de peau, proposer des réglages, impulsions laser robotisées : ce que l’IA peut faire en médecine laser, ce qui reste de la recherche.",
+  "focus": "IA médecine laser",
+  "slug": "laser-et-ia-1-comment-l-ia-change-le-laser",
+  "excerpt": "Reconnaître les types de peau, proposer des réglages, répartir les impulsions laser par robot : ce que l’intelligence artificielle peut faire aujourd’hui en médecine laser, ce qui reste de la recherche – et pourquoi le diagnostic reste une tâche médicale. Partie 1 de la série « Laser et IA ».",
+  "sha": "68abd84659372f5e162d1116c3c0ade13be0738ae63928015c92a82b52ca6bb1",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser1/fr.html",
+  "bytes": 21565
+ },
+ "it": {
+  "title": "Laser e IA (1): Come l’intelligenza artificiale potrebbe cambiare il trattamento laser",
+  "seo_title": "Laser e IA: come l’IA cambia il laser | Medizin Aktuell",
+  "seo_desc": "Riconoscere il fototipo, suggerire impostazioni, impulsi laser robotizzati: cosa può fare l’IA nella medicina laser, cosa è ricerca, cosa resta al medico.",
+  "focus": "IA medicina laser",
+  "slug": "laser-e-ia-1-come-l-ia-cambia-il-laser",
+  "excerpt": "Riconoscere i fototipi, suggerire le impostazioni, distribuire gli impulsi laser con un robot: cosa può fare oggi l’intelligenza artificiale nella medicina laser, cosa è ancora ricerca – e perché la diagnosi resta un compito medico. Parte 1 della serie «Laser e IA».",
+  "sha": "5a79fbdee1e734fded5b16c7d27ff310e3219602f75f70e9e10f817fd9f229ef",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser1/it.html",
+  "bytes": 20158
+ },
+ "fi": {
+  "title": "Laser ja tekoäly (1): Miten tekoäly voisi muuttaa laserhoitoa",
+  "seo_title": "Laser ja tekoäly: mitä tekoäly voi tehdä | Medizin Aktuell",
+  "seo_desc": "Ihotyypin tunnistus, asetusehdotukset, robotin laserpulssit: mitä tekoäly voi tehdä laserlääketieteessä, mikä on vielä tutkimusta – ja mikä jää lääkärille.",
+  "focus": "tekoäly laserlääketiede",
+  "slug": "laser-ja-tekoaly-1-laserhoito",
+  "excerpt": "Ihotyyppien tunnistaminen, asetusten ehdottaminen, laserpulssien jakaminen robotilla: mitä tekoäly voi tehdä laserlääketieteessä jo nyt, mikä on vielä tutkimusta – ja miksi diagnoosi jää lääkärin tehtäväksi. Sarjan ”Laser ja tekoäly” osa 1.",
+  "sha": "924b03ee3a866491b2846465b50b70fdb8b16a41b47c5066aae31d9cf4ee1867",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser1/fi.html",
+  "bytes": 19510
+ },
+ "da": {
+  "title": "Laser og AI (1): Hvordan kunstig intelligens kunne ændre laserbehandling",
+  "seo_title": "Laser og AI: Hvad AI kan i lasermedicin | Medizin Aktuell",
+  "seo_desc": "Hudtyper, indstillinger, robotstyrede laserimpulser: hvad AI kan i lasermedicin i dag, hvad der stadig er forskning – og hvad der forbliver lægens opgave.",
+  "focus": "AI lasermedicin",
+  "slug": "laser-og-ai-1-ai-laserbehandling",
+  "excerpt": "At genkende hudtyper, foreslå indstillinger og fordele laserimpulser med robot: hvad kunstig intelligens kan i lasermedicinen i dag, hvad der stadig er forskning – og hvorfor diagnosen forbliver en lægelig opgave. Del 1 af serien »Laser og AI«.",
+  "sha": "b20ccb0885148d65ccb952f789ea5634b773d29903fcb3c146258a0fd4afacd7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser1/da.html",
+  "bytes": 18613
+ },
+ "nb": {
+  "title": "Laser og KI (1): Hvordan kunstig intelligens kan endre laserbehandling",
+  "seo_title": "Laser og KI: hva KI kan i laserbehandling | Medizin Aktuell",
+  "seo_desc": "Hudtyper, innstillinger, robotstyrte laserpulser: hva KI kan i lasermedisinen i dag, hva som fortsatt er forskning – og hva som forblir legens oppgave.",
+  "focus": "KI lasermedisin",
+  "slug": "laser-og-ki-1-ki-laserbehandling",
+  "excerpt": "Gjenkjenne hudtyper, foreslå innstillinger, fordele laserpulser med robot: hva kunstig intelligens kan gjøre i lasermedisinen i dag, hva som fortsatt er forskning – og hvorfor diagnosen forblir legens oppgave. Del 1 av serien «Laser og KI».",
+  "sha": "8daba39be792bb1e021e1812d392b1e7dd402b7e1c32b09be440b6f15f80adc3",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser1/nb.html",
+  "bytes": 18418
+ },
+ "sv": {
+  "title": "Laser och AI (1): Hur artificiell intelligens skulle kunna förändra laserbehandlingen",
+  "seo_title": "Laser och AI: så kan AI förändra lasern | Medizin Aktuell",
+  "seo_desc": "Hudtyper, inställningar, robotstyrda laserpulser: vad AI kan göra i lasermedicinen i dag, vad som ännu är forskning – och vad som förblir läkaruppgift.",
+  "focus": "AI lasermedicin",
+  "slug": "laser-och-ai-1-ai-laserbehandling",
+  "excerpt": "Känna igen hudtyper, föreslå inställningar, fördela laserpulser med robot: vad artificiell intelligens kan göra i lasermedicinen i dag, vad som ännu är forskning – och varför diagnosen förblir en läkaruppgift. Del 1 av serien ”Laser och AI”.",
+  "sha": "42ff256ac3836cfc28a27ff5fa4df1984a2a48cd01599acec457806b9b009262",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kilaser1/sv.html",
+  "bytes": 18690
+ }
+}
