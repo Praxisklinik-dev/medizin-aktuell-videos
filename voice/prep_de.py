@@ -3,6 +3,8 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Mythos-Check Akne/Hygiene (25.12.2026)
+    "Haarfollikel": "Haar-Follikel", "Talgdrüse": "Talg-Drüse", "Hautflora": "Haut-Flora", "Hautarztpraxis": "Hautarzt-Praxis", "Mitesser": "Mit-Esser",
     # Folge 7 Zukunft der Medizin (24.12.2026)
     "HER2": "Her-zwei", "Querschnittlähmung": "Querschnitt-Lähmung", "Eindhoven": "Eind-hofen", "Forschungswerkzeug": "Forschungs-Werkzeug",
     # Wochenrückblick-Lehren KW 47–51 (20.12.2026)
