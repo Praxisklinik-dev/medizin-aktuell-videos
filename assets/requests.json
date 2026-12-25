@@ -3202,5 +3202,53 @@
   "query": "kettle tea Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_schnaps_glas",
+  "query": "schnapps shot glass Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schnaps_likoer",
+  "query": "liqueur glass Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schnaps_whisky",
+  "query": "whisky glass Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schnaps_dinner",
+  "query": "christmas dinner table Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schnaps_braten",
+  "query": "roast dinner Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schnaps_spaziergang",
+  "query": "winter walk Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schnaps_bauch",
+  "query": "stomach ache Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_schnaps_raclette",
+  "query": "raclette Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
