@@ -1103,13 +1103,15 @@
     "video_id": "YVqf32Bajr8",
     "uploaded_at": "2026-12-24T16:23:20+00:00",
     "title": "Myth Check: Do You Need Sunscreen in Winter? #Shorts",
-    "publish_at": "2026-12-25T19:30:00Z"
+    "publish_at": "2026-12-25T19:30:00Z",
+    "comment_done": true
   },
   "mythos_verdauungsschnaps": {
     "video_id": "GdpjQ8Axp5Q",
     "uploaded_at": "2026-12-25T10:16:25+00:00",
     "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
-    "publish_at": "2026-12-25T19:45:00Z"
+    "publish_at": "2026-12-25T19:45:00Z",
+    "comment_done": true
   },
   "en_mythos_10000_steps": {
     "video_id": "gqLH91Uhkjg",
@@ -1127,6 +1129,7 @@
     "video_id": "g1mgmhJpKUI",
     "uploaded_at": "2026-12-25T16:44:15+00:00",
     "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
-    "publish_at": "2026-12-25T20:15:00Z"
+    "publish_at": "2026-12-25T20:15:00Z",
+    "comment_done": true
   }
 }
