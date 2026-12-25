@@ -1,0 +1,140 @@
+s1	"Laser it once and never shave again" – that, or something like it, is the promise many people associate with laser hair removal. Yet the US Food and Drug Administration (FDA) chose a remarkably cautious term for these devices: the permitted claim is "permanent hair reduction", not "permanent hair removal". Why this distinction matters, who the method works well for and when hormones change the result – that is what we look at in the first part of our series "Laser myths checked".
+s2	At a glance
+s3	Lasers and IPL can reduce the number of regrowing hairs markedly and for a long time. Complete, guaranteed lifelong removal of every hair has not been demonstrated.
+s4	The FDA defines "permanent hair reduction" as a stable reduction lasting beyond a complete hair cycle – four to twelve months, depending on the body area.
+s5	The target is the pigment melanin. Red, very fair, grey and white hair therefore responds poorly.
+s6	Hormonal causes, such as raised androgen levels, can trigger new hair growth. In that case a medical assessment is part of the picture.
+s7	What many people believe
+s8	The myth is understandable. After a few sessions, noticeably fewer hairs often grow back in the treated area, sometimes for years. That feels like "for ever". Advertising reinforces the impression with words such as "permanent". On top of that, anyone who spots the odd hair again after treatment often assumes something went wrong – even though this can be part of the normal course.
+s9	What experts mean by "permanent"
+s10	The FDA set out a clear definition early on. "Permanent hair reduction" means a long-term, stable reduction in the number of hairs regrowing after a treatment regime. That regime may include several sessions. Stable means the reduction lasts longer than one complete growth cycle of the hair, which takes four to twelve months depending on the body area. The FDA states explicitly that treatment will not result in the permanent removal of all hair.
+s11	A Cochrane review – a systematic analysis of controlled trials – reached a similarly sober conclusion. The authors found eleven randomised trials with 444 participants. Alexandrite and diode lasers showed a hair reduction of about 50 per cent up to six months after treatment. For IPL, Nd:YAG and ruby lasers the evidence was weaker at the time. Long-term data were lacking. The review dates from 2006, and devices and settings have developed since then. The core message still holds: what is well documented is a marked reduction, not complete disappearance.
+s12	Why several sessions are needed
+s13	Hairs do not all grow at the same time. Each hair passes through a cycle of growth, transition and rest. According to Germany's Federal Office for Radiation Protection (BfS), the hair root can be damaged permanently mainly during the growth phase. Because only some of the hairs are in this phase at any given time, several sessions a few weeks apart are needed. Exactly how many depends on the body area, hair density and skin type, among other things.
+s14	The physical principle behind it is called selective photothermolysis: melanin in the hair absorbs the light, converts it into heat and so damages the growth zone. There is more on this in Part 3 of our series on the
+s15	history of the laser
+s16	and on the page
+s17	How lasers work
+s18	As a guide, the American Academy of Dermatology (AAD) says that most patients need two to six treatments, usually four to six weeks apart. Many then remain hair-free for months or even years. Hair that does grow back is often finer and lighter. To keep an area smooth, maintenance treatments may be needed, according to the AAD. On the face and with hormone-driven hair growth, more sessions are often needed in practice.
+s19	Hair colour: no pigment, no target
+s20	Because melanin is the target, hair colour helps decide the outcome. The German guideline on laser therapy of the skin (AWMF 013-095) explicitly lists fair or fine hair as a reason for non-response. The BfS describes the effect on red, very fair, grey and white hair as limited. The US Endocrine Society's guideline on excess body hair in women recommends laser or IPL for brown, black and auburn hair. For white or blonde hair it suggests electrolysis, in which each hair root is treated individually with an electric current.
+s21	The skin plays a part too. Melanin sits not only in the hair but also in the outer layer of the skin. With darker or tanned skin, longer wavelengths and good cooling are therefore important to avoid burns and pigment changes. Tanning is covered in detail in Part 3 of this series.
+s22	Which device suits which skin?
+s23	The devices differ mainly in wavelength. The longer the wavelength, the deeper the light penetrates and the less it is absorbed by pigment in the top layer of skin. This makes longer wavelengths safer for darker skin, but can reduce the effect on light, fine hair. Skin types are graded on the Fitzpatrick scale from I (very fair, never tans) to VI (very dark).
+s24	Light source
+s25	Wavelength
+s26	Mainly suitable for
+s27	Ruby laser
+s28	694 nm
+s29	fair skin (types I–III) with dark hair
+s30	Alexandrite laser
+s31	755 nm
+s32	fair skin (types I–III)
+s33	Diode laser
+s34	about 800–810 nm
+s35	types I–V
+s36	Nd:YAG laser
+s37	1064 nm
+s38	all skin types (I–VI), preferred for dark skin
+s39	IPL (flash lamp, not a laser)
+s40	broad spectrum
+s41	large areas, cheaper, less effective than lasers in studies
+s42	For dark skin, the Nd:YAG laser has been studied most. In a small study of 20 women with skin types IV to VI, hair was reduced by 70 to 90 per cent twelve months after three treatments. Because the study was small and had no comparison group, its findings are limited. For more on how the light sources differ, see
+s43	Laser or IPL?
+s44	Laser, IPL or electrolysis?
+s45	Feature
+s46	Laser / IPL
+s47	Electrolysis
+s48	Principle
+s49	Light heats many hair roots at once via melanin
+s50	An electric current destroys each hair root individually via a fine probe
+s51	What is proven
+s52	marked, long-lasting hair reduction
+s53	in the US, the only method classed as “permanent hair removal” (according to Cleveland Clinic)
+s54	Hair colour
+s55	works only on pigmented hair
+s56	also works on blonde, grey and white hair
+s57	Effort
+s58	few sessions, large areas possible
+s59	many sessions, often weekly for up to a year and a half; better suited to small areas
+s60	Home devices usually work at lower energy than clinic devices; part 4 of this series looks at what they can achieve. And why shaving does not make hair grow back thicker is explained in our
+s61	shaving myth check
+s62	Hormones: when new hairs appear
+s63	A common reason why hair comes back "despite the laser" has nothing to do with the device. Male sex hormones, the androgens, stimulate the growth of terminal hairs – the thick, dark ones. With raised androgen levels, for example in polycystic ovary syndrome (PCOS), dormant hair roots can be activated. Hairs then grow that were not visible before.
+s64	The Endocrine Society therefore recommends hormone testing for women with markedly increased hair growth. If there is androgen excess, it suggests medication to limit regrowth; laser or IPL can be used in addition. The BfS also points out that hair removal alone can mask an underlying condition such as PCOS. Life stages such as pregnancy or the menopause, and some medicines, can also change hair growth.
+s65	A rare opposite reaction
+s66	There is even a reverse effect: in rare cases, more hair grows near the treated area after treatment. Specialists call this paradoxical hypertrichosis. The AWMF guideline lists it as a possible side effect. The Endocrine Society advises informing women of Mediterranean and Middle Eastern origin with facial hair about it in advance in particular.
+s67	How common paradoxical hypertrichosis is varies widely between studies. A review in the Dermatology Online Journal reports rates of 0.6 to 10 per cent, mostly affecting the face. Low energy settings appear to favour it, but it has been described with all types of device.
+s68	Side effects
+s69	According to the AAD, discomfort, swelling and redness for one to three days are the most common effects. Rarely, blistering, a cold sore outbreak, infection, scarring and lightening or darkening of the skin can occur; some colour changes are permanent. How to care for your skin before and after treatment is explained in
+s70	Before and after laser
+s71	What this means for you
+s72	Expect a marked reduction, not a guarantee. Occasional top-up sessions may make sense later.
+s73	Have your hair colour and skin type assessed beforehand. With very fair hair, another method may be more suitable.
+s74	If thick hair starts growing newly on the chin, chest or abdomen, or your cycle is irregular, talk to your doctor about hormone testing.
+s75	Look for qualified practitioners. What Germany's radiation protection ordinance NiSV requires is explained on the page
+s76	Laser safety: who may treat?
+s77	How to prepare is shown in the
+s78	Treatment companion
+s79	What newer studies show about long-term results
+s80	More studies have been published since the 2006 Cochrane review. A systematic review in the Journal of Cosmetic and Laser Therapy (Krasniqi and colleagues, 2022) looked specifically at randomised trials whose follow-up lasted at least as long as one complete hair cycle at the treated body site. That is exactly the period the FDA definition of “permanent hair reduction” requires.
+s81	The reported long-term hair reduction ranged from 30 to about 74 per cent for the Nd:YAG laser, from 35 to about 84 per cent for the alexandrite laser and from 32.5 to about 69 per cent for the diode laser. The reduction was greatest on the legs, where hair has a cycle of about a year. It was smallest on the face, where the cycle lasts about six months. The authors conclude that future trials should take the body site more into account.
+s82	These figures fit the core message of this article: even with modern devices, some of the hair remains in the studies, and results vary widely between trials. None of these analyses shows that all hair disappears completely. A percentage quoted in an advert therefore says little about what to expect on your own skin and at your own body site.
+s83	Limits of the evidence
+s84	Most trials are small and look at single body sites such as the armpits or legs.
+s85	Hairs are counted in different ways, for example from photos or by hand. That makes comparisons difficult.
+s86	Usually one specific device with specific settings is tested. The results cannot simply be transferred to other devices.
+s87	Follow-up over several years is rare. How much hair returns after ten or twenty years has hardly been studied.
+s88	Whether new hairs are due to hormones, to hair roots recovering or to incomplete treatment can hardly be separated in studies.
+s89	Frequently asked questions
+s90	What helps if excess hair is caused by hormones?
+s91	The cause should first be investigated by a doctor, for example polycystic ovary syndrome. If there is androgen excess, the Endocrine Society recommends medication, and laser or IPL can be used in addition. There is more in our encyclopedia under
+s92	Hirsutism
+s93	Is laser hair removal permanent?
+s94	It can reduce the number of hairs markedly and for a long time. The FDA deliberately speaks of "permanent reduction", not "permanent removal". That every hair stays away for life has not been shown.
+s95	How many sessions are usual?
+s96	Several, because only hairs in the growth phase respond well. The exact number depends on the body area, hair, skin and device and cannot be promised in advance.
+s97	Does it work on blonde or grey hair?
+s98	Usually hardly at all, because these hairs lack the pigment melanin that absorbs the light. Electrolysis can be an alternative.
+s99	Why does hair grow back after years?
+s100	Some hair roots can recover, and hormones can activate new ones. If you notice striking new hair growth, a medical assessment makes sense.
+s101	How long do the results of laser hair removal last?
+s102	According to the AAD, many people stay largely hair-free for months to years. Hair that grows back is often finer and lighter. Occasional maintenance sessions may be needed to keep the result.
+s103	Is electrolysis more permanent than laser?
+s104	Electrolysis destroys each hair root individually. In the US, it is the only method that may be described as “permanent hair removal”. It also works on light hair, but takes far more time and is better suited to small areas.
+s105	How reliable is the study?
+s106	Moderate reliability
+s107	Studied in
+s108	People with unwanted hair growth, 444 participants in 11 trials in total
+s109	Study type
+s110	Cochrane review of randomised controlled trials (Haedersdal and Gøtzsche, 2006); no pooled meta-analysis because methods varied too much
+s111	Duration
+s112	mostly up to six months after the last treatment
+s113	Funding
+s114	not stated
+s115	According to the authors, none of the trials was of high methodological quality, and long-term results were lacking. The literature search ended in 2005, so newer devices are not covered.
+s116	Series "Laser myths checked":
+s117	Part 1: "Laser hair removal is forever" (this article) ·
+s118	Continue to Part 2: "Lasers cause cancer"
+s119	More laser series:
+s120	History of the laser
+s121	Lasers &amp; AI
+s122	Read more:
+s123	Laser medicine overview
+s124	How lasers work
+s125	Laser safety: who may treat?
+s126	Treatment companion
+s127	General information, not a substitute for medical advice. Last updated: December 2026.
+s128	Sources
+s129	Krasniqi A, McClurg DP, Gillespie KJ, Rajpara S: Efficacy of lasers and light sources in long-term hair reduction: a systematic review. J Cosmet Laser Ther 24(1–5), 1–8 (2022)
+s130	U.S. Food and Drug Administration (FDA): Laser Facts – hair removal, definition of "permanent hair reduction" (archived FDA page)
+s131	Haedersdal M, Gøtzsche PC: Laser and photoepilation for unwanted hair growth. Cochrane Database of Systematic Reviews (2006), CD004684
+s132	AWMF guideline 013-095: S2k guideline laser therapy of the skin (as of 11 Jan 2022, valid until 10 Jan 2027; in German)
+s133	Endocrine Society: Evaluation and Treatment of Hirsutism in Premenopausal Women – Clinical Practice Guideline (2018)
+s134	Asmuß M (Federal Office for Radiation Protection): Anwendung optischer Strahlung am Menschen zu kosmetischen Zwecken (presentation, BfR; in German)
+s135	Asmuß M, Weiskopf D (BfS): Laser, IPL &amp; Co – Applications of optical radiation for cosmetic purposes. UMID 1/2016, pp. 11–17 (in German)
+s136	American Academy of Dermatology: Laser hair removal – FAQs
+s137	StatPearls: Laser Hair Removal (NCBI Bookshelf, NBK507861)
+s138	Alster TS, Bryan H, Williams CM: Long-pulsed Nd:YAG laser-assisted hair removal in pigmented skin. Arch Dermatol 137(7), 885–889 (2001)
+s139	Cleveland Clinic: Electrolysis
+s140	Rangwala S, Rashid RM: Alopecia: a review of laser and light therapies. Dermatology Online Journal 18(2) (2012)
