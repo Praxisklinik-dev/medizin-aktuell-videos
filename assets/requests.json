@@ -3538,5 +3538,65 @@
   "query": "drinking glass Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_akne_washing",
+  "query": "washing face water Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_cleanser",
+  "query": "face wash cleanser Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_soap",
+  "query": "soap bar hands Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_sink",
+  "query": "bathroom sink faucet Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_skin",
+  "query": "skin face closeup Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_towel",
+  "query": "white towel Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_mirror",
+  "query": "mirror bathroom Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_scrub",
+  "query": "scrub sponge Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_derm",
+  "query": "dermatologist Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_akne_cream",
+  "query": "moisturizer cream Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
