@@ -3250,5 +3250,77 @@
   "query": "raclette Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_schnaps2_shot",
+  "query": "shot glass schnapps",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_digestif",
+  "query": "digestif",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_grappa",
+  "query": "grappa glass",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_obstler",
+  "query": "Obstler Schnapsglas",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_likoer",
+  "query": "Kräuterlikör glass",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_weihnachtsessen",
+  "query": "Weihnachtsessen Tisch",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_fondue",
+  "query": "cheese fondue pot",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_festmahl",
+  "query": "festive dinner table food",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_bauch",
+  "query": "hands on stomach abdomen",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_gehen",
+  "query": "people walking park path",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_cognac",
+  "query": "cognac glass",
+  "kind": "photo",
+  "n": 15
+ },
+ {
+  "key": "mythos_schnaps2_braten",
+  "query": "roast goose dinner",
+  "kind": "photo",
+  "n": 15
  }
 ]
