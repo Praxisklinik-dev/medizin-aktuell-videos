@@ -1,0 +1,75 @@
+s1	Breast cancer screening is the field in which AI has so far been tested most thoroughly. Two of the largest studies on medical AI ever conducted come from Europe – and their results are encouraging.
+s2	In short:
+s3	In the randomised Swedish MASAI trial of more than 100,000 women, an AI-supported workflow found more tumours than conventional double reading – with equally few false alarms and a much lower reading workload. The German PRAIM study of more than 460,000 women reached a similar result in routine screening. Whether AI reduces breast cancer deaths has not yet been studied.
+s4	How screening works today
+s5	In Germany, women aged between 50 and 75 are invited for a mammogram every two years. Each image is assessed independently by two specialists (“double reading”). This is thorough but labour-intensive – and even so, some tumours are missed or develop between two examinations (interval cancers).
+s6	The Swedish MASAI trial
+s7	In the randomised MASAI trial, 105,934 women in Sweden were either double-read in the conventional way or screened with an AI-supported workflow: the AI rated the cancer risk of each image. Unremarkable images were read by only one person, suspicious ones by two. In addition, the AI marked suspicious areas.
+s8	Sensitivity was 80.5 per cent with AI and 73.8 per cent without AI. Specificity was equally high in both groups (98.5 per cent).
+s9	Interval cancers occurred slightly less often with AI (1.55 versus 1.76 per 1,000 women). The difference was not statistically significant, but the trial was designed to show that AI is not inferior.
+s10	Notably, the AI group had fewer interval cancers with unfavourable characteristics, such as larger or more aggressive tumours.
+s11	According to an earlier analysis, the workload for readers fell by 44 per cent.
+s12	The final results were published in
+s13	The Lancet
+s14	in February 2026.
+s15	The German PRAIM study
+s16	The PRAIM study, led by the University of Lübeck and the University Hospital Schleswig-Holstein, investigated use in real-world screening: 463,094 women at twelve screening sites. The doctors were free to decide whether to use the AI.
+s17	With AI, 6.7 breast cancer cases were detected per 1,000 women, compared with 5.7 without AI – an increase of 17.6 per cent.
+s18	The recall rate fell slightly from 38.3 to 37.4 per 1,000 women.
+s19	The proportion of recalls that actually turned out to be cancer rose from 14.9 to 17.9 per cent.
+s20	The results were published in
+s21	Nature Medicine
+s22	in January 2025.
+s23	What screening itself achieves – regardless of AI
+s24	To put the results into context, it helps to look at what mammography screening achieves anyway. The decision aid that Germany's Federal Joint Committee (G-BA) sends out with every invitation puts it like this: of 1,000 women taking part in one screening round, about 970 receive a normal result and about 30 an abnormal one. In around 24 of these 30 women, further tests show the suspicion to be unfounded; in about 6, breast cancer is confirmed. For those affected, a false alarm means days or weeks of uncertainty and sometimes a biopsy.
+s25	This is exactly where AI comes in: it is meant to reveal more of the tumours that are actually present without increasing the number of false alarms. It does not, however, solve the main drawback of screening, overdiagnosis – and could even make it worse if it mainly picks up additional harmless findings. That is why experts look so closely at which tumours are additionally detected in the AI groups.
+s26	Since July 2024, women aged 70 to 75 in Germany have also been able to take part in the programme; while invitations are being switched over, they register themselves with the responsible central office. More on warning signs, risk factors and treatment in our encyclopedia:
+s27	breast cancer
+s28	What this means for women
+s29	Both studies suggest that AI helps to find more tumours without more women being recalled because of a false alarm. At the same time, it could help to cushion the shortage of staff in radiology. Importantly, in both approaches the doctor's assessment remains central. The AI does not replace the readers but directs their attention.
+s30	Open questions
+s31	Overdiagnosis:
+s32	are the additional findings mainly small, slow-growing tumours that would never have caused symptoms? Early data on less aggressive interval cancers point rather to a real benefit, but this can only be clarified definitively over a longer period.
+s33	Mortality:
+s34	it has not yet been demonstrated that AI-supported screening reduces breast cancer mortality.
+s35	Transferability:
+s36	the results apply to the programs and workflows used. Other software or other devices must be tested separately.
+s37	Funding and rules:
+s38	before AI can be used routinely in the German screening programme, the regulations will have to be adapted.
+s39	Conclusion
+s40	Mammography screening is a showcase example of how medical AI should be properly tested: in large, partly randomised studies under real-world conditions. Regardless of the technology, taking part in screening remains an individual decision in which the benefits and possible disadvantages should be weighed up.
+s41	More on this topic:
+s42	AI in Medicine 2026 – an overview
+s43	Frequently asked questions
+s44	Is my mammogram already being read by AI?
+s45	In the German screening programme, AI is not yet a standard part of the process. In the PRAIM study, the participating sites used AI software as part of the research. Before AI can be used across the board, the rules for the programme have to be adapted.
+s46	Does AI replace the doctor?
+s47	No. In both studies, the doctor's assessment remained decisive. The AI sorted images by risk and marked suspicious areas; the diagnosis was still made by specialists.
+s48	Does AI also find tumours that would never need treatment?
+s49	That is possible and one of the most important open questions. Early MASAI data suggest that AI mainly finds additional tumours that matter. A final judgement will only be possible after longer follow-up.
+s50	What should I do if I feel a lump between two screening appointments?
+s51	Do not wait for the next invitation – see your gynaecologist or GP promptly. The screening programme is aimed at women without symptoms; changes in the breast are investigated separately, outside the programme.
+s52	How reliable is the study?
+s53	High reliability
+s54	Studied in
+s55	Humans: MASAI 105,915 women analysed in Sweden, PRAIM 463,094 women in Germany
+s56	Study type
+s57	MASAI randomised, controlled, single-blind (non-inferiority); PRAIM prospective observational study in routine screening
+s58	Duration
+s59	MASAI: enrolment April 2021 to December 2022, two years of follow-up for interval cancers each
+s60	Funding
+s61	MASAI: Swedish Cancer Society, regional cancer centres and Swedish government research funding; PRAIM: not stated
+s62	Very large studies in humans, one of them randomised. Whether AI-supported screening reduces breast cancer deaths has not yet been studied.
+s63	Note: This article is for general information only and does not replace medical advice. Last updated: December 2026.
+s64	Video on this article
+s65	Watch on YouTube
+s66	Subscribe to the channel
+s67	The key points in one minute – our short on YouTube (Voice: AI replica of Dr. Görkem Atalay, authorised).
+s68	Sources
+s69	ASCO Post: Randomized Trial Shows AI-Supported Mammography Improves Sensitivity and Lowers Interval Cancer Rate (The Lancet, 2026)
+s70	Lund University: AI support in breast cancer screening – fewer missed cancer cases
+s71	Pharmazeutische Zeitung: KI verbessert Brustkrebsscreening signifikant (2025)
+s72	Universität zu Lübeck: Projekt PRAIM
+s73	EurekAlert/The Lancet: press release on the final MASAI results (29 January 2026)
+s74	Eisemann N et al.: Nationwide real-world implementation of AI for cancer detection in population-based mammography screening. Nature Medicine 2025, DOI 10.1038/s41591-024-03408-6
+s75	Federal Joint Committee (G-BA): Mammography screening – a decision aid (in German)

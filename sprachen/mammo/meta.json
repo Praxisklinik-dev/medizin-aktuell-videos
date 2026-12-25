@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Mamografi taramasında yapay zekâ: Büyük çalışmalar ne gösteriyor",
+  "seo_title": "Mamografide yapay zekâ: MASAI ve PRAIM | Medizin Aktuell",
+  "seo_desc": "Daha fazla meme kanseri bulundu, yanlış alarm artmadı: MASAI ve PRAIM çalışmaları mamografi taramasında yapay zekâ hakkında ne gösteriyor, neler açık.",
+  "focus": "mamografi yapay zekâ",
+  "slug": "yapay-zeka-mamografi-taramasi",
+  "excerpt": "İsveç ve Almanya’dan iki büyük çalışma, yapay zekâ desteğiyle radyologların meme kanseri taramasında gereksiz yere daha fazla kadını endişelendirmeden daha fazla tümör bulduğunu gösteriyor. Bunun anlamı – ve açık kalan sorular.",
+  "sha": "3c18422d9f4cc4e6fc917e88a2a7fdb7f8ccd5cfec6448f056a3661459d0fad3",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/mammo/tr.html",
+  "bytes": 13735
+ },
+ "es": {
+  "title": "IA en el cribado mamográfico: qué muestran los grandes estudios",
+  "seo_title": "IA en cribado mamográfico: MASAI y PRAIM | Medizin Aktuell",
+  "seo_desc": "Más cánceres de mama detectados sin más falsas alarmas: qué muestran los estudios MASAI y PRAIM sobre la IA en el cribado mamográfico y qué queda abierto.",
+  "focus": "IA mamografía",
+  "slug": "ia-cribado-mamografia",
+  "excerpt": "Dos grandes estudios de Suecia y Alemania muestran que, con apoyo de IA, los radiólogos encuentran más tumores en el cribado del cáncer de mama sin inquietar innecesariamente a más mujeres. Qué significa esto y qué queda abierto.",
+  "sha": "2dfe0a8582ac6899bcb69be7740cecdadd2bbfd36513566e28747b6db8c80903",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/mammo/es.html",
+  "bytes": 13450
+ },
+ "fr": {
+  "title": "L’IA dans le dépistage par mammographie : ce que montrent les grandes études",
+  "seo_title": "IA en mammographie : MASAI et PRAIM | Medizin Aktuell",
+  "seo_desc": "Plus de cancers du sein détectés, pas plus de fausses alertes : ce que montrent les études MASAI et PRAIM sur l’IA en mammographie, et ce qui reste ouvert.",
+  "focus": "IA dépistage mammographie",
+  "slug": "ia-depistage-mammographie",
+  "excerpt": "Deux grandes études menées en Suède et en Allemagne montrent qu’avec l’aide de l’IA, les radiologues détectent plus de tumeurs lors du dépistage du cancer du sein, sans inquiéter inutilement davantage de femmes. Ce que cela signifie – et ce qui reste ouvert.",
+  "sha": "ad0411558ae504ae1b87967f5336f7660ca0f9aac9c1153c6de150d2aeb06112",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/mammo/fr.html",
+  "bytes": 14497
+ },
+ "it": {
+  "title": "IA nello screening mammografico: cosa mostrano i grandi studi",
+  "seo_title": "IA e screening mammografico: MASAI e PRAIM | Medizin Aktuell",
+  "seo_desc": "Più tumori al seno individuati, non più falsi allarmi: cosa mostrano i grandi studi MASAI e PRAIM sull’IA nello screening mammografico e cosa resta aperto.",
+  "focus": "IA screening mammografico",
+  "slug": "ia-screening-mammografico",
+  "excerpt": "Due grandi studi dalla Svezia e dalla Germania mostrano che, con il supporto dell’IA, i radiologi trovano più tumori nello screening del tumore al seno senza allarmare inutilmente più donne. Cosa significa – e cosa resta aperto.",
+  "sha": "e442557c4732db67ea11f33ede2e7411ca64985918d931742bd39dc949568222",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/mammo/it.html",
+  "bytes": 13460
+ },
+ "fi": {
+  "title": "Tekoäly mammografiaseulonnassa: Mitä suuret tutkimukset osoittavat",
+  "seo_title": "Tekoäly mammografiassa: MASAI ja PRAIM | Medizin Aktuell",
+  "seo_desc": "Enemmän syöpiä, ei enempää vääriä hälytyksiä: mitä MASAI- ja PRAIM-tutkimukset kertovat tekoälystä mammografiaseulonnassa – ja mikä on vielä avoinna.",
+  "focus": "tekoäly mammografia",
+  "slug": "tekoaly-mammografiaseulonta",
+  "excerpt": "Kaksi laajaa tutkimusta Ruotsista ja Saksasta osoittaa, että tekoälyn tuella radiologit löytävät rintasyöpäseulonnassa enemmän kasvaimia huolestuttamatta turhaan useampia naisia. Mitä tämä tarkoittaa – ja mikä on vielä avoinna.",
+  "sha": "47422587153cc7a8d782102c1347ebf1cebf527a57e63549f03f10b6703f39ad",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/mammo/fi.html",
+  "bytes": 13409
+ },
+ "da": {
+  "title": "AI i mammografiscreening: Hvad de store studier viser",
+  "seo_title": "AI i mammografiscreening: MASAI og PRAIM | Medizin Aktuell",
+  "seo_desc": "Flere tumorer fundet, ikke flere falske alarmer: Det viser de store MASAI- og PRAIM-studier om AI i mammografiscreening – og hvad der stadig er uafklaret.",
+  "focus": "AI mammografiscreening",
+  "slug": "ai-mammografiscreening",
+  "excerpt": "To store studier fra Sverige og Tyskland viser, at radiologer med AI-støtte finder flere tumorer ved brystkræftscreening uden at gøre flere kvinder unødigt bekymrede. Hvad det betyder – og hvad der stadig er uafklaret.",
+  "sha": "1303b6d9580980880418b340dad77a728ead85fa3edb6022572516c62f797160",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/mammo/da.html",
+  "bytes": 12667
+ },
+ "nb": {
+  "title": "KI i mammografiscreening: Hva de store studiene viser",
+  "seo_title": "KI i mammografiscreening: MASAI og PRAIM | Medizin Aktuell",
+  "seo_desc": "Flere brystkreftsvulster funnet, ikke flere falske alarmer: hva MASAI- og PRAIM-studiene viser om KI i mammografiscreening – og hva som er uavklart.",
+  "focus": "KI mammografi",
+  "slug": "ki-mammografiscreening",
+  "excerpt": "To store studier fra Sverige og Tyskland viser at radiologer med KI-støtte finner flere svulster i brystkreftscreening uten å uroe flere kvinner unødig. Hva dette betyr – og hva som fortsatt er uavklart.",
+  "sha": "bc9bc2f2f475083d94425ff2294216b36f81df4836ba82bd5c13db90beddf7d6",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/mammo/nb.html",
+  "bytes": 12547
+ },
+ "sv": {
+  "title": "AI i mammografiscreening: Vad de stora studierna visar",
+  "seo_title": "AI i mammografiscreening: MASAI & PRAIM | Medizin Aktuell",
+  "seo_desc": "Fler brösttumörer upptäckta, inte fler falsklarm: vad de stora studierna MASAI och PRAIM visar om AI i mammografiscreening – och vad som återstår.",
+  "focus": "AI mammografiscreening",
+  "slug": "ai-mammografiscreening-studier",
+  "excerpt": "Två stora studier från Sverige och Tyskland visar att radiologer med AI-stöd hittar fler tumörer vid bröstcancerscreening utan att fler kvinnor oroas i onödan. Vad det betyder – och vad som återstår att klargöra.",
+  "sha": "a22fd23a9d7e1137ad581525f35ccae778a8789a3f8c685aade39e75f1edccfa",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/mammo/sv.html",
+  "bytes": 12683
+ }
+}
