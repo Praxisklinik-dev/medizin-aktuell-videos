@@ -8,7 +8,7 @@ Quellen (in dieser Reihenfolge, je nach vorhandenem Schlüssel):
   Wikimedia Commons (ohne Schlüssel) – nur Public Domain / CC0 / CC BY / CC BY-SA, Urheber wird gespeichert
 Ergebnis: assets/<key>/<datei> und assets/<key>/credits.json. Bereits geholte Keys werden übersprungen.
 """
-import json, os, re, urllib.request, urllib.parse
+import json, os, re, time, urllib.request, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REQ = os.path.join(ROOT, "assets", "requests.json")
@@ -64,7 +64,10 @@ def commons(q, kind, n):
         return []
     p = {"action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:bitmap", "gsrnamespace": 6,
          "gsrlimit": 20, "prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 1600}
+    time.sleep(1.5)
     d = json.loads(get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p)))
+    if "error" in d or not d.get("query"):
+        print("Commons-Antwort ohne Treffer:", q, str(d)[:200])
     out = []
     for pg in sorted(d.get("query", {}).get("pages", {}).values(), key=lambda x: x.get("index", 0)):
         ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
