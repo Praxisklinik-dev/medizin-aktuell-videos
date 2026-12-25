@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Efsane kontrolü: Ispanakta gerçekten çok demir var mı?",
+  "seo_title": "Ispanakta gerçekten çok demir var mı? | Medizin Aktuell",
+  "seo_desc": "Ispanak en iyi demir kaynağı sayılır. Efsane kontrolümüz gösteriyor: Demir içerir, ama olağanüstü miktarda değil – ve vücut bu demiri zor emer.",
+  "focus": "ıspanak demir",
+  "slug": "ispanak-demir-efsanesi",
+  "excerpt": "Ispanak en iyi demir kaynağı olarak görülür. Efsane kontrolümüz gösteriyor: Demir içerir, ancak olağanüstü miktarda değil – ve vücut bu demiri zor emer.",
+  "sha": "ac363a9a37e55ca59b6e9e6cc3c633b3efb51618533fd2e0c4406007e75abf1d",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/spinat/tr.html",
+  "bytes": 9332
+ },
+ "es": {
+  "title": "Mito o realidad: ¿Tienen las espinacas mucho hierro?",
+  "seo_title": "¿Tienen las espinacas mucho hierro? | Medizin Aktuell",
+  "seo_desc": "Las espinacas pasan por ser la gran fuente de hierro. Nuestro mito o realidad: tienen hierro, pero no en cantidad excepcional, y el cuerpo lo absorbe mal.",
+  "focus": "espinacas hierro",
+  "slug": "espinacas-hierro-mito",
+  "excerpt": "Las espinacas se consideran la fuente de hierro por excelencia. Nuestro mito o realidad muestra que contienen hierro, pero no en una cantidad excepcional, y que el cuerpo lo absorbe mal.",
+  "sha": "9613ded2e25b4fc26bbb1b687ce9adf25454799b88fac9eb0abbf0e2247b574f",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/spinat/es.html",
+  "bytes": 9566
+ },
+ "fr": {
+  "title": "Vrai ou faux : les épinards sont-ils riches en fer ?",
+  "seo_title": "Les épinards sont-ils riches en fer ? | Medizin Aktuell",
+  "seo_desc": "Les épinards passent pour la source de fer par excellence. Vérification du mythe : ils en contiennent, mais pas tant que ça – et le corps l’absorbe mal.",
+  "focus": "épinards fer",
+  "slug": "epinards-fer-mythe",
+  "excerpt": "Les épinards passent pour la source de fer par excellence. Notre vérification du mythe montre qu’ils en contiennent bien, mais pas en quantité exceptionnelle – et que le corps l’absorbe mal.",
+  "sha": "de4d8699b508d212db75c13036954f3cc6eea5e2f95c0b4f611b690625d3b638",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/spinat/fr.html",
+  "bytes": 10082
+ },
+ "it": {
+  "title": "Mito o realtà: gli spinaci contengono molto ferro?",
+  "seo_title": "Gli spinaci contengono molto ferro? | Medizin Aktuell",
+  "seo_desc": "Gli spinaci sono considerati la fonte di ferro per eccellenza. La verifica: contengono ferro, ma non in quantità eccezionale, e il corpo lo assorbe male.",
+  "focus": "spinaci ferro",
+  "slug": "spinaci-ferro-mito",
+  "excerpt": "Gli spinaci sono considerati la fonte di ferro per eccellenza. La nostra verifica mostra: contengono ferro, ma non in quantità eccezionale – e il corpo lo assorbe male.",
+  "sha": "2ac0f13e1bb6e335ecf75df30937d4172019b2b3df3228af50ed9818f8d39d01",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/spinat/it.html",
+  "bytes": 9417
+ },
+ "fi": {
+  "title": "Myyttitarkistus: Onko pinaatissa erityisen paljon rautaa?",
+  "seo_title": "Onko pinaatissa paljon rautaa? | Medizin Aktuell",
+  "seo_desc": "Pinaattia pidetään parhaana raudan lähteenä. Myyttitarkistuksemme kertoo: siinä on rautaa, mutta ei poikkeuksellisen paljon – ja se imeytyy huonosti.",
+  "focus": "pinaatti rauta",
+  "slug": "pinaatti-rauta-myytti",
+  "excerpt": "Pinaattia pidetään parhaana raudan lähteenä. Myyttitarkistuksemme kertoo: pinaatissa on rautaa, mutta ei poikkeuksellisen paljon – ja elimistö hyödyntää sitä huonosti.",
+  "sha": "6a2c8b3b95e4966771fb71972ff70da9b3da1d0fcd5ee126ce544f6ebbef7007",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/spinat/fi.html",
+  "bytes": 9248
+ },
+ "da": {
+  "title": "Mytetjek: Indeholder spinat meget jern?",
+  "seo_title": "Indeholder spinat meget jern? Mytetjek | Medizin Aktuell",
+  "seo_desc": "Spinat ses som den ultimative jernkilde. Vores mytetjek viser: Spinat indeholder jern, men ikke usædvanligt meget – og kroppen optager det dårligt.",
+  "focus": "spinat jern",
+  "slug": "spinat-jern-myte",
+  "excerpt": "Spinat ses som den ultimative jernkilde. Vores mytetjek viser: Spinat indeholder jern, men ikke usædvanligt meget – og kroppen optager det dårligt.",
+  "sha": "f628933fdfa9987cc5c5b8b7cfca90d0013b2b96ac4dfee4d816e7b930af1bb0",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/spinat/da.html",
+  "bytes": 8641
+ },
+ "nb": {
+  "title": "Mytesjekk: Inneholder spinat mye jern?",
+  "seo_title": "Inneholder spinat mye jern? Mytesjekk | Medizin Aktuell",
+  "seo_desc": "Spinat regnes som den ultimate jernkilden. Mytesjekken vår viser: Den inneholder jern, men ikke uvanlig mye – og kroppen tar det dårlig opp.",
+  "focus": "spinat jern",
+  "slug": "spinat-jern-myten",
+  "excerpt": "Spinat regnes som den ultimate jernkilden. Mytesjekken vår viser: Den inneholder jern, men ikke uvanlig mye – og kroppen tar det dårlig opp.",
+  "sha": "697208bcd0b4d9ee6a2b35e54666a20ed14f8e8b60a1588d7a4499d32522117e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/spinat/nb.html",
+  "bytes": 8486
+ },
+ "sv": {
+  "title": "Mytkoll: Innehåller spenat mycket järn?",
+  "seo_title": "Innehåller spenat mycket järn? Mytkoll | Medizin Aktuell",
+  "seo_desc": "Spenat ses som järnkällan framför andra. Vår mytkoll visar: den innehåller järn, men inte ovanligt mycket – och kroppen tar upp det dåligt.",
+  "focus": "spenat järn",
+  "slug": "spenat-jarn-myt",
+  "excerpt": "Spenat ses som järnkällan framför andra. Vår mytkoll visar: den innehåller järn, men inte ovanligt mycket – och kroppen tar upp det dåligt.",
+  "sha": "29d5e90f81b842a3628fa492d7ca61220732844a57410b3df9154a3c2868137e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/spinat/sv.html",
+  "bytes": 8704
+ }
+}

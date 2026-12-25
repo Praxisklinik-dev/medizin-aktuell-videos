@@ -1,0 +1,47 @@
+s1	"Eat your spinach, it's full of iron!" Many of us heard that as children, and spinach is still seen as the ultimate source of iron. But does spinach really contain a lot of iron – and can the body actually make good use of it?
+s2	Verdict
+s3	Partly true
+s4	In short:
+s5	Spinach does contain iron, but not an exceptional amount. A serving of cooked spinach provides about as much iron as the same amount of lentils or tofu. On top of that, the body absorbs iron from plants less well than iron from meat or fish, and spinach contains substances that slow absorption further. It is no miracle cure for iron deficiency.
+s6	At a glance
+s7	Spinach has no more iron than many other vegetables and legumes.
+s8	Half a cup of cooked spinach provides around 3 mg of iron – the same as lentils or tofu.
+s9	Iron from plants is absorbed less well than iron from animal foods.
+s10	Vitamin C can improve absorption; coffee and black tea can reduce it.
+s11	The famous "misplaced decimal point" story is itself unproven.
+s12	Where the myth comes from
+s13	Spinach's reputation goes back to nutrient analyses in the late 19th century, which reported strikingly high iron values. Possible reasons discussed today include contamination from laboratory equipment and confusion between fresh and dried spinach. Fresh spinach is mostly water, so iron content measured on the dried mass looks much higher.
+s14	Later, a story spread that a researcher had misplaced a decimal point when copying the data, multiplying the iron content tenfold. The anecdote was repeated for decades, even in medical journals. British criminologist Mike Sutton went back to the original sources and found no evidence of such a decimal error. Ironically, the explanation of the myth turned out to be a myth too.
+s15	And Popeye? The cartoon sailor made spinach world-famous. But in the early comic, his strength was credited to vitamin A, not iron. The link to iron came later, in popular perception.
+s16	What the research shows
+s17	According to the nutrient table of the US Office of Dietary Supplements (NIH), half a cup of boiled and drained spinach provides about 3 mg of iron. Half a cup of boiled lentils or firm tofu contains just as much. One cup of canned white beans provides about 8 mg. That makes spinach a useful but not outstanding source of iron. Raw spinach provides much less per cup, because the leaves take up a lot of volume.
+s18	What matters is not only how much iron a food contains, but how much of it reaches the body. The German Nutrition Society (DGE) explains that the body can use iron from animal foods better than iron from plants. Phytates, found in whole grains and legumes, and polyphenols, for example in coffee and black tea, can inhibit the absorption of plant iron. Vitamin C, from citrus fruit or peppers for example, can improve it.
+s19	For spinach specifically, the NIH notes that its iron has low bioavailability because it contains iron-absorption inhibitors such as polyphenols. Spinach is also high in oxalic acid, which is likewise regarded as an inhibitor. According to the NIH, iron bioavailability is about 14 to 18 percent from mixed diets that include meat, seafood and vitamin C, and about 5 to 12 percent from vegetarian diets. How much is absorbed from a serving of spinach depends heavily on the rest of the meal.
+s20	For comparison, the DGE recommends that adults get about 11 to 16 mg of iron per day, depending on sex and life stage. Spinach alone does not cover that.
+s21	What this means for you
+s22	Spinach is still a healthy vegetable. Among other things, it provides folate, vitamin K and fibre. As a sole source of iron, however, it is overrated. If you want to make sure you get enough iron, variety works better: legumes, whole grains, nuts and green vegetables, plus meat and fish if you eat them.
+s23	A simple trick: combine plant sources of iron with foods rich in vitamin C, such as spinach with peppers or a glass of orange juice with a lentil dish. It is better not to drink coffee or black tea right with the meal.
+s24	If you constantly feel tired or look pale, don't simply eat more spinach or take iron supplements on your own. Whether you really have iron deficiency can be checked with blood tests such as
+s25	ferritin
+s26	Read more about the consequences of deficiency in our encyclopedia entry on
+s27	anaemia
+s28	We checked another myth here:
+s29	Do antibiotics help with a cold?
+s30	Frequently asked questions
+s31	How much iron is in spinach?
+s32	According to the NIH, half a cup of cooked spinach contains about 3 mg of iron. That is roughly the same as lentils or tofu. Raw spinach provides much less per cup, because the leaves are so bulky.
+s33	Why is iron from spinach poorly absorbed?
+s34	Spinach contains substances such as polyphenols and oxalic acid that inhibit iron absorption in the gut. In addition, iron from plants is generally used less efficiently than iron from animal foods.
+s35	Is the decimal point story true?
+s36	There is no evidence for it. The anecdote was retold for a long time but could not be found in the original sources. Early measurement errors and confusion between fresh and dried spinach are more likely explanations.
+s37	How can I absorb more iron from plant foods?
+s38	Vitamin C in the same meal can improve the absorption of plant iron, for example from peppers, citrus fruit or broccoli. Coffee and black tea taken with food can reduce it.
+s39	This article is for general information only and does not replace medical advice.
+s40	The key points in one minute – our short on YouTube (Voice: AI replica of Dr. Görkem Atalay, authorised).
+s41	Sources
+s42	National Institutes of Health, Office of Dietary Supplements: Iron – Fact Sheet for Health Professionals
+s43	(accessed November 2026)
+s44	German Nutrition Society (DGE): Reference values for iron
+s45	(in German, accessed November 2026)
+s46	McGill University, Office for Science and Society: Setting the facts straight about iron in spinach
+s47	(Joe Schwarcz, 2017)
