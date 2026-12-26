@@ -1,0 +1,102 @@
+s1	Diagnostics
+s2	also: PSG, sleep study, sleep laboratory test; German: Polysomnographie
+s3	Polysomnography
+s4	(PSG) is the most comprehensive sleep test and takes place overnight in a sleep laboratory. It records brain waves, eye and muscle activity, heart rhythm, breathing and oxygen levels at the same time, usually with video. This allows sleep stages and disorders such as
+s5	sleep apnoea
+s6	or night-time movement disorders to be assessed in detail. The test is painless and is the reference method in sleep medicine.
+s7	Overview
+s8	Skin sensors collect many signals while staff monitor the recording from a nearby room. Measurements typically include:
+s9	Brain waves by
+s10	EEG
+s11	eye movements by EOG and chin muscle tone by EMG – together these define the
+s12	sleep stages
+s13	Leg muscle activity
+s14	Heart rhythm by ECG
+s15	Airflow at the nose and mouth and breathing movements of chest and abdomen
+s16	Oxygen saturation via a finger sensor, snoring and body position
+s17	Video, especially for unusual behaviour during sleep
+s18	Home respiratory polygraphy
+s19	is different: a small home device records mainly breathing, pulse, oxygen and position, but not sleep itself. It is often the first step when sleep apnoea is suspected.
+s20	When is the test done?
+s21	Suspected sleep apnoea when a home test is unclear or other conditions are present
+s22	Setting up
+s23	CPAP
+s24	treatment
+s25	Suspected
+s26	narcolepsy
+s27	usually followed by a daytime
+s28	multiple sleep latency test
+s29	Unusual behaviour in sleep, such as
+s30	sleepwalking
+s31	or
+s32	REM sleep behaviour disorder
+s33	Restless legs
+s34	or
+s35	periodic limb movements
+s36	when the picture is unclear
+s37	Unexplained
+s38	daytime sleepiness
+s39	Insomnia only in selected cases, for example if another cause is suspected
+s40	Preparation
+s41	A referral and an initial consultation are usual; you may complete a questionnaire.
+s42	Avoid caffeine and alcohol from the afternoon on the test day, and try not to nap.
+s43	Keep taking your usual medicines unless told otherwise; discuss sleeping tablets first.
+s44	Wash and dry your hair, without oil, gel or spray, and skip face creams.
+s45	Pack as for an overnight stay.
+s46	What happens during the test
+s47	You arrive in the evening, sensors are attached with adhesive electrodes and belts, and you sleep in a private room. The cables usually allow enough movement. Sensors are removed in the morning. One or two nights are often needed, as the first night in a strange place tends to be restless. Results are explained at a separate appointment.
+s48	What do abnormal results mean?
+s49	The report covers time to fall asleep, sleep stages, time awake and
+s50	sleep efficiency
+s51	the share of time in bed spent asleep. For breathing disorders, the apnoea-hypopnoea index (AHI) is key: the number of pauses and shallow breaths per hour of sleep. In adults, an AHI of 5 or more is classed as mild, 15 or more as moderate and 30 or more as severe. Whether treatment is needed also depends on symptoms and other conditions. A doctor interprets the findings.
+s52	Limitations and confounding factors
+s53	An unfamiliar room and the sensors change sleep (first-night effect).
+s54	A single night may not capture symptoms that vary.
+s55	Alcohol, caffeine, sleep loss or medicines can affect sleep and breathing.
+s56	Risks
+s57	Polysomnography is non-invasive and painless. The adhesive electrodes occasionally cause mild skin irritation.
+s58	Everyday life and self-help
+s59	A two-week
+s60	sleep diary
+s61	before the appointment provides useful extra information.
+s62	Ask a bed partner to note any breathing pauses or movements.
+s63	Do not drive if you are very sleepy:
+s64	microsleep
+s65	at the wheel is dangerous. Ask your doctor about fitness to drive.
+s66	When to see a doctor
+s67	nodding off while driving or during tasks that need attention
+s68	breathing pauses observed by others, together with marked daytime sleepiness
+s69	violent movements during sleep that have injured you or someone else
+s70	sudden daytime sleep attacks or muscle weakness triggered by strong emotions
+s71	Call 112 (EU emergency number) immediately if you have breathlessness at night that does not settle, or chest pain. Outside surgery hours in Germany, the on-call medical service is available on 116 117.
+s72	Frequently asked questions
+s73	What is measured during a sleep study?
+s74	Brain waves, eye and muscle activity, heart rhythm, airflow, breathing effort, oxygen levels, snoring and body position, usually with video.
+s75	How many nights does a sleep study take?
+s76	Usually one or two. Daytime tests such as the multiple sleep latency test may be added.
+s77	What is the difference between a home sleep test and polysomnography?
+s78	A home test mainly records breathing and oxygen. Polysomnography in a sleep lab also records sleep itself.
+s79	What if I cannot sleep in the sleep lab?
+s80	This is common. A few hours of sleep are often enough to analyse; otherwise the night is repeated.
+s81	Related terms
+s82	Sleep apnoea
+s83	Home respiratory polygraphy
+s84	Narcolepsy
+s85	Multiple sleep latency test
+s86	REM sleep behaviour disorder
+s87	Restless legs syndrome
+s88	CPAP
+s89	Sleep stages
+s90	Test your knowledge:
+s91	Questions on sleep medicine and sleep studies – from beginner to exam level
+s92	Go to the Medical Quiz
+s93	Sources
+s94	Sleep Study
+s95	(U.S. National Library of Medicine, MedlinePlus, updated 09/2024; accessed 12 December 2026)
+s96	Sleep apnoea
+s97	(NHS, reviewed 05/2026; accessed 12 December 2026)
+s98	Apnea Hypopnea Index and oxygen desaturation
+s99	(Division of Sleep Medicine, Harvard Medical School, undated; accessed 12 December 2026)
+s100	S3 guideline sleep-related breathing disorders in adults (in German)
+s101	(German Sleep Society (DGSM), AWMF 063-001, version 2.0 with partial updates to 01/2023; accessed 12 December 2026)
+s102	This entry is for general information only and does not replace medical advice. Last updated: December 2026.
