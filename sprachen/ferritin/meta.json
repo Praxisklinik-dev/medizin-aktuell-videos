@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "Ferritin",
+  "seo_title": "Ferritin: normal değer, düşük ve yüksek | Medizin Aktuell",
+  "seo_desc": "Ferritin demir depolarını gösterir. Düşük ve yüksek değerler ne anlama gelir, hangi sınır değerler geçerlidir (DSÖ) ve iltihap değeri neden yanıltır.",
+  "focus": "ferritin",
+  "slug": "ferritin-nedir",
+  "sha": "4451e2d3ce0828af01db2c433c095fbe439a4c38615e31384a2c2a8fb96a8d6e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/ferritin/tr.html",
+  "bytes": 10594
+ },
+ "es": {
+  "title": "Ferritina",
+  "seo_title": "Ferritina: valores normales, baja y alta | Medizin Aktuell",
+  "seo_desc": "La ferritina refleja las reservas de hierro. Qué significan los valores bajos y altos, qué límites fija la OMS y por qué la inflamación falsea el valor.",
+  "focus": "ferritina",
+  "slug": "ferritina",
+  "sha": "642488a292d5becb0455a8b4a8fc5606ba94b79e001f739b0ada274e9b5089ae",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/ferritin/es.html",
+  "bytes": 10818
+ },
+ "fr": {
+  "title": "Ferritine",
+  "seo_title": "Ferritine : taux normal, bas et élevé | Medizin Aktuell",
+  "seo_desc": "La ferritine reflète les réserves en fer. Signification des valeurs basses et élevées, seuils de l’OMS et pourquoi l’inflammation fausse le résultat.",
+  "focus": "ferritine",
+  "slug": "ferritine",
+  "sha": "bb280dacb2bead2bfc690f58fafdde0a835f071d25dce0bd383dcd9c772121b8",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/ferritin/fr.html",
+  "bytes": 11134
+ },
+ "it": {
+  "title": "Ferritina",
+  "seo_title": "Ferritina: valori normali, bassi e alti | Medizin Aktuell",
+  "seo_desc": "La ferritina indica le riserve di ferro. Cosa significano valori bassi e alti, quali soglie valgono (OMS) e perché le infiammazioni falsano il valore.",
+  "focus": "ferritina",
+  "slug": "ferritina-valori",
+  "sha": "2d295478ea4dee03e14c8d18ac3771baa18ac356b23462c1f7ca1e1c3cc1b0b2",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/ferritin/it.html",
+  "bytes": 10702
+ },
+ "fi": {
+  "title": "Ferritiini",
+  "seo_title": "Ferritiini: viitearvot, matala ja korkea | Medizin Aktuell",
+  "seo_desc": "Ferritiini kertoo rautavarastoista. Mitä matalat ja korkeat arvot tarkoittavat, mitkä raja-arvot pätevät (WHO) ja miksi tulehdus vääristää arvoa.",
+  "focus": "ferritiini",
+  "slug": "ferritiini",
+  "sha": "e8ff87eb408db055c7fe11e5360c523481806aca29afa91bb9ada5b6ab2dfb06",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/ferritin/fi.html",
+  "bytes": 10185
+ },
+ "da": {
+  "title": "Ferritin",
+  "seo_title": "Ferritin: normalværdier, lavt og højt | Medizin Aktuell",
+  "seo_desc": "Ferritin viser jerndepoterne. Hvad lave og høje værdier betyder, hvilke grænseværdier der gælder (WHO), og hvorfor betændelse kan forvrænge værdien.",
+  "focus": "ferritin",
+  "slug": "ferritin-blodprove",
+  "sha": "dd148759d3c9980f9f043ad03b4f6efdaba5082ed6991ab71c39f76851fc1e3e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/ferritin/da.html",
+  "bytes": 9949
+ },
+ "nb": {
+  "title": "Ferritin",
+  "seo_title": "Ferritin: normalverdier, lavt og høyt | Medizin Aktuell",
+  "seo_desc": "Ferritin viser jernlagrene. Hva lave og høye verdier betyr, hvilke grenseverdier som gjelder (WHO), og hvorfor betennelse forstyrrer verdien.",
+  "focus": "ferritin",
+  "slug": "ferritin-jernlager",
+  "sha": "e516153d92d3d415611d003ffed035749f39d658854b8284260f35a6f1860c18",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/ferritin/nb.html",
+  "bytes": 9895
+ },
+ "sv": {
+  "title": "Ferritin",
+  "seo_title": "Ferritin: normalvärde, lågt och högt | Medizin Aktuell",
+  "seo_desc": "Ferritin visar järndepåerna. Vad låga och höga värden betyder, vilka gränsvärden som gäller (WHO) och varför inflammation förvränger värdet.",
+  "focus": "ferritin",
+  "slug": "ferritin-jarndepa",
+  "sha": "9837f8c24f10a4b2db345cbde520dc8a10d4ba10984524b59a794f5fe89ff629",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/ferritin/sv.html",
+  "bytes": 9937
+ }
+}
