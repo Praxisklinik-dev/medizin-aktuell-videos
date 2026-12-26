@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-25T13:40Z",
+ "stand": "2026-12-26T12:57Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 8,
- "aufrufe_gesamt": 12106,
- "videos_gesamt": 111,
+ "aufrufe_gesamt": 12393,
+ "videos_gesamt": 115,
  "videos": [
   {
    "id": "ITlorfa4ONE",
@@ -19,7 +19,7 @@
    "title": "Mythos-Check: Entzieht Kaffee dem Körper Wasser? #Shorts",
    "published": "2026-12-19T18:15:32Z",
    "privacy": "public",
-   "views": 497,
+   "views": 499,
    "likes": 2,
    "comments": 1
   },
@@ -28,7 +28,7 @@
    "title": "Mythos-Check: Schützt Vitamin C vor Erkältung? #Shorts",
    "published": "2026-12-19T11:00:08Z",
    "privacy": "public",
-   "views": 493,
+   "views": 498,
    "likes": 4,
    "comments": 1
   },
@@ -46,7 +46,7 @@
    "title": "Mythos-Check: Muss man 2 Liter Wasser am Tag trinken? #Shorts",
    "published": "2026-12-19T08:00:20Z",
    "privacy": "public",
-   "views": 431,
+   "views": 433,
    "likes": 9,
    "comments": 2
   },
@@ -87,6 +87,15 @@
    "comments": 1
   },
   {
+   "id": "CjucSMsedpE",
+   "title": "Mythos-Check: Butter oder Zahnpasta bei Verbrennungen? #Shorts",
+   "published": "2026-12-24T19:45:31Z",
+   "privacy": "public",
+   "views": 305,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "Gqcz8prePYI",
    "title": "Mythos-Check: Hilft Hühnersuppe bei Erkältung? #Shorts",
    "published": "2026-12-22T11:00:22Z",
@@ -109,7 +118,7 @@
    "title": "Mythos-Check: Ist ein Glas Rotwein am Tag gesund? #Shorts",
    "published": "2026-12-21T14:00:22Z",
    "privacy": "public",
-   "views": 287,
+   "views": 286,
    "likes": 4,
    "comments": 1
   },
@@ -132,15 +141,6 @@
    "comments": 1
   },
   {
-   "id": "CjucSMsedpE",
-   "title": "Mythos-Check: Butter oder Zahnpasta bei Verbrennungen? #Shorts",
-   "published": "2026-12-24T19:45:31Z",
-   "privacy": "public",
-   "views": 241,
-   "likes": 2,
-   "comments": 1
-  },
-  {
    "id": "E8b1ojpVZ3I",
    "title": "Plaque in den Herzgefäßen: Kann sie wieder schrumpfen? #Shorts",
    "published": "2026-12-01T18:30:07Z",
@@ -154,7 +154,7 @@
    "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
    "published": "2026-12-06T17:30:25Z",
    "privacy": "public",
-   "views": 222,
+   "views": 223,
    "likes": 1,
    "comments": 1
   },
@@ -163,8 +163,17 @@
    "title": "Diagnose ohne Arzt? KI prüft die Netzhaut bei Diabetes #Shorts",
    "published": "2026-12-05T12:30:25Z",
    "privacy": "public",
-   "views": 218,
+   "views": 219,
    "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "4LSjXKge7iY",
+   "title": "Ärzte ohne Grenzen saß in Bonn – und wie man heute mitarbeitet #Shorts",
+   "published": "2026-12-05T18:30:09Z",
+   "privacy": "public",
+   "views": 209,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -174,15 +183,6 @@
    "privacy": "public",
    "views": 209,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "4LSjXKge7iY",
-   "title": "Ärzte ohne Grenzen saß in Bonn – und wie man heute mitarbeitet #Shorts",
-   "published": "2026-12-05T18:30:09Z",
-   "privacy": "public",
-   "views": 208,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -267,6 +267,15 @@
    "comments": 1
   },
   {
+   "id": "g1mgmhJpKUI",
+   "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
+   "published": "2026-12-25T20:15:12Z",
+   "privacy": "public",
+   "views": 161,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "RZ3zCQzZwDE",
    "title": "Macht Fingerknacken Arthrose? Was Studien wirklich zeigen #Shorts",
    "published": "2026-11-23T18:30:22Z",
@@ -283,6 +292,15 @@
    "views": 147,
    "likes": 1,
    "comments": 0
+  },
+  {
+   "id": "GdpjQ8Axp5Q",
+   "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
+   "published": "2026-12-25T19:45:23Z",
+   "privacy": "public",
+   "views": 146,
+   "likes": 0,
+   "comments": 1
   },
   {
    "id": "GuXlh1Hf4MQ",
@@ -316,7 +334,7 @@
    "title": "Mythos-Check: Antibiotika und Alkohol – niemals? #Shorts",
    "published": "2026-12-23T19:45:31Z",
    "privacy": "public",
-   "views": 120,
+   "views": 121,
    "likes": 1,
    "comments": 1
   },
@@ -397,7 +415,7 @@
    "title": "Mythos-Check: Braucht man im Winter keine Sonnencreme? #Shorts",
    "published": "2026-12-20T17:00:01Z",
    "privacy": "public",
-   "views": 104,
+   "views": 105,
    "likes": 1,
    "comments": 1
   },
@@ -424,7 +442,7 @@
    "title": "Mythos-Check: Stärkt kalt duschen das Immunsystem? #Shorts",
    "published": "2026-12-23T14:00:13Z",
    "privacy": "public",
-   "views": 100,
+   "views": 98,
    "likes": 1,
    "comments": 1
   },
@@ -483,6 +501,15 @@
    "comments": 1
   },
   {
+   "id": "wCZRdxnu4Oo",
+   "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
+   "published": "2026-11-24T18:30:31Z",
+   "privacy": "public",
+   "views": 81,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "1twb0RzNmgU",
    "title": "„Zombiezellen“ entfernen gegen das Altern? Was Studien zeigen #Shorts",
    "published": "2026-12-01T09:30:16Z",
@@ -501,21 +528,21 @@
    "comments": 0
   },
   {
-   "id": "wCZRdxnu4Oo",
-   "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
-   "published": "2026-11-24T18:30:31Z",
-   "privacy": "public",
-   "views": 79,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "oKM_MvOIbik",
    "title": "Myth Check: Does Swallowed Gum Stay in Your Stomach for 7 Years? #Shorts",
    "published": "2026-12-21T15:30:01Z",
    "privacy": "public",
    "views": 76,
    "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "p0JaOuVv9hk",
+   "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
+   "published": "2026-11-21T15:30:19Z",
+   "privacy": "public",
+   "views": 74,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -528,11 +555,11 @@
    "comments": 1
   },
   {
-   "id": "p0JaOuVv9hk",
-   "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
-   "published": "2026-11-21T15:30:19Z",
+   "id": "P3ADvmGxBWk",
+   "title": "Mythos-Check: Erhöhen Eier das Cholesterin? #Shorts",
+   "published": "2026-12-24T08:00:10Z",
    "privacy": "public",
-   "views": 73,
+   "views": 67,
    "likes": 1,
    "comments": 1
   },
@@ -553,15 +580,6 @@
    "views": 65,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "P3ADvmGxBWk",
-   "title": "Mythos-Check: Erhöhen Eier das Cholesterin? #Shorts",
-   "published": "2026-12-24T08:00:10Z",
-   "privacy": "public",
-   "views": 63,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "8Zi_7i-z4DM",
@@ -672,20 +690,20 @@
    "comments": 0
   },
   {
+   "id": "F3N8lLmSNWg",
+   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
+   "published": "2026-12-23T17:00:27Z",
+   "privacy": "public",
+   "views": 51,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "XcGzufP_C5Y",
    "title": "Laser-Haarentfernung für immer? Laser-Mythen im Check #Shorts",
    "published": "2026-11-18T11:30:01Z",
    "privacy": "unlisted",
    "views": 50,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "F3N8lLmSNWg",
-   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
-   "published": "2026-12-23T17:00:27Z",
-   "privacy": "public",
-   "views": 49,
    "likes": 1,
    "comments": 1
   },
@@ -870,20 +888,20 @@
    "comments": 2
   },
   {
-   "id": "V7BJTvhoVbQ",
-   "title": "Im Sommer nie lasern? Laser-Mythos im Check #Shorts",
-   "published": "2026-11-20T17:30:13Z",
+   "id": "klkqOQGULfQ",
+   "title": "Arztbesuch 2031: Was sich in 5 Jahren ändert – und was nicht #Shorts",
+   "published": "2026-11-29T12:30:01Z",
    "privacy": "public",
    "views": 33,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "klkqOQGULfQ",
-   "title": "Arztbesuch 2031: Was sich in 5 Jahren ändert – und was nicht #Shorts",
-   "published": "2026-11-29T12:30:01Z",
+   "id": "V7BJTvhoVbQ",
+   "title": "Im Sommer nie lasern? Laser-Mythos im Check #Shorts",
+   "published": "2026-11-20T17:30:13Z",
    "privacy": "public",
-   "views": 32,
+   "views": 33,
    "likes": 1,
    "comments": 1
   },
@@ -942,6 +960,15 @@
    "comments": 0
   },
   {
+   "id": "9ETFlnxaBiE",
+   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
+   "published": "2026-11-30T12:30:23Z",
+   "privacy": "public",
+   "views": 29,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "EwAzIVuYBHQ",
    "title": "Erkennt KI Krebs im Gewebe? KI in der Pathologie #Shorts",
    "published": "2026-11-23T09:30:10Z",
@@ -951,9 +978,9 @@
    "comments": 1
   },
   {
-   "id": "9ETFlnxaBiE",
-   "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
-   "published": "2026-11-30T12:30:23Z",
+   "id": "If-EtuUQrfY",
+   "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
+   "published": "2026-12-20T19:30:39Z",
    "privacy": "public",
    "views": 28,
    "likes": 1,
@@ -965,15 +992,6 @@
    "published": "2026-11-29T15:30:04Z",
    "privacy": "public",
    "views": 28,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "If-EtuUQrfY",
-   "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
-   "published": "2026-12-20T19:30:39Z",
-   "privacy": "public",
-   "views": 27,
    "likes": 1,
    "comments": 1
   },
@@ -1131,6 +1149,15 @@
    "comments": 1
   },
   {
+   "id": "YVqf32Bajr8",
+   "title": "Myth Check: Do You Need Sunscreen in Winter? #Shorts",
+   "published": "2026-12-25T19:30:27Z",
+   "privacy": "public",
+   "views": 17,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "lQs3hzp5OJo",
    "title": "Zukunft der Medizin, Folge 2: Gen-Schere, Blutkrebs-KI, Stimme aus dem Gehirn | Medizin Aktuell",
    "published": "2026-11-22T17:30:08Z",
@@ -1248,6 +1275,15 @@
    "comments": 1
   },
   {
+   "id": "iQaVoechkyk",
+   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
+   "published": "2026-12-24T17:30:03Z",
+   "privacy": "public",
+   "views": 11,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "pUnuLpzMxvI",
    "title": "Darf ich ChatGPT nach Symptomen fragen? Was eine Oxford-Studie zeigt #Shorts",
    "published": "2026-11-27T09:30:22Z",
@@ -1329,6 +1365,15 @@
    "comments": 0
   },
   {
+   "id": "qSarmP2hNV0",
+   "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
+   "published": "2026-12-25T15:30:31Z",
+   "privacy": "public",
+   "views": 7,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "Eu7rPH-mZFQ",
    "title": "Die KI hört beim Arzt mit? #Shorts",
    "published": "2026-10-31T22:13:43Z",
@@ -1365,29 +1410,20 @@
    "comments": 0
   },
   {
-   "id": "4TMHKKdzEB4",
-   "title": "Medizin 2031: Was heute schon feststeht #Shorts",
-   "published": "2026-11-25T09:30:19Z",
+   "id": "fCtKfv9Uw6I",
+   "title": "Myth Check: Do You Lose Most Body Heat Through Your Head? #Shorts",
+   "published": "2026-12-24T15:30:00Z",
    "privacy": "public",
    "views": 4,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "iQaVoechkyk",
-   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
-   "published": "2026-12-24T17:30:03Z",
+   "id": "4TMHKKdzEB4",
+   "title": "Medizin 2031: Was heute schon feststeht #Shorts",
+   "published": "2026-11-25T09:30:19Z",
    "privacy": "public",
-   "views": 2,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "fCtKfv9Uw6I",
-   "title": "Myth Check: Do You Lose Most Body Heat Through Your Head? #Shorts",
-   "published": "2026-12-24T15:30:00Z",
-   "privacy": "public",
-   "views": 2,
+   "views": 4,
    "likes": 1,
    "comments": 1
   },
@@ -1401,27 +1437,36 @@
    "comments": 0
   },
   {
-   "id": "GdpjQ8Axp5Q",
-   "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
-   "published": "2026-12-25T10:16:23Z",
+   "id": "XF_gkF_6lz4",
+   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
+   "published": "2026-12-26T10:40:57Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
    "comments": 0
   },
   {
-   "id": "YVqf32Bajr8",
-   "title": "Myth Check: Do You Need Sunscreen in Winter? #Shorts",
-   "published": "2026-12-24T16:23:18Z",
+   "id": "_VzqoIyqFxg",
+   "title": "NMN & NR: Jungbrunnen oder nur ein Laborwert? #Shorts",
+   "published": "2026-12-26T10:27:25Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
    "comments": 0
   },
   {
-   "id": "qSarmP2hNV0",
-   "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
-   "published": "2026-12-24T16:23:15Z",
+   "id": "kcbGuoaovDA",
+   "title": "Myth Check: Does Reading in Dim Light Damage Your Eyes? #Shorts",
+   "published": "2026-12-25T16:08:18Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "gqLH91Uhkjg",
+   "title": "Myth Check: Do You Need 10,000 Steps a Day? #Shorts",
+   "published": "2026-12-25T16:08:15Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
