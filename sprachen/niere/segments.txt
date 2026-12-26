@@ -1,0 +1,109 @@
+s1	Kidneys &amp; Urinary Tract
+s2	also: renal insufficiency, chronic kidney disease (CKD), renal failure
+s3	Kidney failure
+s4	(renal insufficiency) means that the kidneys can no longer do their work well enough: removing waste products and excess water, keeping salts and acids in balance and producing hormones for blood formation and bones. It can develop suddenly or gradually over years.
+s5	Acute-on-chronic renal insufficiency in short:
+s6	this means a sudden worsening of kidney function (acute kidney injury) in someone who already has chronic kidney disease. Common triggers are fluid loss from diarrhoea or vomiting, infections, low blood pressure, a blocked urinary tract and certain medicines such as NSAIDs. Function often partly recovers, but it needs prompt medical assessment and a medicines review.
+s7	At a glance
+s8	Acute kidney injury: function worsens within hours to days and often recovers
+s9	Chronic kidney disease: eGFR below 60 for at least three months or other kidney damage; stages G1 to G5
+s10	Acute-on-chronic: a sudden decline on top of existing chronic kidney disease – people with CKD are at higher risk
+s11	Often no symptoms for a long time; found by blood (creatinine, eGFR) and urine tests
+s12	Much less urine, new swelling or breathlessness: seek medical help urgently
+s13	Overview
+s14	In acute kidney injury, kidney function worsens within hours to days, for example from severe lack of fluids, infections or medicines; it often recovers. More common is chronic kidney disease: it is present when the estimated filtration rate (
+s15	eGFR
+s16	stays below 60 ml/min/1.73 m² for at least three months or other signs of kidney damage such as protein in the urine (
+s17	proteinuria
+s18	are found.
+s19	Stages
+s20	Stage
+s21	eGFR (ml/min/1.73 m²)
+s22	Kidney function
+s23	G1
+s24	90 or above
+s25	normal (with kidney damage)
+s26	G2
+s27	60 to 89
+s28	mildly reduced
+s29	G3a / G3b
+s30	45 to 59 / 30 to 44
+s31	moderately reduced
+s32	G4
+s33	15 to 29
+s34	severely reduced
+s35	G5
+s36	below 15
+s37	kidney failure
+s38	The amount of protein in the urine is also assessed, because it affects the risk.
+s39	Symptoms
+s40	For a long time there are no symptoms. Later, tiredness, swelling of the legs and eyelids, foamy urine, high blood pressure, itching, loss of appetite, nausea, muscle cramps and anaemia can occur.
+s41	Causes and risk factors
+s42	The most common causes are
+s43	diabetes mellitus
+s44	and high blood pressure (
+s45	hypertension
+s46	Others include inflammation of the kidney filters, inherited polycystic kidney disease, repeated urinary obstruction and long-term use of medicines that damage the kidneys, such as
+s47	NSAIDs
+s48	Age, excess weight and smoking raise the risk.
+s49	Diagnosis
+s50	The key tests are blood
+s51	creatinine
+s52	with the eGFR calculated from it, and the albumin-to-creatinine ratio in urine. An ultrasound scan shows the size and structure of the kidneys. Blood values such as
+s53	potassium
+s54	blood count and phosphate show the effects of the disease.
+s55	Treatment
+s56	The aim is to slow progression and prevent damage to the heart and blood vessels. This includes good control of blood pressure and blood sugar, often medicines such as
+s57	ACE inhibitors
+s58	or sartans and – according to current guidelines for many patients – SGLT2 inhibitors. Other doses are adjusted to kidney function; stopping smoking, exercise and diet help. In the final stage,
+s59	dialysis
+s60	or a
+s61	kidney transplant
+s62	is needed.
+s63	When to see a doctor
+s64	Much less urine, very foamy or bloody urine
+s65	New swelling in the legs or face or rapid weight gain
+s66	With known kidney disease: diarrhoea, vomiting or fever with fluid loss – have your medicines reviewed
+s67	Mention your kidney function before starting new medicines, including over-the-counter painkillers
+s68	Call 112 (EU emergency number) immediately if there is breathlessness, chest pain, severe muscle weakness, an irregular heartbeat, confusion or reduced consciousness.
+s69	Frequently asked questions
+s70	How do you notice kidney failure?
+s71	Often not at all for a long time – it is usually found by chance in blood or urine tests. Later, tiredness, swelling, itching and nausea can appear.
+s72	Can kidney function improve again?
+s73	After acute kidney injury it often recovers fully or partly. In chronic kidney disease the main aim is to slow further decline for as long as possible.
+s74	When is dialysis needed?
+s75	Usually only in stage G5 with an eGFR below 15, when symptoms or dangerous blood values occur. The timing is decided individually with the kidney team.
+s76	Which painkillers are a problem with kidney disease?
+s77	Mainly anti-inflammatory painkillers such as ibuprofen or diclofenac, which can strain the kidneys further. Which medicines are suitable should be checked with a doctor or pharmacist.
+s78	What does acute-on-chronic renal insufficiency mean?
+s79	It describes a sudden deterioration of kidney function in a person whose kidneys were already permanently weakened. Typical triggers are dehydration, infections, low blood pressure, urinary obstruction or medicines that strain the kidneys. The cause is looked for and treated, and doses of medicines are reviewed.
+s80	What is the difference between acute kidney injury and chronic kidney disease?
+s81	Acute kidney injury develops within hours to days and is often reversible once the cause is treated. Chronic kidney disease develops over months to years and persists for at least three months; the aim then is to slow its progression.
+s82	Can kidney function recover after an acute-on-chronic decline?
+s83	Often it improves at least partly once the trigger has been treated, but it does not always return to the previous level. Follow-up blood and urine tests are therefore recommended in the weeks and months afterwards.
+s84	Read more:
+s85	Proteinuria
+s86	Urea
+s87	Haematuria
+s88	and
+s89	Related terms
+s90	eGFR
+s91	Creatinine
+s92	Dialysis
+s93	Proteinuria
+s94	Kidney transplantation
+s95	Diabetes mellitus
+s96	Hypertension
+s97	Potassium
+s98	Test your knowledge:
+s99	questions on the kidneys, laboratory values, diseases and more – from beginner to exam level
+s100	Go to the Medical Quiz
+s101	Sources
+s102	KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (Kidney International 2024)
+s103	S3 guideline Care of patients with chronic kidney disease not requiring dialysis in primary care (DEGAM, AWMF, Germany)
+s104	NICE guideline NG203: Chronic kidney disease – assessment and management
+s105	NICE guideline NG148: Acute kidney injury – prevention, detection and management
+s106	(accessed November 2026)
+s107	NHS: Acute kidney injury
+s108	(accessed November 2026)
+s109	This entry is for general information only and does not replace medical advice. Last updated: November 2026.
