@@ -1,0 +1,76 @@
+s1	Nervous System
+s2	also: polyneuropathy, peripheral neuropathy, nerve damage
+s3	Neuropathy
+s4	is damage to the peripheral nerves – the nerves outside the brain and spinal cord. When many nerves are affected, it is called polyneuropathy. Typical are tingling, numbness and burning pain, usually starting in both feet. The most common causes in Germany are diabetes and alcohol. Treatment targets the cause and relieves symptoms.
+s5	Overview
+s6	Peripheral nerves carry sensations such as touch, temperature and pain to the brain and commands to the muscles. They also control automatic processes such as heart rate, digestion and bladder emptying. Depending on which nerve fibres are damaged, sensory problems, muscle weakness or disturbances of these
+s7	autonomic functions
+s8	dominate.
+s9	Symptoms
+s10	Symptoms usually begin gradually in the toes and feet and later spread upwards in a stocking pattern; the hands often follow. Typical are tingling, pins and needles,
+s11	numbness
+s12	burning or stabbing
+s13	nerve pain
+s14	that often worsens at night, and unsteady walking, especially in the dark. Later, muscle weakness, dizziness on standing, digestive or bladder problems can occur.
+s15	Causes and risk factors
+s16	The most common cause is
+s17	diabetes mellitus
+s18	diabetic polyneuropathy
+s19	followed by long-term alcohol use. Other causes include
+s20	vitamin B12
+s21	deficiency, kidney failure, an underactive thyroid, medicines such as certain cancer drugs (
+s22	chemotherapy-induced polyneuropathy
+s23	infections, inflammatory conditions such as
+s24	Guillain-Barré syndrome
+s25	and inherited forms. In some people no cause is found.
+s26	Diagnosis
+s27	Assessment starts with a detailed history and a neurological examination, for example of vibration sense with a tuning fork and of reflexes. Blood tests look for common causes such as raised blood sugar (
+s28	HbA1c
+s29	vitamin B12 deficiency, and kidney, liver and thyroid disorders.
+s30	Nerve conduction studies
+s31	show the type and extent of damage. Rarely, a lumbar puncture or nerve biopsy is needed.
+s32	Treatment
+s33	The key step is treating the cause: good blood sugar control, avoiding alcohol, correcting a vitamin deficiency or adjusting a triggering medicine. Ordinary painkillers hardly help nerve pain. Guidelines instead recommend medicines such as
+s34	pregabalin
+s35	gabapentin
+s36	duloxetine
+s37	or
+s38	amitriptyline
+s39	for localised pain, a
+s40	capsaicin
+s41	patch may help. Physiotherapy and balance training help prevent falls. With reduced feeling in the feet, daily foot checks, well-fitting shoes and professional foot care are important.
+s42	Outlook
+s43	The course depends on the cause. If treated early, progression can often be slowed; nerves that are already damaged recover only slowly and partly.
+s44	When to see a doctor
+s45	Tingling, numbness or burning pain in the feet or hands that persists
+s46	Unsteady walking, frequent tripping or falls
+s47	Wounds or pressure sores on the feet that do not close – especially with diabetes
+s48	New symptoms after starting chemotherapy or a new medicine
+s49	Weakness in the legs or arms that increases over days – get it checked the same day
+s50	Call 112 (EU emergency number) immediately for rapidly ascending weakness with breathing or swallowing difficulty, or for sudden one-sided weakness, speech or vision problems.
+s51	Frequently asked questions
+s52	What helps neuropathy in the feet?
+s53	Treating the cause is key, for example good blood sugar control or stopping alcohol. Specific medicines can ease nerve pain, and exercise, balance training and careful foot care help.
+s54	Can peripheral neuropathy be reversed?
+s55	It depends on the cause. If it is found and treated early, the damage may improve or progression may be slowed. Long-standing damage often only partly recovers.
+s56	Which vitamin deficiency causes neuropathy?
+s57	Mainly vitamin B12 deficiency, less often other B vitamins. People at risk include those on a vegan diet, after stomach surgery or taking metformin or acid-reducing medicines long term.
+s58	Related terms
+s59	Diabetic polyneuropathy
+s60	Neuropathic pain
+s61	Autonomic neuropathy
+s62	Nerve conduction velocity
+s63	Vitamin B12
+s64	Guillain-Barré syndrome
+s65	Carpal tunnel syndrome
+s66	Pregabalin
+s67	Test your knowledge:
+s68	questions on nerves, metabolism and more – from beginner to exam level
+s69	Go to the Medical Quiz
+s70	Also of interest:
+s71	Carpal tunnel syndrome or polyneuropathy? Where tingling hands come from
+s72	Sources
+s73	NICE clinical guideline CG173: Neuropathic pain in adults – pharmacological management in non-specialist settings
+s74	S1 guideline Diagnosis of polyneuropathies (German Society of Neurology, DGN; AWMF)
+s75	German National Disease Management Guideline (NVL): Neuropathy in diabetes in adults (German Medical Association, KBV, AWMF)
+s76	This entry is for general information only and does not replace medical advice. Last updated: November 2026.
