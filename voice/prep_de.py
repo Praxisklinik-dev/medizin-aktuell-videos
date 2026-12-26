@@ -3,6 +3,8 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Mythos-Check Detox (26.12.2026)
+    "Detox-Diäten": "Detox-Diäten", "Saftkur": "Saft-Kur", "Aktivkohle": "Aktiv-Kohle", "Kohlendioxid": "Kohlen-Dioxid", "Mineralstoffe": "Mineral-Stoffe", "Abführmittel": "Abführ-Mittel",
     # Mythos-Check Akne/Hygiene (25.12.2026)
     "Haarfollikel": "Haar-Follikel", "Talgdrüse": "Talg-Drüse", "Hautflora": "Haut-Flora", "Hautarztpraxis": "Hautarzt-Praxis", "Mitesser": "Mit-Esser",
     # Folge 7 Zukunft der Medizin (24.12.2026)

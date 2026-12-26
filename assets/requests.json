@@ -3718,5 +3718,35 @@
   "query": "lemon water glass",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_detox2_juice",
+  "query": "juice Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_detox2_smoothie",
+  "query": "smoothie Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_detox2_tea",
+  "query": "tea Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_detox2_lemon",
+  "query": "lemon Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_detox2_drink",
+  "query": "healthy drink Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
