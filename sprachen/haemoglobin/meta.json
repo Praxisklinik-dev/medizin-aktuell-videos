@@ -1,0 +1,98 @@
+{
+ "tr": {
+  "title": "Hemoglobin",
+  "seo_title": "Hemoglobin (Hb): normal, düşük, yüksek | Medizin Aktuell",
+  "seo_desc": "Hemoglobin (Hb değeri): kırmızı kan pigmenti ne yapar, DSÖ anemi sınırları (13/12/11 g/dl), düşük ve yüksek değerlerin nedenleri, ne zaman hekime gitmeli.",
+  "focus": "hemoglobin",
+  "slug": "hemoglobin-hb-degeri",
+  "sha": "c4ce98d82a9a72755c4a9de320126f47dbbb3f744e63c5ce2bf0d31145489f51",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/tr.html",
+  "bytes": 11628,
+  "body_sha": "f6649244b29f7d6fed6cb67ef8c21d4abebe03304e02788b873f0793be48b7c7",
+  "body_path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/body_tr.html"
+ },
+ "es": {
+  "title": "Hemoglobina",
+  "seo_title": "Hemoglobina (Hb): normal, baja y alta | Medizin Aktuell",
+  "seo_desc": "Hemoglobina (Hb): qué hace el pigmento rojo de la sangre, límites de la OMS para la anemia (13/12/11 g/dl), valores bajos y altos, cuándo ir al médico.",
+  "focus": "hemoglobina",
+  "slug": "hemoglobina",
+  "sha": "e78cc527ec06f10afa61c8dde3a28d3f386bda7f27e785f593fe1dda804dc4c1",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/es.html",
+  "bytes": 11778,
+  "body_sha": "588a411c70979b153706cb9bed208272638446e6398eae27738acbe80aa69208",
+  "body_path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/body_es.html"
+ },
+ "fr": {
+  "title": "Hémoglobine",
+  "seo_title": "Hémoglobine (Hb) : normale, basse, élevée | Medizin Aktuell",
+  "seo_desc": "Hémoglobine (taux d’Hb) : rôle du pigment rouge du sang, seuils d’anémie de l’OMS (13/12/11 g/dl), causes d’un taux bas ou élevé, quand consulter.",
+  "focus": "hémoglobine",
+  "slug": "hemoglobine",
+  "sha": "7a0753cbc692e3226a7564ab3b0638f1ca8fbef3b2fb3d9fef2339183e54da66",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/fr.html",
+  "bytes": 12211,
+  "body_sha": "bde69bf79dea5f526f0e06b768075ea3711c915e931811f30591fe23b3da674d",
+  "body_path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/body_fr.html"
+ },
+ "it": {
+  "title": "Emoglobina",
+  "seo_title": "Emoglobina (Hb): normale, bassa e alta | Medizin Aktuell",
+  "seo_desc": "Emoglobina (Hb): cosa fa il pigmento rosso del sangue, soglie OMS per l’anemia (13/12/11 g/dl), cause di valori bassi e alti, quando andare dal medico.",
+  "focus": "emoglobina",
+  "slug": "emoglobina",
+  "sha": "16be299383ab168a40345f3cb067799efcdba91e860d804b13c40b39d9a4c7d9",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/it.html",
+  "bytes": 11559,
+  "body_sha": "744b1aec30d4479c02bc7a5aebf7f72d1f4ffbfb3f5f80ffed04d7076df0f5ad",
+  "body_path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/body_it.html"
+ },
+ "fi": {
+  "title": "Hemoglobiini",
+  "seo_title": "Hemoglobiini (Hb): arvot, matala ja korkea | Medizin Aktuell",
+  "seo_desc": "Hemoglobiini (Hb-arvo): mitä punainen veriväriaine tekee, WHO:n anemiarajat (13/12/11 g/dl), matalan ja korkean arvon syyt ja milloin lääkäriin.",
+  "focus": "hemoglobiini",
+  "slug": "hemoglobiini",
+  "sha": "2a31f33cf6e3e33209e87712feeb76bd2052951773acd79527e7d6a46ee745e7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/fi.html",
+  "bytes": 11191,
+  "body_sha": "399391892dd6c9ebbd245141b89763d2f65cefa182073a0dc65176660287a086",
+  "body_path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/body_fi.html"
+ },
+ "da": {
+  "title": "Hæmoglobin",
+  "seo_title": "Hæmoglobin (Hb): normalværdier, lavt, højt | Medizin Aktuell",
+  "seo_desc": "Hæmoglobin (Hb, blodprocent): hvad det røde blodfarvestof gør, WHO’s grænser for anæmi (13/12/11 g/dl), lave og høje værdier, hvornår du skal til lægen.",
+  "focus": "hæmoglobin",
+  "slug": "haemoglobin-blodprocent",
+  "sha": "f1db6e3a02d431fc5f1be7b73313970c977966ee18d7a61ae99a4c178a304dfb",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/da.html",
+  "bytes": 10894,
+  "body_sha": "2069c61d9a97be24990473e10a5ad71032457c1b32e48987403740eb52dc2a43",
+  "body_path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/body_da.html"
+ },
+ "nb": {
+  "title": "Hemoglobin",
+  "seo_title": "Hemoglobin (Hb): normalverdi, lavt og høyt | Medizin Aktuell",
+  "seo_desc": "Hemoglobin (Hb): hva det røde blodfargestoffet gjør, WHO-grenser for anemi (13/12/11 g/dl), årsaker til lave og høye verdier, og når du bør gå til lege.",
+  "focus": "hemoglobin",
+  "slug": "hemoglobin-hb-verdi",
+  "sha": "d8852a387099f716123192d809cd4ddfcc1c72c763f850682d3609ab30e88f9c",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/nb.html",
+  "bytes": 10796,
+  "body_sha": "8521dbe53fd220032417cf03a680470811826c459e5ca3099653a8c27ddac5cb",
+  "body_path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/body_nb.html"
+ },
+ "sv": {
+  "title": "Hemoglobin",
+  "seo_title": "Hemoglobin (Hb): normalvärden, lågt, högt | Medizin Aktuell",
+  "seo_desc": "Hemoglobin (Hb-värde): vad det röda blodfärgämnet gör, WHO:s gränser för anemi (13/12/11 g/dl), orsaker till låga och höga värden, när man ska söka läkare.",
+  "focus": "hemoglobin",
+  "slug": "hemoglobin-hb-varde",
+  "sha": "0086c2a7eb83d36cfc6ecea3c2d036c1d206fcf76a582ffe8f36b9060a12ccd5",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/sv.html",
+  "bytes": 10861,
+  "body_sha": "6cf7090da51e33a850a19e2eaa33fb7857d4f00e44ac8683005fab733ca061a8",
+  "body_path": "/home/claude/medizin-aktuell-videos/sprachen/haemoglobin/body_sv.html"
+ }
+}
