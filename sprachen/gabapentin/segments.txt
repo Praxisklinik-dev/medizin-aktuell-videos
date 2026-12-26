@@ -1,0 +1,107 @@
+s1	Medicines
+s2	also: gabapentinoid, anti-seizure medicine
+s3	Gabapentin
+s4	is a prescription-only
+s5	anti-seizure medicine
+s6	used for focal epileptic seizures and for nerve pain, for example after
+s7	shingles
+s8	Typical side effects are dizziness and sleepiness. Combined with opioids, gabapentin can dangerously slow breathing, and it should only be stopped gradually.
+s9	Overview and how it works
+s10	Gabapentin is chemically similar to the messenger substance
+s11	GABA
+s12	but does not act like it. It binds to the alpha-2-delta subunit of calcium channels on nerve cells and is thought to dampen excessive nerve and pain signals. The related medicine
+s13	pregabalin
+s14	works at the same target. Gabapentin is removed by the kidneys.
+s15	Uses
+s16	Focal seizures
+s17	in
+s18	epilepsy
+s19	alone or with other anti-seizure medicines
+s20	peripheral nerve pain, for example in
+s21	diabetic polyneuropathy
+s22	or
+s23	postherpetic neuralgia
+s24	German neurology guidelines list gabapentin and pregabalin among the first-line options for nerve pain (
+s25	neuropathy
+s26	Not everyone responds, and the full effect often takes a few weeks. Off-label use needs especially careful weighing of benefits and risks.
+s27	Taking it
+s28	Gabapentin is usually taken in several doses spread over the day. Treatment starts low and the dose is increased slowly. If kidney function is reduced, the dose is adjusted (
+s29	renal dose adjustment
+s30	Antacids
+s31	can reduce absorption; the NHS advises taking them at least 2 hours before or after gabapentin.
+s32	Treatment is never stopped suddenly but reduced gradually on a doctor's plan. Otherwise
+s33	withdrawal symptoms
+s34	such as anxiety, sleep problems, sweating and pain may occur, and seizures may increase in epilepsy.
+s35	Side effects
+s36	Common side effects include sleepiness, tiredness and
+s37	dizziness
+s38	nausea, swollen arms and legs (
+s39	oedema
+s40	weight gain
+s41	blurred vision, dry mouth, headaches and memory problems. Older people are at greater risk of falls because of dizziness.
+s42	As with other anti-seizure medicines, mood changes and
+s43	suicidal thoughts
+s44	have been reported. Rarely, serious allergic reactions with swelling of the face or throat, or widespread skin rashes, occur.
+s45	Breathing problems, misuse and dependence
+s46	Taken with
+s47	opioids
+s48	or other sedating substances such as
+s49	benzodiazepines
+s50	or alcohol, gabapentin can dangerously slow breathing (
+s51	respiratory depression
+s52	In 2019 the US Food and Drug Administration required new warnings about this risk. Older people and those with lung disease are most at risk.
+s53	Gabapentin can lead to
+s54	dependence
+s55	and some people become addicted; the risk is higher after previous substance misuse. In the UK, gabapentin has been a controlled medicine since 2019.
+s56	Pregnancy and breastfeeding
+s57	According to the UK Teratology Information Service, gabapentin can be used in pregnancy if a doctor recommends it: it is not well studied, but current data do not strongly suggest harm to the baby. It is prescribed when the benefits, usually seizure control, outweigh possible risks. If you become pregnant, do not stop it on your own – talk to your doctor promptly, also about breastfeeding.
+s58	Everyday life and self-help
+s59	Do not drive or use machinery while you feel sleepy or dizzy, especially at the start and after dose increases (
+s60	medicines and driving
+s61	separate rules apply in epilepsy.
+s62	Avoid alcohol or keep it minimal.
+s63	Never increase the dose on your own or share the medicine.
+s64	Tell every doctor about painkillers, sleeping tablets and sedatives.
+s65	Let family know about possible mood changes.
+s66	When to see a doctor
+s67	slow, shallow or difficult breathing, bluish lips
+s68	sudden severe drowsiness, being hard to wake or confused
+s69	thoughts of harming yourself or ending your life
+s70	swelling of the lips, tongue or throat, an itchy rash or breathlessness
+s71	a widespread rash with fever or blisters
+s72	Call 112 (EU emergency number) immediately for breathing problems, drowsiness that makes someone hard to wake, swelling in the throat or a severe skin or allergic reaction. Also call 112 if you have acute suicidal thoughts; in Germany, the
+s73	TelefonSeelsorge
+s74	crisis line is available around the clock on 0800 111 0 111. Outside surgery hours, the German out-of-hours medical service can be reached on 116 117.
+s75	Frequently asked questions
+s76	How long does gabapentin take to work for nerve pain?
+s77	Often a few weeks, because the dose is increased slowly. Not everyone benefits, so the effect is reviewed regularly.
+s78	Is gabapentin addictive?
+s79	Dependence is possible even at usual doses, especially after previous substance misuse. Talk openly to your doctor if you are worried.
+s80	How do you stop taking gabapentin?
+s81	Always gradually, following your doctor's plan. Stopping suddenly can cause withdrawal symptoms and, in epilepsy, seizures.
+s82	Can I drink alcohol or take opioids with gabapentin?
+s83	Both increase sedation and can dangerously slow breathing. Avoid alcohol, and combine with opioids only after careful medical review.
+s84	Related terms
+s85	Pregabalin
+s86	Neuropathy
+s87	Postherpetic neuralgia
+s88	Epilepsy
+s89	Anti-seizure medicines
+s90	Opioids
+s91	Respiratory depression
+s92	Prescription drug dependence
+s93	Test your knowledge:
+s94	Questions on nerve pain, anti-seizure medicines and interactions – from beginner to exam level
+s95	Go to the Medical Quiz
+s96	Sources
+s97	Side effects of gabapentin – NHS
+s98	(reviewed 02/2026, accessed 16.12.2026)
+s99	Common questions about gabapentin – NHS
+s100	(reviewed 02/2026, accessed 16.12.2026)
+s101	Taking gabapentin with other medicines and herbal supplements – NHS
+s102	(reviewed 02/2026, accessed 16.12.2026)
+s103	FDA warns about serious breathing problems with gabapentin and pregabalin – US Food and Drug Administration
+s104	(12/2019, accessed 16.12.2026)
+s105	Gabapentin – Best Use of Medicines in Pregnancy (UK Teratology Information Service)
+s106	(version 07/2024, accessed 16.12.2026)
+s107	This entry is for general information only and does not replace medical advice. Last updated: December 2026.
