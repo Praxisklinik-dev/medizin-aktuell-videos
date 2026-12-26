@@ -1,0 +1,76 @@
+s1	Nervous System
+s2	also: RLS, Willis-Ekbom disease
+s3	In
+s4	restless legs syndrome
+s5	(RLS), people feel a distressing urge to move their legs at rest, often with tingling, pulling or burning. Symptoms mainly occur in the evening and at night and improve with movement. RLS is common, often disturbs sleep and can be treated well. Iron deficiency is an important, treatable cause.
+s6	Overview
+s7	RLS is a neurological condition in which disturbances of the messenger substance dopamine and of iron metabolism in the brain play a role. It can start at any age but becomes more common with age, and women are affected more often. Symptoms range from occasional mild sensations to daily symptoms that are a heavy burden.
+s8	Symptoms
+s9	Four features are typical: an urge to move the legs, usually with unpleasant sensations deep in the legs; onset or worsening at rest, for example when sitting or lying down; relief by movement such as getting up or walking around; and worsening in the evening and at night. Many people also have involuntary leg jerks during sleep (
+s10	periodic limb movements
+s11	The result is often
+s12	insomnia
+s13	and daytime tiredness.
+s14	Causes
+s15	RLS often occurs without an identifiable cause and runs in families. Secondary forms develop with
+s16	iron deficiency
+s17	, advanced
+s18	kidney failure
+s19	and
+s20	dialysis
+s21	in pregnancy, especially the last trimester, and with nerve damage in the legs. Some medicines can trigger or worsen symptoms, for example certain antidepressants, antipsychotics, antihistamines and anti-sickness drugs.
+s22	Diagnosis
+s23	The diagnosis is based on the typical symptoms described to the doctor. Blood tests mainly check iron stores with
+s24	ferritin
+s25	and transferrin saturation, as well as blood count and kidney function. A sleep study with
+s26	polysomnography
+s27	is only needed in unclear cases.
+s28	Treatment
+s29	For mild symptoms, regular exercise, good
+s30	sleep hygiene
+s31	avoiding alcohol, nicotine and caffeine in the evening, and massage or hot and cold applications help. Medicines that may trigger symptoms are reviewed. If ferritin is low, guidelines recommend iron, as tablets or an infusion. If that is not enough, medicines may be used: alpha-2-delta ligands such as
+s32	pregabalin
+s33	or
+s34	gabapentin
+s35	and
+s36	dopamine agonists
+s37	such as
+s38	pramipexole
+s39	or
+s40	ropinirole
+s41	, and
+s42	opioids
+s43	in severe cases
+s44	Dopaminergic drugs can paradoxically worsen symptoms over time (augmentation), so they are kept at the lowest possible dose.
+s45	Outlook
+s46	RLS is often chronic with varying intensity. Secondary forms often improve when the cause is treated; in pregnancy, symptoms usually disappear after birth.
+s47	When to see a doctor
+s48	An urge to move and unpleasant leg sensations that regularly disturb sleep
+s49	Marked daytime tiredness or poor concentration due to bad sleep
+s50	Worsening symptoms, earlier onset during the day or spread to the arms while on medication
+s51	Symptoms during pregnancy or with kidney disease
+s52	Seek medical help the same day for sudden swelling, redness and pain in one leg – possibly a thrombosis; call 112 (EU emergency number) immediately if breathlessness or chest pain also occur.
+s53	Frequently asked questions
+s54	What helps restless legs right away?
+s55	Getting up and walking, stretching, massaging the legs or a cool or warm footbath often relieve symptoms briefly. If symptoms are frequent, the cause should be checked by a doctor.
+s56	Which deficiency causes restless legs?
+s57	Most often iron deficiency. Iron stores can be too low even with a normal blood count, so ferritin is measured. Magnesium deficiency has not been shown to be a cause.
+s58	Is restless legs syndrome dangerous?
+s59	It is not life-threatening, but disturbed sleep can greatly reduce quality of life, so treatment is worthwhile.
+s60	Related terms
+s61	Iron deficiency
+s62	Ferritin
+s63	Periodic limb movements in sleep
+s64	Insomnia
+s65	Dopamine agonists
+s66	Pregabalin
+s67	Polysomnography
+s68	Sleep hygiene
+s69	Test your knowledge:
+s70	questions on the nervous system, sleep and more – from beginner to exam level
+s71	Go to the Medical Quiz
+s72	Sources
+s73	American Academy of Sleep Medicine (AASM): Clinical practice guideline for the treatment of restless legs syndrome and periodic limb movement disorder (2024)
+s74	International Restless Legs Syndrome Study Group (IRLSSG): diagnostic criteria for restless legs syndrome
+s75	S2k guideline Restless legs syndrome (German Society of Neurology, DGN, and German Sleep Society, DGSM; AWMF)
+s76	This entry is for general information only and does not replace medical advice. Last updated: November 2026.
