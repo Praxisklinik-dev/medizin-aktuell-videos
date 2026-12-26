@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Anemi",
+  "seo_title": "Anemi (kansızlık): nedenler ve belirtiler | Medizin Aktuell",
+  "seo_desc": "Anemi (kansızlık): hangi hemoglobin değerinden itibaren söz konusudur (DSÖ), tipik belirtileri, demir eksikliği gibi sık nedenleri ve neden nasıl bulunur.",
+  "focus": "anemi",
+  "slug": "anemi-kansizlik",
+  "sha": "6b39750dbb18e4c6019f5bb8dd57c29c90c76b2e1f9f27d30f06840594f1409f",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/anaemie/tr.html",
+  "bytes": 11378,
+  "body_sha": "947e7fc5672ccc3adbef5ddacdab5590231a6049766aeb8c1645656725f0552a"
+ },
+ "es": {
+  "title": "Anemia",
+  "seo_title": "Anemia: causas, valores de Hb, síntomas | Medizin Aktuell",
+  "seo_desc": "Anemia: a partir de qué valor de hemoglobina existe (OMS), síntomas típicos, causas frecuentes como la deficiencia de hierro y cómo se busca la causa.",
+  "focus": "anemia",
+  "slug": "anemia",
+  "sha": "0746985c547b9216c9e472b3fd5abc6c384a66cec3bbec2c1b037720a5b79676",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/anaemie/es.html",
+  "bytes": 11719,
+  "body_sha": "e2c228d64e2c05da67fb1ff04ae78971db6f0fcfbe48275a3fdbb3b4d8dfb9d9"
+ },
+ "fr": {
+  "title": "Anémie",
+  "seo_title": "Anémie : causes, taux d’Hb, symptômes | Medizin Aktuell",
+  "seo_desc": "Anémie : seuil d’hémoglobine selon l’OMS, symptômes typiques, causes fréquentes comme la carence en fer et comment la cause est recherchée.",
+  "focus": "anémie",
+  "slug": "anemie",
+  "sha": "098b4dc988763d2ad0d35473d6b6f5f542a4d12ea28824aed7eaa6e221254c32",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/anaemie/fr.html",
+  "bytes": 12115,
+  "body_sha": "fdbbfc870a8cabc47bacf0a3e525e018dc0d29daf15b1c2f1c00fd528b9160c1"
+ },
+ "it": {
+  "title": "Anemia",
+  "seo_title": "Anemia: cause, valori di Hb e sintomi | Medizin Aktuell",
+  "seo_desc": "Anemia: da quale valore di emoglobina si parla di anemia (OMS), sintomi tipici, cause frequenti come la carenza di ferro e come si individua la causa.",
+  "focus": "anemia",
+  "slug": "anemia-sintomi-cause",
+  "sha": "513cc001259f9c437953dc60fbdbc442ccbc7223ad66044b46b38d28608f13a9",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/anaemie/it.html",
+  "bytes": 11384,
+  "body_sha": "70193588597f46517aeeb8601665ac78bd8b9c5611acfaecaa74a140824a533d"
+ },
+ "fi": {
+  "title": "Anemia",
+  "seo_title": "Anemia: syyt, hemoglobiiniarvot, oireet | Medizin Aktuell",
+  "seo_desc": "Anemia (verenvähyys): millä hemoglobiiniarvolla se todetaan (WHO), tyypilliset oireet, yleiset syyt kuten raudanpuute ja miten syy selvitetään.",
+  "focus": "anemia",
+  "slug": "anemia-oireet",
+  "sha": "7f1eedd92ff5cc13eb258ea05b8425adfdd5fbecfb06f36434a5650c504f128a",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/anaemie/fi.html",
+  "bytes": 10830,
+  "body_sha": "32e95da0a9429b4d746614d3f44fd1480381b94656eebe2c2db0bc2b8617f206"
+ },
+ "da": {
+  "title": "Anæmi",
+  "seo_title": "Anæmi: årsager, Hb-værdier, symptomer | Medizin Aktuell",
+  "seo_desc": "Anæmi (blodmangel): fra hvilket hæmoglobinniveau den foreligger (WHO), typiske symptomer, hyppige årsager som jernmangel, og hvordan årsagen findes.",
+  "focus": "anæmi",
+  "slug": "anaemi",
+  "sha": "58f0f492c07dd1729e93146412d9d08d289cd07d0531974ce881af3a5435526f",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/anaemie/da.html",
+  "bytes": 10744,
+  "body_sha": "038b54fe635d397ce843fdb9c1d8e6f8723095626c38a059a96635069f954bbe"
+ },
+ "nb": {
+  "title": "Anemi",
+  "seo_title": "Anemi: årsaker, Hb-verdier, symptomer | Medizin Aktuell",
+  "seo_desc": "Anemi (blodmangel): ved hvilken hemoglobinverdi den foreligger (WHO), typiske symptomer, vanlige årsaker som jernmangel og hvordan årsaken finnes.",
+  "focus": "anemi",
+  "slug": "anemi",
+  "sha": "56fd784a2e241cad25ea55f4e989448ae5cfec72b8edcb50ac70b428281da2ae",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/anaemie/nb.html",
+  "bytes": 10660,
+  "body_sha": "d07f05e54a67b8f5863f9b3ea999744b87b348fe5b05d3565185e9ce5a7d8a3f"
+ },
+ "sv": {
+  "title": "Anemi",
+  "seo_title": "Anemi: orsaker, Hb-värden, symtom | Medizin Aktuell",
+  "seo_desc": "Anemi (blodbrist): vid vilket hemoglobinvärde den föreligger (WHO), typiska symtom, vanliga orsaker som järnbrist och hur orsaken hittas.",
+  "focus": "anemi",
+  "slug": "anemi-blodbrist",
+  "sha": "c9e5c67e3eeabd4886b25fa45df1b8ff68dc455584b862146e68a54121c44eb9",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/anaemie/sv.html",
+  "bytes": 10661,
+  "body_sha": "c4be42e818777f19ffc1e7d1fae1f21bac60bfc6fcc9aab6f5ffdab303978de3"
+ }
+}
