@@ -1,0 +1,83 @@
+s1	Metabolism &amp; Hormones
+s2	also: hereditary haemochromatosis, HFE haemochromatosis, iron overload disorder
+s3	Haemochromatosis
+s4	is a usually inherited metabolic disorder in which the body absorbs too much iron from food. Over years, the excess iron is deposited in organs such as the liver, pancreas, heart and joints and can damage them. Early symptoms such as tiredness and joint pain are non-specific. Blood tests and a genetic test confirm the diagnosis. Regular venesection removes the iron effectively; treated early, people have a normal life expectancy.
+s5	Overview
+s6	Normally the hormone hepcidin controls how much iron the gut absorbs. In the most common form of haemochromatosis, the HFE gene is altered, usually by the C282Y variant inherited from both parents. As a result, too little hepcidin is made and the gut keeps absorbing more iron than the body needs. Because the body can hardly excrete iron, it builds up. The predisposition is common in people of Northern European descent, but by no means everyone with the gene change develops iron overload or organ damage. Men are affected more often and earlier than women, who lose iron through periods and pregnancies.
+s7	Symptoms
+s8	persistent tiredness and lack of energy
+s9	joint pain, typically at the knuckles of the index and middle fingers
+s10	upper abdominal discomfort, an enlarged liver and raised
+s11	liver function tests
+s12	loss of libido, erectile problems or missed periods
+s13	later a grey-bronze skin colour
+s14	in advanced cases
+s15	diabetes
+s16	liver cirrhosis
+s17	or heart muscle weakness (
+s18	iron overload cardiomyopathy
+s19	Causes
+s20	The classic form is inherited in an autosomal recessive way: only people who inherit the gene change from both parents can develop it. Rarer inherited forms involve other genes and can start at a young age. Iron overload from frequent blood transfusions, for example in
+s21	thalassaemia
+s22	or from certain liver diseases is a separate condition.
+s23	Diagnosis
+s24	Two blood tests come first.
+s25	Transferrin saturation
+s26	shows how heavily the transport protein is loaded with iron; values above about 45 per cent are suspicious.
+s27	Ferritin
+s28	reflects iron stores but can also be raised by inflammation, obesity or alcohol. If results are abnormal, a
+s29	genetic test
+s30	for the HFE variants follows. Liver tests, ultrasound and possibly a liver stiffness measurement assess the liver; an MRI scan can estimate liver iron. A
+s31	liver biopsy
+s32	is now rarely needed. First-degree relatives are advised to be tested too.
+s33	Treatment
+s34	The main treatment is venesection (
+s35	phlebotomy
+s36	as recommended by the European liver society EASL. Much like a blood donation, usually about 400 to 500 millilitres of blood are removed. To make new red blood cells, the body draws iron from its stores. At first, venesection is often weekly until ferritin has fallen to a low target range. After that, maintenance sessions at longer intervals are enough, usually for life. Alternatively, red cells can be removed by machine (erythrocytapheresis). If venesection is not possible, iron-binding medicines such as
+s37	deferasirox
+s38	may be used.
+s39	Outlook
+s40	If haemochromatosis is detected and treated before cirrhosis or diabetes develop, life expectancy is normal. Tiredness and abdominal discomfort often improve, joint pain often does not. With existing cirrhosis, the risk of
+s41	liver cancer
+s42	is raised, so regular ultrasound checks are important.
+s43	Everyday life and self-help
+s44	Do not take iron tablets or supplements containing iron or high-dose vitamin C.
+s45	Avoid alcohol or cut down substantially, as it puts extra strain on the liver.
+s46	Avoid raw shellfish such as oysters: with iron overload, certain bacteria in them can cause severe infections.
+s47	A special low-iron diet is usually unnecessary if venesection is regular.
+s48	When to see a doctor
+s49	Persistent tiredness together with finger joint pain or raised liver tests
+s50	Raised ferritin or transferrin saturation in a blood test
+s51	Haemochromatosis in a parent, sibling or child
+s52	New severe thirst, passing a lot of urine or unintentional weight loss
+s53	Increasing breathlessness, swollen legs or palpitations
+s54	Call 112 (EU emergency number) immediately for vomiting blood, black stools, confusion, severe breathlessness or chest pain.
+s55	Frequently asked questions
+s56	Which blood tests show haemochromatosis?
+s57	Signs are raised transferrin saturation and raised ferritin. The diagnosis is usually confirmed by a genetic test for changes in the HFE gene.
+s58	How often is venesection needed?
+s59	At first often once a week until iron stores have fallen. After that, maintenance sessions every few months are usually enough, guided by ferritin.
+s60	Is haemochromatosis inherited?
+s61	Yes, the most common form is inherited. Only people with the gene change from both parents can develop it, so first-degree relatives should be tested.
+s62	What should I avoid eating with haemochromatosis?
+s63	Above all, avoid iron and vitamin C supplements, heavy drinking and raw shellfish. A strict low-iron diet is usually not necessary with regular venesection.
+s64	Related terms
+s65	Ferritin
+s66	Transferrin saturation
+s67	Phlebotomy
+s68	Liver cirrhosis
+s69	Liver function tests
+s70	Iron overload cardiomyopathy
+s71	Genetic testing
+s72	Iron deficiency
+s73	Test your knowledge:
+s74	questions on metabolism, laboratory tests and more – from beginner to exam level
+s75	Go to the Medical Quiz
+s76	Sources
+s77	EASL Clinical Practice Guidelines on haemochromatosis
+s78	(European Association for the Study of the Liver, Journal of Hepatology 2022)
+s79	Haemochromatosis
+s80	(National Health Service (NHS); accessed 23 November 2026)
+s81	Iron storage disease (in German)
+s82	(Austrian public health portal, gesundheit.gv.at; accessed 23 November 2026)
+s83	This entry is for general information only and does not replace medical advice. Last updated: November 2026.

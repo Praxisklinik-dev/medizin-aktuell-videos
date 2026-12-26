@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Hemokromatoz",
+  "seo_title": "Hemokromatoz: belirtiler, tanı, tedavi | Medizin Aktuell",
+  "seo_desc": "Hemokromatoz (demir yüklenmesi hastalığı): nedenleri, tipik belirtileri, transferrin satürasyonu, ferritin ve gen testiyle tanı, kan alma ile tedavi.",
+  "focus": "hemokromatoz",
+  "slug": "hemokromatoz",
+  "sha": "2fd679fb9b9aa42d654b4c8f8538490dde2ad98ba8e943d5106a4e05f369cb35",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemochromatose/tr.html",
+  "bytes": 12507,
+  "body_sha": "db03d53f89f7c35c8ececd380807f9c4b22c7986461e160183155043f9880683"
+ },
+ "es": {
+  "title": "Hemocromatosis",
+  "seo_title": "Hemocromatosis: síntomas y tratamiento | Medizin Aktuell",
+  "seo_desc": "Hemocromatosis (sobrecarga de hierro): causas, síntomas, diagnóstico por saturación de transferrina, ferritina y test genético; tratamiento con flebotomía.",
+  "focus": "hemocromatosis",
+  "slug": "hemocromatosis",
+  "sha": "e9ad37967649399c1b3b147446d32148da9818d75e7a0eb05e8f558ac719587e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemochromatose/es.html",
+  "bytes": 13127,
+  "body_sha": "8e011add8463bcce98564c92e3105586269547d131f55f9b0e8c9332463fa2b5"
+ },
+ "fr": {
+  "title": "Hémochromatose",
+  "seo_title": "Hémochromatose : symptômes et traitement | Medizin Aktuell",
+  "seo_desc": "Hémochromatose (surcharge en fer) : causes, symptômes, diagnostic par saturation de la transferrine, ferritine et test génétique, traitement par saignées.",
+  "focus": "hémochromatose",
+  "slug": "hemochromatose",
+  "sha": "bd28068c69b313988146bae3ea560abdfbeec9d2b0d4c13775c2e438c9052e5e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemochromatose/fr.html",
+  "bytes": 13463,
+  "body_sha": "2699f61642d019be2563af63d000a747c9bd53ff302c3eaf8ad17d0d26d07d38"
+ },
+ "it": {
+  "title": "Emocromatosi",
+  "seo_title": "Emocromatosi: sintomi, diagnosi, terapia | Medizin Aktuell",
+  "seo_desc": "Emocromatosi (malattia da accumulo di ferro): cause, sintomi, diagnosi con saturazione della transferrina, ferritina e test genetico, cura con salassi.",
+  "focus": "emocromatosi",
+  "slug": "emocromatosi",
+  "sha": "0fc19c1ec8ee19ea50f1188eafbaae4baeedb02e80edc4af733417f1e579b735",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemochromatose/it.html",
+  "bytes": 12761,
+  "body_sha": "d74e40d9873fe1b6863fb399dd52689c03e269a6f1b0744dfa471742feb23cdf"
+ },
+ "fi": {
+  "title": "Hemokromatoosi",
+  "seo_title": "Hemokromatoosi: oireet, diagnoosi, hoito | Medizin Aktuell",
+  "seo_desc": "Hemokromatoosi (raudan kertymäsairaus): syyt, oireet, diagnoosi transferriinisaturaation, ferritiinin ja geenitestin avulla sekä hoito verenlaskulla.",
+  "focus": "hemokromatoosi",
+  "slug": "hemokromatoosi",
+  "sha": "3b165744951aa5c1939b1f737ae620c9761c4607fe54558077b1ebe6b3908d5f",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemochromatose/fi.html",
+  "bytes": 12368,
+  "body_sha": "7fde0c2095c490df698d6e8e7d3a95ae34c97ff8a783b1a1efb5b0e655e8cd11"
+ },
+ "da": {
+  "title": "Hæmokromatose",
+  "seo_title": "Hæmokromatose: symptomer og behandling | Medizin Aktuell",
+  "seo_desc": "Hæmokromatose (jernophobningssygdom): årsager, typiske symptomer, diagnose via transferrinmætning, ferritin og gentest, behandling med åreladning.",
+  "focus": "hæmokromatose",
+  "slug": "haemokromatose",
+  "sha": "02decd43a4727ed84102d5897fda5b7a0cac497b05e1d5cf6be407bf5610f9e7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemochromatose/da.html",
+  "bytes": 11795,
+  "body_sha": "d800c724fa005ecd8cdbab5ed2016597a70292f67cafa9154b5f09bfc9adc3e7"
+ },
+ "nb": {
+  "title": "Hemokromatose",
+  "seo_title": "Hemokromatose: tegn, diagnose, behandling | Medizin Aktuell",
+  "seo_desc": "Hemokromatose (jernlagringssykdom): årsaker, typiske symptomer, diagnose med transferrinmetning, ferritin og gentest, behandling med årelating.",
+  "focus": "hemokromatose",
+  "slug": "hemokromatose",
+  "sha": "0864d8614adaaecd3246b2cf164dd4d32c174ee6952c0b8ba9b5b0d679588088",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemochromatose/nb.html",
+  "bytes": 11742,
+  "body_sha": "5a3815751c06ed62ca710c109d8626e7bbe412657d232e5d0158c6f1ea84da6d"
+ },
+ "sv": {
+  "title": "Hemokromatos",
+  "seo_title": "Hemokromatos: symtom, diagnos, behandling | Medizin Aktuell",
+  "seo_desc": "Hemokromatos (järninlagringssjukdom): orsaker, typiska symtom, diagnos via transferrinmättnad, ferritin och gentest, behandling med åderlåtning.",
+  "focus": "hemokromatos",
+  "slug": "hemokromatos",
+  "sha": "afe6a946e533b281a706d8c3127827df3daaddf6deb3dfaa0446839292352a3c",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/haemochromatose/sv.html",
+  "bytes": 11900,
+  "body_sha": "0057d9cb89a72ed2af2c1a92e5fdf61996a844554fa3e2a073f0e8768645b0b0"
+ }
+}
