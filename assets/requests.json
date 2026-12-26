@@ -3682,5 +3682,41 @@
   "query": "comedones",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_detox_smoothie",
+  "query": "green smoothie Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_detox_juice",
+  "query": "green juice glass",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_detox_tea",
+  "query": "herbal tea cup Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_detox_vegetables",
+  "query": "fresh vegetables Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_detox_liver",
+  "query": "liver anatomy model",
+  "kind": "photo",
+  "n": 10
+ },
+ {
+  "key": "mythos_detox_lemon",
+  "query": "lemon water glass",
+  "kind": "photo",
+  "n": 12
  }
 ]
