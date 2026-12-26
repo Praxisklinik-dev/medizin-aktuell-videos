@@ -1,0 +1,24 @@
+{
+ "query": "green smoothie Unsplash",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Green_smoothie_bowls_with_yogurt_swirls_%28Unsplash_po5MkrkMxyo%29.jpg/1920px-Green_smoothie_bowls_with_yogurt_swirls_%28Unsplash_po5MkrkMxyo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Brenda Godinez cravethebenefits",
+   "source": "https://commons.wikimedia.org/wiki/File:Green_smoothie_bowls_with_yogurt_swirls_(Unsplash_po5MkrkMxyo).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Trendy_Breakfast_%28Unsplash%29.jpg/1920px-Trendy_Breakfast_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Brooke Lark brookelark",
+   "source": "https://commons.wikimedia.org/wiki/File:Trendy_Breakfast_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}
