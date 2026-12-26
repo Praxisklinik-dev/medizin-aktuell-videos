@@ -3,6 +3,8 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Longevity-Dossier NMN/NR (26.12.2026)
+    "NMN": "En-Em-En", "NR": "En-Er", "NAD-Spiegel": "En-A-De-Spiegel", "Laborwert": "Labor-Wert", "Jungbrunnen": "Jung-Brunnen", "Nahrungsergänzung": "Nahrungs-Ergänzung", "Parkinson-Patienten": "Parkinson-Patienten",
     # Mythos-Check Detox (26.12.2026)
     "Detox-Diäten": "Detox-Diäten", "Saftkur": "Saft-Kur", "Kohlendioxid": "Kohlen-Dioxid", "Mineralstoffe": "Mineral-Stoffe", "Abführmittel": "Abführ-Mittel",
     # Mythos-Check Akne/Hygiene (25.12.2026)
