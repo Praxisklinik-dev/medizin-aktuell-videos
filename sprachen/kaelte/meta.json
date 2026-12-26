@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Efsane kontrolü: Soğuk hava hasta eder mi?",
+  "seo_title": "Soğuk hava hasta eder mi? Efsane kontrolü | Medizin Aktuell",
+  "seo_desc": "Soğuk hava hasta eder mi, yoksa iş yalnızca virüslerde mi? Islak saç, üşüyen ayaklar ve üşütme üzerine çalışmalar ne diyor ve gerçekten nasıl korunursunuz?",
+  "focus": "soğuk hava soğuk algınlığı",
+  "slug": "soguk-hava-hasta-eder-mi",
+  "excerpt": "Soğuk tek başına soğuk algınlığına yol açmaz – bunun için virüs gerekir. Ancak üşümek burnunuzdaki savunmayı zayıflatabilir. Sonucumuz: kısmen doğru.",
+  "sha": "b775f15a9066c5f121d15eaa1f63d63e71c70c60e96ce9d910a30f03e4df5577",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaelte/tr.html",
+  "bytes": 9894
+ },
+ "es": {
+  "title": "Mito o realidad: ¿El frío provoca resfriados?",
+  "seo_title": "¿El frío provoca resfriados? | Medizin Aktuell",
+  "seo_desc": "¿Enferma el frío o solo los virus? Qué muestran los estudios sobre el pelo mojado, los pies fríos y el enfriamiento, y cómo protegerse de verdad.",
+  "focus": "frío resfriado",
+  "slug": "el-frio-provoca-resfriados",
+  "excerpt": "El frío por sí solo no causa un resfriado: para eso hace falta un virus. Pero enfriarse puede debilitar las defensas de la nariz. Nuestro veredicto: parcialmente cierto.",
+  "sha": "924d854815987b173e7ad7d98de324241d4974df5ae97ffc59efcbcf1f1c7577",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaelte/es.html",
+  "bytes": 9649
+ },
+ "fr": {
+  "title": "Vrai ou faux : le froid rend-il malade ?",
+  "seo_title": "Le froid rend-il malade ? Vrai ou faux | Medizin Aktuell",
+  "seo_desc": "Le froid rend-il malade – ou seulement les virus ? Ce que montrent les études sur les cheveux mouillés et les pieds froids, et comment se protéger.",
+  "focus": "froid rhume",
+  "slug": "le-froid-rend-il-malade",
+  "excerpt": "Le froid seul ne provoque pas de rhume – il faut un virus. Mais prendre froid pourrait affaiblir les défenses de votre nez. Notre verdict : partiellement vrai.",
+  "sha": "c776f901f5aad9f5b43e6ae5042aa618ae93b66770499e6d52c3faf59e1cbf4a",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaelte/fr.html",
+  "bytes": 9994
+ },
+ "it": {
+  "title": "Mito o realtà: il freddo fa ammalare?",
+  "seo_title": "Il freddo fa ammalare? Mito o realtà | Medizin Aktuell",
+  "seo_desc": "Il freddo fa ammalare – o sono solo i virus? Cosa dicono gli studi su capelli bagnati, piedi freddi e colpi di freddo, e come proteggersi davvero.",
+  "focus": "freddo raffreddore",
+  "slug": "il-freddo-fa-ammalare",
+  "excerpt": "Il freddo da solo non provoca il raffreddore – ci vuole un virus. Ma prendere freddo potrebbe indebolire le difese del naso. Il nostro verdetto: parzialmente vero.",
+  "sha": "16c809d1dfbc932ee5c62bcd3b876e68dd374a19c83ffeb9fb6e72e6f07e04ad",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaelte/it.html",
+  "bytes": 9455
+ },
+ "fi": {
+  "title": "Myyttitarkistus: Sairastuttaako kylmä sää?",
+  "seo_title": "Sairastuttaako kylmä sää? Myyttitarkistus | Medizin Aktuell",
+  "seo_desc": "Sairastuttaako kylmä sää – vai vain virukset? Mitä tutkimukset kertovat märistä hiuksista, kylmistä jaloista ja kylmettymisestä, ja miten suojautua.",
+  "focus": "kylmä flunssa",
+  "slug": "sairastuttaako-kylma",
+  "excerpt": "Kylmä yksinään ei aiheuta flunssaa – siihen tarvitaan virus. Kylmettyminen voi kuitenkin heikentää nenän puolustusta. Tuomiomme: osittain totta.",
+  "sha": "3cb1fe54dfebd348f7a5abe2f9225c83001c7140a994c007c49d2db46f6ae7a8",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaelte/fi.html",
+  "bytes": 9125
+ },
+ "da": {
+  "title": "Mytetjek: Bliver man syg af kulde?",
+  "seo_title": "Bliver man syg af kulde? Mytetjek | Medizin Aktuell",
+  "seo_desc": "Bliver man syg af kulde – eller kun af virus? Hvad studier om vådt hår, kolde fødder og afkøling viser, og hvordan du bedst beskytter dig.",
+  "focus": "kulde forkølelse",
+  "slug": "bliver-man-syg-af-kulde",
+  "excerpt": "Kulde alene giver ikke forkølelse – det kræver en virus. Men afkøling kan svække forsvaret i næsen. Vores dom: delvist sandt.",
+  "sha": "0c3435eefa685e86c34d5270a678e998b76cbd2e9b95ea16e9fe82cb9d929a2f",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaelte/da.html",
+  "bytes": 8750
+ },
+ "nb": {
+  "title": "Mytesjekk: Blir man syk av kulde?",
+  "seo_title": "Blir man syk av kulde? Mytesjekk | Medizin Aktuell",
+  "seo_desc": "Blir man syk av kulde – eller bare av virus? Hva studier om vått hår, kalde føtter og nedkjøling viser, og hvordan du egentlig beskytter deg.",
+  "focus": "kulde forkjølelse",
+  "slug": "blir-man-syk-av-kulde",
+  "excerpt": "Kulde alene gir ikke forkjølelse – til det trengs et virus. Men nedkjøling kan svekke forsvaret i nesen. Vår dom: delvis sant.",
+  "sha": "23b19823e13b6258f8089c00affa5989cb56f949354f647ce2d8a67d43218056",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaelte/nb.html",
+  "bytes": 8622
+ },
+ "sv": {
+  "title": "Mytkoll: Blir man sjuk av kyla?",
+  "seo_title": "Blir man sjuk av kyla? Mytkoll | Medizin Aktuell",
+  "seo_desc": "Blir man sjuk av kyla – eller bara av virus? Vad studier om blött hår, kalla fötter och nedkylning visar, och hur du verkligen skyddar dig.",
+  "focus": "kyla förkylning",
+  "slug": "blir-man-sjuk-av-kyla",
+  "excerpt": "Kyla i sig orsakar ingen förkylning – det krävs ett virus. Men nedkylning kan försvaga försvaret i näsan. Vårt omdöme: delvis sant.",
+  "sha": "0cda847b8fab449874149daf03c86363175e51e5085ab1d1cec835b004ed685b",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/kaelte/sv.html",
+  "bytes": 8774
+ }
+}

@@ -1,0 +1,73 @@
+s1	"Put a coat on or you'll catch a cold!" Few pieces of advice get passed down as often. But does cold weather really make you ill – or is it only the viruses? We checked what the research says about wet hair, cold feet and getting chilled.
+s2	Verdict
+s3	Partly true
+s4	In short: cold on its own does not cause a cold – the trigger is always a virus passed from person to person. But studies suggest that getting chilled may weaken the defences inside your nose. If you are already carrying a virus, you might then be more likely to develop symptoms. So grandma's advice is not entirely wrong.
+s5	At a glance
+s6	Colds are caused by viruses, not by cold temperatures.
+s7	The viruses spread through droplets and objects such as cups or tissues.
+s8	In one study, people reported cold symptoms more often after their feet were chilled.
+s9	Lab studies show that antiviral defences work less well in a cool nose.
+s10	Distance and hygiene protect you best – but warm clothing does no harm.
+s11	Where the myth comes from
+s12	The observation is old and seems right at first glance: colds pile up in the cold season. According to the German Institute for Quality and Efficiency in Health Care (IQWiG), adults catch two to four colds a year on average – mostly in the cold season. Children get six to eight colds a year. Even the name says it: in English the illness is simply called a "cold".
+s13	What people notice less is that in winter we spend more time together indoors. That is exactly what makes it easier for viruses to jump from one person to the next.
+s14	What the research shows
+s15	No virus, no cold.
+s16	According to the US Centers for Disease Control and Prevention (CDC), more than 200 different viruses can cause a cold,
+s17	rhinoviruses
+s18	most often. They spread mainly through droplets when people cough or sneeze, but also via hands and objects. If you have no contact with these viruses, you will not catch a cold, even in freezing weather.
+s19	Cold feet – more symptoms?
+s20	Researchers at Cardiff University randomly assigned 180 healthy adults either to have their feet chilled or to a comparison procedure without cold. In the four to five days afterwards, 13 of 90 people in the chilled group reported a cold, compared with 5 of 90 in the control group. The difference was only just statistically significant. The authors suggest that chilling may help viruses already sitting unnoticed in the nose to cause symptoms. A limitation: the colds were self-reported, and no viruses were tested for.
+s21	The nose as a thermometer.
+s22	At around 33 to 35 °C, the inside of the nose is cooler than the body's core. In 2015, researchers at Yale University showed in mouse airway cells that rhinoviruses multiply better at 33 °C than at 37 °C – partly because the cells produce more antiviral defence molecules when warm.
+s23	A 2022 study from Boston fits this picture: when volunteers breathed air at 4.4 °C for 15 minutes, the temperature inside their nose dropped by about 5 °C. With this degree of cooling, nasal cells in the lab released almost 42 percent fewer tiny defence bubbles called extracellular vesicles, which can intercept viruses. These results, too, come mainly from cell and tissue samples. Whether more people actually fall ill in everyday life as a result has not been directly shown.
+s24	Uncertainty remains.
+s25	The evidence that cold plays a role is plausible but limited: one study with self-reported symptoms and several lab studies. Large studies comparing chilling with confirmed virus infections in everyday life are missing.
+s26	What this means for you
+s27	The most important prevention targets the viruses themselves: wash your hands regularly, keep your distance from people with colds and air rooms well. According to IQWiG, there is still no effective vaccine against the
+s28	common cold
+s29	– though there are vaccines against flu and COVID-19.
+s30	Warm clothes, dry feet and a scarf over your mouth and nose still make sense: they feel good and might support the defences in your nose. But stepping outside briefly with wet hair does not mean you will automatically get ill. And if you do catch one: antibiotics do not help against a cold – read more in our
+s31	myth check on antibiotics
+s32	Frequently asked questions
+s33	Can you catch a cold from going out with wet hair?
+s34	Wet hair alone does not cause a cold – that takes a virus. Getting badly chilled might briefly weaken the defences in your nose, though. If you are already carrying a virus, you might then be more likely to develop symptoms.
+s35	Why are colds more common in winter?
+s36	Several factors probably work together: people spend more time together indoors, and cool air seems to weaken antiviral defences in the nose. But you can catch a cold at any time of year.
+s37	Can cold feet trigger a cold?
+s38	In a study of 180 adults, participants whose feet were chilled reported cold symptoms more often than the comparison group. That is a hint, not proof, because no viruses were measured.
+s39	What is the best way to protect yourself from a cold?
+s40	Hygiene and distance work best: wash your hands regularly, keep away from people with colds and air rooms. Warm clothing makes sense in addition but does not replace these measures.
+s41	How reliable is the study?
+s42	Moderate reliability
+s43	Studied in
+s44	Humans (180 healthy adults, 90 per group)
+s45	Study type
+s46	Randomised, controlled (feet chilled vs. a comparison procedure without cold); blinding not reported
+s47	Duration
+s48	Symptom diary for 4 to 5 days after the procedure
+s49	Funding
+s50	not reported
+s51	This rating refers to the Cardiff study by Johnson and Eccles (2005). Colds were only self-reported, no viruses were tested for, and the difference was only just significant. The remaining evidence comes mainly from laboratory studies.
+s52	This article is for general information only and does not replace medical advice.
+s53	Sources
+s54	Gesundheitsinformation.de (IQWiG):
+s55	Common cold („Erkältung“)
+s56	(in German) (accessed November 2026)
+s57	CDC:
+s58	About Common Cold
+s59	(reviewed February 2026)
+s60	CDC:
+s61	Preventing Respiratory Illnesses
+s62	Johnson C, Eccles R:
+s63	Acute cooling of the feet and the onset of common cold symptoms
+s64	. Family Practice 2005;22(6):608–613
+s65	Foxman EF et al.:
+s66	Temperature-dependent innate defense against the common cold virus limits viral replication at warm temperature in mouse airway cells
+s67	. PNAS 2015;112(3):827–832
+s68	Yale University:
+s69	Cold virus replicates better at cooler temperatures
+s70	Huang D et al.: Cold exposure impairs extracellular vesicle swarm–mediated nasal antiviral immunity. J Allergy Clin Immunol 2022 –
+s71	AAAAI summary
+s72	and
+s73	ScienceDaily
