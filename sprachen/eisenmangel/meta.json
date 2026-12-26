@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "Demir eksikliği",
+  "seo_title": "Demir eksikliği: belirtileri ve tedavisi | Medizin Aktuell",
+  "seo_desc": "Demir eksikliği: yorgunluk ve saç dökülmesi gibi belirtiler, kan kaybı gibi nedenler, ferritin ile tanı ve demirle tedavi – anlaşılır biçimde açıklandı.",
+  "focus": "demir eksikliği",
+  "slug": "demir-eksikligi",
+  "sha": "deaab7ef8c8a0a4039ea042aaa3f474766378a61cb20b1bfbf669107afe5ee06",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/eisenmangel/tr.html",
+  "bytes": 7535
+ },
+ "es": {
+  "title": "Deficiencia de hierro",
+  "seo_title": "Deficiencia de hierro: síntomas, causas | Medizin Aktuell",
+  "seo_desc": "Deficiencia de hierro: signos como cansancio y caída del cabello, causas como la pérdida de sangre, diagnóstico por ferritina y tratamiento con hierro.",
+  "focus": "deficiencia de hierro",
+  "slug": "deficiencia-de-hierro",
+  "sha": "a716d40d0b4e458d7f772521cc8454a344ade2c0477bd2555182a7af0a61a10f",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/eisenmangel/es.html",
+  "bytes": 7977
+ },
+ "fr": {
+  "title": "Carence en fer",
+  "seo_title": "Carence en fer : symptômes et traitement | Medizin Aktuell",
+  "seo_desc": "Carence en fer : signes typiques comme fatigue et chute de cheveux, causes comme les pertes de sang, diagnostic par la ferritine et traitement par le fer.",
+  "focus": "carence en fer",
+  "slug": "carence-en-fer",
+  "sha": "493dfed056a50dcef78853ae927a0710c1e09354e07acc5af4a51b38303dcbf1",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/eisenmangel/fr.html",
+  "bytes": 8238
+ },
+ "it": {
+  "title": "Carenza di ferro",
+  "seo_title": "Carenza di ferro: sintomi, cause, terapia | Medizin Aktuell",
+  "seo_desc": "Carenza di ferro: segni come stanchezza e perdita di capelli, cause come perdite di sangue, diagnosi con la ferritina e cura – spiegato in modo semplice.",
+  "focus": "carenza di ferro",
+  "slug": "carenza-di-ferro",
+  "sha": "487e5e9aab9fac434e32abbcbe6b9586e144f7908374f5294173aa3f53f0dee2",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/eisenmangel/it.html",
+  "bytes": 7750
+ },
+ "fi": {
+  "title": "Raudanpuute",
+  "seo_title": "Raudanpuute: oireet, syyt ja hoito | Medizin Aktuell",
+  "seo_desc": "Raudanpuute: tyypilliset merkit kuten väsymys ja hiustenlähtö, syyt kuten verenvuoto, diagnoosi ferritiinin avulla ja hoito raudalla – selkeästi selitetty.",
+  "focus": "raudanpuute",
+  "slug": "raudanpuute",
+  "sha": "cb50af8dc8dce1f6097161caa3776efcadf12aeae027f3c84f430cc5bb9b5269",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/eisenmangel/fi.html",
+  "bytes": 7259
+ },
+ "da": {
+  "title": "Jernmangel",
+  "seo_title": "Jernmangel: symptomer, årsager, behandling | Medizin Aktuell",
+  "seo_desc": "Jernmangel: typiske tegn som træthed og hårtab, årsager som blodtab, diagnose via ferritin og behandling med jern – forståeligt forklaret.",
+  "focus": "jernmangel",
+  "slug": "jernmangel",
+  "sha": "02b2a268503bc92bd2000b88d356c66f582090fb21e9b7ef10121a915a1f9c5e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/eisenmangel/da.html",
+  "bytes": 7002
+ },
+ "nb": {
+  "title": "Jernmangel",
+  "seo_title": "Jernmangel: symptomer, årsaker, behandling | Medizin Aktuell",
+  "seo_desc": "Jernmangel: typiske tegn som tretthet og hårtap, årsaker som blodtap, diagnose via ferritin og behandling med jern – enkelt forklart.",
+  "focus": "jernmangel",
+  "slug": "jernmangel-symptomer",
+  "sha": "8f28d64b97a6e6f73921f8b784b789290a3a6321fc129d32e036880a9896417a",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/eisenmangel/nb.html",
+  "bytes": 6869
+ },
+ "sv": {
+  "title": "Järnbrist",
+  "seo_title": "Järnbrist: symtom, orsaker, behandling | Medizin Aktuell",
+  "seo_desc": "Järnbrist: typiska tecken som trötthet och håravfall, orsaker som blodförlust, diagnos via ferritin och behandling med järn – enkelt förklarat.",
+  "focus": "järnbrist",
+  "slug": "jarnbrist",
+  "sha": "94742ab05fe2a8a6fa2975ad2ea6beedef4ff63186b03184063796446251ef65",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/eisenmangel/sv.html",
+  "bytes": 6954
+ }
+}
