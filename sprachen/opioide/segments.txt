@@ -1,0 +1,93 @@
+s1	Medicines
+s2	also: opioid analgesics; German: Opioide
+s3	Opioids
+s4	are strong painkillers that act on opioid receptors in the brain and spinal cord. They are used for severe acute pain,
+s5	cancer pain
+s6	and in palliative care, but only in limited situations for long-term pain not caused by cancer. Common side effects are constipation, nausea and drowsiness; the main danger is slowed breathing, especially when combined with alcohol or sedatives.
+s7	How do opioids work?
+s8	Opioids mainly act on the
+s9	mu-opioid receptor
+s10	in the central nervous system, damping pain signals. The same receptors also affect breathing, the bowel and the pupils. Weaker opioids include tramadol and tilidine/naloxone; strong opioids include morphine, oxycodone, hydromorphone, fentanyl and buprenorphine.
+s11	When are they used?
+s12	Severe acute pain, for example after surgery or injury
+s13	Moderate to severe cancer pain, often combined with non-opioid
+s14	painkillers
+s15	such as
+s16	metamizole
+s17	paracetamol
+s18	or
+s19	ibuprofen
+s20	Palliative care
+s21	Chronic pain not caused by cancer: the German S3 guideline LONTS supports them only in selected cases (such as diabetic nerve pain, osteoarthritis or chronic back pain) when other measures have not helped; not for migraine or fibromyalgia.
+s22	Side effects and risks
+s23	Constipation:
+s24	very common and often persistent (
+s25	opioid-induced constipation
+s26	so a laxative is usually prescribed from the start.
+s27	Nausea, dizziness, drowsiness, itching, sweating:
+s28	mainly at the start and often settle.
+s29	Respiratory depression:
+s30	breathing becomes slow and shallow – the main danger in overdose.
+s31	Tolerance and dependence
+s32	With longer use the body adapts (tolerance), and stopping suddenly can cause withdrawal symptoms such as restlessness, sweating and diarrhoea. This physical dependence is not the same as addiction but can lead to
+s33	opioid dependence
+s34	After longer use, opioids should be reduced gradually with medical support.
+s35	Interactions
+s36	Combining opioids with alcohol,
+s37	benzodiazepines
+s38	sleeping tablets or other sedating medicines is particularly dangerous because the effect on breathing adds up. Some opioids such as tramadol can cause serotonin syndrome with certain antidepressants.
+s39	Driving, prescriptions and pregnancy
+s40	Driving:
+s41	do not drive while the dose is being adjusted or after any change. On a stable dose, driving may be possible after discussing it with your doctor, never with alcohol.
+s42	Prescriptions in Germany:
+s43	most strong opioids fall under narcotics law and need a special narcotics prescription (BtM-Rezept). Tramadol and modified-release tilidine/naloxone tablets are prescribed on a normal prescription.
+s44	Pregnancy and breastfeeding:
+s45	only after careful medical assessment. Use up to birth can cause breathing problems and withdrawal symptoms in the newborn.
+s46	Safe use in everyday life
+s47	Do not split or chew modified-release tablets.
+s48	Fentanyl patches
+s49	heat from hot-water bottles, electric blankets, saunas, hot baths, long sunbathing or a fever can greatly increase absorption and cause an overdose.
+s50	Fold used patches with the sticky sides together and dispose of them safely; a patch accidentally stuck on or put in the mouth can be fatal for a child.
+s51	Store opioids out of children’s reach and never share them.
+s52	Naloxone
+s53	rapidly reverses the effects of opioids. People at higher risk can be prescribed a
+s54	naloxone nasal spray
+s55	always call an ambulance even after giving it.
+s56	When to see a doctor
+s57	Signs of overdose: extreme drowsiness, hard to wake, pinpoint pupils
+s58	Very slow, shallow or pausing breathing, or bluish lips
+s59	Constipation for more than three days despite laxatives, or with tummy pain and vomiting
+s60	Severe confusion or falls
+s61	Feeling you can no longer control your use, or withdrawal symptoms
+s62	Call 112 (EU emergency number) immediately if an opioid overdose is suspected – pinpoint pupils, shallow or pausing breathing, unconsciousness. Give naloxone if available and stay with the person. For addiction worries or a crisis in Germany, TelefonSeelsorge is free on 0800 111 0 111 or 0800 111 0 222.
+s63	Frequently asked questions
+s64	Do opioids always cause addiction?
+s65	No. Short-term use for severe pain under medical supervision rarely leads to addiction. With longer use, physical dependence is common, and the risk of addiction rises with duration and dose.
+s66	Why do I need a laxative with opioids?
+s67	Opioids slow the bowel, and unlike nausea, constipation usually does not settle. A laxative from the start keeps stools soft.
+s68	Can I drive while taking opioids?
+s69	Not while the dose is being adjusted or after a change. On a stable dose without drowsiness, driving may be allowed after discussing it with your doctor. Alcohol or additional sedatives rule it out.
+s70	What is the difference between opiates and opioids?
+s71	Opiates are natural substances from the opium poppy, such as morphine. Opioids is the umbrella term for all substances acting on opioid receptors, including synthetic ones such as fentanyl.
+s72	Related terms
+s73	Benzodiazepines
+s74	Metamizole
+s75	Paracetamol
+s76	NSAIDs
+s77	Constipation
+s78	Analgesic
+s79	Naloxone
+s80	Opioid dependence
+s81	Test your knowledge:
+s82	Questions on medicines, pain management and more – from beginner to exam level
+s83	Go to the Medical Quiz
+s84	Sources
+s85	Opioids: risk of dependence and addiction (Drug Safety Update)
+s86	(Medicines and Healthcare products Regulatory Agency (MHRA); accessed 6 December 2026)
+s87	Safe Opioid Use
+s88	(MedlinePlus, U.S. National Library of Medicine; accessed 6 December 2026)
+s89	Fentanyl Transdermal Patch
+s90	(MedlinePlus, U.S. National Library of Medicine; accessed 6 December 2026)
+s91	Long-term use of opioids for chronic non-cancer pain (LONTS) – patient guideline, AWMF register 145/003 (in German)
+s92	(AWMF / German Pain Society; accessed 6 December 2026)
+s93	This entry is for general information only and does not replace medical advice. Last updated: December 2026.
