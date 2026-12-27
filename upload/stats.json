@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-26T12:57Z",
+ "stand": "2026-12-27T13:08Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 8,
- "aufrufe_gesamt": 12393,
- "videos_gesamt": 115,
+ "aufrufe_gesamt": 12830,
+ "videos_gesamt": 119,
  "videos": [
   {
    "id": "ITlorfa4ONE",
@@ -46,16 +46,25 @@
    "title": "Mythos-Check: Muss man 2 Liter Wasser am Tag trinken? #Shorts",
    "published": "2026-12-19T08:00:20Z",
    "privacy": "public",
-   "views": 433,
+   "views": 435,
    "likes": 9,
    "comments": 2
+  },
+  {
+   "id": "CjucSMsedpE",
+   "title": "Mythos-Check: Butter oder Zahnpasta bei Verbrennungen? #Shorts",
+   "published": "2026-12-24T19:45:31Z",
+   "privacy": "public",
+   "views": 335,
+   "likes": 2,
+   "comments": 1
   },
   {
    "id": "GPIzyN_eUsI",
    "title": "Die Woche in der Medizin (KW 51): Neue Abnehmspritze zugelassen #Shorts",
    "published": "2026-12-20T19:15:03Z",
    "privacy": "public",
-   "views": 331,
+   "views": 332,
    "likes": 1,
    "comments": 1
   },
@@ -84,15 +93,6 @@
    "privacy": "public",
    "views": 314,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "CjucSMsedpE",
-   "title": "Mythos-Check: Butter oder Zahnpasta bei Verbrennungen? #Shorts",
-   "published": "2026-12-24T19:45:31Z",
-   "privacy": "public",
-   "views": 305,
-   "likes": 2,
    "comments": 1
   },
   {
@@ -136,7 +136,7 @@
    "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
    "published": "2026-12-04T09:30:22Z",
    "privacy": "public",
-   "views": 260,
+   "views": 262,
    "likes": 1,
    "comments": 1
   },
@@ -258,21 +258,21 @@
    "comments": 1
   },
   {
+   "id": "g1mgmhJpKUI",
+   "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
+   "published": "2026-12-25T20:15:12Z",
+   "privacy": "public",
+   "views": 167,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "a96kKMNUS0A",
    "title": "Abnehmspritzen gegen das Altern? Was Multi-Rezeptor-Wirkstoffe können #Shorts",
    "published": "2026-12-19T17:45:02Z",
    "privacy": "public",
    "views": 163,
    "likes": 3,
-   "comments": 1
-  },
-  {
-   "id": "g1mgmhJpKUI",
-   "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
-   "published": "2026-12-25T20:15:12Z",
-   "privacy": "public",
-   "views": 161,
-   "likes": 0,
    "comments": 1
   },
   {
@@ -285,6 +285,15 @@
    "comments": 1
   },
   {
+   "id": "GdpjQ8Axp5Q",
+   "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
+   "published": "2026-12-25T19:45:23Z",
+   "privacy": "public",
+   "views": 148,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "9jWfGbvF3ic",
    "title": "Mythos-Check: Macht Milch verschleimt? #Shorts",
    "published": "2026-12-19T19:45:03Z",
@@ -292,15 +301,6 @@
    "views": 147,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "GdpjQ8Axp5Q",
-   "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
-   "published": "2026-12-25T19:45:23Z",
-   "privacy": "public",
-   "views": 146,
-   "likes": 0,
-   "comments": 1
   },
   {
    "id": "GuXlh1Hf4MQ",
@@ -325,7 +325,7 @@
    "title": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken? #Shorts",
    "published": "2026-12-22T17:00:03Z",
    "privacy": "public",
-   "views": 124,
+   "views": 125,
    "likes": 1,
    "comments": 1
   },
@@ -334,7 +334,7 @@
    "title": "Mythos-Check: Antibiotika und Alkohol – niemals? #Shorts",
    "published": "2026-12-23T19:45:31Z",
    "privacy": "public",
-   "views": 121,
+   "views": 123,
    "likes": 1,
    "comments": 1
   },
@@ -474,11 +474,20 @@
    "comments": 0
   },
   {
+   "id": "XF_gkF_6lz4",
+   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
+   "published": "2026-12-26T19:45:18Z",
+   "privacy": "public",
+   "views": 83,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "_gZjdlKHwrM",
    "title": "Mythos-Check: Muss man Fieber immer senken? #Shorts",
    "published": "2026-12-23T11:00:10Z",
    "privacy": "public",
-   "views": 82,
+   "views": 83,
    "likes": 1,
    "comments": 1
   },
@@ -487,23 +496,23 @@
    "title": "Handgelenk-Schmerz ausschalten, Beweglichkeit behalten? #Shorts",
    "published": "2026-11-30T09:30:02Z",
    "privacy": "public",
-   "views": 82,
+   "views": 83,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "fqZV7TlgTwQ",
-   "title": "Faustschlag gegen Zähne: Warum die kleine Wunde gefährlich ist #Shorts",
-   "published": "2026-11-27T18:30:25Z",
-   "privacy": "public",
-   "views": 81,
-   "likes": 0,
    "comments": 1
   },
   {
    "id": "wCZRdxnu4Oo",
    "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
    "published": "2026-11-24T18:30:31Z",
+   "privacy": "public",
+   "views": 82,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "fqZV7TlgTwQ",
+   "title": "Faustschlag gegen Zähne: Warum die kleine Wunde gefährlich ist #Shorts",
+   "published": "2026-11-27T18:30:25Z",
    "privacy": "public",
    "views": 81,
    "likes": 0,
@@ -537,6 +546,15 @@
    "comments": 1
   },
   {
+   "id": "_VzqoIyqFxg",
+   "title": "NMN & NR: Jungbrunnen oder nur ein Laborwert? #Shorts",
+   "published": "2026-12-26T17:45:13Z",
+   "privacy": "public",
+   "views": 75,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "p0JaOuVv9hk",
    "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
    "published": "2026-11-21T15:30:19Z",
@@ -559,7 +577,7 @@
    "title": "Mythos-Check: Erhöhen Eier das Cholesterin? #Shorts",
    "published": "2026-12-24T08:00:10Z",
    "privacy": "public",
-   "views": 67,
+   "views": 70,
    "likes": 1,
    "comments": 1
   },
@@ -726,6 +744,15 @@
    "comments": 1
   },
   {
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
+   "privacy": "public",
+   "views": 47,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "ptw2DPOgLiM",
    "title": "Abnehmspritze gegen Knieschmerzen? Retatrutid bei Arthrose #Shorts",
    "published": "2026-11-16T02:10:59Z",
@@ -741,15 +768,6 @@
    "privacy": "unlisted",
    "views": 47,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 45,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -820,7 +838,7 @@
    "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
    "published": "2026-12-02T18:30:07Z",
    "privacy": "public",
-   "views": 39,
+   "views": 40,
    "likes": 1,
    "comments": 1
   },
@@ -906,6 +924,15 @@
    "comments": 1
   },
   {
+   "id": "yi-RS5IyVMw",
+   "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
+   "published": "2026-12-21T19:30:11Z",
+   "privacy": "public",
+   "views": 32,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "2yVAtC8_8LE",
    "title": "Abnehmspritze gegen Knieschmerzen? Was 2 große Studien zeigen #Shorts",
    "published": "2026-11-28T15:30:18Z",
@@ -924,9 +951,9 @@
    "comments": 0
   },
   {
-   "id": "yi-RS5IyVMw",
-   "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
-   "published": "2026-12-21T19:30:11Z",
+   "id": "2KWlIXKsgMI",
+   "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
+   "published": "2026-11-27T12:30:08Z",
    "privacy": "public",
    "views": 31,
    "likes": 1,
@@ -942,9 +969,9 @@
    "comments": 1
   },
   {
-   "id": "2KWlIXKsgMI",
-   "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
-   "published": "2026-11-27T12:30:08Z",
+   "id": "hmb6PIMXIEI",
+   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
+   "published": "2026-11-29T15:30:04Z",
    "privacy": "public",
    "views": 30,
    "likes": 1,
@@ -981,15 +1008,6 @@
    "id": "If-EtuUQrfY",
    "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
    "published": "2026-12-20T19:30:39Z",
-   "privacy": "public",
-   "views": 28,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "hmb6PIMXIEI",
-   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
-   "published": "2026-11-29T15:30:04Z",
    "privacy": "public",
    "views": 28,
    "likes": 1,
@@ -1066,6 +1084,15 @@
    "views": 24,
    "likes": 2,
    "comments": 0
+  },
+  {
+   "id": "YVqf32Bajr8",
+   "title": "Myth Check: Do You Need Sunscreen in Winter? #Shorts",
+   "published": "2026-12-25T19:30:27Z",
+   "privacy": "public",
+   "views": 23,
+   "likes": 1,
+   "comments": 1
   },
   {
    "id": "00yXBBJCV18",
@@ -1149,15 +1176,6 @@
    "comments": 1
   },
   {
-   "id": "YVqf32Bajr8",
-   "title": "Myth Check: Do You Need Sunscreen in Winter? #Shorts",
-   "published": "2026-12-25T19:30:27Z",
-   "privacy": "public",
-   "views": 17,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "lQs3hzp5OJo",
    "title": "Zukunft der Medizin, Folge 2: Gen-Schere, Blutkrebs-KI, Stimme aus dem Gehirn | Medizin Aktuell",
    "published": "2026-11-22T17:30:08Z",
@@ -1199,6 +1217,15 @@
    "published": "2026-11-17T17:00:13Z",
    "privacy": "unlisted",
    "views": 16,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "iQaVoechkyk",
+   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
+   "published": "2026-12-24T17:30:03Z",
+   "privacy": "public",
+   "views": 14,
    "likes": 1,
    "comments": 1
   },
@@ -1275,15 +1302,6 @@
    "comments": 1
   },
   {
-   "id": "iQaVoechkyk",
-   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
-   "published": "2026-12-24T17:30:03Z",
-   "privacy": "public",
-   "views": 11,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "pUnuLpzMxvI",
    "title": "Darf ich ChatGPT nach Symptomen fragen? Was eine Oxford-Studie zeigt #Shorts",
    "published": "2026-11-27T09:30:22Z",
@@ -1300,6 +1318,15 @@
    "views": 11,
    "likes": 0,
    "comments": 0
+  },
+  {
+   "id": "qSarmP2hNV0",
+   "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
+   "published": "2026-12-25T15:30:31Z",
+   "privacy": "public",
+   "views": 10,
+   "likes": 1,
+   "comments": 1
   },
   {
    "id": "oQ5BHHTvJAE",
@@ -1365,9 +1392,9 @@
    "comments": 0
   },
   {
-   "id": "qSarmP2hNV0",
-   "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
-   "published": "2026-12-25T15:30:31Z",
+   "id": "fCtKfv9Uw6I",
+   "title": "Myth Check: Do You Lose Most Body Heat Through Your Head? #Shorts",
+   "published": "2026-12-24T15:30:00Z",
    "privacy": "public",
    "views": 7,
    "likes": 1,
@@ -1410,9 +1437,9 @@
    "comments": 0
   },
   {
-   "id": "fCtKfv9Uw6I",
-   "title": "Myth Check: Do You Lose Most Body Heat Through Your Head? #Shorts",
-   "published": "2026-12-24T15:30:00Z",
+   "id": "kcbGuoaovDA",
+   "title": "Myth Check: Does Reading in Dim Light Damage Your Eyes? #Shorts",
+   "published": "2026-12-26T19:30:40Z",
    "privacy": "public",
    "views": 4,
    "likes": 1,
@@ -1437,40 +1464,13 @@
    "comments": 0
   },
   {
-   "id": "XF_gkF_6lz4",
-   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
-   "published": "2026-12-26T10:40:57Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "_VzqoIyqFxg",
-   "title": "NMN & NR: Jungbrunnen oder nur ein Laborwert? #Shorts",
-   "published": "2026-12-26T10:27:25Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "kcbGuoaovDA",
-   "title": "Myth Check: Does Reading in Dim Light Damage Your Eyes? #Shorts",
-   "published": "2026-12-25T16:08:18Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "id": "gqLH91Uhkjg",
    "title": "Myth Check: Do You Need 10,000 Steps a Day? #Shorts",
-   "published": "2026-12-25T16:08:15Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
+   "published": "2026-12-26T15:30:22Z",
+   "privacy": "public",
+   "views": 1,
+   "likes": 1,
+   "comments": 1
   },
   {
    "id": "U1vJ6WeRjpA",
