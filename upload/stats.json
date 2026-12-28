@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-27T13:08Z",
+ "stand": "2026-12-28T16:31Z",
  "kanal": "Medizin Aktuell ",
- "abonnenten": 8,
- "aufrufe_gesamt": 12830,
+ "abonnenten": 9,
+ "aufrufe_gesamt": 12936,
  "videos_gesamt": 119,
  "videos": [
   {
@@ -10,7 +10,7 @@
    "title": "Mythos-Check: Bleibt verschluckter Kaugummi 7 Jahre im Magen? #Shorts",
    "published": "2026-12-19T17:00:00Z",
    "privacy": "public",
-   "views": 602,
+   "views": 603,
    "likes": 5,
    "comments": 1
   },
@@ -19,7 +19,7 @@
    "title": "Mythos-Check: Entzieht Kaffee dem Körper Wasser? #Shorts",
    "published": "2026-12-19T18:15:32Z",
    "privacy": "public",
-   "views": 499,
+   "views": 500,
    "likes": 2,
    "comments": 1
   },
@@ -64,7 +64,7 @@
    "title": "Die Woche in der Medizin (KW 51): Neue Abnehmspritze zugelassen #Shorts",
    "published": "2026-12-20T19:15:03Z",
    "privacy": "public",
-   "views": 332,
+   "views": 334,
    "likes": 1,
    "comments": 1
   },
@@ -96,20 +96,20 @@
    "comments": 1
   },
   {
+   "id": "N8bOXlgfvtU",
+   "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
+   "published": "2026-12-21T17:00:23Z",
+   "privacy": "public",
+   "views": 298,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "Gqcz8prePYI",
    "title": "Mythos-Check: Hilft Hühnersuppe bei Erkältung? #Shorts",
    "published": "2026-12-22T11:00:22Z",
    "privacy": "public",
    "views": 295,
-   "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "N8bOXlgfvtU",
-   "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
-   "published": "2026-12-21T17:00:23Z",
-   "privacy": "public",
-   "views": 293,
    "likes": 2,
    "comments": 1
   },
@@ -136,7 +136,7 @@
    "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
    "published": "2026-12-04T09:30:22Z",
    "privacy": "public",
-   "views": 262,
+   "views": 263,
    "likes": 1,
    "comments": 1
   },
@@ -168,6 +168,15 @@
    "comments": 1
   },
   {
+   "id": "ztB1sbm7HYo",
+   "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
+   "published": "2026-12-04T15:30:35Z",
+   "privacy": "public",
+   "views": 211,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "4LSjXKge7iY",
    "title": "Ärzte ohne Grenzen saß in Bonn – und wie man heute mitarbeitet #Shorts",
    "published": "2026-12-05T18:30:09Z",
@@ -177,20 +186,11 @@
    "comments": 1
   },
   {
-   "id": "ztB1sbm7HYo",
-   "title": "Findet KI mehr Brustkrebs? Die große Studie aus Deutschland #Shorts",
-   "published": "2026-12-04T15:30:35Z",
-   "privacy": "public",
-   "views": 209,
-   "likes": 2,
-   "comments": 1
-  },
-  {
    "id": "HSEBEoefD_c",
    "title": "KI gegen Hautärzte: Kann sie bald selbst lasern? #Shorts",
    "published": "2026-12-05T15:30:01Z",
    "privacy": "public",
-   "views": 204,
+   "views": 205,
    "likes": 1,
    "comments": 1
   },
@@ -262,7 +262,7 @@
    "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
    "published": "2026-12-25T20:15:12Z",
    "privacy": "public",
-   "views": 167,
+   "views": 173,
    "likes": 0,
    "comments": 1
   },
@@ -289,7 +289,7 @@
    "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
    "published": "2026-12-25T19:45:23Z",
    "privacy": "public",
-   "views": 148,
+   "views": 149,
    "likes": 1,
    "comments": 1
   },
@@ -312,20 +312,20 @@
    "comments": 1
   },
   {
+   "id": "AdB2r--LVRY",
+   "title": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken? #Shorts",
+   "published": "2026-12-22T17:00:03Z",
+   "privacy": "public",
+   "views": 127,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "pQAeCwSqxM4",
    "title": "Mythos-Check: Sind Karotten gut für die Augen? #Shorts",
    "published": "2026-12-20T08:00:07Z",
    "privacy": "public",
    "views": 126,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "AdB2r--LVRY",
-   "title": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken? #Shorts",
-   "published": "2026-12-22T17:00:03Z",
-   "privacy": "public",
-   "views": 125,
    "likes": 1,
    "comments": 1
   },
@@ -339,21 +339,21 @@
    "comments": 1
   },
   {
+   "id": "E75VnT62-qo",
+   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
+   "published": "2026-11-25T12:30:11Z",
+   "privacy": "public",
+   "views": 120,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "34PGzEyy4-s",
    "title": "Mythos-Check: Bekommt man von Schokolade Pickel? #Shorts",
    "published": "2026-12-19T14:00:39Z",
    "privacy": "public",
    "views": 118,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "E75VnT62-qo",
-   "title": "Alte Zellen wieder jung? Erste Gentherapie-Daten am Auge #Shorts",
-   "published": "2026-11-25T12:30:11Z",
-   "privacy": "public",
-   "views": 118,
-   "likes": 2,
    "comments": 1
   },
   {
@@ -379,7 +379,7 @@
    "title": "Mythos-Check: Macht Stress graue Haare? #Shorts",
    "published": "2026-12-22T08:00:09Z",
    "privacy": "public",
-   "views": 111,
+   "views": 112,
    "likes": 1,
    "comments": 1
   },
@@ -424,8 +424,17 @@
    "title": "Mythos-Check: Macht Nasenspray süchtig? #Shorts",
    "published": "2026-12-22T14:00:14Z",
    "privacy": "public",
-   "views": 102,
+   "views": 104,
    "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "XF_gkF_6lz4",
+   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
+   "published": "2026-12-26T19:45:18Z",
+   "privacy": "public",
+   "views": 101,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -465,6 +474,15 @@
    "comments": 1
   },
   {
+   "id": "_VzqoIyqFxg",
+   "title": "NMN & NR: Jungbrunnen oder nur ein Laborwert? #Shorts",
+   "published": "2026-12-26T17:45:13Z",
+   "privacy": "public",
+   "views": 93,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "QWOaZuI1oe8",
    "title": "Kann KI Krebs im Gewebe erkennen? KI in der Pathologie #Shorts",
    "published": "2026-11-08T17:07:18Z",
@@ -474,20 +492,11 @@
    "comments": 0
   },
   {
-   "id": "XF_gkF_6lz4",
-   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
-   "published": "2026-12-26T19:45:18Z",
-   "privacy": "public",
-   "views": 83,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "_gZjdlKHwrM",
    "title": "Mythos-Check: Muss man Fieber immer senken? #Shorts",
    "published": "2026-12-23T11:00:10Z",
    "privacy": "public",
-   "views": 83,
+   "views": 84,
    "likes": 1,
    "comments": 1
   },
@@ -496,7 +505,7 @@
    "title": "Handgelenk-Schmerz ausschalten, Beweglichkeit behalten? #Shorts",
    "published": "2026-11-30T09:30:02Z",
    "privacy": "public",
-   "views": 83,
+   "views": 84,
    "likes": 2,
    "comments": 1
   },
@@ -546,15 +555,6 @@
    "comments": 1
   },
   {
-   "id": "_VzqoIyqFxg",
-   "title": "NMN & NR: Jungbrunnen oder nur ein Laborwert? #Shorts",
-   "published": "2026-12-26T17:45:13Z",
-   "privacy": "public",
-   "views": 75,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "p0JaOuVv9hk",
    "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
    "published": "2026-11-21T15:30:19Z",
@@ -577,7 +577,7 @@
    "title": "Mythos-Check: Erhöhen Eier das Cholesterin? #Shorts",
    "published": "2026-12-24T08:00:10Z",
    "privacy": "public",
-   "views": 70,
+   "views": 71,
    "likes": 1,
    "comments": 1
   },
@@ -699,6 +699,15 @@
    "comments": 0
   },
   {
+   "id": "F3N8lLmSNWg",
+   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
+   "published": "2026-12-23T17:00:27Z",
+   "privacy": "public",
+   "views": 53,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "dKObFQy8f44",
    "title": "Darf ich ChatGPT nach Symptomen fragen? #Shorts",
    "published": "2026-10-31T22:12:04Z",
@@ -708,20 +717,20 @@
    "comments": 0
   },
   {
-   "id": "F3N8lLmSNWg",
-   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
-   "published": "2026-12-23T17:00:27Z",
-   "privacy": "public",
-   "views": 51,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "XcGzufP_C5Y",
    "title": "Laser-Haarentfernung für immer? Laser-Mythen im Check #Shorts",
    "published": "2026-11-18T11:30:01Z",
    "privacy": "unlisted",
    "views": 50,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
+   "privacy": "public",
+   "views": 49,
    "likes": 1,
    "comments": 1
   },
@@ -741,15 +750,6 @@
    "privacy": "unlisted",
    "views": 48,
    "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 47,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -816,6 +816,15 @@
    "comments": 0
   },
   {
+   "id": "hgEkAIFhqaQ",
+   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
+   "published": "2026-12-02T18:30:07Z",
+   "privacy": "public",
+   "views": 41,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "G4ZQIvhVa48",
    "title": "Medizin 2031: Wie sieht der Arztbesuch in 5 Jahren aus? #Shorts",
    "published": "2026-11-16T17:00:33Z",
@@ -831,15 +840,6 @@
    "privacy": "unlisted",
    "views": 41,
    "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "hgEkAIFhqaQ",
-   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
-   "published": "2026-12-02T18:30:07Z",
-   "privacy": "public",
-   "views": 40,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -897,6 +897,15 @@
    "comments": 1
   },
   {
+   "id": "yi-RS5IyVMw",
+   "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
+   "published": "2026-12-21T19:30:11Z",
+   "privacy": "public",
+   "views": 33,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "lWkI4tTfB4o",
    "title": "Lp(a): The Heart Risk Most People Have Never Tested #Shorts",
    "published": "2026-12-17T17:30:16Z",
@@ -924,15 +933,6 @@
    "comments": 1
   },
   {
-   "id": "yi-RS5IyVMw",
-   "title": "Myth Check: Are Carrots Good for Your Eyes? #Shorts",
-   "published": "2026-12-21T19:30:11Z",
-   "privacy": "public",
-   "views": 32,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "2yVAtC8_8LE",
    "title": "Abnehmspritze gegen Knieschmerzen? Was 2 große Studien zeigen #Shorts",
    "published": "2026-11-28T15:30:18Z",
@@ -951,6 +951,15 @@
    "comments": 0
   },
   {
+   "id": "hmb6PIMXIEI",
+   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
+   "published": "2026-11-29T15:30:04Z",
+   "privacy": "public",
+   "views": 31,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "2KWlIXKsgMI",
    "title": "Gen-Schere für ein einziges Kind: Was der Fall Baby KJ zeigt #Shorts",
    "published": "2026-11-27T12:30:08Z",
@@ -963,15 +972,6 @@
    "id": "yAX0K9zuwvU",
    "title": "Vermeidbar: Masern, Ebola, Cholera – was Ärzte ohne Grenzen meldet #Shorts",
    "published": "2026-12-03T09:30:31Z",
-   "privacy": "public",
-   "views": 30,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "hmb6PIMXIEI",
-   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
-   "published": "2026-11-29T15:30:04Z",
    "privacy": "public",
    "views": 30,
    "likes": 1,
@@ -1230,6 +1230,15 @@
    "comments": 1
   },
   {
+   "id": "3cvyIXJp6HM",
+   "title": "Medikament aus der KI? Wie weit es wirklich ist #Shorts",
+   "published": "2026-12-02T15:30:38Z",
+   "privacy": "public",
+   "views": 14,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "_f-npAawFf8",
    "title": "Wenn KI sich irrt: 4 belegte Fehler in der Medizin #Shorts",
    "published": "2026-11-28T18:30:12Z",
@@ -1239,9 +1248,9 @@
    "comments": 1
   },
   {
-   "id": "3cvyIXJp6HM",
-   "title": "Medikament aus der KI? Wie weit es wirklich ist #Shorts",
-   "published": "2026-12-02T15:30:38Z",
+   "id": "6HlJQfSNVS4",
+   "title": "KI im Augenlaser und beim Nierenstein: Was wirklich dahintersteckt #Shorts",
+   "published": "2026-12-03T12:30:39Z",
    "privacy": "public",
    "views": 13,
    "likes": 0,
@@ -1284,15 +1293,6 @@
    "comments": 1
   },
   {
-   "id": "6HlJQfSNVS4",
-   "title": "KI im Augenlaser und beim Nierenstein: Was wirklich dahintersteckt #Shorts",
-   "published": "2026-12-03T12:30:39Z",
-   "privacy": "public",
-   "views": 12,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "BODIZySgPuQ",
    "title": "Grapefruit und Tabletten: Warum Abstand nicht hilft #Shorts",
    "published": "2026-11-25T18:30:00Z",
@@ -1320,15 +1320,6 @@
    "comments": 0
   },
   {
-   "id": "qSarmP2hNV0",
-   "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
-   "published": "2026-12-25T15:30:31Z",
-   "privacy": "public",
-   "views": 10,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "oQ5BHHTvJAE",
    "title": "KI schreibt beim Arzt mit: Was bringt das wirklich? #Shorts",
    "published": "2026-12-03T18:30:27Z",
@@ -1353,6 +1344,15 @@
    "privacy": "unlisted",
    "views": 10,
    "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "qSarmP2hNV0",
+   "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
+   "published": "2026-12-25T15:30:31Z",
+   "privacy": "public",
+   "views": 9,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -1410,6 +1410,15 @@
    "comments": 0
   },
   {
+   "id": "kcbGuoaovDA",
+   "title": "Myth Check: Does Reading in Dim Light Damage Your Eyes? #Shorts",
+   "published": "2026-12-26T19:30:40Z",
+   "privacy": "public",
+   "views": 6,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "-rwQQpmfB3U",
    "title": "Myth Check: Does Alcohol Keep You Warm in the Cold? #Shorts",
    "published": "2026-12-24T19:30:36Z",
@@ -1437,20 +1446,20 @@
    "comments": 0
   },
   {
-   "id": "kcbGuoaovDA",
-   "title": "Myth Check: Does Reading in Dim Light Damage Your Eyes? #Shorts",
-   "published": "2026-12-26T19:30:40Z",
+   "id": "4TMHKKdzEB4",
+   "title": "Medizin 2031: Was heute schon feststeht #Shorts",
+   "published": "2026-11-25T09:30:19Z",
    "privacy": "public",
    "views": 4,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "4TMHKKdzEB4",
-   "title": "Medizin 2031: Was heute schon feststeht #Shorts",
-   "published": "2026-11-25T09:30:19Z",
+   "id": "gqLH91Uhkjg",
+   "title": "Myth Check: Do You Need 10,000 Steps a Day? #Shorts",
+   "published": "2026-12-26T15:30:22Z",
    "privacy": "public",
-   "views": 4,
+   "views": 3,
    "likes": 1,
    "comments": 1
   },
@@ -1462,15 +1471,6 @@
    "views": 2,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "gqLH91Uhkjg",
-   "title": "Myth Check: Do You Need 10,000 Steps a Day? #Shorts",
-   "published": "2026-12-26T15:30:22Z",
-   "privacy": "public",
-   "views": 1,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "U1vJ6WeRjpA",
