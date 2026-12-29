@@ -1,0 +1,15 @@
+{
+ "query": "cigarette ashtray Unsplash",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Call_it_a_day_%28Unsplash%29.jpg/1920px-Call_it_a_day_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Fabian Fauth fabster74",
+   "source": "https://commons.wikimedia.org/wiki/File:Call_it_a_day_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  }
+ ]
+}

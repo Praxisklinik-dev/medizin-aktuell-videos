@@ -1,0 +1,42 @@
+{
+ "query": "sofa living room Unsplash",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Furnished_living_room._%28Unsplash%29.jpg/1920px-Furnished_living_room._%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Stephen Di Donato sdidonato",
+   "source": "https://commons.wikimedia.org/wiki/File:Furnished_living_room._(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Laptop_in_the_living_room_%28Unsplash%29.jpg/1920px-Laptop_in_the_living_room_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Oliur Rahman ultralinx",
+   "source": "https://commons.wikimedia.org/wiki/File:Laptop_in_the_living_room_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Take_a_seat_%28Unsplash%29.jpg/1920px-Take_a_seat_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Sabri Tuzcu sabrituzcu",
+   "source": "https://commons.wikimedia.org/wiki/File:Take_a_seat_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Budapest_Apartment_%28Unsplash%29.jpg/1920px-Budapest_Apartment_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Justin Schüler blacktakeover",
+   "source": "https://commons.wikimedia.org/wiki/File:Budapest_Apartment_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "04.jpg"
+  }
+ ]
+}
