@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-28T16:31Z",
+ "stand": "2026-12-29T14:59Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 9,
- "aufrufe_gesamt": 12936,
+ "aufrufe_gesamt": 12965,
  "videos_gesamt": 119,
  "videos": [
   {
@@ -46,7 +46,7 @@
    "title": "Mythos-Check: Muss man 2 Liter Wasser am Tag trinken? #Shorts",
    "published": "2026-12-19T08:00:20Z",
    "privacy": "public",
-   "views": 435,
+   "views": 436,
    "likes": 9,
    "comments": 2
   },
@@ -100,7 +100,7 @@
    "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
    "published": "2026-12-21T17:00:23Z",
    "privacy": "public",
-   "views": 298,
+   "views": 301,
    "likes": 2,
    "comments": 1
   },
@@ -123,21 +123,21 @@
    "comments": 1
   },
   {
+   "id": "_shpF-nx6NI",
+   "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
+   "published": "2026-12-04T09:30:22Z",
+   "privacy": "public",
+   "views": 264,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "uDXSl-DGZI8",
    "title": "Krankheiten erkennen, bevor sie ausbrechen? So könnte Medizin 2036 aussehen #Shorts",
    "published": "2026-12-04T18:30:02Z",
    "privacy": "public",
    "views": 263,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "_shpF-nx6NI",
-   "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
-   "published": "2026-12-04T09:30:22Z",
-   "privacy": "public",
-   "views": 263,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -181,7 +181,7 @@
    "title": "Ärzte ohne Grenzen saß in Bonn – und wie man heute mitarbeitet #Shorts",
    "published": "2026-12-05T18:30:09Z",
    "privacy": "public",
-   "views": 209,
+   "views": 210,
    "likes": 1,
    "comments": 1
   },
@@ -231,21 +231,21 @@
    "comments": 1
   },
   {
+   "id": "kZAH1l_UHTk",
+   "title": "Findet KI bei der Darmspiegelung mehr Polypen? Die überraschende Kehrseite #Shorts",
+   "published": "2026-12-04T12:30:05Z",
+   "privacy": "public",
+   "views": 189,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "FuH-hlDejZc",
    "title": "ChatGPT als Arzt? Wofür Chatbots taugen – und wofür nicht #Shorts",
    "published": "2026-12-05T09:30:39Z",
    "privacy": "public",
    "views": 188,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "kZAH1l_UHTk",
-   "title": "Findet KI bei der Darmspiegelung mehr Polypen? Die überraschende Kehrseite #Shorts",
-   "published": "2026-12-04T12:30:05Z",
-   "privacy": "public",
-   "views": 188,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -262,7 +262,7 @@
    "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
    "published": "2026-12-25T20:15:12Z",
    "privacy": "public",
-   "views": 173,
+   "views": 174,
    "likes": 0,
    "comments": 1
   },
@@ -289,7 +289,7 @@
    "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
    "published": "2026-12-25T19:45:23Z",
    "privacy": "public",
-   "views": 149,
+   "views": 148,
    "likes": 1,
    "comments": 1
   },
@@ -316,7 +316,7 @@
    "title": "Mythos-Check: Bei Nasenbluten den Kopf in den Nacken? #Shorts",
    "published": "2026-12-22T17:00:03Z",
    "privacy": "public",
-   "views": 127,
+   "views": 128,
    "likes": 1,
    "comments": 1
   },
@@ -334,7 +334,7 @@
    "title": "Mythos-Check: Antibiotika und Alkohol – niemals? #Shorts",
    "published": "2026-12-23T19:45:31Z",
    "privacy": "public",
-   "views": 123,
+   "views": 124,
    "likes": 1,
    "comments": 1
   },
@@ -402,6 +402,24 @@
    "comments": 0
   },
   {
+   "id": "XF_gkF_6lz4",
+   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
+   "published": "2026-12-26T19:45:18Z",
+   "privacy": "public",
+   "views": 107,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "GUJcunPZdoo",
+   "title": "Mythos-Check: Braucht man im Winter keine Sonnencreme? #Shorts",
+   "published": "2026-12-20T17:00:01Z",
+   "privacy": "public",
+   "views": 106,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "Ul9nHSa-kro",
    "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
    "published": "2026-11-23T12:30:12Z",
@@ -411,30 +429,12 @@
    "comments": 1
   },
   {
-   "id": "GUJcunPZdoo",
-   "title": "Mythos-Check: Braucht man im Winter keine Sonnencreme? #Shorts",
-   "published": "2026-12-20T17:00:01Z",
-   "privacy": "public",
-   "views": 105,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "w8YytREQQMs",
    "title": "Mythos-Check: Macht Nasenspray süchtig? #Shorts",
    "published": "2026-12-22T14:00:14Z",
    "privacy": "public",
    "views": 104,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "XF_gkF_6lz4",
-   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
-   "published": "2026-12-26T19:45:18Z",
-   "privacy": "public",
-   "views": 101,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -496,7 +496,7 @@
    "title": "Mythos-Check: Muss man Fieber immer senken? #Shorts",
    "published": "2026-12-23T11:00:10Z",
    "privacy": "public",
-   "views": 84,
+   "views": 86,
    "likes": 1,
    "comments": 1
   },
@@ -505,7 +505,7 @@
    "title": "Handgelenk-Schmerz ausschalten, Beweglichkeit behalten? #Shorts",
    "published": "2026-11-30T09:30:02Z",
    "privacy": "public",
-   "views": 84,
+   "views": 85,
    "likes": 2,
    "comments": 1
   },
@@ -514,7 +514,7 @@
    "title": "Daumen nach Sturz gebrochen? Die 3 typischen Brüche #Shorts",
    "published": "2026-11-24T18:30:31Z",
    "privacy": "public",
-   "views": 82,
+   "views": 84,
    "likes": 0,
    "comments": 1
   },
@@ -523,7 +523,7 @@
    "title": "Faustschlag gegen Zähne: Warum die kleine Wunde gefährlich ist #Shorts",
    "published": "2026-11-27T18:30:25Z",
    "privacy": "public",
-   "views": 81,
+   "views": 82,
    "likes": 0,
    "comments": 1
   },
@@ -555,18 +555,18 @@
    "comments": 1
   },
   {
-   "id": "p0JaOuVv9hk",
-   "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
-   "published": "2026-11-21T15:30:19Z",
+   "id": "soQgBKySNzw",
+   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
+   "published": "2026-11-19T21:53:33Z",
    "privacy": "public",
-   "views": 74,
+   "views": 75,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "soQgBKySNzw",
-   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
-   "published": "2026-11-19T21:53:33Z",
+   "id": "p0JaOuVv9hk",
+   "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
+   "published": "2026-11-21T15:30:19Z",
    "privacy": "public",
    "views": 74,
    "likes": 1,
@@ -600,20 +600,20 @@
    "comments": 0
   },
   {
-   "id": "8Zi_7i-z4DM",
-   "title": "Tattoo komplett weglasern? Was wirklich möglich ist #Shorts",
-   "published": "2026-11-22T18:30:14Z",
+   "id": "xGP_E4xUtB4",
+   "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
+   "published": "2026-11-29T09:30:13Z",
    "privacy": "public",
    "views": 63,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "xGP_E4xUtB4",
-   "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
-   "published": "2026-11-29T09:30:13Z",
+   "id": "8Zi_7i-z4DM",
+   "title": "Tattoo komplett weglasern? Was wirklich möglich ist #Shorts",
+   "published": "2026-11-22T18:30:14Z",
    "privacy": "public",
-   "views": 62,
+   "views": 63,
    "likes": 1,
    "comments": 1
   },
@@ -798,6 +798,15 @@
    "comments": 1
   },
   {
+   "id": "hgEkAIFhqaQ",
+   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
+   "published": "2026-12-02T18:30:07Z",
+   "privacy": "public",
+   "views": 42,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "kDFYGeFWeqQ",
    "title": "Notfall nach dem Filler: Gefäßverschluss erkennen und handeln #Shorts",
    "published": "2026-11-07T17:05:59Z",
@@ -814,15 +823,6 @@
    "views": 42,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "hgEkAIFhqaQ",
-   "title": "Was verrät ein EKG mit KI? Herzschwäche & Smartwatch im Check #Shorts",
-   "published": "2026-12-02T18:30:07Z",
-   "privacy": "public",
-   "views": 41,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "G4ZQIvhVa48",
@@ -847,7 +847,7 @@
    "title": "Myth Check: Do You Need to Drink 2 Litres of Water a Day? #Shorts",
    "published": "2026-12-20T15:30:13Z",
    "privacy": "public",
-   "views": 38,
+   "views": 39,
    "likes": 1,
    "comments": 1
   },
@@ -933,6 +933,15 @@
    "comments": 1
   },
   {
+   "id": "hmb6PIMXIEI",
+   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
+   "published": "2026-11-29T15:30:04Z",
+   "privacy": "public",
+   "views": 32,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "2yVAtC8_8LE",
    "title": "Abnehmspritze gegen Knieschmerzen? Was 2 große Studien zeigen #Shorts",
    "published": "2026-11-28T15:30:18Z",
@@ -949,15 +958,6 @@
    "views": 32,
    "likes": 3,
    "comments": 0
-  },
-  {
-   "id": "hmb6PIMXIEI",
-   "title": "Erstes Medikament für ein längeres Leben – für Hunde? #Shorts",
-   "published": "2026-11-29T15:30:04Z",
-   "privacy": "public",
-   "views": 31,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "2KWlIXKsgMI",
@@ -987,6 +987,15 @@
    "comments": 0
   },
   {
+   "id": "If-EtuUQrfY",
+   "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
+   "published": "2026-12-20T19:30:39Z",
+   "privacy": "public",
+   "views": 29,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "9ETFlnxaBiE",
    "title": "Findet KI Brustkrebs früher? Die große Studie aus Schweden #Shorts",
    "published": "2026-11-30T12:30:23Z",
@@ -1001,15 +1010,6 @@
    "published": "2026-11-23T09:30:10Z",
    "privacy": "public",
    "views": 29,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "If-EtuUQrfY",
-   "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
-   "published": "2026-12-20T19:30:39Z",
-   "privacy": "public",
-   "views": 28,
    "likes": 1,
    "comments": 1
   },
@@ -1176,6 +1176,15 @@
    "comments": 1
   },
   {
+   "id": "iQaVoechkyk",
+   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
+   "published": "2026-12-24T17:30:03Z",
+   "privacy": "public",
+   "views": 17,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "lQs3hzp5OJo",
    "title": "Zukunft der Medizin, Folge 2: Gen-Schere, Blutkrebs-KI, Stimme aus dem Gehirn | Medizin Aktuell",
    "published": "2026-11-22T17:30:08Z",
@@ -1217,15 +1226,6 @@
    "published": "2026-11-17T17:00:13Z",
    "privacy": "unlisted",
    "views": 16,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "iQaVoechkyk",
-   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
-   "published": "2026-12-24T17:30:03Z",
-   "privacy": "public",
-   "views": 14,
    "likes": 1,
    "comments": 1
   },
@@ -1347,15 +1347,6 @@
    "comments": 1
   },
   {
-   "id": "qSarmP2hNV0",
-   "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
-   "published": "2026-12-25T15:30:31Z",
-   "privacy": "public",
-   "views": 9,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "VlAWTK_F2NM",
    "title": "Warum trifft der Laser nur das Ziel? Selektive Photothermolyse erklärt #Shorts",
    "published": "2026-11-25T15:30:34Z",
@@ -1392,6 +1383,24 @@
    "comments": 0
   },
   {
+   "id": "qSarmP2hNV0",
+   "title": "Myth Check: Does Coffee Dehydrate You? #Shorts",
+   "published": "2026-12-25T15:30:31Z",
+   "privacy": "public",
+   "views": 8,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "kcbGuoaovDA",
+   "title": "Myth Check: Does Reading in Dim Light Damage Your Eyes? #Shorts",
+   "published": "2026-12-26T19:30:40Z",
+   "privacy": "public",
+   "views": 7,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "fCtKfv9Uw6I",
    "title": "Myth Check: Do You Lose Most Body Heat Through Your Head? #Shorts",
    "published": "2026-12-24T15:30:00Z",
@@ -1408,15 +1417,6 @@
    "views": 7,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "kcbGuoaovDA",
-   "title": "Myth Check: Does Reading in Dim Light Damage Your Eyes? #Shorts",
-   "published": "2026-12-26T19:30:40Z",
-   "privacy": "public",
-   "views": 6,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "-rwQQpmfB3U",
