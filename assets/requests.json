@@ -3796,5 +3796,65 @@
   "query": "cycling city bike Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_desk",
+  "query": "desk Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_office",
+  "query": "office Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_stairs",
+  "query": "staircase Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_walk",
+  "query": "walking Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_computer",
+  "query": "computer Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_chair",
+  "query": "chair Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_smoking",
+  "query": "smoking Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_run",
+  "query": "running Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_workspace",
+  "query": "workspace Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen2_cig",
+  "query": "cigarette Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
