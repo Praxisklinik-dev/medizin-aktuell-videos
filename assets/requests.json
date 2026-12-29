@@ -3856,5 +3856,29 @@
   "query": "cigarette Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "woche_kw52_apotheke",
+  "query": "pharmacy prescription medicine",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "woche_kw52_krankenhaus",
+  "query": "hospital bed ward",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "woche_kw52_blutdruck",
+  "query": "blood pressure measurement cuff",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "woche_kw52_zellen",
+  "query": "laboratory cell culture pipette",
+  "kind": "photo",
+  "n": 8
  }
 ]
