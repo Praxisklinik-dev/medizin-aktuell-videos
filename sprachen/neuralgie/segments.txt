@@ -1,0 +1,95 @@
+s1	Nervous System
+s2	also: nerve pain, neuralgic pain
+s3	Neuralgia
+s4	is pain in the territory of a single nerve: shooting, electric, often lasting only seconds and set off by harmless stimuli. The best-known forms are trigeminal neuralgia in the face and postherpetic neuralgia after shingles. Ordinary painkillers help little; medicines that calm nerve excitability work, carbamazepine first for trigeminal neuralgia.
+s5	Overview
+s6	Neuralgia arises in the nerve itself and follows its exact distribution; it is a form of
+s7	nerve pain
+s8	Typical are lightning-like attacks of seconds to two minutes, up to a hundred times a day. Many people are pain-free in between; later a dull background pain may appear.
+s9	Type
+s10	Site
+s11	Feature
+s12	Trigeminal neuralgia
+s13	cheek, jaw, less often forehead, one-sided
+s14	triggered by chewing, brushing teeth, draughts
+s15	Postherpetic neuralgia
+s16	skin area of the earlier shingles
+s17	burning constant pain, touch hurts
+s18	Occipital neuralgia
+s19	back of the head, neck to scalp
+s20	tender where the nerve emerges
+s21	Intercostal neuralgia
+s22	band-like along a rib
+s23	worse with breathing, coughing
+s24	Glossopharyngeal neuralgia
+s25	throat, base of tongue, ear
+s26	triggered by swallowing; rare
+s27	Symptoms and how it differs
+s28	The pain is stabbing or like an electric shock, very severe and sudden; trigger zones often set off an attack at light touch. It must be told apart from toothache, jaw-joint pain, sinusitis, cluster headache with attacks of 15 minutes to three hours, migraine with throbbing pain over hours, and persistent idiopathic facial pain, dull and continuous. Numbness or weakness point to another cause.
+s29	Causes
+s30	Vessel-nerve contact: in classical trigeminal neuralgia an arterial loop presses on the nerve root
+s31	Shingles
+s32	the varicella-zoster virus damages the nerve; pain lasting over three months is called postherpetic neuralgia and mainly affects older people
+s33	Multiple sclerosis
+s34	tumours or vascular malformations as secondary causes
+s35	Injury, surgery or nerve entrapment in occipital and intercostal neuralgia
+s36	Idiopathic: no cause found
+s37	Diagnosis
+s38	The diagnosis is clinical, from the typical description of the pain and a neurological examination. For suspected trigeminal neuralgia the German and European guidelines recommend thin-slice
+s39	MRI
+s40	for everyone affected, to show vessel-nerve contact and rule out multiple sclerosis or a tumour. Dental and ENT checks exclude other causes.
+s41	Treatment
+s42	Ordinary painkillers such as ibuprofen or paracetamol barely work. For trigeminal neuralgia,
+s43	carbamazepine
+s44	is first choice under the German and European neurology guidelines, oxcarbazepine the alternative; second-line options are gabapentin, pregabalin, lamotrigine, baclofen and botulinum toxin. If this fails or is poorly tolerated, procedures follow:
+s45	microvascular decompression
+s46	with the best long-term results when vessel contact is proven; percutaneous procedures such as radiofrequency thermocoagulation or balloon compression; and Gamma Knife radiosurgery, whose effect is delayed. Postherpetic neuralgia is treated with amitriptyline, duloxetine, gabapentin or pregabalin, localised pain with lidocaine or high-dose capsaicin patches. Occipital neuralgia often responds to a local anaesthetic nerve block.
+s47	Prevention and outlook
+s48	Shingles vaccination
+s49	lowers the risk of shingles and thus of postherpetic neuralgia; Germany’s vaccination committee STIKO recommends it from 60, earlier with certain conditions. Antiviral treatment of shingles within 72 hours can reduce later pain. Trigeminal neuralgia runs in phases: weeks to months of daily attacks alternate with breaks of months or years that tend to shorten. Postherpetic neuralgia usually improves over months; rarely it lasts over a year.
+s50	Everyday life and self-help
+s51	Soften triggers: soft, lukewarm food, a soft toothbrush, a scarf against cold wind
+s52	Take medicines regularly, not only when needed
+s53	Keep a pain diary: number, duration and triggers of attacks
+s54	In postherpetic neuralgia wear loose cotton clothing and use cool compresses
+s55	Do not drive if the medicines cause dizziness
+s56	When to see a doctor
+s57	New shooting facial pain, especially from middle age
+s58	Nerve pain with numbness, weakness, double vision or hearing loss
+s59	Pain with a blistering rash: have shingles treated with antivirals within 72 hours, at once if the eye is affected
+s60	Attacks so frequent that eating and drinking are hardly possible
+s61	Pain lasting more than three months after shingles
+s62	For a sudden thunderclap headache, paralysis, speech disturbance or impaired consciousness, call 112 (Europe) or 999 (UK) immediately.
+s63	Frequently asked questions
+s64	What is the difference between neuralgia and neuropathy?
+s65	Neuralgia is attack-like pain in the territory of one nerve, usually without sensory loss. Neuropathy is nerve damage with constant pain, numbness or tingling, as in diabetes.
+s66	Which medicines help with neuralgia?
+s67	Ordinary painkillers barely work. For trigeminal neuralgia carbamazepine is first choice; for postherpetic neuralgia amitriptyline, gabapentin, pregabalin or lidocaine and capsaicin patches.
+s68	Does trigeminal neuralgia always need an MRI scan?
+s69	Yes, the guidelines recommend MRI for everyone affected, because symptoms alone cannot rule out multiple sclerosis or a tumour.
+s70	Does neuralgia go away on its own?
+s71	Postherpetic neuralgia usually improves within months. Trigeminal neuralgia has pain-free phases but often returns; medicines or a procedure usually control it well.
+s72	Related terms
+s73	Postherpetic neuralgia
+s74	Occipital neuralgia
+s75	Intercostal neuralgia
+s76	Glossopharyngeal neuralgia
+s77	Trigeminal nerve
+s78	Neuropathic pain
+s79	Gabapentin
+s80	Cluster headache
+s81	Test your knowledge:
+s82	Do you know which nerve is affected in trigeminal neuralgia and which medicine is used first?
+s83	Go to the Medical Quiz
+s84	Sources
+s85	European Academy of Neurology guideline on trigeminal neuralgia
+s86	(Bendtsen L et al., Eur J Neurol, 2019, accessed December 2026)
+s87	Trigeminal neuralgia
+s88	(NHS, 2023, accessed December 2026)
+s89	Post-herpetic neuralgia
+s90	(NHS, 2025, accessed December 2026)
+s91	Neuropathic pain in adults: pharmacological management (CG173)
+s92	(NICE, 2013, updated 2020, accessed December 2026)
+s93	Trigeminal Neuralgia
+s94	(MSD Manual, 08/2025, accessed December 2026)
+s95	This entry is for general information only and does not replace medical advice. Last updated: December 2026.
