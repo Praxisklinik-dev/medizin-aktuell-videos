@@ -1,0 +1,51 @@
+{
+ "query": "blood pressure measurement cuff",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Blood_pressure_cuff_being_put_on_%2810105643785%29.jpg/1920px-Blood_pressure_cuff_being_put_on_%2810105643785%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Samantha Cristoforetti",
+   "source": "https://commons.wikimedia.org/wiki/File:Blood_pressure_cuff_being_put_on_(10105643785).jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Skylab_2_-_Weitz_assists_Kerwin_with_blood_pressure_cuff.jpg/1920px-Skylab_2_-_Weitz_assists_Kerwin_with_blood_pressure_cuff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:Skylab_2_-_Weitz_assists_Kerwin_with_blood_pressure_cuff.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/OCCLUSION_CUFF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Powerpaf",
+   "source": "https://commons.wikimedia.org/wiki/File:OCCLUSION_CUFF.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/ISS-35_Chris_Hadfield_with_Cardiolab_%28CDL%29_Leg-Arm_Cuff_System_%28LACS%29.jpg/1920px-ISS-35_Chris_Hadfield_with_Cardiolab_%28CDL%29_Leg-Arm_Cuff_System_%28LACS%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "NASA",
+   "source": "https://commons.wikimedia.org/wiki/File:ISS-35_Chris_Hadfield_with_Cardiolab_(CDL)_Leg-Arm_Cuff_System_(LACS).jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Aneroid_Sphygmomanometer.jpg/1920px-Aneroid_Sphygmomanometer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Confidence24",
+   "source": "https://commons.wikimedia.org/wiki/File:Aneroid_Sphygmomanometer.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  }
+ ]
+}

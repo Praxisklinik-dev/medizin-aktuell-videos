@@ -1,0 +1,78 @@
+{
+ "query": "pharmacy prescription medicine",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Personifications_of_medicine%2C_pharmacy_and_surgery_Wellcome_L0076152.jpg/1920px-Personifications_of_medicine%2C_pharmacy_and_surgery_Wellcome_L0076152.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "After Nicolas de Larmessin",
+   "source": "https://commons.wikimedia.org/wiki/File:Personifications_of_medicine,_pharmacy_and_surgery_Wellcome_L0076152.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Personifications_of_medicine%2C_pharmacy_and_surgery_Wellcome_L0075279.jpg/1920px-Personifications_of_medicine%2C_pharmacy_and_surgery_Wellcome_L0075279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "After Nicolas de Larmessin",
+   "source": "https://commons.wikimedia.org/wiki/File:Personifications_of_medicine,_pharmacy_and_surgery_Wellcome_L0075279.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/An_Irish_man_is_having_a_prescription_made_up_in_a_pharmacy_Wellcome_V0011394.jpg/1920px-An_Irish_man_is_having_a_prescription_made_up_in_a_pharmacy_Wellcome_V0011394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:An_Irish_man_is_having_a_prescription_made_up_in_a_pharmacy_Wellcome_V0011394.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/NanningTianchiShanPharmacy.jpg/1920px-NanningTianchiShanPharmacy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Félix An",
+   "source": "https://commons.wikimedia.org/wiki/File:NanningTianchiShanPharmacy.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Medicine_box_%28AM_614816-14%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Whitall, Tatum &amp; Co.",
+   "source": "https://commons.wikimedia.org/wiki/File:Medicine_box_(AM_614816-14).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Medicine_box_%28AM_614816-33%29.jpg/1920px-Medicine_box_%28AM_614816-33%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Whitall, Tatum &amp; Co.",
+   "source": "https://commons.wikimedia.org/wiki/File:Medicine_box_(AM_614816-33).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Medicine_box_%28AM_614816-34%29.jpg/1920px-Medicine_box_%28AM_614816-34%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Whitall, Tatum &amp; Co.",
+   "source": "https://commons.wikimedia.org/wiki/File:Medicine_box_(AM_614816-34).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Medicine_box_%28AM_614816-2%29.jpg/1920px-Medicine_box_%28AM_614816-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Whitall, Tatum &amp; Co.",
+   "source": "https://commons.wikimedia.org/wiki/File:Medicine_box_(AM_614816-2).jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "08.jpg"
+  }
+ ]
+}

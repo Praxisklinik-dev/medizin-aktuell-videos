@@ -1,0 +1,78 @@
+{
+ "query": "hospital bed ward",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Empty_Beds_in_Ward_of_Hospital%2C_Minneapolis_Health_Department.jpg/1920px-Empty_Beds_in_Ward_of_Hospital%2C_Minneapolis_Health_Department.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "City of Minneapolis Archives",
+   "source": "https://commons.wikimedia.org/wiki/File:Empty_Beds_in_Ward_of_Hospital,_Minneapolis_Health_Department.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/A_bed_in_the_Women%27s_Ward%2C_Mengo_Hospital%2C_Uganda_Wellcome_L0038282.jpg/1920px-A_bed_in_the_Women%27s_Ward%2C_Mengo_Hospital%2C_Uganda_Wellcome_L0038282.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_bed_in_the_Women%27s_Ward,_Mengo_Hospital,_Uganda_Wellcome_L0038282.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "02.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/A_hospital_ward_in_Assam_in_response_to_the_2020_COVID-19_pandemic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "AnjanBorah",
+   "source": "https://commons.wikimedia.org/wiki/File:A_hospital_ward_in_Assam_in_response_to_the_2020_COVID-19_pandemic.jpg",
+   "license": "CC BY-SA 4.0",
+   "provider": "commons",
+   "file": "03.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/New_72_Bed_Ward_and_New_Multistory_North_Car_Park.jpg/1920px-New_72_Bed_Ward_and_New_Multistory_North_Car_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Tim Sheerman-Chase",
+   "source": "https://commons.wikimedia.org/wiki/File:New_72_Bed_Ward_and_New_Multistory_North_Car_Park.jpg",
+   "license": "CC BY 2.0",
+   "provider": "commons",
+   "file": "04.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/University_Children%27s_Hospital%2C_Vienna%3B_a_hospital_ward%2C_wit_Wellcome_V0028997.jpg/1920px-University_Children%27s_Hospital%2C_Vienna%3B_a_hospital_ward%2C_wit_Wellcome_V0028997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:University_Children%27s_Hospital,_Vienna;_a_hospital_ward,_wit_Wellcome_V0028997.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "05.jpg"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Nurses_and_soldiers_of_ward_19%2C_Harefield_Hospital%2C_Middlesex.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ext": "jpg",
+   "author": "Alice Elizabeth Barrett Kitchin",
+   "source": "https://commons.wikimedia.org/wiki/File:Nurses_and_soldiers_of_ward_19,_Harefield_Hospital,_Middlesex.jpg",
+   "license": "Public domain",
+   "provider": "commons",
+   "file": "06.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/A_line_of_hospital_beds_in_the_Women%27s_Ward_Wellcome_L0038278.jpg/1920px-A_line_of_hospital_beds_in_the_Women%27s_Ward_Wellcome_L0038278.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "unbekannt",
+   "source": "https://commons.wikimedia.org/wiki/File:A_line_of_hospital_beds_in_the_Women%27s_Ward_Wellcome_L0038278.jpg",
+   "license": "CC BY 4.0",
+   "provider": "commons",
+   "file": "07.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Bed_in_Three_Persons_Room%2C_Internal_Medicine_Ward%2C_NTUH_East_Campus_20101204b.JPG/1920px-Bed_in_Three_Persons_Room%2C_Internal_Medicine_Ward%2C_NTUH_East_Campus_20101204b.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "玄史生",
+   "source": "https://commons.wikimedia.org/wiki/File:Bed_in_Three_Persons_Room,_Internal_Medicine_Ward,_NTUH_East_Campus_20101204b.JPG",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "08.jpg"
+  }
+ ]
+}
