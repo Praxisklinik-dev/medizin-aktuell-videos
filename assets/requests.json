@@ -3748,5 +3748,53 @@
   "query": "healthy drink Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_sitzen_office",
+  "query": "office desk laptop Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen_sofa",
+  "query": "sofa living room Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen_cigarette",
+  "query": "cigarette ashtray Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen_walking",
+  "query": "walking shoes street Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen_standing",
+  "query": "standing desk Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen_stairs",
+  "query": "stairs steps Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen_meeting",
+  "query": "people sitting meeting Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_sitzen_bike",
+  "query": "cycling city bike Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
