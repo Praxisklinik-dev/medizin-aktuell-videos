@@ -4018,5 +4018,77 @@
   "query": "pub Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_kater2_beer",
+  "query": "beer glass",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_pint",
+  "query": "pint Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_bar",
+  "query": "bar counter Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_tired",
+  "query": "tired Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_coffee",
+  "query": "coffee cup Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_party",
+  "query": "party Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_champagne",
+  "query": "champagne Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_sleep",
+  "query": "sleeping Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_bed",
+  "query": "bed Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_migraine",
+  "query": "migraine Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_beermug",
+  "query": "beer mug",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater2_newyear",
+  "query": "new year Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
