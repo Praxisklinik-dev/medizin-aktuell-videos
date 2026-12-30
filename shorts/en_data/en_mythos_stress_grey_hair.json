@@ -1,0 +1,159 @@
+{
+ "seed": 41,
+ "root": 46,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "g1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/altern_denken/04.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Skin & hair",
+   "title": [
+    {
+     "t": "Does"
+    },
+    {
+     "t": "stress",
+     "hl": true
+    },
+    {
+     "t": "turn"
+    },
+    {
+     "t": "your"
+    },
+    {
+     "t": "hair"
+    },
+    {
+     "t": "grey?",
+     "hl": true
+    }
+   ],
+   "credit": "K. S. Kajan, CC BY 4.0",
+   "text": "Is it true that stress turns your hair grey? After a tough year, many people spot their first silver strands and blame the stress.",
+   "audio": "/home/claude/en/out_g1/g1.wav"
+  },
+  {
+   "id": "g2",
+   "vis": "verdict",
+   "verdict": "partly",
+   "note": "Main causes: genes and age – stress can speed it up",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/haarentf_makro/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Barmer 2026; Zhang et al., Nature 2020",
+   "credit": "Speednat, CC BY 4.0",
+   "text": "Our verdict: partly true. When you go grey is decided mainly by your genes and your age. But stress does seem to speed things up.",
+   "audio": "/home/claude/en/out_g2/g2.wav"
+  },
+  {
+   "id": "g3",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_graue_haare_maus/03.jpg",
+   "blur": true,
+   "pan": -1,
+   "kicker": "Study in mice · Nature 2020",
+   "title": [
+    {
+     "t": "Noradrenaline"
+    },
+    {
+     "t": "→"
+    },
+    {
+     "t": "pigment",
+     "hl": true
+    },
+    {
+     "t": "stem",
+     "hl": true
+    },
+    {
+     "t": "cells",
+     "hl": true
+    },
+    {
+     "t": "used"
+    },
+    {
+     "t": "up"
+    },
+    {
+     "t": "in"
+    },
+    {
+     "t": "days"
+    }
+   ],
+   "src": "Zhang et al., Nature 2020",
+   "credit": "Irinchek05, CC BY 4.0",
+   "text": "In mice, stress made nerves release a messenger right at the hair roots. Within a few days, all the pigment stem cells were used up, permanently.",
+   "audio": "/home/claude/en/out_g3/g3.wav"
+  },
+  {
+   "id": "g4",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_graue_haare/08.jpg",
+   "blur": true,
+   "pan": 1,
+   "kicker": "14 people · eLife 2021",
+   "title": [
+    {
+     "t": "Some"
+    },
+    {
+     "t": "grey"
+    },
+    {
+     "t": "hairs"
+    },
+    {
+     "t": "turned"
+    },
+    {
+     "t": "dark",
+     "hl": true
+    },
+    {
+     "t": "again",
+     "hl": true
+    }
+   ],
+   "src": "Rosenberg et al., eLife 2021",
+   "credit": "CSIRO, CC BY 3.0",
+   "text": "In people, there is only one small study so far, with fourteen volunteers. In one person, a few grey hairs even turned dark again during a holiday.",
+   "audio": "/home/claude/en/out_g4/g4.wav"
+  },
+  {
+   "id": "g5",
+   "vis": "body",
+   "organ": "skin",
+   "lab": "Grey overnight: not possible",
+   "note": "Usually hair loss – the dark hairs fall out",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/altern_denken/07.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Navarini & Nobbe 2009; Nahm et al. 2013",
+   "credit": "Ane Marie Hansen, Public Domain",
+   "text": "Going white overnight, though, is not possible. The hair you can see has no living cells. Behind such stories is usually hair loss, where mostly the dark hairs fall out.",
+   "audio": "/home/claude/en/out_g5/g5.wav"
+  },
+  {
+   "id": "g6",
+   "vis": "cta",
+   "items": [
+    "Grey hair: usually normal",
+    "Grey very early? Get it checked",
+    "Sudden heavy hair loss? See a doctor"
+   ],
+   "sub": "Less stress is still good for you",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/zukunft2031_sport/04.jpg",
+   "pan": 1,
+   "credit": "NPS Photo, Public Domain",
+   "text": "So grey hair is usually just normal. If you go grey very early, or suddenly lose a lot of hair, have it checked by a doctor. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_g6/g6.wav"
+  }
+ ]
+}

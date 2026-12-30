@@ -1,0 +1,145 @@
+{
+ "seed": 23,
+ "root": 48,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "c1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_huehnersuppe/03.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Colds",
+   "title": [
+    {
+     "t": "Does"
+    },
+    {
+     "t": "chicken",
+     "hl": true
+    },
+    {
+     "t": "soup",
+     "hl": true
+    },
+    {
+     "t": "help"
+    },
+    {
+     "t": "with"
+    },
+    {
+     "t": "a"
+    },
+    {
+     "t": "cold?",
+     "hl": true
+    }
+   ],
+   "credit": "Andy Li, CC0",
+   "text": "Is it true that chicken soup helps with a cold? As soon as the nose starts running, the pot goes on the stove.",
+   "audio": "/home/claude/en/out_c1/c1.wav"
+  },
+  {
+   "id": "c2",
+   "vis": "verdict",
+   "verdict": "partly",
+   "note": "No cure – but it can ease symptoms a little",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_huehnersuppe/12.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Lucas et al., Nutrients 2025",
+   "credit": "David, Public Domain",
+   "text": "Our verdict: partly true. Chicken soup cannot cure a cold. But it can ease the symptoms a little.",
+   "audio": "/home/claude/en/out_c2/c2.wav"
+  },
+  {
+   "id": "c3",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kimed_forschung/01.jpg",
+   "blur": true,
+   "pan": -1,
+   "kicker": "Lab study · Chest 2000",
+   "title": [
+    {
+     "t": "Soup"
+    },
+    {
+     "t": "slows"
+    },
+    {
+     "t": "immune",
+     "hl": true
+    },
+    {
+     "t": "cells",
+     "hl": true
+    },
+    {
+     "t": "–"
+    },
+    {
+     "t": "only"
+    },
+    {
+     "t": "in"
+    },
+    {
+     "t": "the"
+    },
+    {
+     "t": "lab",
+     "hl": true
+    }
+   ],
+   "src": "Rennard et al., Chest 2000",
+   "credit": "CDC/James Gathany, Public Domain",
+   "text": "In the lab, chicken soup slowed down certain white blood cells that are involved in inflammation. Whether that happens inside the body has never been tested.",
+   "audio": "/home/claude/en/out_c3/c3.wav"
+  },
+  {
+   "id": "c4",
+   "vis": "cups",
+   "n": 3,
+   "icon": "cup",
+   "big": "15 people",
+   "lab": "Mucus flowed faster – briefly",
+   "note": "Hot water helped too",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_alk_tee/05.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Saketkhoo et al., Chest 1978",
+   "credit": "terri_bateman, CC BY 2.0",
+   "text": "In a small study with fifteen people, nasal mucus flowed faster after hot chicken soup. But only briefly, and hot water helped as well.",
+   "audio": "/home/claude/en/out_c4/c4.wav"
+  },
+  {
+   "id": "c5",
+   "vis": "body",
+   "organ": "lungs",
+   "big": "4 small studies",
+   "lab": "342 participants in total",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/patho_mikroskop/03.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Lucas et al., Nutrients 2025",
+   "credit": "City of Minneapolis Archives, CC BY 2.0",
+   "text": "A review from twenty twenty-five found just four small studies on soups for respiratory infections. So solid evidence is still missing.",
+   "audio": "/home/claude/en/out_c5/c5.wav"
+  },
+  {
+   "id": "c6",
+   "vis": "cta",
+   "items": [
+    "Warms you and provides fluid",
+    "Rest and drink enough",
+    "High fever or breathlessness? See a doctor"
+   ],
+   "sub": "Not a cure, but comforting",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_huehnersuppe/08.jpg",
+   "pan": 1,
+   "credit": "DsouzaSohan, CC0",
+   "text": "Chicken soup still does you good, because it warms you and provides fluid. With a high fever or shortness of breath, see a doctor. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_c6/c6.wav"
+  }
+ ]
+}
