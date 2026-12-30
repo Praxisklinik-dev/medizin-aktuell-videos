@@ -1,0 +1,148 @@
+{
+ "seed": 52,
+ "root": 50,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2031_arzt/02.jpg",
+   "pan": -1,
+   "kicker": "Wochenrückblick · KW 52",
+   "title": [
+    {
+     "t": "Die"
+    },
+    {
+     "t": "Woche"
+    },
+    {
+     "t": "in"
+    },
+    {
+     "t": "der"
+    },
+    {
+     "t": "Medizin",
+     "hl": true
+    }
+   ],
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "Was war diese Woche in der Medizin wichtig? Hier sind die wichtigsten Meldungen.",
+   "audio": "/home/claude/w52/out_s1/s1.wav"
+  },
+  {
+   "id": "s2",
+   "vis": "cups",
+   "n": 3,
+   "icon": "pill",
+   "big": "7,50 – 15 €",
+   "lab": "Zuzahlung je Medikament ab 1. Januar 2027",
+   "note": "bisher 5 – 10 Euro · 10 % des Preises",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/grapefruit_apotheke/02.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "BMG · GKV-BStabG",
+   "credit": "Zalasem1, CC BY 4.0",
+   "text": "Ab Januar steigen die Zuzahlungen in der gesetzlichen Krankenversicherung. Für ein Medikament zahlen Sie dann mindestens sieben Euro fünfzig und höchstens fünfzehn Euro.",
+   "audio": "/home/claude/w52/out_s2/s2.wav"
+  },
+  {
+   "id": "s3",
+   "vis": "genes",
+   "big": "15 €",
+   "lab": "pro Krankenhaustag (statt 10 €, max. 28 Tage)",
+   "card2": "Belastungsgrenze bleibt: 2 % des Einkommens, chronisch Kranke 1 %",
+   "chip": "Zuzahlungen 2027",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/woche_kw52_krankenhaus/04.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "BMG, FAQ GKV-BStabG",
+   "credit": "Tim Sheerman-Chase, CC BY 2.0",
+   "text": "Ein Krankenhaustag kostet fünfzehn statt zehn Euro. Die Belastungsgrenze bleibt bei zwei Prozent des Einkommens, bei chronisch Kranken ein Prozent.",
+   "audio": "/home/claude/w52/out_s3/s3.wav"
+  },
+  {
+   "id": "s4",
+   "vis": "body",
+   "organ": "heart",
+   "big": "−9,1 mmHg",
+   "lab": "oberer Blutdruckwert, zusätzlich zu Placebo (6 Wochen, 1.083 Erwachsene)",
+   "note": "Lohypto (Lorundrostat) – FDA-Zulassung 21.12.2026, bisher nur USA",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/ekg_arzt/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "HCPLive, 21.12.2026",
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "In den USA ist ein neues Blutdruckmittel zugelassen. Es senkte den oberen Wert um gut neun Punkte mehr als ein Scheinmedikament.",
+   "audio": "/home/claude/w52/out_s4/s4.wav"
+  },
+  {
+   "id": "s5",
+   "vis": "study",
+   "head": "iMMagine-1 · 113 Behandelte",
+   "groups": [
+    {
+     "lab": "Ansprechen auf Zenddmya",
+     "bars": [
+      [
+       "Ansprechen",
+       95,
+       100,
+       "#8FD6FF",
+       "95 %"
+      ]
+     ]
+    },
+    {
+     "lab": "Komplette Remission",
+     "bars": [
+      [
+       "Remission",
+       61,
+       100,
+       "#5EE0A8",
+       "61 %"
+      ]
+     ]
+    }
+   ],
+   "photo": "/home/claude/medizin-aktuell-videos/assets/seno_zellen/01.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "FDA, 22.12.2026",
+   "credit": "ZEISS Microscopy, CC BY 2.0",
+   "text": "Außerdem neu: eine Zelltherapie gegen das Multiple Myelom, eine Form von Blutkrebs. Fast alle Behandelten sprachen an.",
+   "audio": "/home/claude/w52/out_s5/s5.wav"
+  },
+  {
+   "id": "s6",
+   "vis": "body",
+   "organ": "lungs",
+   "big": "≈ 10 %",
+   "lab": "der Bevölkerung mit akutem Atemwegsinfekt (KW 51)",
+   "note": "Ebola im Kongo: 13.759 bestätigte Fälle (ECDC, 23.12.)",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "RKI GrippeWeb KW 51 · ECDC",
+   "credit": "Alabama Extension, CC0",
+   "text": "Die Grippewelle läuft: Etwa jeder Zehnte hat gerade einen Atemwegsinfekt. Und im Kongo nähert sich Ebola vierzehntausend Fällen.",
+   "audio": "/home/claude/w52/out_s6/s6.wav"
+  },
+  {
+   "id": "s7",
+   "vis": "cta",
+   "items": [
+    "Zuzahlungen steigen ab Januar",
+    "Neues Blutdruckmittel in den USA",
+    "Zelltherapie, Grippe, Ebola"
+   ],
+   "sub": "Alle Meldungen mit Quellen",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/lpa_arzt/01.jpg",
+   "pan": -1,
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "Alle Meldungen mit Quellen auf medizin-aktuell.eu.",
+   "audio": "/home/claude/w52/out_s7/s7.wav"
+  }
+ ]
+}

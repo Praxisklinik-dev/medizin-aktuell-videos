@@ -5,6 +5,8 @@ from num2words import num2words
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
     # Mythos-Check Sitzen/Rauchen (30.12.2026)
     "Sterberisiko": "Sterbe-Risiko", "Rauchstopp": "Rauch-Stopp", "Todesfälle": "Todes-Fälle", "Bewegungsmesser": "Bewegungs-Messer", "Schreibtisch": "Schreib-Tisch",
+    # Wochenrückblick KW 52 (30.12.2026)
+    "Zuzahlungen": "Zu-Zahlungen", "Belastungsgrenze": "Belastungs-Grenze", "Blutdruckmittel": "Blutdruck-Mittel", "Blutdruckwert": "Blutdruck-Wert", "Aldosteron": "Aldo-steron", "Zelltherapie": "Zell-Therapie", "Multiple Myelom": "Multiple Mü-elom", "Atemwegsinfekt": "Atemwegs-Infekt", "Krankenversicherung": "Kranken-Versicherung", "Blutkrebs": "Blut-Krebs", "Scheinmedikament": "Schein-Medikament",
     # Longevity-Dossier NMN/NR (26.12.2026)
     "NMN": "En-Em-En", "NR": "En-Er", "NAD-Spiegel": "En-A-De-Spiegel", "Laborwert": "Labor-Wert", "Jungbrunnen": "Jung-Brunnen", "Nahrungsergänzung": "Nahrungs-Ergänzung", "Parkinson-Patienten": "Parkinson-Patienten",
     # Mythos-Check Detox (26.12.2026)
