@@ -1147,5 +1147,8 @@
     "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
     "publish_at": "2026-12-26T19:45:00Z",
     "comment_done": true
+  },
+  "mythos_sitzen_rauchen": {
+    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca"
   }
 }
