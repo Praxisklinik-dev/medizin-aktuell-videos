@@ -1156,6 +1156,10 @@
     "publish_at": "2026-12-30T19:45:00Z"
   },
   "woche_kw52_2026": {
-    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca"
+    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca",
+    "video_id": "-iu-6YEkesg",
+    "uploaded_at": "2026-12-30T00:52:15+00:00",
+    "title": "Die Woche in der Medizin (KW 52): Höhere Zuzahlungen ab 2027 #Shorts",
+    "publish_at": "2026-12-30T19:15:00Z"
   }
 }
