@@ -1,0 +1,90 @@
+{
+ "tr": {
+  "title": "Gen makasının ötesinde: Baz, prime ve epigenetik düzenleme kliniğe ulaşıyor",
+  "seo_title": "Baz, prime, epigenetik düzenleme 2026 | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 DNA’yı keser – yeni araçlar kesmeden çalışıyor. Glikojen depo hastalığı, Wilson hastalığı ve kas distrofisinde 2026 sonbaharının ilk verileri.",
+  "focus": "baz düzenleme prime düzenleme",
+  "slug": "baz-prime-epigenetik-duzenleme-klinik-2026",
+  "excerpt": "CRISPR-Cas9 DNA’yı keser – yeni araçlar kesmeden çalışıyor. Glikojen depo hastalığı, Wilson hastalığı ve kas distrofisine ilişkin 2026 sonbaharındaki ilk klinik çalışma verilerine genel bakış.",
+  "sha": "ba125c8761f7870aa7e0a9b04d1b1aaa04017476e842877b77e15e9145cbc5c6",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/epigenetic/tr.html",
+  "bytes": 16259
+ },
+ "es": {
+  "title": "Más allá de las tijeras genéticas: la edición de bases, prime y epigenética llega a la clínica",
+  "seo_title": "Edición de bases, prime y epigenética 2026 | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 corta el ADN; las nuevas herramientas no. Primeros datos de 2026 en glucogenosis tipo Ia, enfermedad de Wilson y distrofia muscular FSHD.",
+  "focus": "edición de bases edición prime",
+  "slug": "edicion-de-bases-prime-epigenetica-clinica-2026",
+  "excerpt": "CRISPR-Cas9 corta el ADN; las nuevas herramientas trabajan sin cortar. Un repaso a los primeros datos de ensayos del otoño de 2026 en la glucogenosis, la enfermedad de Wilson y la distrofia muscular.",
+  "sha": "4746190d933f09f35d10b94531e1de79f7816646c4505dd27b8559af68239fe4",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/epigenetic/es.html",
+  "bytes": 16936
+ },
+ "fr": {
+  "title": "Au-delà des ciseaux génétiques : base editing, prime editing et édition épigénétique en clinique",
+  "seo_title": "Base, prime et édition épigénétique 2026 | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 coupe l’ADN, les nouveaux outils s’en passent : premières données 2026 dans la glycogénose, la maladie de Wilson et la myopathie FSHD.",
+  "focus": "base editing prime editing",
+  "slug": "base-editing-prime-editing-epigenetique-clinique-2026",
+  "excerpt": "CRISPR-Cas9 coupe l’ADN – les nouveaux outils agissent sans coupure. Un tour d’horizon des premières données d’essais de l’automne 2026 dans la glycogénose, la maladie de Wilson et la dystrophie musculaire.",
+  "sha": "b3aafc3b8a264ab6911ecfbd7411edd16df1751c8bdcca598ef61ae1bc202f47",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/epigenetic/fr.html",
+  "bytes": 17778
+ },
+ "it": {
+  "title": "Oltre le forbici genetiche: base editing, prime editing ed editing epigenetico arrivano in clinica",
+  "seo_title": "Base, prime ed editing epigenetico 2026 | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 taglia il DNA, i nuovi strumenti no. I primi dati sull’uomo dell’autunno 2026: glicogenosi, malattia di Wilson e distrofia muscolare.",
+  "focus": "base editing prime editing",
+  "slug": "base-editing-prime-editing-epigenetico-clinica-2026",
+  "excerpt": "CRISPR-Cas9 taglia il DNA – i nuovi strumenti lavorano senza taglio. Una panoramica dei primi dati delle sperimentazioni dell’autunno 2026 nella glicogenosi, nella malattia di Wilson e nella distrofia muscolare.",
+  "sha": "23dcf90369a614a3b533b2aebbfa7d84cb4b6f7c0c151870f0bf7e3396823fbe",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/epigenetic/it.html",
+  "bytes": 16844
+ },
+ "fi": {
+  "title": "Geenisaksien jälkeen: emäs-, prime- ja epigeneettinen editointi saapuvat klinikkaan",
+  "seo_title": "Emäs-, prime- ja epigeneettinen editointi | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 leikkaa DNA:ta – uudet työkalut eivät. Ensimmäiset tulokset 2026: glykogeenin kertymäsairaus, Wilsonin tauti ja lihasdystrofia.",
+  "focus": "emäseditointi prime-editointi",
+  "slug": "emaseditointi-prime-editointi-epigeneettinen-muokkaus-2026",
+  "excerpt": "CRISPR-Cas9 leikkaa DNA:ta – uudet työkalut toimivat ilman leikkausta. Katsaus syksyn 2026 ensimmäisiin tutkimustuloksiin glykogeenin kertymäsairaudessa, Wilsonin taudissa ja lihasdystrofiassa.",
+  "sha": "5e85c6eb53e5a882e9c2c179e88f9e62b85c0f63eafec504dfa748a1dad5ef61",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/epigenetic/fi.html",
+  "bytes": 16353
+ },
+ "da": {
+  "title": "Ud over gensaksen: base-, prime- og epigenetisk editing når frem til klinikken",
+  "seo_title": "Base-, prime- og epigenetisk editing 2026 | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 klipper i DNA’et – nye værktøjer virker uden klip. Overblik over de første forsøgsdata fra 2026 ved glykogenose, Wilsons sygdom og FSHD.",
+  "focus": "base-editing prime-editing",
+  "slug": "base-editing-prime-editing-epigenetisk-klinik-2026",
+  "excerpt": "CRISPR-Cas9 klipper i DNA’et – nye værktøjer virker uden klip. Et overblik over de første forsøgsdata fra efteråret 2026 ved glykogenaflejringssygdom, Wilsons sygdom og muskeldystrofi.",
+  "sha": "bab8f8beb158de80d2195c69e1b5821ce12b75138836fb07c13e825bb80e61d7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/epigenetic/da.html",
+  "bytes": 15506
+ },
+ "nb": {
+  "title": "Bortenfor gensaksen: base-, prime- og epigenetisk redigering når klinikken",
+  "seo_title": "Base-, prime- og epigenetisk redigering | Medizin Aktuell",
+  "seo_desc": "Base editing, prime editing og epigenetisk redigering endrer gener uten å klippe DNA-et. De første studiedataene fra høsten 2026 – forståelig forklart.",
+  "focus": "base editing prime editing",
+  "slug": "base-editing-prime-editing-epigenetisk-redigering-klinikk-2026",
+  "excerpt": "CRISPR-Cas9 klipper i DNA-et – nye verktøy virker uten kutt. En oversikt over de første studiedataene fra høsten 2026 ved glykogenlagringssykdom, Wilsons sykdom og muskeldystrofi.",
+  "sha": "32b1102358f54fe4942bccf6d1781f59167fd2e2a72abd602f511c89a251d68d",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/epigenetic/nb.html",
+  "bytes": 15551
+ },
+ "sv": {
+  "title": "Bortom gensaxen: bas-, prime- och epigenetisk redigering når kliniken",
+  "seo_title": "Bas-, prime-, epigenetisk redigering 2026 | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 klipper DNA – nya verktyg arbetar utan klipp. De första studiedata från hösten 2026 vid glykogenos, Wilsons sjukdom och muskeldystrofi.",
+  "focus": "basredigering prime-redigering",
+  "slug": "basredigering-prime-redigering-epigenetisk-klinik-2026",
+  "excerpt": "CRISPR-Cas9 klipper DNA – nya verktyg arbetar utan klipp. En översikt över de första studiedata från hösten 2026 vid glykogenos, Wilsons sjukdom och muskeldystrofi.",
+  "sha": "390c8f5c188725c9ebf748eb9785d8ef74f863179fbe1692d698fd2850457551",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/epigenetic/sv.html",
+  "bytes": 15686
+ }
+}
