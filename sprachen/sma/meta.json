@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "Gen tedavisi mi, kırpılma düzenleyici mi? Spinal musküler atrofide üç yol",
+  "seo_title": "SMA: gen tedavisi, nusinersen, risdiplam? | Medizin Aktuell",
+  "seo_desc": "Spinal musküler atrofide gen tedavisi mi, nusinersen mi, risdiplam mı? Üç yolun etki ilkesi, uygulaması, kanıtları ve riskleri karşılaştırmalı olarak.",
+  "focus": "SMA gen tedavisi",
+  "slug": "gen-tedavisi-mi-kirpilma-duzenleyici-mi-sma",
+  "sha": "75f71c028bfb4b1555774f329ee85267c36a9ce1a617a5beaedb7a885057602d",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sma/tr.html",
+  "bytes": 8289
+ },
+ "es": {
+  "title": "¿Terapia génica o modulador del empalme? Tres vías en la atrofia muscular espinal",
+  "seo_title": "¿Terapia génica o modulador del empalme? | Medizin Aktuell",
+  "seo_desc": "¿Terapia génica, nusinersen o risdiplam en la atrofia muscular espinal? Mecanismo, administración, evidencia y riesgos de las tres vías, comparados.",
+  "focus": "terapia génica AME",
+  "slug": "terapia-genica-o-modulador-del-empalme-ame",
+  "sha": "4ff5f09eda5689e776755358e4865bb2e0ef084ad84b50d268ce6311cbb996bf",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sma/es.html",
+  "bytes": 8566
+ },
+ "fr": {
+  "title": "Thérapie génique ou modulateur d’épissage ? Trois voies dans l’amyotrophie spinale",
+  "seo_title": "Thérapie génique ou épissage dans la SMA ? | Medizin Aktuell",
+  "seo_desc": "Thérapie génique, nusinersen ou risdiplam dans l’amyotrophie spinale ? Mode d’action, administration, preuves et risques des trois voies comparés.",
+  "focus": "thérapie génique SMA",
+  "slug": "therapie-genique-ou-modulateur-epissage-sma",
+  "sha": "3b23436cebef1d3201c52a1e0e8ed92a69d02ccd0278988a18e37cbc6ab9fcfd",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sma/fr.html",
+  "bytes": 9106
+ },
+ "it": {
+  "title": "Terapia genica o modulatore dello splicing? Tre vie nell’atrofia muscolare spinale",
+  "seo_title": "Terapia genica o splicing nella SMA? | Medizin Aktuell",
+  "seo_desc": "Terapia genica, nusinersen o risdiplam nell’atrofia muscolare spinale? Meccanismo, somministrazione, evidenze e rischi delle tre vie a confronto.",
+  "focus": "terapia genica SMA",
+  "slug": "terapia-genica-o-modulatore-splicing-sma",
+  "sha": "5f15ac4a7cb11e5d6b61b9a9ef4b515687628d01c5dc0ae7a2ffcb092c4a626c",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sma/it.html",
+  "bytes": 8542
+ },
+ "fi": {
+  "title": "Geeniterapia vai silmukoinnin muuntaja? Kolme reittiä spinaalisessa lihasatrofiassa",
+  "seo_title": "Geeniterapia vai silmukoinnin muuntaja? | Medizin Aktuell",
+  "seo_desc": "Geeniterapia, nusinerseeni vai risdiplaami spinaalisessa lihasatrofiassa? Toimintaperiaate, antotapa, näyttö ja riskit – kolme reittiä vertailussa.",
+  "focus": "geeniterapia SMA",
+  "slug": "geeniterapia-vai-silmukoinnin-muuntaja-sma",
+  "sha": "a0c774a3752888ecd6551b084b35cf8e539b6c8306aa685ac21951347bb84c2e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sma/fi.html",
+  "bytes": 8135
+ },
+ "da": {
+  "title": "Genterapi eller splejsningsmodulator? Tre veje ved spinal muskelatrofi",
+  "seo_title": "SMA: Genterapi eller splejsningsmodulator? | Medizin Aktuell",
+  "seo_desc": "Genterapi, nusinersen eller risdiplam ved spinal muskelatrofi? Virkemåde, anvendelse, evidens og risici ved de tre veje sammenlignet.",
+  "focus": "genterapi SMA",
+  "slug": "genterapi-eller-splejsningsmodulator-sma",
+  "sha": "003b693ca03dd3dfc5e0fbf2a608add0544ca2d348c5f477fd67bd59875c2da7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sma/da.html",
+  "bytes": 8003
+ },
+ "nb": {
+  "title": "Genterapi eller spleisemodulator? Tre veier ved spinal muskelatrofi",
+  "seo_title": "Genterapi eller spleisemodulator ved SMA? | Medizin Aktuell",
+  "seo_desc": "Genterapi, nusinersen eller risdiplam ved spinal muskelatrofi? Virkemåte, bruk, dokumentasjon og risikoer ved de tre veiene sammenlignet.",
+  "focus": "genterapi SMA",
+  "slug": "genterapi-eller-spleisemodulator-sma",
+  "sha": "fe1198041bb91af65729effd0995ae163f3592cd0be692d2543bd99305b351a3",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sma/nb.html",
+  "bytes": 7779
+ },
+ "sv": {
+  "title": "Genterapi eller splitsningsmodifierare? Tre vägar vid spinal muskelatrofi",
+  "seo_title": "Genterapi eller splitsningsmodifierare? | Medizin Aktuell",
+  "seo_desc": "Genterapi, nusinersen eller risdiplam vid spinal muskelatrofi? Verkningssätt, användning, belägg och risker för de tre vägarna i jämförelse.",
+  "focus": "genterapi SMA",
+  "slug": "genterapi-eller-splitsningsmodifierare-sma",
+  "sha": "00abf4d745c7ff653a4eda0c757ba2532194bc63c4cdaf57929074d5346b1207",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sma/sv.html",
+  "bytes": 7980
+ }
+}
