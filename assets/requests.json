@@ -3982,5 +3982,41 @@
   "query": "skin Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_kater_hangover",
+  "query": "hangover Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater_headache",
+  "query": "headache Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater_beer",
+  "query": "beer Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater_breakfast",
+  "query": "breakfast Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater_morning",
+  "query": "morning bed Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kater_pub",
+  "query": "pub Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
