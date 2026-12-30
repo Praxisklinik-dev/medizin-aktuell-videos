@@ -3,6 +3,8 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Mythos-Check Kortison-Creme (30.12.2026)
+    "Hautverdünnung": "Haut-Verdünnung", "Entzugsreaktionen": "Entzugs-Reaktionen", "Fingerspitze": "Finger-Spitze", "Handflächen": "Hand-Flächen",
     # Mythos-Check Sitzen/Rauchen (30.12.2026)
     "Sterberisiko": "Sterbe-Risiko", "Rauchstopp": "Rauch-Stopp", "Todesfälle": "Todes-Fälle", "Bewegungsmesser": "Bewegungs-Messer", "Schreibtisch": "Schreib-Tisch",
     # Wochenrückblick KW 52 (30.12.2026)
