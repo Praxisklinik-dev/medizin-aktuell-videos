@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "Gen tedavisi mi, kök hücre nakli mi? Orak hücre hastalığında iki iyileşme yolu",
+  "seo_title": "Orak Hücre: Gen Tedavisi mi, Nakil mi? | Medizin Aktuell",
+  "seo_desc": "Orak hücre hastalığında gen tedavisi (exa-cel) mi, kök hücre nakli mi: kimler uygun, çalışma sonuçları (29 kişiden 28’i krizsiz), riskler ve maliyetler.",
+  "focus": "orak hücre gen tedavisi kök hücre nakli",
+  "slug": "gen-tedavisi-mi-kok-hucre-nakli-mi-orak-hucre",
+  "sha": "fb36bf65e6f0e58ea09718cb29055a97efe8d3060932eaab4903dc99524b2909",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sichelzell/tr.html",
+  "bytes": 8926
+ },
+ "es": {
+  "title": "¿Terapia génica o trasplante de células madre? Dos vías curativas en la anemia falciforme",
+  "seo_title": "Anemia falciforme: ¿génica o trasplante? | Medizin Aktuell",
+  "seo_desc": "Terapia génica (exa-cel) o trasplante de células madre en la anemia falciforme: quién puede optar, resultados (28 de 29 sin crisis), riesgos y costes.",
+  "focus": "terapia génica trasplante células madre anemia falciforme",
+  "slug": "terapia-genica-o-trasplante-celulas-madre-anemia-falciforme",
+  "sha": "ae98107b5874db6b2784c30833c9f68ea062488130b2b127a220dcfb31ce9204",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sichelzell/es.html",
+  "bytes": 9352
+ },
+ "fr": {
+  "title": "Thérapie génique ou greffe de cellules souches ? Deux voies pour guérir la drépanocytose",
+  "seo_title": "Thérapie génique ou greffe ? Drépanocytose | Medizin Aktuell",
+  "seo_desc": "Thérapie génique (exa-cel) ou greffe de cellules souches dans la drépanocytose : qui est éligible, résultats (28 sur 29 sans crise), risques et coûts.",
+  "focus": "thérapie génique drépanocytose greffe de cellules souches",
+  "slug": "therapie-genique-ou-greffe-cellules-souches-drepanocytose",
+  "sha": "c0c994c7c0516725c2e765d28ab6fe1e3ab5516420bf8443dc43f53a34c63e82",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sichelzell/fr.html",
+  "bytes": 9717
+ },
+ "it": {
+  "title": "Terapia genica o trapianto di cellule staminali? Due vie per guarire l’anemia falciforme",
+  "seo_title": "Terapia genica o trapianto di staminali? | Medizin Aktuell",
+  "seo_desc": "Terapia genica (exa-cel) o trapianto di cellule staminali nell’anemia falciforme: chi è idoneo, risultati (28 su 29 senza crisi), rischi e costi.",
+  "focus": "terapia genica trapianto anemia falciforme",
+  "slug": "terapia-genica-o-trapianto-cellule-staminali-anemia-falciforme",
+  "sha": "93a45dc0f392bffa5b6dbf74db409a2b8dc18c34c27e0032bac030a18ed26bdc",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sichelzell/it.html",
+  "bytes": 9205
+ },
+ "fi": {
+  "title": "Geeniterapia vai kantasolusiirto? Kaksi tietä sirppisoluanemian parantamiseen",
+  "seo_title": "Sirppisoluanemia: geeniterapia vai siirto? | Medizin Aktuell",
+  "seo_desc": "Sirppisoluanemian geeniterapia (exa-cel) vai kantasolusiirto: kenelle sopii, tutkimustulokset (28/29 ilman kriisejä), riskit ja kustannukset vertailussa.",
+  "focus": "sirppisoluanemia geeniterapia kantasolusiirto",
+  "slug": "geeniterapia-vai-kantasolusiirto-sirppisoluanemia",
+  "sha": "fc39de88678de5b08c97582284b6edba4b5b78260f4fe48a58f4814545dfd6f4",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sichelzell/fi.html",
+  "bytes": 8742
+ },
+ "da": {
+  "title": "Genterapi eller stamcelletransplantation? To veje til helbredelse ved seglcellesygdom",
+  "seo_title": "Seglcelle: genterapi eller transplantation | Medizin Aktuell",
+  "seo_desc": "Genterapi (exa-cel) eller stamcelletransplantation ved seglcellesygdom: hvem kan få det, forsøgsresultater (28 af 29 uden kriser), risici og pris.",
+  "focus": "seglcellesygdom genterapi stamcelletransplantation",
+  "slug": "genterapi-eller-stamcelletransplantation-seglcelleanaemi",
+  "sha": "70176a8e25f5ef7a485aa2d90be6741ca37e40da49d5e0388a6db618646c51aa",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sichelzell/da.html",
+  "bytes": 8323
+ },
+ "nb": {
+  "title": "Genterapi eller stamcelletransplantasjon? To veier til helbredelse ved sigdcellesykdom",
+  "seo_title": "Genterapi eller stamcelletransplantasjon? | Medizin Aktuell",
+  "seo_desc": "Genterapi (exa-cel) eller stamcelletransplantasjon ved sigdcellesykdom: hvem som kan få dem, studiedata (28 av 29 uten kriser), risikoer og kostnader.",
+  "focus": "genterapi stamcelletransplantasjon sigdcellesykdom",
+  "slug": "genterapi-eller-stamcelletransplantasjon-sigdcelleanemi",
+  "sha": "84ced6cbfa57e1d1b98c9b6881b9e6ea47bafc42cea3e6fdbe4f2b42ac64bd2c",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sichelzell/nb.html",
+  "bytes": 8410
+ },
+ "sv": {
+  "title": "Genterapi eller stamcellstransplantation? Två vägar till bot vid sicklecellsjukdom",
+  "seo_title": "Sicklecell: genterapi vs transplantation | Medizin Aktuell",
+  "seo_desc": "Genterapi (exa-cel) eller stamcellstransplantation vid sicklecellsjukdom: vem kan behandlas, studieresultat (28 av 29 utan kriser), risker och kostnader.",
+  "focus": "genterapi stamcellstransplantation sicklecellsjukdom",
+  "slug": "genterapi-eller-stamcellstransplantation-sicklecellanemi",
+  "sha": "0fa1cda1113a26dab894eca195e4b8abcd1a88ca774571fc881922da58ca2bd7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sichelzell/sv.html",
+  "bytes": 8509
+ }
+}
