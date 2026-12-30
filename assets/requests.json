@@ -3946,5 +3946,41 @@
   "query": "lotion Unsplash",
   "kind": "photo",
   "n": 12
+ },
+ {
+  "key": "mythos_kortison3_ointment",
+  "query": "ointment Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison3_dermatology",
+  "query": "dermatology Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison3_eczema",
+  "query": "eczema Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison3_medicine",
+  "query": "medicine Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison3_arm",
+  "query": "arm Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison3_skin",
+  "query": "skin Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
