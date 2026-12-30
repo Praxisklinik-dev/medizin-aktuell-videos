@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "CRISPR-Cas9 mu, baz düzenleme mi? Genomu kesmek mi, harf değiştirmek mi",
+  "seo_title": "CRISPR-Cas9 mu, base editing mi? Farklar | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 mu, baz düzenleme mi – fark nedir? Kesme ile harf değiştirme, ruhsat durumu, kullanım alanları ve açık sorular karşılaştırıldı.",
+  "focus": "base editing",
+  "slug": "crispr-cas9-mi-base-editing-mi",
+  "sha": "6246e20ac4f759ac1fd70d4e036fff919617f078acf3a7ffd1aa02ff22b8a072",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/crisprbase/tr.html",
+  "bytes": 8764
+ },
+ "es": {
+  "title": "¿CRISPR-Cas9 o edición de bases? Cortar el genoma o cambiar letras",
+  "seo_title": "¿CRISPR-Cas9 o base editing? Diferencias | Medizin Aktuell",
+  "seo_desc": "¿CRISPR-Cas9 o edición de bases? Cuál es la diferencia: cortar frente a cambiar una letra, aprobación, usos y preguntas abiertas, comparados.",
+  "focus": "base editing",
+  "slug": "crispr-cas9-o-base-editing",
+  "sha": "cd916aaac7812f8033bcbb14fd0540e75a53d051dc342a6b388847651a20b945",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/crisprbase/es.html",
+  "bytes": 8904
+ },
+ "fr": {
+  "title": "CRISPR-Cas9 ou base editing ? Couper le génome ou échanger des lettres",
+  "seo_title": "CRISPR-Cas9 ou base editing ? Comparatif | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 ou base editing : quelle différence ? Couper ou échanger une lettre, autorisation, usages et questions ouvertes – comparés simplement.",
+  "focus": "base editing",
+  "slug": "crispr-cas9-ou-base-editing",
+  "sha": "b29fa8b4dfe543a33c5427d9c00fb5b982e3a3b6f8a72c3022d55e87175ab975",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/crisprbase/fr.html",
+  "bytes": 9363
+ },
+ "it": {
+  "title": "CRISPR-Cas9 o base editing? Taglio o scambio di lettere nel genoma",
+  "seo_title": "CRISPR-Cas9 o base editing? Differenze | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 o base editing: qual è la differenza? Taglio o scambio di una lettera, approvazione, impieghi e questioni aperte a confronto.",
+  "focus": "base editing",
+  "slug": "crispr-cas9-o-base-editing-differenze",
+  "sha": "8ab203b5d736f9877127219aec953466cef97f904cd649dcd700d89424550bdd",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/crisprbase/it.html",
+  "bytes": 8815
+ },
+ "fi": {
+  "title": "CRISPR-Cas9 vai emäseditointi? Leikkaus vai kirjaimen vaihto perimässä",
+  "seo_title": "CRISPR-Cas9 vai emäseditointi? Erot | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 vai emäseditointi – mikä on ero? Leikkaus vai kirjaimen vaihto, myyntilupa, käyttökohteet ja avoimet kysymykset vertailussa.",
+  "focus": "emäseditointi",
+  "slug": "crispr-cas9-vai-base-editing",
+  "sha": "21d4b52ef0ef8d8b5d2ecb48dc30a78f403b5ef87ca72c2e10401df250fc036c",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/crisprbase/fi.html",
+  "bytes": 8671
+ },
+ "da": {
+  "title": "CRISPR-Cas9 eller base-editing? Klip eller bogstavbytte i arvemassen",
+  "seo_title": "CRISPR-Cas9 eller base-editing? Forskellen | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 eller base-editing – hvad er forskellen? Klip eller bogstavbytte, godkendelse, anvendelse og åbne spørgsmål sammenlignet.",
+  "focus": "base editing",
+  "slug": "crispr-cas9-eller-base-editing",
+  "sha": "dfe3b92c43e0a9b260db1be05cee940ec168987a5bde33ed68002268cdd4c3ab",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/crisprbase/da.html",
+  "bytes": 8129
+ },
+ "nb": {
+  "title": "CRISPR-Cas9 eller base editing? Klipp eller bokstavbytte i arvestoffet",
+  "seo_title": "CRISPR eller base editing? Forskjellen | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 eller base editing – hva er forskjellen? Klipp eller bokstavbytte, godkjenning, bruksområder og åpne spørsmål sammenlignet.",
+  "focus": "base editing",
+  "slug": "crispr-cas9-eller-base-editing-forskjell",
+  "sha": "8154cae54bed49d7575b71b75b3c84ce85d05c2c9ccb34c2ceb8edbd74f16ec8",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/crisprbase/nb.html",
+  "bytes": 8134
+ },
+ "sv": {
+  "title": "CRISPR-Cas9 eller basredigering? Klipp eller bokstavsbyte i arvsmassan",
+  "seo_title": "CRISPR eller basredigering? Skillnaden | Medizin Aktuell",
+  "seo_desc": "CRISPR-Cas9 eller basredigering – vad är skillnaden? Klipp eller bokstavsbyte, godkännande, användning och öppna frågor i jämförelse.",
+  "focus": "basredigering",
+  "slug": "crispr-cas9-eller-basredigering",
+  "sha": "ec968d78fcc0890bd92e805e4c1c708e02c6d909a7c46ad21385fc5a2fd35e09",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/crisprbase/sv.html",
+  "bytes": 8255
+ }
+}
