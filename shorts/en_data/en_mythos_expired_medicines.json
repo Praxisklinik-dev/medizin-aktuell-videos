@@ -1,0 +1,117 @@
+{
+ "seed": 32,
+ "root": 45,
+ "lang": "en",
+ "scenes": [
+  {
+   "id": "m1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/01.jpg",
+   "pan": -1,
+   "kicker": "Myth check · Medicines",
+   "title": [
+    {
+     "t": "Are"
+    },
+    {
+     "t": "expired",
+     "hl": true
+    },
+    {
+     "t": "medicines dangerous?"
+    }
+   ],
+   "credit": "Pöllö, CC BY 3.0",
+   "text": "Are expired medicines useless, or even toxic? Most of us have an old pack of painkillers somewhere in a drawer.",
+   "audio": "/home/claude/en/out_m1/m1.wav"
+  },
+  {
+   "id": "m2",
+   "vis": "verdict",
+   "verdict": "partly",
+   "note": "Toxic: very rare – but no guarantee of effect after the expiry date",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/suess_apotheke/04.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Stiftung Warentest 2022; FDA 2024",
+   "credit": "MatthewHoobin, CC0",
+   "text": "Our verdict: partly true. Toxic is very rare. But after the expiry date, nobody guarantees that a medicine still works.",
+   "audio": "/home/claude/en/out_m2/m2.wav"
+  },
+  {
+   "id": "m3",
+   "vis": "study",
+   "head": "122 drug products · 3,005 batches",
+   "groups": [
+    {
+     "lab": "Shelf life extended by at least 1 year",
+     "bars": [
+      [
+       "Batches",
+       88,
+       100,
+       "#F4D03F",
+       "88 %"
+      ]
+     ]
+    },
+    {
+     "lab": "On average +66 months – under ideal storage",
+     "bars": []
+    }
+   ],
+   "photo": "/home/claude/medizin-aktuell-videos/assets/plaque_tabletten/04.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "Lyon et al., J Pharm Sci 2006",
+   "credit": "epSos .de, CC BY 2.0",
+   "text": "In a US programme, the shelf life of eighty-eight percent of stored medicine batches could be extended by at least a year. But only under ideal storage.",
+   "audio": "/home/claude/en/out_m3/m3.wav"
+  },
+  {
+   "id": "m4",
+   "vis": "cups",
+   "n": 4,
+   "icon": "pill",
+   "big": "11 of 14",
+   "lab": "active ingredients still at 90 % or more",
+   "note": "Expired 28–40 years · safety not tested",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/08.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Cantrell et al., Arch Intern Med 2012",
+   "credit": "Mx. Granger, CC0",
+   "text": "Even tablets that had expired decades earlier mostly still held at least ninety percent of their active ingredient. Whether they were safe was never tested.",
+   "audio": "/home/claude/en/out_m4/m4.wav"
+  },
+  {
+   "id": "m5",
+   "vis": "body",
+   "organ": "eyes",
+   "lab": "Sensitive: syrups, drops, eye drops",
+   "note": "Weak antibiotics: risk of resistance",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_tabletten/06.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "FDA 2024; Stiftung Warentest 2022",
+   "credit": "NIAID, CC BY 2.0",
+   "text": "The sensitive ones are syrups, drops and creams, especially eye drops once opened. And antibiotics that have lost strength can encourage resistance.",
+   "audio": "/home/claude/en/out_m5/m5.wav"
+  },
+  {
+   "id": "m6",
+   "vis": "cta",
+   "items": [
+    "Sort out expired medicines",
+    "Note the opening date",
+    "Never flush them down the toilet"
+   ],
+   "sub": "Usually household waste – some pharmacies take them back",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/plaque_tabletten/01.jpg",
+   "pan": 1,
+   "credit": "Pöllö, CC BY 3.0",
+   "text": "So sort out anything that has expired, and never flush it down the toilet. More at medizin-aktuell.eu.",
+   "audio": "/home/claude/en/out_m6/m6.wav"
+  }
+ ]
+}
