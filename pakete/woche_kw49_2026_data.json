@@ -1,0 +1,125 @@
+{
+ "seed": 49,
+ "root": 50,
+ "scenes": [
+  {
+   "id": "s1",
+   "vis": "hook",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/ebola_mikroskop/02.jpg",
+   "pan": -1,
+   "kicker": "Wochenrückblick · KW 49",
+   "title": [
+    {
+     "t": "Die"
+    },
+    {
+     "t": "Woche"
+    },
+    {
+     "t": "in"
+    },
+    {
+     "t": "der"
+    },
+    {
+     "t": "Medizin",
+     "hl": true
+    }
+   ],
+   "credit": "CDC/Frederick A. Murphy, Public Domain",
+   "text": "Was war diese Woche in der Medizin wichtig? Hier kommen die wichtigsten Meldungen.",
+   "audio": "/home/claude/w49/out_s1/s1.wav"
+  },
+  {
+   "id": "s2",
+   "vis": "cups",
+   "n": 4,
+   "icon": "drop",
+   "big": "12.550",
+   "lab": "bestätigte Ebola-Fälle im Kongo (WHO, Stand 2.12.)",
+   "note": "6.209 Todesfälle – fast jeder zweite Erkrankte",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/ebola_biolabor/01.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "WHO DON 632, 4.12.2026",
+   "credit": "CDC/James Gathany, Public Domain",
+   "text": "Der Ebola-Ausbruch im Kongo wächst weiter. Die WHO zählt über zwölftausend bestätigte Fälle, fast jeder zweite Erkrankte ist gestorben.",
+   "audio": "/home/claude/w49/out_s2/s2.wav"
+  },
+  {
+   "id": "s3",
+   "vis": "genes",
+   "big": "350+",
+   "lab": "Teilnehmende in der Impfstoffstudie (seit 30.11.)",
+   "card2": "Gewalt im Osten des Kongo behindert die Helfer (WHO, 6.12.)",
+   "chip": "Ebola im Kongo",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/msf_impfstoff/01.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "WHO · Al Jazeera, 6.12.2026",
+   "credit": "Ümit Kartoğlu for VOA, Public Domain",
+   "text": "Kämpfe in der Region behindern die Helfer. Gleichzeitig wird jetzt ein Impfstoff-Kandidat in einer Studie getestet.",
+   "audio": "/home/claude/w49/out_s3/s3.wav"
+  },
+  {
+   "id": "s4",
+   "vis": "body",
+   "organ": "stomach",
+   "big": "25 mg",
+   "lab": "Semaglutid-Tablette bei Typ-2-Diabetes (FDA, 2.12.2026)",
+   "note": "PIONEER PLUS, 68 Wochen: knapp 7 kg weniger (14 mg: rund 4,5 kg)",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/kima_tabletten/03.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "Healio · AJMC, 3.12.2026",
+   "credit": "epSos.de, CC BY 2.0",
+   "text": "In den USA ist eine stärkere Diabetes-Tablette zugelassen, mit dem Wirkstoff der bekannten Spritze zum Abnehmen.",
+   "audio": "/home/claude/w49/out_s4/s4.wav"
+  },
+  {
+   "id": "s5",
+   "vis": "body",
+   "organ": "brain",
+   "big": "68 %",
+   "lab": "Ansprechen auf Tirabrutinib (PROSPECT, 47 Patienten)",
+   "note": "FDA 3.12.: erstes Mittel speziell gegen primäres ZNS-Lymphom",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/m2041_gehirn/01.jpg",
+   "blur": true,
+   "pan": -1,
+   "src": "FDA, 3.12.2026",
+   "credit": "Uppsala University Hospital, CC0",
+   "text": "Außerdem gibt es dort erstmals ein Medikament speziell gegen eine seltene Lymphom-Form im Gehirn.",
+   "audio": "/home/claude/w49/out_s5/s5.wav"
+  },
+  {
+   "id": "s6",
+   "vis": "genes",
+   "big": "7.700",
+   "lab": "Atemwegsinfekte je 100.000 Menschen (GrippeWeb KW 48)",
+   "card2": "Pflegereform: Pflegekassen unter Zeitdruck (Ärzteblatt, 3.12.)",
+   "chip": "Deutschland",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/antib_fieber/03.jpg",
+   "blur": true,
+   "pan": 1,
+   "src": "RKI GrippeWeb KW 48/2026",
+   "credit": "Alabama Extension, CC0",
+   "text": "In Deutschland nehmen die Atemwegsinfekte zu. Und die Pflegereform setzt die Pflegekassen unter Zeitdruck.",
+   "audio": "/home/claude/w49/out_s6/s6.wav"
+  },
+  {
+   "id": "s7",
+   "vis": "cta",
+   "items": [
+    "Ebola: Gewalt bremst die Helfer",
+    "Neue Diabetes-Tablette in den USA",
+    "Atemwegsinfekte, Pflegereform"
+   ],
+   "sub": "Alle Meldungen mit Quellen",
+   "photo": "/home/claude/medizin-aktuell-videos/assets/lpa_arzt/01.jpg",
+   "pan": -1,
+   "credit": "Shixart1985, CC BY 2.0",
+   "text": "Alle Meldungen mit Quellen auf medizin-aktuell.eu.",
+   "audio": "/home/claude/w49/out_s7/s7.wav"
+  }
+ ]
+}
