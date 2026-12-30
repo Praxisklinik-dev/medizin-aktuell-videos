@@ -3,6 +3,8 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Mythos-Check Konterbier/Kater (30.12.2026)
+    "Konterbier": "Konter-Bier", "Alkoholspiegel": "Alkohol-Spiegel", "Katermittel": "Kater-Mittel", "Flüssigkeitsmangel": "Flüssigkeits-Mangel", "Neujahrsmorgen": "Neujahrs-Morgen",
     # Mythos-Check Kortison-Creme (30.12.2026)
     "Hautverdünnung": "Haut-Verdünnung", "Entzugsreaktionen": "Entzugs-Reaktionen", "Fingerspitze": "Finger-Spitze", "Handflächen": "Hand-Flächen",
     # Mythos-Check Sitzen/Rauchen (30.12.2026)
