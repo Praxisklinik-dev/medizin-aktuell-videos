@@ -1149,6 +1149,10 @@
     "comment_done": true
   },
   "mythos_sitzen_rauchen": {
-    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca"
+    "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca",
+    "video_id": "9Jvc-4_Mi0c",
+    "uploaded_at": "2026-12-30T00:43:17+00:00",
+    "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
+    "publish_at": "2026-12-30T19:45:00Z"
   }
 }
