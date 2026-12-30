@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "Gen tedavisi mi, hücre tedavisi mi? İlke, örnekler, farklar",
+  "seo_title": "Gen ve Hücre Tedavisi: Fark Nedir? | Medizin Aktuell",
+  "seo_desc": "Gen tedavisi mi, hücre tedavisi mi – fark nedir? Karşılaştırma tablosu, özel durum olarak CAR-T, riskler ve AB ruhsatı anlaşılır biçimde açıklanıyor.",
+  "focus": "gen tedavisi hücre tedavisi farkı",
+  "slug": "gen-tedavisi-mi-hucre-tedavisi-mi",
+  "sha": "18578498b6fd8e206f95c6a4bdb6b775615793c23a60168e75851350ea4c7926",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/zelltherapie/tr.html",
+  "bytes": 8730
+ },
+ "es": {
+  "title": "¿Terapia génica o terapia celular? Principio, ejemplos, diferencias",
+  "seo_title": "¿Terapia génica o celular? Diferencias | Medizin Aktuell",
+  "seo_desc": "¿Terapia génica o terapia celular? Cuál es la diferencia: tabla comparativa, CAR-T como caso especial, riesgos y aprobación en la UE, explicado claramente.",
+  "focus": "terapia génica terapia celular diferencia",
+  "slug": "terapia-genica-o-terapia-celular",
+  "sha": "10503274c5fcaf944242eecaa6e981b2deb742f221667fcd1a3b984c53a74136",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/zelltherapie/es.html",
+  "bytes": 9063
+ },
+ "fr": {
+  "title": "Thérapie génique ou thérapie cellulaire ? Principe, exemples, différences",
+  "seo_title": "Thérapie génique ou thérapie cellulaire ? | Medizin Aktuell",
+  "seo_desc": "Thérapie génique ou cellulaire : quelle différence ? Tableau comparatif, cas particulier des CAR-T, risques et autorisation dans l’UE expliqués simplement.",
+  "focus": "thérapie génique thérapie cellulaire différence",
+  "slug": "therapie-genique-ou-therapie-cellulaire",
+  "sha": "1470452500f53d5f4153f208d3366027e95f2533e8e5440dc13df388b4da1220",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/zelltherapie/fr.html",
+  "bytes": 9651
+ },
+ "it": {
+  "title": "Terapia genica o terapia cellulare? Principio, esempi, differenze",
+  "seo_title": "Terapia genica o terapia cellulare? | Medizin Aktuell",
+  "seo_desc": "Terapia genica o terapia cellulare: qual è la differenza? Tabella di confronto, CAR-T come caso speciale, rischi e approvazione nell’UE in parole chiare.",
+  "focus": "terapia genica terapia cellulare differenza",
+  "slug": "terapia-genica-o-terapia-cellulare-differenze",
+  "sha": "6939e5c66968488a177ae86f9eb1387d0c108773d3b83e25dbf04d9e3abc5e81",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/zelltherapie/it.html",
+  "bytes": 8877
+ },
+ "fi": {
+  "title": "Geeniterapia vai soluterapia? Periaate, esimerkit, erot",
+  "seo_title": "Geeniterapia vai soluterapia: mikä on ero? | Medizin Aktuell",
+  "seo_desc": "Geeniterapia vai soluterapia – mikä on ero? Vertailutaulukko, CAR-T erikoistapauksena, riskit ja EU:n myyntilupa selkeästi selitettynä.",
+  "focus": "geeniterapia soluterapia ero",
+  "slug": "geeniterapia-vai-soluterapia",
+  "sha": "c5e9983d31e92461990a6e06531b59d316d6660100693e105bd8bd1d0ed5ced2",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/zelltherapie/fi.html",
+  "bytes": 8577
+ },
+ "da": {
+  "title": "Genterapi eller celleterapi? Princip, eksempler, forskelle",
+  "seo_title": "Genterapi eller celleterapi? Forskellen | Medizin Aktuell",
+  "seo_desc": "Genterapi eller celleterapi – hvad er forskellen? Sammenligningstabel, CAR-T som særtilfælde, risici og EU-godkendelse letforståeligt forklaret.",
+  "focus": "genterapi celleterapi forskel",
+  "slug": "genterapi-eller-celleterapi",
+  "sha": "adcf52e6844562555ac51f0c8b96ac73a0cf683673d667f66f6eeb8a1016ca5e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/zelltherapie/da.html",
+  "bytes": 7884
+ },
+ "nb": {
+  "title": "Genterapi eller celleterapi? Prinsipp, eksempler, forskjeller",
+  "seo_title": "Genterapi eller celleterapi? Forskjellen | Medizin Aktuell",
+  "seo_desc": "Genterapi eller celleterapi – hva er forskjellen? Sammenligningstabell, CAR-T som spesialtilfelle, risikoer og EU-godkjenning forståelig forklart.",
+  "focus": "genterapi celleterapi forskjell",
+  "slug": "genterapi-eller-celleterapi-forskjell",
+  "sha": "cc4ca58b175245352f4564199bc0099688bbd9e3ba5c75707f2e2cdd037ec0e3",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/zelltherapie/nb.html",
+  "bytes": 7902
+ },
+ "sv": {
+  "title": "Genterapi eller cellterapi? Princip, exempel, skillnader",
+  "seo_title": "Genterapi eller cellterapi? Skillnaden | Medizin Aktuell",
+  "seo_desc": "Genterapi eller cellterapi – vad är skillnaden? Jämförelsetabell, CAR-T som specialfall, risker och EU-godkännande enkelt förklarat.",
+  "focus": "genterapi cellterapi skillnad",
+  "slug": "genterapi-eller-cellterapi",
+  "sha": "5cb464d988336e345870e96e96da7b43d7fc89768d73899282552d894370a2df",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/zelltherapie/sv.html",
+  "bytes": 8010
+ }
+}
