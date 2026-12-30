@@ -1172,7 +1172,8 @@
     "video_id": "rsLmtIuPnZY",
     "uploaded_at": "2026-12-30T01:24:24+00:00",
     "title": "Myth Check: Is a Glass of Red Wine a Day Good for Your Heart? #Shorts",
-    "publish_at": "2026-12-30T15:30:00Z"
+    "publish_at": "2026-12-30T15:30:00Z",
+    "comment_done": true
   },
   "en_mythos_expired_medicines": {
     "video_id": "_mktVYUd_No",
@@ -1185,5 +1186,17 @@
     "uploaded_at": "2026-12-30T10:53:45+00:00",
     "title": "Mythos-Check: Macht Kortison-Creme die Haut dünn? #Shorts",
     "publish_at": "2026-12-30T20:15:00Z"
+  },
+  "en_mythos_stress_grey_hair": {
+    "video_id": "Qmm48HD6ZeI",
+    "uploaded_at": "2026-12-30T16:12:47+00:00",
+    "title": "Myth Check: Does Stress Turn Your Hair Grey? #Shorts",
+    "publish_at": "2026-12-31T15:30:00Z"
+  },
+  "en_mythos_chicken_soup": {
+    "video_id": "BJbb7lbI6ik",
+    "uploaded_at": "2026-12-30T16:12:49+00:00",
+    "title": "Myth Check: Does Chicken Soup Help With a Cold? #Shorts",
+    "publish_at": "2026-12-31T19:30:00Z"
   }
 }
