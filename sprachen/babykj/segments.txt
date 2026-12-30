@@ -1,0 +1,75 @@
+s1	What was long considered a vision of the future has become reality: a gene therapy developed for a single person. The case of little KJ from Philadelphia has changed the debate about rare diseases – and prompted the US Food and Drug Administration (FDA) to create a new approval pathway.
+s2	The short answer: in 2025, KJ became the first person to receive gene editing designed specifically for his own genetic variant. A year later he is doing well, but he is not cured. The FDA wants to make such one-off therapies possible in future through a shared approval pathway – so far, draft guidance has been published.
+s3	The case of KJ
+s4	KJ was born with severe CPS1 deficiency, an extremely rare metabolic disorder in which toxic ammonia accumulates in the blood. Many affected children do not survive the first months of life or require a liver transplant.
+s5	The FDA approved its use in an expedited procedure.
+s6	KJ received a total of three doses, was able to go home and is developing well.
+s7	CPS1 deficiency is one of the
+s8	urea cycle disorders
+s9	the body cannot adequately detoxify the nitrogen produced when protein is broken down. Strictly speaking, the treatment was
+s10	base editing
+s11	– a refinement of the gene scissors that swaps a single “letter” in the genome without cutting through the DNA double strand. KJ received his first infusion in late February 2025, at six to seven months of age, followed by two more in March and April. Afterwards he tolerated more protein in his diet and needed less medication to bind nitrogen. According to the children's hospital, there were no serious side effects.
+s12	On the first anniversary in February 2026, Children's Hospital of Philadelphia reported that KJ is walking and talking. At the same time, his treating physician stressed that the treatment is not a cure and that KJ will continue to be closely monitored.
+s13	The problem: approval for a single patient
+s14	Conventional approvals are based on large, controlled trials. For diseases that affect only a handful of people worldwide – or for mutations carried by only one person – this is impossible. So far, such therapies have therefore remained individual cases with special authorisation.
+s15	The FDA's answer: the “Plausible Mechanism Framework”
+s16	In February 2026, the FDA published draft guidance for individualised therapies for rare genetic diseases. The idea: a platform – such as a particular CRISPR technology with a fixed delivery system – is tested in a single trial, while the “target sequence” is adapted for each patient. Prerequisites include:
+s17	a known genetic cause of the disease,
+s18	a well-described natural course of the disease without treatment,
+s19	proof that the target gene has actually been modified,
+s20	and a measurable clinical improvement.
+s21	According to the US Department of Health and Human Services, the draft mainly concerns gene editing and RNA-based drugs such as antisense oligonucleotides. Gene editing products targeting different mutations in the same gene could be assessed in a single application and through a master trial protocol, with further variants added later. Because only a few people can take part, the results must be robust enough to rule out chance findings. Experts and the public were given 60 days to comment on the draft.
+s22	The UK regulator MHRA has also announced similar plans for platform technologies.
+s23	What does this mean for patients?
+s24	For most families affected by rare diseases, tailor-made gene editing is not currently available. It is only conceivable if the genetic cause is precisely known, the affected organ – here the liver – can be reached easily and a specialised centre is able to develop the therapy. Early diagnosis remains essential, for example through newborn screening and genetic testing, as does care at specialist centres for metabolic disorders. According to the Philadelphia team, it is planning broader trials covering several metabolic diseases.
+s25	Opportunities and open questions
+s26	For families with ultra-rare diseases, the new pathway could mean the difference between “no treatment” and “timely treatment”. Critics point out, however, that less trial data also means less knowledge about rare side effects. There are also unresolved questions of funding: who pays for a therapy that is manufactured only once? And what structures are needed so that it is not just children at a few top centres who benefit?
+s27	Further headwinds come from research funding: in the USA, thousands of grant projects of the National Institutes of Health (NIH) and the National Science Foundation (NSF) were halted in 2025, and many biotech companies have cut staff.
+s28	What comes next: from a single case to a platform
+s29	The team led by Rebecca Ahrens-Nicklas (Children's Hospital of Philadelphia) and Kiran Musunuru (University of Pennsylvania) is working to turn the one-off therapy into a modular system.
+s30	Prime editing is a further variant of the gene scissors that can precisely rewrite short stretches of the genome. According to the team, it has discussed with the FDA a single phase 1/2 trial that could enrol children with variants in all seven genes – each receiving an individually adapted drug.
+s31	Experts broadly welcome the new pathway but see open questions.
+s32	Unresolved issues include how the manufacture of many slightly different drugs can be reliably controlled and how safety will be monitored after approval. According to our research, the FDA guidance is still a draft (as of December 2026).
+s33	And in Europe?
+s34	The EU does not yet have a comparable approval pathway for one-off therapies. Gene therapies are classed there as advanced therapy medicinal products and are generally approved centrally via the European Medicines Agency. For individual patients, Germany has the so-called hospital exemption under Section 4b of the German Medicinal Products Act: an individually manufactured product can be used in a hospital under medical responsibility, but requires authorisation from the Paul-Ehrlich-Institut, the federal agency for vaccines and biomedicines. A case like KJ's would therefore be possible in principle, but requires expertise, manufacturing capacity and funding that only a few centres currently have.
+s35	Limitations of the data
+s36	Everything known about the effect comes from a single child. There is no comparison group, and KJ continues to receive supportive treatment, so the contribution of gene editing to his progress cannot be determined exactly. Whether the effect lasts and whether there are late effects can only be shown by years of follow-up.
+s37	Conclusion
+s38	The case of KJ shows how fast modern gene editing can be. Whether this becomes a reliable route to care now depends on regulation, funding and the long-term data of the first patients.
+s39	Frequently asked questions
+s40	What is CPS1 deficiency?
+s41	A very rare inherited metabolic disorder. The body lacks an enzyme that detoxifies nitrogen from protein breakdown in the first step of the urea cycle. As a result, toxic ammonia builds up in the blood, which in severe forms can be life-threatening within the first days of life.
+s42	Is baby KJ cured?
+s43	No. According to the children's hospital, he is doing well, tolerates more protein and needs less medication. However, his treating physician stresses that the gene editing is not a cure. KJ continues to be closely monitored.
+s44	What is the difference between gene scissors and base editing?
+s45	The classic gene scissors, CRISPR-Cas9, cut the DNA double strand. Base editing, by contrast, swaps individual “letters” in the genome without fully cutting the strand. More on this:
+s46	CRISPR-Cas9 or base editing?
+s47	Are tailor-made gene therapies available in Europe?
+s48	Not as an approved treatment. In Germany, individual treatment attempts would in principle be possible under the hospital exemption with authorisation from the Paul-Ehrlich-Institut, but they are very demanding. Families with rare metabolic diseases can get advice at specialised metabolic centres.
+s49	How reliable is the study?
+s50	Low reliability
+s51	Studied in
+s52	one infant (single case report)
+s53	Study type
+s54	Individual treatment with base editing, no comparison group
+s55	Duration
+s56	three infusions from February to April 2025, followed up for just over a year since
+s57	Funding
+s58	US National Institutes of Health (including the Somatic Cell Genome Editing Program), in-kind contributions from several companies
+s59	An encouraging single case – nothing definite can yet be said about how long the effect lasts or about rare side effects.
+s60	Note: This article is for general information only and does not replace medical advice. Last updated: December 2026.
+s61	More on this topic:
+s62	Sources
+s63	Innovative Genomics Institute: CRISPR Clinical Trials – 2026 Update
+s64	AABB: FDA draft guidance on individualised gene therapies (25.02.2026)
+s65	Foley &amp; Lardner: analysis of the FDA guidance (February 2026)
+s66	Musunuru K. et al.: Patient-Specific In Vivo Gene Editing to Treat a Rare Genetic Disease. N Engl J Med 2025 (DOI 10.1056/NEJMoa2504747)
+s67	Children's Hospital of Philadelphia: World's First Patient Treated with Personalized CRISPR Gene Editing Therapy (15.05.2025)
+s68	Children's Hospital of Philadelphia: one-year anniversary of the world's first personalised CRISPR therapy (February 2026)
+s69	US Department of Health and Human Services (HHS): FDA Launches Framework for Accelerating Development of Individualized Therapies for Ultra-Rare Diseases (23.02.2026)
+s70	Children's Hospital of Philadelphia: New FDA Plausible Mechanism Framework Spurs Development of Personalized In Vivo Prime Editing Platform (2026)
+s71	Health Affairs Forefront: Refining FDA's Plausible Mechanism Framework, Part 1 (08.06.2026)
+h1	Within <strong>around six months</strong>, a team in Philadelphia developed a CRISPR therapy tailored to KJ's individual mutation, which was delivered directly to the liver in lipid nanoparticles.
+h2	The case was published in the <em>New England Journal of Medicine</em> in May 2025.
+h3	In 2026, it presented a customisable prime editing platform in the <em>American Journal of Human Genetics</em> that targets disease-causing variants in seven genes responsible for urea cycle disorders.
+h4	In a two-part analysis in <em>Health Affairs</em> (June 2026), researchers point out that approval under the draft would probably rest on a single pivotal trial plus confirmatory evidence.
