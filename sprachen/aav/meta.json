@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "AAV mi, lentivirüs mü? Gen tedavisi vektörlerinin karşılaştırması",
+  "seo_title": "AAV mi, Lentiviral Vektör mü? Gen Tedavisi | Medizin Aktuell",
+  "seo_desc": "AAV mi, lentiviral vektör mü – fark nedir? İki gen taşıyıcının kökeni, taşıma kapasitesi, kullanımı, örnekleri ve riskleri bir tabloda karşılaştırıldı.",
+  "focus": "AAV lentiviral vektör",
+  "slug": "aav-mi-lentivirus-mu-gen-tedavisi-vektorleri",
+  "sha": "22aa0ab56c94548813d339629401e1893cb7207e6548a92cc7c1a916f0ab4bd4",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/aav/tr.html",
+  "bytes": 12095
+ },
+ "es": {
+  "title": "¿AAV o lentivirus? Los vectores de terapia génica, comparados",
+  "seo_title": "¿AAV o vector lentiviral? Terapia génica | Medizin Aktuell",
+  "seo_desc": "¿Vector AAV o lentiviral? Cuál es la diferencia: origen, capacidad de carga, uso, ejemplos y riesgos de los dos vehículos génicos, comparados en una tabla.",
+  "focus": "vector AAV lentiviral",
+  "slug": "vector-aav-o-lentiviral-terapia-genica",
+  "sha": "c5f8a9ed82088598bd98b025663160a4648c39f64600e19044a987baecef7088",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/aav/es.html",
+  "bytes": 12629
+ },
+ "fr": {
+  "title": "AAV ou lentivirus ? Les vecteurs de thérapie génique comparés",
+  "seo_title": "Vecteur AAV ou lentiviral ? Comparatif | Medizin Aktuell",
+  "seo_desc": "Vecteur AAV ou lentiviral : quelle différence ? Origine, capacité, utilisation, exemples et risques des deux navettes géniques comparés dans un tableau.",
+  "focus": "vecteur AAV lentiviral",
+  "slug": "vecteur-aav-ou-lentiviral-therapie-genique",
+  "sha": "9a33b7073fc60726576da2a5f7a02e284b595019a600957160edbacecbcd96bf",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/aav/fr.html",
+  "bytes": 13350
+ },
+ "it": {
+  "title": "AAV o lentivirus? I vettori per la terapia genica a confronto",
+  "seo_title": "Vettore AAV o lentivirale? Terapia genica | Medizin Aktuell",
+  "seo_desc": "Vettore AAV o lentivirale: qual è la differenza? Origine, capacità di trasporto, impiego, esempi e rischi dei due vettori genici a confronto in tabella.",
+  "focus": "vettore AAV lentivirale",
+  "slug": "vettore-aav-o-lentivirale-terapia-genica",
+  "sha": "0ccef11fc783882a2611ca26d667b43cf3748e8fa05cd7ed283a92e5a076a2f6",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/aav/it.html",
+  "bytes": 12499
+ },
+ "fi": {
+  "title": "AAV vai lentivirus? Geeniterapian vektorit vertailussa",
+  "seo_title": "AAV vai lentivirusvektori: geeniterapia | Medizin Aktuell",
+  "seo_desc": "AAV vai lentivirusvektori – mikä on ero? Alkuperä, kuljetuskapasiteetti, käyttö, esimerkit ja riskit: kaksi geenikuljetinta vertailussa taulukossa.",
+  "focus": "AAV lentivirusvektori",
+  "slug": "aav-vai-lentivirusvektori-geeniterapia",
+  "sha": "572112513d329767cb21e4cda56d0fb428904accac79ce1e9caa6f1b4ea9e766",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/aav/fi.html",
+  "bytes": 11766
+ },
+ "da": {
+  "title": "AAV eller lentivirus? Genterapiens vektorer sammenlignet",
+  "seo_title": "AAV eller lentiviral vektor? Forskellen | Medizin Aktuell",
+  "seo_desc": "AAV eller lentiviral vektor – hvad er forskellen? Oprindelse, kapacitet, anvendelse, eksempler og risici ved de to genfærger sammenlignet i en tabel.",
+  "focus": "AAV lentiviral vektor",
+  "slug": "aav-eller-lentivirus-genterapi-vektorer",
+  "sha": "06ae710b46b3cf4af16b76034d8e1165f824efcfdd6fd4a11852ee8d37a44d14",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/aav/da.html",
+  "bytes": 11331
+ },
+ "nb": {
+  "title": "AAV eller lentivirus? Genterapiens vektorer sammenlignet",
+  "seo_title": "AAV eller lentiviral vektor? Forskjellen | Medizin Aktuell",
+  "seo_desc": "AAV eller lentiviral vektor – hva er forskjellen? Opprinnelse, lastekapasitet, bruk, eksempler og risikoer ved de to genferjene sammenlignet i en tabell.",
+  "focus": "AAV lentiviral vektor",
+  "slug": "aav-eller-lentivirus-genterapi-vektorer-sammenlignet",
+  "sha": "b08458fac7acca5b45353ccda75d6b499ba39f6e8f85c641ffb3da943ec943a8",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/aav/nb.html",
+  "bytes": 11244
+ },
+ "sv": {
+  "title": "AAV eller lentivirus? Genterapins vektorer i jämförelse",
+  "seo_title": "AAV eller lentivirusvektor? Skillnaden | Medizin Aktuell",
+  "seo_desc": "AAV eller lentiviral vektor – vad är skillnaden? Ursprung, lastkapacitet, användning, exempel och risker för de två genfärjorna jämförda i en tabell.",
+  "focus": "AAV lentiviral vektor",
+  "slug": "aav-eller-lentivirus-genterapi-vektorer-jamforelse",
+  "sha": "051add2f1ab4def57693bf1b7d8f5d542adb341ab3c0aed8ceacfda239a525f6",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/aav/sv.html",
+  "bytes": 11262
+ }
+}

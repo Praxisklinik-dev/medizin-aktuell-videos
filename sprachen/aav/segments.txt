@@ -1,0 +1,83 @@
+s1	In short:
+s2	AAV and lentiviral vectors are the two most important gene carriers in gene therapy. AAV vectors (adeno-associated viruses) are usually given directly into the body, generally stay alongside the cell’s own DNA rather than becoming part of it, and are suited to the liver, muscles, nerves and retina. Lentiviral vectors insert their gene permanently into the cell’s DNA and are mainly used in the laboratory to modify blood stem cells or immune cells for the long term.
+s3	Both gene carriers are modified viruses that can no longer multiply. They deliver a therapeutic gene into the cell. Which carrier is chosen depends on the tissue that needs to be reached, the size of the gene and whether the effect must be passed on when cells divide.
+s4	At a glance
+s5	AAV vector: usually given directly into the body (in vivo), normally does not integrate into the genome, small capacity of about 4.7 kilobases.
+s6	Lentiviral vector: usually used in the laboratory (ex vivo), inserts the gene permanently, capacity of about 8 to 10 kilobases.
+s7	AAV suits cells that rarely divide; lentiviral vectors also suit dividing blood stem cells and T cells.
+s8	Both are modified viruses that can no longer multiply.
+s9	The comparison at a glance
+s10	Feature
+s11	AAV vector
+s12	Lentiviral vector
+s13	Origin
+s14	Adeno-associated virus, which is not known to cause disease in humans
+s15	Derived from lentiviruses such as HIV, heavily modified and unable to replicate
+s16	Behaviour in the genome
+s17	Normally does not integrate; stays as a separate piece of DNA in the nucleus
+s18	Inserts the gene permanently into the cell’s DNA
+s19	Carrying capacity
+s20	Small, about 4.7 kilobases
+s21	Larger, about 8 to 10 kilobases
+s22	Typical use
+s23	In vivo: infusion or injection, e.g. into the eye, the bloodstream or the spinal fluid
+s24	Ex vivo: cells are collected, modified in the laboratory and given back
+s25	Suitable cells
+s26	Mainly cells that rarely divide (liver, muscle, nerves, retina)
+s27	Dividing cells too, e.g. blood stem cells and T cells
+s28	Examples (active substances)
+s29	Onasemnogene abeparvovec for spinal muscular atrophy; voretigene neparvovec for an inherited retinal disease
+s30	Betibeglogene autotemcel for beta thalassaemia; tisagenlecleucel (CAR-T) for certain blood cancers
+s31	Key risks
+s32	Immune reaction to the carrier, strain on the liver; existing antibodies may rule out treatment
+s33	Theoretical risk that insertion disrupts another gene; effects of conditioning chemotherapy
+s34	Why there are two gene carriers
+s35	AAV vectors are considered well tolerated and can reach tissues that cannot be taken out of the body. Because their gene does not become part of the genome, it is diluted each time a cell divides. In cells that rarely divide, such as nerve cells or muscle fibres, the effect can still last a long time. One drawback is the small carrying capacity: large genes do not fit. The body also usually forms antibodies after a dose, which makes a second dose difficult.
+s36	Lentiviral vectors can carry larger genes and pass them on to daughter cells with every division. This matters for blood stem cells, which keep producing new blood cells throughout life. Permanent insertion into the genome carries a theoretical risk, so treated people are followed up for many years.
+s37	How can I tell which carrier is meant?
+s38	The ending of the drug name:
+s39	many AAV therapies end in “-parvovec” (AAV belongs to the parvovirus family). Names ending in “-temcel” or “-leucel” indicate a cell therapy, often made with a lentiviral vector.
+s40	The procedure:
+s41	if cells are collected first (apheresis, stem cell harvest), this points to a lentiviral approach. A single infusion without cell collection points to AAV.
+s42	An antibody test beforehand:
+s43	before AAV therapy, doctors often check whether antibodies against the carrier are already present.
+s44	Check the authorisation:
+s45	authorised gene therapies are listed in the European Medicines Agency (EMA) database.
+s46	When to see a doctor
+s47	If you want to know whether an authorised gene therapy or a clinical trial could be an option for your condition – your specialists can clarify this, often together with a specialist centre.
+s48	After AAV therapy, contact the treating centre promptly if you notice yellowing of the skin, dark urine, vomiting or marked tiredness.
+s49	After treatment with modified blood stem cells or CAR-T cells, call the centre immediately if you have a fever, chills, signs of bleeding or confusion.
+s50	If you are offered a self-pay treatment without authorisation, get an independent medical opinion first.
+s51	Call 112 (EU emergency number) immediately if there is breathlessness, reduced consciousness or a seizure.
+s52	Frequently asked questions
+s53	Is AAV safer than a lentiviral vector?
+s54	There is no general answer. AAV normally does not integrate into the genome but can trigger immune reactions and strain the liver, especially at high doses. Lentiviral procedures allow the cells to be checked in the laboratory but often involve demanding chemotherapy.
+s55	Can a lentiviral vector give you HIV?
+s56	No. The vectors contain only a few components of the original virus and cannot multiply. They are modified so that no infection can occur.
+s57	Can AAV gene therapy be repeated?
+s58	Usually only with difficulty, because the body forms antibodies against the carrier after the first dose. Approaches intended to allow a repeat dose are being researched.
+s59	Do CRISPR therapies also use gene carriers?
+s60	Sometimes. In the laboratory, the gene scissors can be introduced into cells without a virus; inside the body, lipid nanoparticles or AAV vectors can be used. The route depends on the target tissue.
+s61	AAV vs lentivirus gene therapy: which is used for which diseases?
+s62	AAV vectors are mainly given directly into the body for tissues whose cells rarely divide – for example in spinal muscular atrophy (nerve cells) or an inherited retinal disease. Lentiviral vectors are mainly used in the laboratory when blood stem cells or immune cells need to be changed permanently – for example in beta thalassaemia or in CAR-T therapy for certain blood cancers. The choice depends on the target tissue, the size of the gene and whether the effect must survive cell division.
+s63	Why can AAV vectors not carry large genes?
+s64	The AAV shell holds only about 4.7 kilobases of DNA, while lentiviral vectors take roughly 8 to 10 kilobases. Genes that are larger therefore do not fit into a single AAV vector, which limits the diseases that can be treated this way.
+s65	AAV vs lentiviral vectors: what is the key difference?
+s66	The key difference is what happens to the delivered gene. Lentiviral vectors insert it permanently into the cell’s DNA, so it is passed on to every daughter cell – which is why they are used for blood stem cells and CAR-T cells modified in the laboratory. AAV vectors usually keep the gene as a separate piece of DNA in the nucleus; they are mostly given directly into the body and work best in cells that rarely divide.
+s67	What is an AAV vector in gene therapy?
+s68	An AAV vector is a modified adeno-associated virus that can no longer multiply and is used as a carrier to bring a therapeutic gene into cells. The original virus is not known to cause disease in humans. AAV vectors are usually given directly into the body – for example into the eye, the bloodstream or the spinal fluid – and mostly keep the gene as a separate piece of DNA in the nucleus. They hold only about 4.7 kilobases of DNA. Authorised examples include onasemnogene abeparvovec for spinal muscular atrophy and voretigene neparvovec for an inherited retinal disease.
+s69	More on this topic
+s70	General information, not a substitute for medical advice. As of December 2026.
+s71	Also of interest:
+s72	siRNA or antisense oligonucleotide? RNA medicines compared
+s73	Sources
+s74	Bulcha JT, Wang Y, Ma H, Tai PWL, Gao G: Viral vector platforms within the gene therapy landscape. Signal Transduction and Targeted Therapy 2021;6:53.
+s75	link.springer.com
+s76	Patsnap Synapse: What Are the Differences Between Lentiviral and AAV Vectors? (May 2025).
+s77	synapse.patsnap.com
+s78	NHS England Genomics Education Programme: In vivo and ex vivo gene therapies explained (July 2024).
+s79	genomicseducation.hee.nhs.uk
+s80	European Medicines Agency (EMA): Advanced therapy medicinal products – Overview.
+s81	ema.europa.eu
+s82	U.S. Food and Drug Administration (FDA): What is Gene Therapy?
+s83	fda.gov
