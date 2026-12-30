@@ -1,0 +1,56 @@
+s1	In short:
+s2	Both approaches aim for the same thing: less huntingtin protein in the brain, because its faulty form damages nerve cells in Huntington's disease. The antisense drug tominersen lowered the protein measurably but brought no clinical benefit, and Roche ended its development on 9 July 2026. The one-off gene therapy AMT-130, infused directly into the brain, has been under review by the US regulator FDA since autumn 2026; a decision on accelerated approval is due by 1 May 2027. Neither treatment is approved in Europe.
+s3	Huntington's disease
+s4	is caused by an expanded CAG repeat in the gene for the protein
+s5	huntingtin
+s6	For years researchers have tried to dial down production of this protein. Two routes have dominated: antisense oligonucleotides injected into the spinal fluid at regular intervals, and a gene therapy delivered once, directly into the affected brain regions.
+s7	Gene therapy and antisense compared
+s8	Feature
+s9	Gene therapy AMT-130
+s10	Antisense tominersen
+s11	How it works
+s12	A viral vector delivers the blueprint for a small RNA (microRNA) that permanently silences the huntingtin gene
+s13	A short synthetic nucleic-acid strand binds the huntingtin messenger RNA; lowers both normal and mutant protein
+s14	Administration
+s15	Once, by MRI-guided neurosurgical infusion into the caudate and putamen (striatum)
+s16	Repeated lumbar punctures into the spinal fluid; in the latest trial 100 mg every four months
+s17	Trials
+s18	Phase I/II: 26 patients randomised (USA, with sham surgery), 13 open-label (Europe), 51 treated in total; compared with an external control group from the Enroll-HD registry
+s19	GENERATION HD1: phase III, 791 participants, halted early in 2021; GENERATION HD2: phase II, 301 participants aged 25–50 with early disease
+s20	Result
+s21	At 36 months (15 high-dose patients) 80 % slowing of progression on the cUHDRS scale (nominal p = 0.005); at 48 months (12 patients) 44 % (not significant) and 61 % on the functional capacity scale TFC (nominal p = 0.008)
+s22	Huntingtin and the nerve-damage marker NfL in spinal fluid significantly lowered, but no difference from placebo in cUHDRS or TFC at 16 months
+s23	Status (December 2026)
+s24	Licence application accepted by the FDA with priority review, decision due 1 May 2027; application in the UK (MHRA) validated; confirmatory trial of about 200 patients planned
+s25	Development ended on 9 July 2026; no continued treatment for trial participants
+s26	Risks and open questions
+s27	Brain surgery; "manageable safety profile" according to the manufacturer; small numbers, comparison with historical data rather than placebo
+s28	No new safety signals; effect on biomarkers without clinical benefit
+s29	What does this mean for patients?
+s30	For Huntington's families, 2026 has been a year of two halves. The end of tominersen shows that lowering the protein is not enough on its own: the trial met its safety and biomarker objectives but missed its clinical one. At the same time, and by its own account independently, Roche stopped the phase I trial of the follow-on drug RG6496 because animal data argued against repeated dosing; the company's own gene therapy RG6662 continues. Anyone who took part in GENERATION HD2 will not receive the drug further and should discuss next steps with their trial site.
+s31	The hopes pinned on AMT-130 rest on a small number of treated patients whose course was compared with a statistically matched group from a registry. That is weaker evidence than a placebo-controlled comparison, which is why the FDA requires a confirmatory trial of about 200 participants in which everyday function (TFC) at 36 months will be decisive. Screening in the USA was due to start by the end of 2026. In Europe only a UK application exists so far; nothing is known about an assessment by the European Medicines Agency. A disease-modifying treatment therefore remains unavailable outside trials, and care still rests on physiotherapy, speech and occupational therapy, medicines for individual symptoms and psychosocial support in specialist centres.
+s32	Frequently asked questions
+s33	Why was tominersen discontinued?
+s34	Because in the phase II trial GENERATION HD2 it lowered mutant huntingtin and the nerve-damage marker NfL but showed no advantage over placebo in movement, thinking and everyday function after 16 months. No new safety problems emerged.
+s35	Is AMT-130 already approved?
+s36	No. The manufacturer filed for accelerated approval in the USA in September 2026; the FDA is reviewing it on a priority basis and intends to decide by 1 May 2027. A procedure is under way in the UK; no EU application is known.
+s37	What is the difference between antisense and gene therapy?
+s38	Antisense oligonucleotides are medicines that are broken down and therefore have to be injected repeatedly. A gene therapy introduces a genetic instruction into cells that is meant to work there for years – a single procedure, but one that cannot be reversed.
+s39	Can I take part in a Huntington's trial?
+s40	Ongoing trials, including the planned confirmatory study of AMT-130 and the gene therapy RG6662, have strict entry criteria (age, disease stage, CAG length). Huntington's centres and patient organisations such as the Huntington's Disease Association provide information on current studies.
+s41	Related pages
+s42	Huntington's disease in the medical encyclopedia
+s43	General information; not a substitute for medical advice. Last updated: December 2026.
+s44	Sources
+s45	Harding R: Roche ends two Huntington's disease drug programmes after disappointing results. HDBuzz, 9 July 2026.
+s46	hdbuzz.net
+s47	Roche: GENERATION HD2 / POINT-HD – Letter to the global patient community, 9 July 2026 (PDF).
+s48	hdsa.org
+s49	International Huntington Association: Roche/Genentech discontinuing trials, 9 July 2026.
+s50	huntington-disease.org
+s51	uniQure N.V.: Press release on the BLA submission for AMT-130, 2 September 2026 (Form 8-K).
+s52	sec.gov
+s53	uniQure N.V.: Third Quarter 2026 Financial Results and Business Update, 4 November 2026 (Form 8-K).
+s54	sec.gov
+s55	NeurologyLive: GENERATION HD2 Trial of Tominersen Amended to Include Only Higher Dose, 24 April 2025.
+s56	neurologylive.com

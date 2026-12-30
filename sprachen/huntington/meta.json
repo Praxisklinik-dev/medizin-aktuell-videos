@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "Huntington hastalığında gen tedavisi mi, antisens mi? Neden bir yol sona erdi, diğeri sürüyor",
+  "seo_title": "Huntington: gen tedavisi mi, antisens mi? | Medizin Aktuell",
+  "seo_desc": "Tominersen durduruldu, AMT-130 FDA kararını bekliyor: Huntington hastalığında gen tedavisi ve antisens karşılaştırması – etki ilkesi, çalışmalar, 2026.",
+  "focus": "Huntington gen tedavisi",
+  "slug": "gen-tedavisi-mi-antisens-mi-huntington",
+  "sha": "42091c2e6d29a4b425dec3894fb7b1e772ea5896367b0f4d1478920c304a0fd9",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/huntington/tr.html",
+  "bytes": 9634
+ },
+ "es": {
+  "title": "¿Terapia génica o antisentido en la enfermedad de Huntington? Por qué una vía terminó y otra continúa",
+  "seo_title": "Huntington: ¿terapia génica o antisentido? | Medizin Aktuell",
+  "seo_desc": "Tominersen cancelado, AMT-130 ante la FDA: terapia génica y antisentido en la enfermedad de Huntington, comparadas – mecanismo, ensayos, situación 2026.",
+  "focus": "terapia génica Huntington",
+  "slug": "terapia-genica-o-antisentido-huntington",
+  "sha": "f814e81615b615cc7dbf6ae11e2b9ab57992026ef4cc97edc790479977af11ee",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/huntington/es.html",
+  "bytes": 9893
+ },
+ "fr": {
+  "title": "Thérapie génique ou antisens dans la maladie de Huntington ? Pourquoi une voie s’est arrêtée et l’autre continue",
+  "seo_title": "Huntington : thérapie génique ou antisens | Medizin Aktuell",
+  "seo_desc": "Tominersen arrêté, AMT-130 devant la FDA : thérapie génique et antisens dans la maladie de Huntington comparés – mode d’action, essais, situation fin 2026.",
+  "focus": "thérapie génique Huntington",
+  "slug": "therapie-genique-ou-antisens-huntington",
+  "sha": "15b0a648979acfae01994ed751cd88b49dc1163fc0e3ab4762e3b52881fd7a94",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/huntington/fr.html",
+  "bytes": 10355
+ },
+ "it": {
+  "title": "Terapia genica o antisenso nella malattia di Huntington? Perché una via si è fermata e una prosegue",
+  "seo_title": "Huntington: terapia genica o antisenso? | Medizin Aktuell",
+  "seo_desc": "Tominersen fermato, AMT-130 all’esame della FDA: terapia genica e antisenso nella malattia di Huntington a confronto – meccanismo, studi, stato 2026.",
+  "focus": "terapia genica Huntington",
+  "slug": "terapia-genica-o-antisenso-huntington",
+  "sha": "3f8cb9a5395aca727b470d187c0613b0397f625345edd41c7f87691ccfeb07f1",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/huntington/it.html",
+  "bytes": 9788
+ },
+ "fi": {
+  "title": "Geeniterapia vai antisense Huntingtonin taudissa? Miksi toinen reitti päättyi ja toinen jatkuu",
+  "seo_title": "Huntington: geeniterapia vai antisense? | Medizin Aktuell",
+  "seo_desc": "Tominerseeni lopetettu, AMT-130 odottaa FDA:n päätöstä: geeniterapia ja antisense Huntingtonin taudissa – toimintaperiaate, tutkimukset, tilanne 2026.",
+  "focus": "Huntingtonin tauti geeniterapia",
+  "slug": "geeniterapia-vai-antisense-huntington",
+  "sha": "3e431005623d5d890866757e5ebb62d03b62296986355e321cd3508819ea6d64",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/huntington/fi.html",
+  "bytes": 9557
+ },
+ "da": {
+  "title": "Genterapi eller antisense mod Huntingtons sygdom? Hvorfor den ene vej endte, og den anden fortsætter",
+  "seo_title": "Huntington: Genterapi eller antisense? | Medizin Aktuell",
+  "seo_desc": "Tominersen stoppet, AMT-130 afventer FDA: Genterapi og antisense mod Huntingtons sygdom sammenlignet – virkemåde, forsøg, status 2026.",
+  "focus": "Huntington genterapi",
+  "slug": "genterapi-eller-antisense-huntington",
+  "sha": "40b66bff736f734c55fd3341b2d634e8fe987b58c2775484c0947aefb4f8755a",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/huntington/da.html",
+  "bytes": 9029
+ },
+ "nb": {
+  "title": "Genterapi eller antisense ved Huntingtons sykdom? Hvorfor én vei tok slutt og én går videre",
+  "seo_title": "Huntington: genterapi eller antisense? | Medizin Aktuell",
+  "seo_desc": "Tominersen stanset, AMT-130 venter på FDA-avgjørelse: genterapi og antisense ved Huntingtons sykdom sammenlignet – virkemåte, studier, status 2026.",
+  "focus": "Huntington genterapi",
+  "slug": "genterapi-eller-antisense-huntington-sykdom",
+  "sha": "e94eb78de23211f8ad6f5d39cc69b95dcefcbd595e9b61cfaffe46d91481da8e",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/huntington/nb.html",
+  "bytes": 8882
+ },
+ "sv": {
+  "title": "Genterapi eller antisense vid Huntingtons sjukdom? Varför den ena vägen tog slut och den andra fortsätter",
+  "seo_title": "Huntington: genterapi eller antisense? | Medizin Aktuell",
+  "seo_desc": "Tominersen stoppat, AMT-130 inför FDA-beslut: genterapi och antisense vid Huntingtons sjukdom i jämförelse – verkningssätt, studier, läget 2026.",
+  "focus": "Huntington genterapi",
+  "slug": "genterapi-eller-antisense-huntingtons-sjukdom",
+  "sha": "c79373f43189ebb174f5e3f56c24bcce769ceccad67a411ec1dd6643e4e155a4",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/huntington/sv.html",
+  "bytes": 8930
+ }
+}
