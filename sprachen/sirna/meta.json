@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "siRNA mı, antisens oligonükleotid mi? Etki mekanizması, ilaçlar, farklar",
+  "seo_title": "siRNA mı, antisens (ASO) mu? Fark nedir | Medizin Aktuell",
+  "seo_desc": "siRNA mı, antisens oligonükleotid mi – fark nedir? Yapı, etki mekanizması, örnekler ve gen tedavisinden farkları anlaşılır bir dille.",
+  "focus": "siRNA antisens oligonükleotid",
+  "slug": "sirna-mi-antisens-oligonukleotid-mi",
+  "sha": "50f021f0a86fc92b6ed19e4cec648a75ef36728253c24a06e7d8e0facd42e1fb",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sirna/tr.html",
+  "bytes": 8425
+ },
+ "es": {
+  "title": "¿siRNA u oligonucleótido antisentido? Mecanismo, medicamentos, diferencias",
+  "seo_title": "¿siRNA o antisentido (ASO)? La diferencia | Medizin Aktuell",
+  "seo_desc": "¿siRNA u oligonucleótido antisentido? Cuál es la diferencia: estructura, mecanismo de acción, ejemplos y en qué se distinguen de la terapia génica.",
+  "focus": "siRNA oligonucleótido antisentido",
+  "slug": "sirna-u-oligonucleotido-antisentido",
+  "sha": "a6985126b2752e238cd0dde5f564116c11d439aaab2a627fca46fdb39ca1cb46",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sirna/es.html",
+  "bytes": 8529
+ },
+ "fr": {
+  "title": "siRNA ou oligonucléotide antisens ? Mode d’action, médicaments, différences",
+  "seo_title": "siRNA ou antisens (ASO) ? La différence | Medizin Aktuell",
+  "seo_desc": "siRNA ou oligonucléotide antisens : quelle différence ? Structure, mode d’action, exemples et ce qui les distingue de la thérapie génique.",
+  "focus": "siRNA oligonucléotide antisens",
+  "slug": "sirna-ou-oligonucleotide-antisens",
+  "sha": "c736f96c55c93ba42ad74476396515fc7e2afd17632965d8c206634ec99f0ba8",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sirna/fr.html",
+  "bytes": 8998
+ },
+ "it": {
+  "title": "siRNA o oligonucleotide antisenso? Come agiscono, farmaci, differenze",
+  "seo_title": "siRNA o antisenso (ASO)? La differenza | Medizin Aktuell",
+  "seo_desc": "siRNA o oligonucleotide antisenso: qual è la differenza? Struttura, meccanismo d’azione, esempi e in che cosa si distinguono dalla terapia genica.",
+  "focus": "siRNA oligonucleotide antisenso",
+  "slug": "sirna-o-oligonucleotide-antisenso",
+  "sha": "322b506abc2f92e6710b0d3718b26ba960802e42abb06ae95b31c331002b1f60",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sirna/it.html",
+  "bytes": 8419
+ },
+ "fi": {
+  "title": "siRNA vai antisense-oligonukleotidi? Toimintaperiaate, lääkkeet, erot",
+  "seo_title": "siRNA vai antisense (ASO)? Mikä on ero | Medizin Aktuell",
+  "seo_desc": "siRNA vai antisense-oligonukleotidi – mikä on ero? Rakenne, toimintaperiaate, esimerkit ja se, miten ne eroavat geeniterapiasta.",
+  "focus": "siRNA antisense-oligonukleotidi",
+  "slug": "sirna-vai-antisense-oligonukleotidi",
+  "sha": "5e4150c7ce80283cf7d0b2691b17bbc735df40b175265ce3b22a4e5d0d4973e7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sirna/fi.html",
+  "bytes": 8058
+ },
+ "da": {
+  "title": "siRNA eller antisense-oligonukleotid? Virkemåde, lægemidler, forskelle",
+  "seo_title": "siRNA eller antisense (ASO)? Forskellen | Medizin Aktuell",
+  "seo_desc": "siRNA eller antisense-oligonukleotid – hvad er forskellen? Opbygning, virkemåde, eksempler, og hvordan de adskiller sig fra genterapi.",
+  "focus": "siRNA antisense-oligonukleotid",
+  "slug": "sirna-eller-antisense-oligonukleotid",
+  "sha": "37412c2339b76d4924be400b6eeb298b32a9f71c7f883ce07bff15848796c36d",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sirna/da.html",
+  "bytes": 7885
+ },
+ "nb": {
+  "title": "siRNA eller antisense-oligonukleotid? Virkemåte, legemidler, forskjeller",
+  "seo_title": "siRNA eller antisense (ASO)? Forskjellen | Medizin Aktuell",
+  "seo_desc": "siRNA eller antisense-oligonukleotid – hva er forskjellen? Oppbygning, virkemåte, eksempler og hvordan de skiller seg fra genterapi.",
+  "focus": "siRNA antisense-oligonukleotid",
+  "slug": "sirna-eller-antisense-oligonukleotid-forskjell",
+  "sha": "ffe65006d47f7168c47e499a0f70c7f23acfa26fdfd307c0d39ddab4bae9949f",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sirna/nb.html",
+  "bytes": 7876
+ },
+ "sv": {
+  "title": "siRNA eller antisense-oligonukleotid? Verkningssätt, läkemedel, skillnader",
+  "seo_title": "siRNA eller antisense (ASO)? Skillnaden | Medizin Aktuell",
+  "seo_desc": "siRNA eller antisense-oligonukleotid – vad är skillnaden? Uppbyggnad, verkningssätt, exempel och hur de skiljer sig från genterapi.",
+  "focus": "siRNA antisense-oligonukleotid",
+  "slug": "sirna-eller-antisense-oligonukleotid-skillnad",
+  "sha": "835febf45d67ee0d7b0b10de00d71eca9e7b617b46d9209c19c8f84e52b5db06",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/sirna/sv.html",
+  "bytes": 7832
+ }
+}
