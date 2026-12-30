@@ -1,0 +1,62 @@
+s1	Longevity research is attracting ever larger sums: in June 2026, the San Francisco start-up NewLimit closed a financing round of 435 million US dollars at a valuation of 3.1 billion dollars. With the money, the company wants to bring into the clinic a therapy intended to rejuvenate aged liver cells epigenetically.
+s2	In short:
+s3	NewLimit wants to “rejuvenate” aged liver cells epigenetically using transcription factors delivered as mRNA. So far there are only laboratory and animal data, according to the company. A first trial in humans has been announced for 2027 – in a liver disease, not against ageing as such. No treatment is available.
+s4	Who is behind it?
+s5	NewLimit was founded in 2021 by Coinbase CEO Brian Armstrong, investor Blake Byers and biologist Jacob Kimmel. The current round was led by Founders Fund; participants include Thrive Capital, Kleiner Perkins and – notably – Eli Lilly Ventures, the investment arm of one of the world's largest pharmaceutical companies.
+s6	The sum also stands out compared with the company's earlier rounds: according to the trade publication STAT, NewLimit raised 130 million dollars in May 2025, followed shortly afterwards by another 45 million. The valuation of around 3.1 billion dollars was stated by co-founder and chief executive Jacob Kimmel himself.
+s7	The approach
+s8	Like other companies in the sector, NewLimit is relying on epigenetic reprogramming: certain transcription factors are intended to make old cells adopt a younger gene activity pattern again. Instead of the well-known Yamanaka factors, the company uses its own combinations of fewer than ten factors.
+s9	The instructions for these factors are administered as mRNA in lipid nanoparticles – the same technology that was used in the mRNA vaccines. Lipid nanoparticles accumulate particularly in the liver. Unlike virus-based gene vectors, the mRNA is broken down again after a short time, which could limit the duration of the effect and make it more controllable.
+s10	Background: what does reprogramming mean?
+s11	The foundations were laid by the Japanese researcher Shinya Yamanaka, who showed in 2006 that four transcription factors can return mature body cells to a stem-cell-like state. He received the Nobel Prize for this in 2012. In
+s12	partial reprogramming
+s13	by contrast, cells are meant to be “wound back” only part of the way: they should take on younger characteristics while keeping their identity as liver, blood vessel or immune cells. This is where a key safety question lies. If cells are reprogrammed too far, they can lose their function; in animal experiments with permanently activated Yamanaka factors, tumours developed. Short-lived mRNA packaged in
+s14	lipid nanoparticles
+s15	is intended to limit this risk, because the factors are produced only temporarily.
+s16	Stage of development
+s17	According to the company, only preclinical data from cell and mouse models are available so far.
+s18	A first clinical trial is planned for 2027 – not against “ageing” but against
+s19	fatty liver disease
+s20	MASLD)
+s21	Observers expect the first trial data in two to three years at the earliest.
+s22	According to the company, its lead candidate was able to reset the cellular age of older human liver cells in the laboratory. Treated older animals were reportedly better able to cope with stresses that typically affect an ageing liver. Figures, animal models and endpoints have not been disclosed publicly in detail. Besides the liver, NewLimit is pursuing programmes in blood vessel cells and immune cells.
+s23	Assessment
+s24	The funding shows how heavily investors and the pharmaceutical industry are now betting on reprogramming. At the same time, none of these technologies has yet shown in humans that it actually rejuvenates organs. Choosing a specific disease such as fatty liver as the first target is typical – regulatory authorities do not yet recognise “ageing” as a treatable indication. In addition, many details come from company statements and media reports, not from peer-reviewed publications.
+s25	Even chief executive Kimmel acknowledges that the longevity sector has suffered in the past from overblown promises and too little rigorous science. Trade media accordingly stress that what matters is not the size of the funding round but whether the first trial in humans succeeds.
+s26	The wider field: reprogramming reaches the clinic
+s27	NewLimit is not alone. In January 2026, the US company Life Biosciences became the first to receive clearance from the US Food and Drug Administration (FDA) for a phase 1 trial of a partial reprogramming therapy. It is injected directly into the eye and is intended to rejuvenate damaged nerve cells in glaucoma and in a particular circulatory disorder of the optic nerve (NAION). While Life Biosciences uses a gene vector for this, NewLimit relies on short-lived mRNA. Unlike gene therapy, mRNA does not enter the cell nucleus and does not alter the genome – a difference explained in more detail in our article
+s28	mRNA vaccine or gene therapy?
+s29	What is already approved for fatty liver disease
+s30	The choice of the first indication is no accident: for the advanced inflammatory form of fatty liver disease, MASH, the first medicines are now available, and new approaches will have to measure up to them. In the EU, resmetirom (brand name Rezdiffra) received conditional marketing authorisation on 18 August 2025 for adults with MASH and moderate to advanced liver scarring (fibrosis stage F2 or F3), used together with diet and physical activity. In the pivotal trial involving 917 adults, MASH resolved after twelve months without worsening of fibrosis in around 26 to 30 percent of treated patients, depending on the dose, compared with around 10 percent on placebo. A reprogramming therapy would have to show that it can match or exceed this in such trials.
+s31	What does this mean for patients?
+s32	There is currently no rejuvenation therapy for the liver or any other organ – not even as part of a trial that patients could join. Paid offers promising “cell rejuvenation” are not based on verified data. Fatty liver disease itself is very common. Weight loss, regular physical activity, a balanced diet and little alcohol are considered the foundation of treatment; for advanced forms, the first medicines have now been approved. Anyone with questions about their liver values should have them checked by their family doctor or at a liver clinic.
+s33	What happens next?
+s34	As is usual for new drugs, the announced first trial is likely to focus mainly on safety and tolerability in a small number of people. Only after that will it be possible to judge whether the approach measurably improves liver function. Whether it will one day lead to a treatment for age-related diseases remains open.
+s35	Frequently asked questions
+s36	What is partial reprogramming?
+s37	Cells temporarily receive certain regulatory proteins (transcription factors) intended to return their gene activity pattern to a younger state. Unlike full reprogramming into stem cells, they are meant to keep their identity, for example as liver cells.
+s38	Does the mRNA therapy change the genome?
+s39	No. mRNA serves only as a temporary blueprint for proteins, is broken down after a short time and does not enter the cell nucleus. The intended change concerns the epigenetic marks – which genes are switched on or off – not the DNA sequence.
+s40	When could such a treatment become available?
+s41	That cannot be predicted. The first trial has been announced for 2027 and is likely to focus initially on safety and tolerability. Experience shows that it takes many years for a new drug to reach possible approval, and many candidates fail along the way.
+s42	What helps with fatty liver disease today?
+s43	The foundation is a change in lifestyle: weight loss if overweight, regular physical activity, a balanced diet and as little alcohol as possible. For advanced forms with liver inflammation and scarring, approved medicines are now available; whether they are suitable is decided by the treating doctor.
+s44	How reliable is the study?
+s45	Low reliability
+s46	Studied in
+s47	Cell cultures and laboratory animals (according to the company)
+s48	Study type
+s49	Preclinical data, not published in a scientific journal
+s50	Funding
+s51	Company (venture capital, including Founders Fund and Eli Lilly Ventures)
+s52	There are no data in humans yet; the first clinical trial has been announced for 2027.
+s53	Note: This article is for general information only, does not replace medical advice and does not constitute investment advice. Last updated: December 2026.
+s54	More on this topic:
+s55	Longevity in 2026 – what research really shows
+s56	Sources
+s57	Angel Investors Network: NewLimit's $435M Series C (07.06.2026)
+s58	Sacra: NewLimit could productize reprogramming
+s59	STAT: Longevity startup NewLimit raises $435 million ahead of first clinical trial (02.06.2026)
+s60	Longevity.Technology: No limits: NewLimit lands $435m ahead of human trials (03.06.2026)
+s61	EMA: Rezdiffra (resmetirom) – EPAR
+s62	Fortune: Life Biosciences gets FDA approval for the first partial de-aging human trial (30.01.2026)
