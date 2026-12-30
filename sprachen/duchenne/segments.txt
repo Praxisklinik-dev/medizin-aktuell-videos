@@ -1,0 +1,54 @@
+s1	In short:
+s2	Both approaches aim to partly replace dystrophin, the muscle protein missing in Duchenne muscular dystrophy, but they work in very different ways. Gene therapy (delandistrogene moxeparvovec) delivers the blueprint for a shortened "micro-dystrophin" to muscle cells in a single infusion; it is licensed in the US for ambulatory children aged 4 and over, while the EU refused it in 2025. Exon-skipping drugs (eteplirsen, golodirsen, viltolarsen, casimersen) are infused weekly, suit only specific mutations and are likewise approved only in the US (viltolarsen also in Japan). Neither approach is routinely available in Europe at present.
+s3	Duchenne muscular dystrophy is the most common inherited muscle disease of childhood. Changes in the dystrophin gene on the X chromosome leave muscle fibres without a structural protein, and the muscles weaken over years. Corticosteroids, physiotherapy and heart and lung care remain the foundation of treatment. Two newer approaches try to tackle the cause, and they are often confused.
+s4	Gene therapy and exon skipping compared
+s5	Feature
+s6	Gene therapy (delandistrogene moxeparvovec)
+s7	Exon skipping (antisense oligonucleotides)
+s8	How it works
+s9	An AAV vector (serotype rh74) carries the gene for a greatly shortened dystrophin ("micro-dystrophin") into muscle cells
+s10	A short synthetic molecule (PMO) hides one building block (exon) from the splicing machinery, so a shorter, partly functional dystrophin is produced
+s11	Who it suits
+s12	Independent of the exact mutation; excluded are deletions in exon 8 and/or 9
+s13	Only mutations amenable to the respective exon: exon 51 (eteplirsen), exon 53 (golodirsen, viltolarsen), exon 45 (casimersen)
+s14	Administration
+s15	One intravenous infusion
+s16	Weekly intravenous infusion, ongoing
+s17	Approval
+s18	US: accelerated approval 2023, now ambulatory patients aged 4 and over; approved in nine countries according to Roche (including Japan). EU: refused by the EMA on 24 September 2025
+s19	US: accelerated approvals 2016 (eteplirsen), 2019 (golodirsen), 2020 (viltolarsen), 2021 (casimersen); Japan: viltolarsen 2021. EU: eteplirsen refused in 2018, no exon-skipping drug licensed
+s20	Evidence
+s21	In the pivotal trial of 125 children aged 4 to 7, the difference on the NSAA movement scale was 0.65 points out of 34, which the EMA judged not statistically significant
+s22	Small rises in muscle dystrophin (golodirsen about 1% at 48 weeks, casimersen 0.9 to 1.7%, viltolarsen up to about 5% at 24 weeks); the confirmatory ESSENCE trial found no significant difference from placebo in stair climbing
+s23	Risks
+s24	Acute serious liver injury up to liver failure (US boxed warning since November 2025); two deaths in non-ambulatory patients in 2025, use in that group stopped
+s25	Kidney monitoring (golodirsen), infection risk from the venous access needed for weekly infusions; the drug is cleared quickly by the kidneys
+s26	What does this mean for patients?
+s27	For families in the UK and the EU, the first point is that neither approach is routinely available. The EMA refused the gene therapy in 2025 because the measured rise in dystrophin could not be linked to a demonstrable improvement in movement. According to the French patient organisation AFM-Téléthon (June 2026), Roche is preparing a new placebo-controlled phase III trial, including in Europe, to generate data for a resubmission. For exon skipping, the FDA granted accelerated approvals on the basis of small dystrophin increases alone; the confirmatory trials ESSENCE (golodirsen, casimersen) and RACER53 (viltolarsen) missed their primary endpoints.
+s28	Genetic diagnosis is essential: only the mutation pattern shows whether exon skipping could be an option at all. Access in Europe is currently conceivable only through clinical trials, and neuromuscular centres advise on this. Whether treatment makes sense depends on age, walking ability, liver function and the specific mutation.
+s29	Frequently asked questions
+s30	Is Duchenne gene therapy approved in Europe?
+s31	No. The EMA refused the application for conditional approval on 24 September 2025. The therapy is approved in the US and Japan, among other countries. Roche plans a new trial for a resubmission.
+s32	Does exon skipping cure Duchenne muscular dystrophy?
+s33	No. The aim is a shorter, partly functional dystrophin similar to the milder Becker form. The amounts of dystrophin measured so far are small, and a clear benefit for mobility has not been shown in confirmatory trials.
+s34	Why is the gene therapy restricted to ambulatory children?
+s35	After two deaths from acute liver failure in non-ambulatory adolescents, use in that group was stopped in the US in 2025; since November 2025 it is indicated only for ambulatory patients aged 4 and over.
+s36	Can the two approaches be combined?
+s37	There is no approved combination. They act at different points; whether a sequence would be useful is being studied in trials.
+s38	Related reading
+s39	Muscular dystrophy (inherited muscle wasting)
+s40	in the medical encyclopaedia
+s41	General information, not a substitute for medical advice. Last updated: December 2026.
+s42	Sources
+s43	European Medicines Agency: Elevidys (delandistrogene moxeparvovec) – refusal of the marketing authorisation, 24 September 2025.
+s44	ema.europa.eu
+s45	Roche: Regulatory update on Elevidys gene therapy for Duchenne muscular dystrophy in the EU, 25 July 2025.
+s46	roche.com
+s47	CGTLive: Roche slammed with negative EMA CHMP opinion – Elevidys status timeline (as of 8 September 2026).
+s48	cgtlive.com
+s49	World Duchenne Organization: Mutation specific approaches (updated 17 December 2025).
+s50	worldduchenne.org
+s51	TREAT-NMD: Mutation specific approaches – exon skipping (updated 9 September 2026).
+s52	treat-nmd.org
+s53	AFM-Téléthon: Advances in research 2026 – Duchenne and Becker muscular dystrophy (June 2026).
+s54	afm-telethon.fr
