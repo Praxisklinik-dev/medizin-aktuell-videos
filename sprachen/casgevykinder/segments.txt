@@ -1,0 +1,68 @@
+s1	Almost three years after the world's first approval of a CRISPR medicine, the gene scissors are reaching paediatrics: in July 2026, the US Food and Drug Administration (FDA) extended the use of Casgevy (exagamglogene autotemcel, exa-cel for short) to children aged two and over with sickle cell disease or transfusion-dependent beta thalassaemia.
+s2	In short (as of December 2026):
+s3	Casgevy has been approved in the USA for children aged two and over since 1 July 2026, and in the UK for those aged five and over since 29 October 2026. In the EU, including Germany, the approval still applies from age twelve. It treats sickle cell disease and transfusion-dependent beta thalassaemia.
+s4	How Casgevy works
+s5	What the studies show
+s6	In the trials on which the EU approval is based (ages 12 to 35), 28 of 29 evaluable people with severe sickle cell disease had no painful vaso-occlusive crises for at least twelve consecutive months, according to the European Medicines Agency (EMA). In beta thalassaemia, 39 of 42 treated patients went at least a year without blood transfusions. According to the manufacturers CRISPR Therapeutics and Vertex, the extension to younger children could make around 5,500 additional patients eligible.
+s7	Availability and costs
+s8	Applications for approval for the 5 to 11 age group have been submitted in the UK and Saudi Arabia, among other countries.
+s9	Update:
+s10	the UK regulator MHRA extended the approval to children aged five and over on 29 October 2026.
+s11	Revenue rose to 76 million US dollars in the second quarter of 2026 – a sign that the treatment is slowly reaching routine care.
+s12	The limitations
+s13	Despite its successes, the therapy remains demanding: it is only possible in specialised centres and requires stem cell collection and a gruelling chemotherapy (conditioning), which can, among other things, impair fertility. For families, this means weeks in hospital. Research is therefore working on procedures in which the gene scissors act directly in the body – without cell collection and without chemotherapy.
+s14	How the treatment works in practice
+s15	Several months usually pass between the first appointment at the treatment centre and the return of the modified cells. First, medicines are used to draw blood-forming stem cells out of the bone marrow into the blood, where they are collected by a process similar to blood filtering (apheresis); sometimes several collection cycles are needed. The cells are then edited and tested in a specialised laboratory. Before they are returned, patients receive high-dose chemotherapy with busulfan, which largely switches off their own bone marrow and makes room for the modified cells. Until these have engrafted and are producing enough immune cells and platelets again, patients stay in hospital under strict infection control, usually for several weeks.
+s16	What does this mean for patients?
+s17	In Germany and the rest of the EU, the US decision changes nothing for now: Casgevy may only be used routinely from age twelve, and according to the EU approval only when a stem cell transplant is appropriate but no suitable donor is available. For younger children, established treatments remain the standard – hydroxycarbamide (hydroxyurea) in sickle cell disease, for example, regular blood transfusions combined with medicines against iron overload in thalassaemia, and a conventional stem cell transplant if a matching sibling donor is available. These treatments should not be interrupted in anticipation of gene therapy. Families considering gene therapy should contact a centre for haemoglobin disorders early. There they can also discuss whether eggs, sperm or reproductive tissue can be frozen before chemotherapy. For more on the different approaches, see
+s18	In vivo or ex vivo gene therapy?
+s19	and our encyclopedia entry on
+s20	sickle cell anaemia
+s21	Limitations of the trial data
+s22	Both the pivotal trials in adolescents and adults and the paediatric trials are open-label and have no comparison group; some results come from interim analyses. Among children aged 5 to 11, only 8 and 9 children respectively could be evaluated, and there are no separate efficacy data for children aged two to four. How long the effect lasts and what late effects gene editing or chemotherapy may have – such as infertility or second cancers – can only be shown by the planned follow-up of up to 15 years. This is one reason why the EU initially granted Casgevy only a conditional approval.
+s23	Conclusion
+s24	The extension to young children is an important step: the earlier the disease is stopped, the less organ damage can occur. At the same time, price and effort show that access to gene editing is still very unevenly distributed worldwide – especially in regions where sickle cell disease is most common.
+s25	Frequently asked questions
+s26	From what age is Casgevy approved?
+s27	That depends on the country. In the USA from age two (since July 2026), in the UK from age five (since October 2026). In the EU, the approval applies from age twelve (as of December 2026).
+s28	Can children in Germany be treated with Casgevy?
+s29	Routinely only from age twelve, as that is what the EU approval states. Whether and when it will be extended to younger children is open. Specialised centres for blood disorders in children can answer questions about this.
+s30	Why does early treatment matter?
+s31	Sickle cell disease and severe beta thalassaemia can damage organs over the years, for example through blocked blood vessels or iron overload. The earlier the disease is slowed, the less damage can occur. This has to be weighed against the burden of chemotherapy.
+s32	Is Casgevy a cure?
+s33	The treatment is intended to work permanently, because the modified stem cells keep producing new blood cells for life. However, the underlying genetic trait remains and can be passed on to children, as eggs and sperm are not modified. Experts do not yet know how stable the effect will be over decades.
+s34	How long does treatment with Casgevy take?
+s35	Several months usually pass between stem cell collection and the return of the cells. Chemotherapy is followed by a hospital stay of several weeks, and then by close check-ups at the treatment centre.
+s36	Read more:
+s37	Charité treats first patient with Casgevy outside a trial
+s38	Lonvo-z: gene editing inside the body
+s39	Encyclopedia: CRISPR-Cas9
+s40	Encyclopedia: Thalassaemia
+s41	How reliable is the study?
+s42	Low reliability
+s43	Studied in
+s44	Humans (children aged 5 to 11: 11 with sickle cell disease, 8 of them evaluable, and 15 with beta thalassaemia, 9 of them evaluable; for children aged 2 to 4 the results were extrapolated, the FDA cites no separate data)
+s45	Study type
+s46	Ongoing phase 3 studies (CLIMB-151, CLIMB-141), open-label, single dose
+s47	Duration
+s48	Primary goal: 12 consecutive months without severe crises or without transfusions; long-term follow-up of up to 15 years
+s49	Funding
+s50	Manufacturer (Vertex)
+s51	All 8 evaluable children with sickle cell disease remained free of severe crises, and 8 of 9 with beta thalassaemia free of transfusions – in very few children. The approval also draws on data from older patients.
+s52	Note: General information only; it does not replace medical advice. As of: December 2026.
+s53	More on this topic:
+s54	Sources
+s55	U.S. Food and Drug Administration (FDA): expanded approval from age two (01.07.2026)
+s56	MHRA: approval for children aged five and over in the UK (30.10.2026)
+s57	European Medicines Agency (EMA): Casgevy – EPAR (updated 12.10.2026)
+s58	Pharmacy Times: FDA expands Casgevy approval (July 2026)
+s59	Healio, 02.07.2026
+s60	CRISPR Therapeutics: Q2 2026 business update
+s61	Innovative Genomics Institute: CRISPR Clinical Trials – 2026 Update
+s62	Vertex: press release on the expanded approval from age two (Business Wire, 01.07.2026)
+s63	EMA: First gene editing therapy to treat beta thalassemia and severe sickle cell disease (recommendation for conditional approval, December 2023)
+s64	The Pharmaceutical Journal: MHRA extends approval for gene-editing therapy to patients aged five years and over (October 2026)
+h1	Both diseases are caused by defects in the gene for adult haemoglobin. Casgevy uses a clever detour: blood-forming stem cells are taken from the patients. In the laboratory, CRISPR-Cas9 switches off a genetic switch (<em>BCL11A</em>) that normally stops the production of fetal haemoglobin after birth. After conditioning chemotherapy, the patients receive their modified cells back – and produce fetal haemoglobin again, which takes over the function of the defective adult haemoglobin.
+h2	Casgevy is now approved in <strong>39 countries</strong> in North America, Europe and the Middle East.
+h3	In <strong>Germany</strong>, reimbursement for patients aged twelve and over was achieved in May 2026.
+h4	The list price in the USA is around <strong>2.2 million US dollars</strong>.
