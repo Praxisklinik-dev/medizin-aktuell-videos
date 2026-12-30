@@ -1,8 +1,8 @@
 {
- "stand": "2026-12-29T14:59Z",
+ "stand": "2026-12-30T14:16Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 9,
- "aufrufe_gesamt": 12965,
+ "aufrufe_gesamt": 12995,
  "videos_gesamt": 119,
  "videos": [
   {
@@ -21,6 +21,15 @@
    "privacy": "public",
    "views": 500,
    "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "WcRcrvu7Gsk",
+   "title": "Mythos-Check: Schützt Vitamin C vor Erkältung? #Shorts",
+   "published": "2026-12-19T11:00:08Z",
+   "privacy": "public",
+   "views": 498,
+   "likes": 4,
    "comments": 1
   },
   {
@@ -55,7 +64,7 @@
    "title": "Mythos-Check: Butter oder Zahnpasta bei Verbrennungen? #Shorts",
    "published": "2026-12-24T19:45:31Z",
    "privacy": "public",
-   "views": 335,
+   "views": 336,
    "likes": 2,
    "comments": 1
   },
@@ -100,7 +109,7 @@
    "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
    "published": "2026-12-21T17:00:23Z",
    "privacy": "public",
-   "views": 301,
+   "views": 309,
    "likes": 2,
    "comments": 1
   },
@@ -123,21 +132,21 @@
    "comments": 1
   },
   {
-   "id": "_shpF-nx6NI",
-   "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
-   "published": "2026-12-04T09:30:22Z",
-   "privacy": "public",
-   "views": 264,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "uDXSl-DGZI8",
    "title": "Krankheiten erkennen, bevor sie ausbrechen? So könnte Medizin 2036 aussehen #Shorts",
    "published": "2026-12-04T18:30:02Z",
    "privacy": "public",
    "views": 263,
    "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "_shpF-nx6NI",
+   "title": "Eine Infusion gegen hohes Cholesterin? Was Gen-Editierung bisher kann #Shorts",
+   "published": "2026-12-04T09:30:22Z",
+   "privacy": "public",
+   "views": 263,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -226,7 +235,7 @@
    "title": "Mythos-Check: Braucht man im Alter weniger Schlaf? #Shorts",
    "published": "2026-12-23T08:00:34Z",
    "privacy": "public",
-   "views": 191,
+   "views": 192,
    "likes": 1,
    "comments": 1
   },
@@ -235,7 +244,7 @@
    "title": "Findet KI bei der Darmspiegelung mehr Polypen? Die überraschende Kehrseite #Shorts",
    "published": "2026-12-04T12:30:05Z",
    "privacy": "public",
-   "views": 189,
+   "views": 190,
    "likes": 1,
    "comments": 1
   },
@@ -334,7 +343,7 @@
    "title": "Mythos-Check: Antibiotika und Alkohol – niemals? #Shorts",
    "published": "2026-12-23T19:45:31Z",
    "privacy": "public",
-   "views": 124,
+   "views": 125,
    "likes": 1,
    "comments": 1
   },
@@ -357,15 +366,6 @@
    "comments": 1
   },
   {
-   "id": "GSB0Umv5OoQ",
-   "title": "Mythos-Check: Verlängern Multivitamine das Leben? #Shorts",
-   "published": "2026-12-18T19:45:01Z",
-   "privacy": "public",
-   "views": 115,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "KVwlYzEUJ4M",
    "title": "Hyaluronsäure trinken für schönere Haut? Was die Placebo-Studie wirklich zeigt #Shorts",
    "published": "2026-11-26T12:30:05Z",
@@ -379,7 +379,7 @@
    "title": "Mythos-Check: Macht Stress graue Haare? #Shorts",
    "published": "2026-12-22T08:00:09Z",
    "privacy": "public",
-   "views": 112,
+   "views": 113,
    "likes": 1,
    "comments": 1
   },
@@ -393,6 +393,15 @@
    "comments": 2
   },
   {
+   "id": "XF_gkF_6lz4",
+   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
+   "published": "2026-12-26T19:45:18Z",
+   "privacy": "public",
+   "views": 108,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "Hzxqy_fC5MY",
    "title": "Medizin 2041: Gentherapie, Schweineniere, Klinik im Wohnzimmer? #Shorts",
    "published": "2026-11-06T17:06:19Z",
@@ -400,15 +409,6 @@
    "views": 108,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "XF_gkF_6lz4",
-   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
-   "published": "2026-12-26T19:45:18Z",
-   "privacy": "public",
-   "views": 107,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "GUJcunPZdoo",
@@ -465,6 +465,24 @@
    "comments": 1
   },
   {
+   "id": "h7SFv1Ay0TM",
+   "title": "Mythos-Check: Helfen Antibiotika gegen Erkältung? #Shorts",
+   "published": "2026-11-16T11:30:09Z",
+   "privacy": "unlisted",
+   "views": 97,
+   "likes": 3,
+   "comments": 1
+  },
+  {
+   "id": "87xvSWG6ZmQ",
+   "title": "Mythos-Check: Hat Spinat wirklich so viel Eisen? #Shorts",
+   "published": "2026-11-17T11:30:28Z",
+   "privacy": "unlisted",
+   "views": 96,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "87xvSWG6ZmQ",
    "title": "Mythos-Check: Hat Spinat wirklich so viel Eisen? #Shorts",
    "published": "2026-11-17T11:30:28Z",
@@ -478,7 +496,7 @@
    "title": "NMN & NR: Jungbrunnen oder nur ein Laborwert? #Shorts",
    "published": "2026-12-26T17:45:13Z",
    "privacy": "public",
-   "views": 93,
+   "views": 94,
    "likes": 1,
    "comments": 1
   },
@@ -663,6 +681,15 @@
    "comments": 1
   },
   {
+   "id": "F3N8lLmSNWg",
+   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
+   "published": "2026-12-23T17:00:27Z",
+   "privacy": "public",
+   "views": 54,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "RUaQAEdM-EQ",
    "title": "Myth Check: Does Vitamin C Prevent Colds? #Shorts",
    "published": "2026-12-19T15:30:09Z",
@@ -699,15 +726,6 @@
    "comments": 0
   },
   {
-   "id": "F3N8lLmSNWg",
-   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
-   "published": "2026-12-23T17:00:27Z",
-   "privacy": "public",
-   "views": 53,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "dKObFQy8f44",
    "title": "Darf ich ChatGPT nach Symptomen fragen? #Shorts",
    "published": "2026-10-31T22:12:04Z",
@@ -715,6 +733,15 @@
    "views": 52,
    "likes": 2,
    "comments": 0
+  },
+  {
+   "id": "UTTA6f29qRE",
+   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
+   "published": "2026-11-29T18:30:32Z",
+   "privacy": "public",
+   "views": 50,
+   "likes": 1,
+   "comments": 1
   },
   {
    "id": "XcGzufP_C5Y",
@@ -726,21 +753,21 @@
    "comments": 1
   },
   {
-   "id": "UTTA6f29qRE",
-   "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
-   "published": "2026-11-29T18:30:32Z",
-   "privacy": "public",
-   "views": 49,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "qDkWvKV3SLg",
    "title": "Verstecktes Kortison in Hautcremes: Was ein Labortest in 6 von 18 Cremes fand #Shorts",
    "published": "2026-11-24T15:30:19Z",
    "privacy": "public",
    "views": 49,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "YlMH5Y6K9KI",
+   "title": "Kann Plaque in den Herzgefäßen schrumpfen? Neue Studie #Shorts",
+   "published": "2026-11-16T18:45:22Z",
+   "privacy": "unlisted",
+   "views": 48,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -823,6 +850,15 @@
    "views": 42,
    "likes": 2,
    "comments": 0
+  },
+  {
+   "id": "G4ZQIvhVa48",
+   "title": "Medizin 2031: Wie sieht der Arztbesuch in 5 Jahren aus? #Shorts",
+   "published": "2026-11-16T17:00:33Z",
+   "privacy": "unlisted",
+   "views": 41,
+   "likes": 2,
+   "comments": 1
   },
   {
    "id": "G4ZQIvhVa48",
@@ -969,6 +1005,15 @@
    "comments": 1
   },
   {
+   "id": "If-EtuUQrfY",
+   "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
+   "published": "2026-12-20T19:30:39Z",
+   "privacy": "public",
+   "views": 30,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "yAX0K9zuwvU",
    "title": "Vermeidbar: Masern, Ebola, Cholera – was Ärzte ohne Grenzen meldet #Shorts",
    "published": "2026-12-03T09:30:31Z",
@@ -985,15 +1030,6 @@
    "views": 30,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "If-EtuUQrfY",
-   "title": "Myth Check: Does Chocolate Cause Acne? #Shorts",
-   "published": "2026-12-20T19:30:39Z",
-   "privacy": "public",
-   "views": 29,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "9ETFlnxaBiE",
@@ -1041,6 +1077,15 @@
    "comments": 1
   },
   {
+   "id": "Ycba2z7O9vM",
+   "title": "Erkennt KI Hautkrebs? Was Apps und Geräte wirklich können #Shorts",
+   "published": "2026-12-01T12:30:15Z",
+   "privacy": "public",
+   "views": 26,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "ZGSZCPvQBC4",
    "title": "Laser-Haarentfernung für immer? Was „dauerhaft“ wirklich heißt #Shorts",
    "published": "2026-11-26T15:30:10Z",
@@ -1056,15 +1101,6 @@
    "privacy": "public",
    "views": 26,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "Ycba2z7O9vM",
-   "title": "Erkennt KI Hautkrebs? Was Apps und Geräte wirklich können #Shorts",
-   "published": "2026-12-01T12:30:15Z",
-   "privacy": "public",
-   "views": 25,
-   "likes": 2,
    "comments": 1
   },
   {
@@ -1234,7 +1270,7 @@
    "title": "Medikament aus der KI? Wie weit es wirklich ist #Shorts",
    "published": "2026-12-02T15:30:38Z",
    "privacy": "public",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comments": 1
   },
@@ -1473,6 +1509,60 @@
    "comments": 0
   },
   {
+   "id": "LuMMBQRDeeQ",
+   "title": "Mythos-Check: Macht Kortison-Creme die Haut dünn? #Shorts",
+   "published": "2026-12-30T10:53:43Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "_mktVYUd_No",
+   "title": "Myth Check: Are Expired Medicines Dangerous? #Shorts",
+   "published": "2026-12-30T01:24:24Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "rsLmtIuPnZY",
+   "title": "Myth Check: Is a Glass of Red Wine a Day Good for Your Heart? #Shorts",
+   "published": "2026-12-30T01:24:22Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "BqgHkLWIXsU",
+   "title": "Die Woche in der Medizin (KW 49): Gewalt bremst Ebola-Bekämpfung #Shorts",
+   "published": "2026-12-30T01:17:03Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "-iu-6YEkesg",
+   "title": "Die Woche in der Medizin (KW 52): Höhere Zuzahlungen ab 2027 #Shorts",
+   "published": "2026-12-30T00:52:13Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "9Jvc-4_Mi0c",
+   "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
+   "published": "2026-12-30T00:43:15Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "U1vJ6WeRjpA",
    "title": "Medizin 2051: Versorgung für Hochbetagte – Zukunft der Medizin, Teil 4 #Shorts",
    "published": "2026-11-16T15:16:42Z",
@@ -1611,42 +1701,6 @@
    "id": "6c70rVRek80",
    "title": "Tattoos komplett weglasern? Laser-Mythen im Check (5) #Shorts",
    "published": "2026-11-16T10:46:40Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "k3CEM5J_imo",
-   "title": "Erfindet KI Medikamente? Nobelpreis, AlphaFold und erste Studie #Shorts",
-   "published": "2026-11-16T10:46:35Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "U6e5YCyaB90",
-   "title": "Wirken Heimgeräte wie Praxislaser? Laser-Mythen (4) #Shorts",
-   "published": "2026-11-16T10:46:31Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "-g9DwS8BXPU",
-   "title": "Was verrät ein EKG mit KI? Herzschwäche und Vorhofflimmern #Shorts",
-   "published": "2026-11-16T09:33:13Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "V-nj1mGzBIw",
-   "title": "Im Sommer nie lasern? Laser-Mythen im Check #Shorts",
-   "published": "2026-11-16T09:33:10Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
