@@ -1,0 +1,24 @@
+{
+ "query": "pharmacy Unsplash",
+ "kind": "photo",
+ "items": [
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Japan_pt._2_%28Unsplash%29.jpg/1920px-Japan_pt._2_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "Redd Angelo reddangelo16",
+   "source": "https://commons.wikimedia.org/wiki/File:Japan_pt._2_(Unsplash).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "01.jpg"
+  },
+  {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Olsztyn%2C_Poland_%28Unsplash_nss2eRzQwgw%29.jpg/1920px-Olsztyn%2C_Poland_%28Unsplash_nss2eRzQwgw%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ext": "jpg",
+   "author": "freestocks.org freestocks",
+   "source": "https://commons.wikimedia.org/wiki/File:Olsztyn,_Poland_(Unsplash_nss2eRzQwgw).jpg",
+   "license": "CC0",
+   "provider": "commons",
+   "file": "02.jpg"
+  }
+ ]
+}
