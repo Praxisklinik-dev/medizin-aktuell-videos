@@ -3910,5 +3910,41 @@
   "query": "pharmacy shelf medicine cream",
   "kind": "photo",
   "n": 8
+ },
+ {
+  "key": "mythos_kortison2_cream",
+  "query": "cream Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison2_moisturizer",
+  "query": "moisturizer Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison2_skincare",
+  "query": "skincare Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison2_hands",
+  "query": "hands Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison2_pharmacy",
+  "query": "pharmacy Unsplash",
+  "kind": "photo",
+  "n": 12
+ },
+ {
+  "key": "mythos_kortison2_lotion",
+  "query": "lotion Unsplash",
+  "kind": "photo",
+  "n": 12
  }
 ]
