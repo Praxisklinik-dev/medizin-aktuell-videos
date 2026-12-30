@@ -1,0 +1,68 @@
+s1	In short:
+s2	Leukaemia and lymphoma are both cancers of white blood cells, but they start in different places. Leukaemia arises in the bone marrow and shows up mainly in the blood; lymphoma starts in lymphocytes within the lymphatic system and is usually noticed as painless swollen lymph nodes. The line is not perfectly sharp: chronic lymphocytic leukaemia (CLL) is now classed among the lymphomas.
+s3	Both conditions are often grouped together as “blood cancer”. For patients and families the distinction matters, because tests, course and treatment differ. This page explains the differences in general terms – a reliable diagnosis can only be made by specialists in haematology and oncology.
+s4	Leukaemia and lymphoma compared
+s5	Feature
+s6	Leukaemia
+s7	Lymphoma
+s8	Origin
+s9	Blood-forming stem cells in the bone marrow that develop into abnormal white blood cells
+s10	Abnormal lymphocytes (B or T cells) in the lymphatic system
+s11	Where it shows
+s12	Mainly in the blood and bone marrow
+s13	Mainly in lymph nodes, also in the spleen, bone marrow and other organs
+s14	Main types
+s15	Acute and chronic, lymphoid and myeloid forms: ALL, AML, CLL, CML
+s16	Hodgkin lymphoma and the much more common non-Hodgkin lymphomas with many subtypes
+s17	Typical signs
+s18	Pallor, tiredness and loss of stamina (anaemia), frequent infections, bruising, nosebleeds or bleeding gums
+s19	Painless swollen lymph nodes in the neck, armpit or groin; often fever, drenching night sweats, unintended weight loss (B symptoms)
+s20	Course
+s21	Acute forms progress quickly, chronic forms often slowly over years
+s22	Slow-growing (indolent) and fast-growing (aggressive) forms
+s23	Diagnosis
+s24	Full blood count with blood film, bone marrow examination, cell and genetic analyses
+s25	Removal of a whole lymph node or suspicious tissue for examination under the microscope; then imaging, blood tests and, if needed, bone marrow
+s26	Treatment in general
+s27	Chemotherapy, targeted drugs, immunotherapy, sometimes stem cell transplantation
+s28	Chemo-immunotherapy, radiotherapy, targeted drugs and, for some types, cell therapies such as CAR-T
+s29	How can I tell which one I have?
+s30	Neither leukaemia nor lymphoma can be recognised on your own. The symptoms are non-specific and in the vast majority of cases have harmless causes – swollen lymph nodes, for example, occur with almost every cold. Some patterns do help with orientation:
+s31	More suggestive of leukaemia:
+s32	signs of a shortage of healthy blood cells – persistent pallor and exhaustion, infections that do not clear up, pinpoint bleeding under the skin or unusually frequent bruising. Often an abnormal blood count at a routine check is the first clue.
+s33	More suggestive of lymphoma:
+s34	one or more lymph nodes that grow without an obvious infection, do not hurt and do not shrink over several weeks – frequently together with fever, night sweats and weight loss.
+s35	Overlap:
+s36	lymph nodes and spleen can also swell in leukaemia, and lymphoma can involve the bone marrow and change the blood count. CLL, for example, is often found by chance on a blood test even though it counts as a lymphoma.
+s37	The distinction can only be made with laboratory and tissue tests. What matters for treatment is not just “leukaemia or lymphoma” but the exact subtype.
+s38	When to see a doctor
+s39	Lymph nodes that enlarge without an infection, are painless and do not go down after a few weeks
+s40	Fever without an obvious cause, drenching night sweats or unintended weight loss
+s41	Persistent exhaustion and pallor, frequent or severe infections
+s42	Unusual bruising, pinpoint skin bleeding, frequent nosebleeds or bleeding gums
+s43	Call 112 (EU emergency number) immediately for heavy bleeding that will not stop, high fever with shivering or confusion, or shortness of breath.
+s44	Frequently asked questions
+s45	Is lymphoma a type of leukaemia?
+s46	No, they are two separate groups of blood cancer. Both affect white blood cells, but leukaemia starts in the bone marrow and lymphoma in the lymphatic system. A few types such as CLL sit right on the border.
+s47	Can a blood test show leukaemia or lymphoma?
+s48	Leukaemia usually changes the blood count clearly. In many lymphomas the blood count stays normal for a long time; the diagnosis is confirmed with a tissue sample, usually a removed lymph node.
+s49	Which one is more serious?
+s50	There is no general answer. Both groups include slow-growing types that are initially just monitored and fast-progressing types that need immediate treatment. Subtype, stage and general health are what count.
+s51	Are swollen lymph nodes a sign of cancer?
+s52	Usually not. They often swell with infections and go down again afterwards. Lymph nodes that grow without an infection, feel hard and painless or persist for weeks should be checked by a doctor.
+s53	Read more
+s54	Leukaemia in the Medical Encyclopedia
+s55	Lymphoma in the Medical Encyclopedia
+s56	Multiple myeloma
+s57	General information, not a substitute for medical advice. Last updated: November 2026.
+s58	Also of interest:
+s59	CAR-T or stem cell transplant? Two routes against blood cancer
+s60	Sources
+s61	MSD Manual Consumer Version (German edition): Overview of leukaemias.
+s62	msdmanuals.com
+s63	MSD Manual Consumer Version (German edition): Overview of lymphomas.
+s64	msdmanuals.com
+s65	German Federal Ministry of Health, gesund.bund.de: Non-Hodgkin lymphomas (2026).
+s66	gesund.bund.de
+s67	Austrian public health portal: Lymphomas – what are they?
+s68	gesundheit.gv.at

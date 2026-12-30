@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "Lösemi mi, lenfoma mı? İki kan kanseri türünün karşılaştırması",
+  "seo_title": "Lösemi mi, lenfoma mı? Aradaki farklar | Medizin Aktuell",
+  "seo_desc": "Lösemi mi, lenfoma mı – fark nedir? Köken, tipik belirtiler, tanı ve tedavi karşılaştırması; ayrıca hekime başvurmayı gerektiren uyarı işaretleri.",
+  "focus": "lösemi mi lenfoma mı",
+  "slug": "losemi-mi-lenfoma-mi",
+  "sha": "76c51251743400b3b873791df2561cc7d166c464ba20a15e476cc0cf4ddfdc83",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/leukaemie/tr.html",
+  "bytes": 8269
+ },
+ "es": {
+  "title": "¿Leucemia o linfoma? Dos cánceres de la sangre, comparados",
+  "seo_title": "¿Leucemia o linfoma? Las diferencias | Medizin Aktuell",
+  "seo_desc": "¿Leucemia o linfoma? Cuál es la diferencia: origen, signos típicos, diagnóstico y tratamiento comparados, y señales de alarma para acudir al médico.",
+  "focus": "leucemia o linfoma",
+  "slug": "leucemia-o-linfoma",
+  "sha": "37d530c7ac73697adb5b7d6a8d6dc10345d0b4b2d96675b8a9be74090f4f7db3",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/leukaemie/es.html",
+  "bytes": 8471
+ },
+ "fr": {
+  "title": "Leucémie ou lymphome ? Deux cancers du sang comparés",
+  "seo_title": "Leucémie ou lymphome ? Les différences | Medizin Aktuell",
+  "seo_desc": "Leucémie ou lymphome : quelle différence ? Origine, signes typiques, diagnostic et traitement comparés, plus les signes d’alerte à faire examiner.",
+  "focus": "leucémie ou lymphome",
+  "slug": "leucemie-ou-lymphome",
+  "sha": "21b1ac8215614fee384c95d61f732057a72f275a876b06c290e0a31aa2c604b6",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/leukaemie/fr.html",
+  "bytes": 8963
+ },
+ "it": {
+  "title": "Leucemia o linfoma? Due tumori del sangue a confronto",
+  "seo_title": "Leucemia o linfoma? Le differenze | Medizin Aktuell",
+  "seo_desc": "Leucemia o linfoma: qual è la differenza? Origine, segni tipici, diagnosi e trattamento a confronto, più i segnali d’allarme per cui rivolgersi al medico.",
+  "focus": "leucemia o linfoma",
+  "slug": "leucemia-o-linfoma-differenze",
+  "sha": "55bd079e2bd3e08f8b7bc79871af2312ba7971af7e4ae09d11a63fc5d141616c",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/leukaemie/it.html",
+  "bytes": 8167
+ },
+ "fi": {
+  "title": "Leukemia vai lymfooma? Kaksi verisyöpää vertailussa",
+  "seo_title": "Leukemia vai lymfooma: mikä on ero? | Medizin Aktuell",
+  "seo_desc": "Leukemia vai lymfooma – mikä on ero? Alkuperä, tyypilliset merkit, diagnoosi ja hoito vertailussa sekä varoitusmerkit: milloin lääkäriin.",
+  "focus": "leukemia vai lymfooma",
+  "slug": "leukemia-vai-lymfooma",
+  "sha": "0331129b474ccea9c453658b320f2beac50c3ea55274a191e637d5a9a7eedb6a",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/leukaemie/fi.html",
+  "bytes": 7874
+ },
+ "da": {
+  "title": "Leukæmi eller lymfom? To former for blodkræft sammenlignet",
+  "seo_title": "Leukæmi eller lymfom? Forskellene | Medizin Aktuell",
+  "seo_desc": "Leukæmi eller lymfom – hvad er forskellen? Oprindelse, typiske tegn, diagnose og behandling sammenlignet, plus advarselstegn, der kræver et lægebesøg.",
+  "focus": "leukæmi eller lymfom",
+  "slug": "leukaemi-eller-lymfom",
+  "sha": "b4ebb815bf578f7a24f4599bf1d77893275f0e2a45844dd330aafc7a42b88308",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/leukaemie/da.html",
+  "bytes": 7790
+ },
+ "nb": {
+  "title": "Leukemi eller lymfom? To typer blodkreft sammenlignet",
+  "seo_title": "Leukemi eller lymfom? Forskjellene | Medizin Aktuell",
+  "seo_desc": "Leukemi eller lymfom – hva er forskjellen? Opprinnelse, typiske tegn, diagnose og behandling sammenlignet, pluss varselsignaler for når du bør gå til lege.",
+  "focus": "leukemi eller lymfom",
+  "slug": "leukemi-eller-lymfom",
+  "sha": "8a43efa109828e7a8d2ab5f26f00ea3d81c59be85cc509a8a6d8f835cc633f28",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/leukaemie/nb.html",
+  "bytes": 7674
+ },
+ "sv": {
+  "title": "Leukemi eller lymfom? Två blodcancerformer i jämförelse",
+  "seo_title": "Leukemi eller lymfom? Skillnaden | Medizin Aktuell",
+  "seo_desc": "Leukemi eller lymfom – vad är skillnaden? Ursprung, typiska tecken, diagnos och behandling i jämförelse, samt varningstecken för när du bör söka läkare.",
+  "focus": "leukemi eller lymfom",
+  "slug": "leukemi-eller-lymfom-skillnad",
+  "sha": "75a6b36b4a441573d6d1ffee6487a19ef8f6a4503a65a58aa01d313d8e68664c",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/leukaemie/sv.html",
+  "bytes": 7813
+ }
+}
