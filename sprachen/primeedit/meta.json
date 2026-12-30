@@ -1,0 +1,82 @@
+{
+ "tr": {
+  "title": "Prime düzenleme mi, baz düzenleme mi? Gen makasının ardılları böyle çalışıyor",
+  "seo_title": "Prime editing mi, base editing mi? Farklar | Medizin Aktuell",
+  "seo_desc": "Baz düzenleme ve prime düzenleme (base editing, prime editing): CRISPR gen makasının ardılları nasıl çalışıyor, neler yapabiliyor, 2026’da klinikte nerede.",
+  "focus": "prime editing",
+  "slug": "prime-editing-mi-base-editing-mi",
+  "sha": "15be55b30c0711c88af2f3d11e9a891af7b52a62b668166bde8093f431bd896b",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/primeedit/tr.html",
+  "bytes": 16551
+ },
+ "es": {
+  "title": "¿Edición prime o edición de bases? Así funcionan los sucesores de las tijeras genéticas",
+  "seo_title": "¿Prime editing o base editing? Diferencias | Medizin Aktuell",
+  "seo_desc": "Edición de bases y edición prime: cómo funcionan los sucesores de las tijeras genéticas CRISPR, qué pueden hacer y dónde están en la clínica en 2026.",
+  "focus": "prime editing",
+  "slug": "prime-editing-o-base-editing",
+  "sha": "29ff70299cc70b81ed4f688fefde3699aa9d2a8217d4df6a1d7434247eac49c4",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/primeedit/es.html",
+  "bytes": 17140
+ },
+ "fr": {
+  "title": "Prime editing ou base editing ? Comment agissent les successeurs des ciseaux génétiques",
+  "seo_title": "Prime editing ou base editing ? Comparatif | Medizin Aktuell",
+  "seo_desc": "Base editing et prime editing : comment agissent les successeurs des ciseaux CRISPR, ce qu’ils savent faire, où ils en sont en 2026 – expliqué simplement.",
+  "focus": "prime editing",
+  "slug": "prime-editing-ou-base-editing",
+  "sha": "6fc9836442ba55002d344f98faed4d9c5f4c952d3a8cad8a8cf6c1117af79d65",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/primeedit/fr.html",
+  "bytes": 17594
+ },
+ "it": {
+  "title": "Prime editing o base editing? Così lavorano i successori delle forbici genetiche",
+  "seo_title": "Prime editing o base editing? Differenze | Medizin Aktuell",
+  "seo_desc": "Base editing e prime editing: come lavorano i successori delle forbici genetiche CRISPR, che cosa sanno fare e a che punto sono in clinica nel 2026.",
+  "focus": "prime editing",
+  "slug": "prime-editing-o-base-editing-differenze",
+  "sha": "e3e222733e8b287962577a829253bbe04e1e45f63d5581412c4e876ab07b766b",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/primeedit/it.html",
+  "bytes": 16746
+ },
+ "fi": {
+  "title": "Prime-editointi vai emäseditointi? Näin geenisaksien seuraajat toimivat",
+  "seo_title": "Prime- vai emäseditointi? Erot selitettynä | Medizin Aktuell",
+  "seo_desc": "Emäseditointi ja prime-editointi: miten CRISPR-geenisaksien seuraajat toimivat, mihin ne pystyvät ja missä ne ovat klinikassa 2026 – yleistajuisesti.",
+  "focus": "prime-editointi",
+  "slug": "prime-editing-vai-base-editing",
+  "sha": "0a59fd382d31a660d5b644a181025abd2d2dbac1278d178b86a3dbda59eddac7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/primeedit/fi.html",
+  "bytes": 16414
+ },
+ "da": {
+  "title": "Prime-editing eller base-editing? Sådan arbejder gensaksens efterfølgere",
+  "seo_title": "Prime- eller base-editing? Forskellene | Medizin Aktuell",
+  "seo_desc": "Base-editing og prime-editing: Sådan arbejder CRISPR-gensaksens efterfølgere, hvad de kan, og hvor de står i klinikken i 2026 – letforståeligt forklaret.",
+  "focus": "prime editing",
+  "slug": "prime-editing-eller-base-editing",
+  "sha": "3cbaf92685306be1e48630f892a9161aa446d0a95208029179bd0eba55c8510d",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/primeedit/da.html",
+  "bytes": 15465
+ },
+ "nb": {
+  "title": "Prime editing eller base editing? Slik virker etterfølgerne til gensaksen",
+  "seo_title": "Prime eller base editing? Forskjellene | Medizin Aktuell",
+  "seo_desc": "Base editing og prime editing: Slik virker etterfølgerne til CRISPR-gensaksen, hva de kan, og hvor de står i klinikken i 2026 – forståelig forklart.",
+  "focus": "prime editing",
+  "slug": "prime-editing-eller-base-editing-forskjeller",
+  "sha": "9d542fbe20596391d6aeded049ea3d7ed22ba5c2f154e3b729c97de1f7f20526",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/primeedit/nb.html",
+  "bytes": 15550
+ },
+ "sv": {
+  "title": "Prime-redigering eller basredigering? Så arbetar gensaxens efterföljare",
+  "seo_title": "Prime- eller basredigering? Skillnaderna | Medizin Aktuell",
+  "seo_desc": "Basredigering och prime-redigering: så arbetar efterföljarna till gensaxen CRISPR, vad de klarar och var de står i kliniken 2026 – enkelt förklarat.",
+  "focus": "prime-redigering",
+  "slug": "prime-editing-eller-base-editing-skillnader",
+  "sha": "4e9c1a57e88bec22b016171205c31e22c2914ba98d2845a20f61b8759c8cb4e7",
+  "path": "/home/claude/medizin-aktuell-videos/sprachen/primeedit/sv.html",
+  "bytes": 15733
+ }
+}

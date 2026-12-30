@@ -1,0 +1,142 @@
+s1	In short:
+s2	Base editing and prime editing are refinements of the CRISPR-Cas9 gene scissors. Both change the genome without cutting through both strands of DNA. Base editing swaps one specific DNA letter for a particular other letter. Prime editing works like “find and replace”: it can write every type of single-letter change as well as small insertions and deletions – but it is technically more demanding and less advanced in the clinic.
+s3	Both methods come from David Liu’s laboratory at the Broad Institute in the USA: base editing was introduced in 2016 and prime editing in 2019. Since then, both have entered clinical trials. When you read about a genetic defect being “corrected”, it helps to know which tool is meant, because what each can and cannot do differs.
+s4	Base editing and prime editing compared
+s5	Feature
+s6	Base editing
+s7	Prime editing
+s8	Principle
+s9	“Pencil and eraser”: an enzyme chemically converts one DNA building block into another
+s10	“Find and replace”: a template carried on the guide RNA is written directly into the DNA
+s11	Tool
+s12	a disabled Cas9 plus a base-modifying enzyme
+s13	a Cas9 that nicks only one strand, plus a reverse transcriptase and an extended guide RNA (pegRNA)
+s14	What can be changed?
+s15	certain single-letter changes (C to T or A to G)
+s16	all single-letter changes plus small insertions and deletions; in principle up to 89% of known disease-causing variants
+s17	Double-strand break
+s18	no
+s19	no
+s20	Typical limits
+s21	neighbouring letters may be changed unintentionally; not every mutation can be reached
+s22	large tool that is harder to deliver into cells; efficiency varies with the target site
+s23	Clinical status
+s24	several trials, including in blood and metabolic disorders; in 2025 the first personalised treatment of an infant; a US licence application (sickle cell disease) announced for the end of 2026 at the earliest
+s25	first human data in 2025: two patients with chronic granulomatous disease, stem cells edited outside the body; since October 2026 the first treatment directly inside the body (Wilson disease)
+s26	Approval
+s27	In the EU, only the classic gene scissors have been approved so far (Casgevy, conditional approval 2024); base and prime editing are being tested in trials
+s28	How can I tell which method is meant?
+s29	News reports often blur the terms. A few clues help:
+s30	A single letter is “rewritten”
+s31	, for example a specific point mutation, or a gene in the liver is switched off precisely: this is often base editing.
+s32	“Find and replace”, pegRNA or inserting short stretches
+s33	are mentioned: this points to prime editing.
+s34	A gene is “switched off” by cutting the DNA:
+s35	this is usually the classic CRISPR-Cas9 gene scissors.
+s36	Inside or outside the body:
+s37	with either method, cells may be removed, edited and returned (ex vivo), or the tool may be delivered into the body, for example in lipid nanoparticles (in vivo).
+s38	For patients, the name of the tool matters less than whether a tested treatment or a suitable trial exists for their own mutation.
+s39	Where do base and prime editing stand at the end of 2026?
+s40	In little more than two years, both methods have moved from the laboratory into the clinic. The key milestones at a glance (as of December 2026):
+s41	When
+s42	Method
+s43	What happened
+s44	Significance
+s45	February 2025
+s46	Base editing inside the body
+s47	An infant with severe CPS1 deficiency (an inherited metabolic disorder affecting about 1 in 1.3 million; around half of those affected die in early infancy) received a base editor designed for his own mutation in Philadelphia – about six months after diagnosis
+s48	first personalised gene correction inside the body; a single case
+s49	Base editing inside the body
+s50	BEAM-302 in alpha-1 antitrypsin deficiency: 29 people treated; at 60 mg the protective protein rose to a mean of 16.1 µM, above the protective threshold of 11 µM; 94% of it was the corrected form, and the faulty form fell by 84%
+s51	first direct correction of a disease-causing mutation in humans; since mid-2026 extended by about 50 patients to support a licence application
+s52	December 2025
+s53	Prime editing outside the body
+s54	PM359 in chronic granulomatous disease: 2 patients; after 30 days 69% and 83% working white blood cells (expected minimum for benefit about 20%)
+s55	first published evidence of safety and effect in humans
+s56	Base editing outside the body
+s57	Risto-cel (formerly BEAM-101) in sickle cell disease: main goal met (at least 12 months without severe pain crises); US application announced for the end of 2026 at the earliest
+s58	could become the first approved base-editing therapy
+s59	October 2026
+s60	Prime editing inside the body
+s61	PM577a in Wilson disease (a copper storage disorder): first treatment in a phase 1/2 trial (NCT07748403)
+s62	first results expected in 2027
+s63	How reliable is the study?
+s64	Low reliability
+s65	Studied in
+s66	29 people with severe alpha-1 antitrypsin deficiency (BEAM-302)
+s67	Study type
+s68	Open-label phase 1/2 dose-escalation trial, no control group
+s69	Duration
+s70	up to 18 months of follow-up
+s71	Funding
+s72	Manufacturer (Beam Therapeutics)
+s73	So far, manufacturer statements and conference data. Blood levels were measured, not yet lung function or life expectancy. After a second dose, one patient had a sharp rise in liver enzymes that settled without treatment.
+s74	How reliable is the study?
+s75	Low reliability
+s76	Studied in
+s77	2 people with p47phox deficiency (chronic granulomatous disease, PM359)
+s78	Study type
+s79	Open-label phase 1/2 trial, no control group
+s80	Duration
+s81	first months after treatment
+s82	Funding
+s83	Manufacturer (Prime Medicine)
+s84	Published in the New England Journal of Medicine, but only two cases. Chemotherapy (busulfan) is needed before the edited cells are returned; the side effects seen matched this pre-treatment.
+s85	Limits and open questions
+s86	No long-term data:
+s87	whether the correction lasts for decades without late effects is not yet known. Regulators therefore require long follow-up.
+s88	Getting into the target tissue:
+s89	lipid nanoparticles have so far reached mainly the liver well. Lung, brain or muscle are much harder.
+s90	Demanding pre-treatment:
+s91	with methods outside the body, the bone marrow must first be cleared with chemotherapy – with risks such as infections and infertility.
+s92	Unintended changes:
+s93	base editors can alter neighbouring letters as well. With both methods, researchers look specifically for changes elsewhere in the genome; they cannot be ruled out completely.
+s94	Very rare mutations:
+s95	personalised one-off treatments such as the one for the infant with CPS1 deficiency are costly to develop. How such treatments should be assessed and paid for is still unresolved.
+s96	What does this mean for patients?
+s97	For most inherited diseases, base or prime editing treatments are so far available only in trials. If you are affected, it helps to know your exact mutation – it decides whether a tool can be used at all. Trials are currently running mainly in liver, blood and immune disorders, mostly in the USA and partly in Europe. Good places to start are specialist centres, patient organisations and the trial registry clinicaltrials.gov. For sickle cell disease and beta thalassaemia, a treatment using the classic gene scissors is already approved; read more in
+s98	Gene therapy or stem cell transplant for sickle cell disease
+s99	How treatments inside and outside the body differ is explained in
+s100	In vivo or ex vivo gene therapy?
+s101	When to see a doctor
+s102	If you have a known inherited condition and are considering a gene-editing trial – ideally at a specialist centre or through genetic counselling
+s103	If you are offered gene editing outside a clinical trial or as a self-pay treatment – have such offers checked by a specialist before agreeing to anything
+s104	After gene or cell therapy, if you develop fever, bleeding or new symptoms – contact your treatment centre straight away
+s105	Call 112 (EU emergency number) immediately in an emergency such as breathlessness or reduced consciousness.
+s106	Frequently asked questions
+s107	Is prime editing better than base editing?
+s108	Not in general. Prime editing can make more kinds of change, while base editing is often simpler and more efficient for the letter swaps it can handle. Which tool fits depends on the specific mutation.
+s109	Are there approved base or prime editing therapies?
+s110	In the EU, only one therapy using the classic gene scissors has been approved so far (Casgevy, conditionally approved since 2024). Base and prime editing are being tested in clinical trials.
+s111	Are the changes permanent?
+s112	Yes, changes to the DNA of body cells stay in those cells and their daughter cells. They are not passed on to children as long as egg or sperm cells are not altered; heritable genome editing is prohibited in many countries, including Germany.
+s113	Can I already be treated with base or prime editing?
+s114	So far only within clinical trials. Whether you can take part depends on the condition, the exact mutation and other criteria. Specialist centres are the right point of contact; paid offers outside trials should be checked critically.
+s115	Which diseases could benefit first?
+s116	Base editing treatments are furthest ahead in sickle cell disease (cells edited outside the body) and alpha-1 antitrypsin deficiency (liver treated inside the body). For prime editing, there are first data in chronic granulomatous disease, and a first trial in Wilson disease has been running since October 2026.
+s117	How does this differ from the classic gene scissors?
+s118	CRISPR-Cas9 cuts through both DNA strands, and the cell repairs the break, often imprecisely. Base and prime editing avoid this double-strand break and are therefore considered more precise.
+s119	More on this topic
+s120	CRISPR-Cas9 or base editing?
+s121	Beyond the gene scissors: base, prime and epigenetic editing reach the clinic
+s122	Prime editing in the medical encyclopedia
+s123	General information only; it does not replace medical advice. Last updated: December 2026.
+s124	Sources
+s125	Komor AC et al.: Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage. Nature 2016.
+s126	pubmed.ncbi.nlm.nih.gov
+s127	Anzalone AV et al.: Search-and-replace genome editing without double-strand breaks or donor DNA. Nature 2019.
+s128	broadinstitute.org
+s129	NIBIB (National Institutes of Health): Scientists unveil search-and-replace genome editing (31 October 2019).
+s130	nibib.nih.gov
+s131	Prime Medicine (manufacturer press release): first clinical data on PM359 in chronic granulomatous disease (19 May 2025).
+s132	primemedicine.com
+s133	Musunuru K et al.: Patient-specific in vivo gene editing to treat a rare genetic disease. N Engl J Med 2025; 392: 2235–43 (NIH news release, 15 May 2025).
+s134	nih.gov
+s135	Gori JL et al.: Prime editing for p47phox-deficient chronic granulomatous disease. N Engl J Med 2025 (online 7 December 2025).
+s136	escholarship.org
+s137	Beam Therapeutics (manufacturer press release): updated data on BEAM-302 in alpha-1 antitrypsin deficiency (25 March 2026).
+s138	beamtx.com
+s139	BioPharm International: Beam’s risto-cel meets primary endpoint in sickle cell trial (11 November 2026).
+s140	biopharminternational.com
+s141	Prime Medicine (manufacturer press release): third-quarter 2026 report, first patient dosed with PM577a (12 November 2026).
+s142	primemedicine.com
