@@ -3880,5 +3880,35 @@
   "query": "laboratory cell culture pipette",
   "kind": "photo",
   "n": 8
+ },
+ {
+  "key": "mythos_kortison_creme",
+  "query": "applying cream hand skin ointment",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "mythos_kortison_tube",
+  "query": "ointment tube squeeze cream finger",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "mythos_kortison_haut",
+  "query": "dermatologist examining skin arm",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "mythos_kortison_ekzem",
+  "query": "dry skin eczema arm close up",
+  "kind": "photo",
+  "n": 8
+ },
+ {
+  "key": "mythos_kortison_apotheke",
+  "query": "pharmacy shelf medicine cream",
+  "kind": "photo",
+  "n": 8
  }
 ]
