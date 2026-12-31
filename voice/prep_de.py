@@ -3,6 +3,8 @@ import re
 from num2words import num2words
 
 LEX = {  # Schreibung -> Aussprache (Lautschrift, die das Modell richtig spricht)
+    # Folge 8 Zukunft der Medizin (31.12.2026)
+    "CT-Bildern": "Ze-Te-Bildern", "Mayo Clinic": "Mejo Klinik", "Fachblatt Aging": "Fachblatt Ejdsching", "Aarhus": "Orhus", "Austin": "Ostin", "Cambridge": "Kejmbridsch", "Michigan": "Mischigen", "Hirnimplantat": "Hirn-Implantat", "Bauchspeicheldrüsenkrebs": "Bauchspeicheldrüsen-Krebs", "Fernmetastasen": "Fern-Metastasen", "Notschalter": "Not-Schalter", "Gewebeschnitte": "Gewebe-Schnitte", "Abwehrsignale": "Abwehr-Signale", "Umbruchphasen": "Umbruch-Phasen", "Gefäßzellen": "Gefäß-Zellen", "Neurotechnik": "Neuro-Technik", "Überproduktion": "Über-Produktion",
     # Mythos-Check Konterbier/Kater (30.12.2026)
     "Konterbier": "Konter-Bier", "Alkoholspiegel": "Alkohol-Spiegel", "Katermittel": "Kater-Mittel", "Flüssigkeitsmangel": "Flüssigkeits-Mangel", "Neujahrsmorgen": "Neujahrs-Morgen",
     # Mythos-Check Kortison-Creme (30.12.2026)

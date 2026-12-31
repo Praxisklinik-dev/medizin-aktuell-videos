@@ -1,4 +1,4 @@
-# Zukunft der Medizin – Renderer (Stand 24.12.2026, Folge 7)
+# Zukunft der Medizin – Renderer (Stand 31.12.2026, Folge 8: Titel-/Kartenlänge per TITLE_S/CARD_S)
 # Änderungen gegenüber Projektkopie medizin-aktuell/zukunft-der-medizin/build.py:
 #  - Grafiken je Folge in gfxN.py (gN(key,c,step)); build.py lädt gfx<EP-Nr> und gfx2 automatisch.
 #  - Grafiken von Folge 1 stehen weiter in der Projektkopie von build.py.
@@ -67,8 +67,8 @@ def page(s,si,ns):
 states=[]; audio=[]; pad=lambda t: np.zeros(int(SR*t),np.float32)
 for k,s in enumerate(S):
     for si,(sp,cap) in enumerate(s['sents']):
-        if s['lay']=='title': a=pad(3.6)
-        elif s['lay']=='card': a=pad(2.4)
+        if s['lay']=='title': a=pad(float(os.environ.get('TITLE_S','3.6')))
+        elif s['lay']=='card': a=pad(float(os.environ.get('CARD_S','2.4')))
         elif os.environ.get('NOAUDIO')=='1': a=pad(4.0)
         else: a=np.concatenate([tts(k,si),pad(GAP)])
         audio.append(a); states.append((k,si,len(a)/SR))
