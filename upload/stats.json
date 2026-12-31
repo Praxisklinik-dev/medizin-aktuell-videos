@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-30T14:16Z",
+ "stand": "2026-12-31T14:28Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 9,
- "aufrufe_gesamt": 12995,
- "videos_gesamt": 119,
+ "aufrufe_gesamt": 13133,
+ "videos_gesamt": 126,
  "videos": [
   {
    "id": "ITlorfa4ONE",
@@ -15,21 +15,21 @@
    "comments": 1
   },
   {
-   "id": "5rGNORaomZQ",
-   "title": "Mythos-Check: Entzieht Kaffee dem Körper Wasser? #Shorts",
-   "published": "2026-12-19T18:15:32Z",
+   "id": "2UAifxFvLlQ",
+   "title": "Mythos-Check: Hilft Konterbier gegen den Kater? #Shorts",
+   "published": "2026-12-30T20:45:18Z",
    "privacy": "public",
-   "views": 500,
+   "views": 534,
    "likes": 2,
    "comments": 1
   },
   {
-   "id": "WcRcrvu7Gsk",
-   "title": "Mythos-Check: Schützt Vitamin C vor Erkältung? #Shorts",
-   "published": "2026-12-19T11:00:08Z",
+   "id": "5rGNORaomZQ",
+   "title": "Mythos-Check: Entzieht Kaffee dem Körper Wasser? #Shorts",
+   "published": "2026-12-19T18:15:32Z",
    "privacy": "public",
-   "views": 498,
-   "likes": 4,
+   "views": 502,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -46,7 +46,7 @@
    "title": "Mythos-Check: Wärmt Alkohol bei Kälte? #Shorts",
    "published": "2026-12-20T14:00:09Z",
    "privacy": "public",
-   "views": 458,
+   "views": 459,
    "likes": 3,
    "comments": 1
   },
@@ -55,7 +55,7 @@
    "title": "Mythos-Check: Muss man 2 Liter Wasser am Tag trinken? #Shorts",
    "published": "2026-12-19T08:00:20Z",
    "privacy": "public",
-   "views": 436,
+   "views": 437,
    "likes": 9,
    "comments": 2
   },
@@ -109,7 +109,7 @@
    "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
    "published": "2026-12-21T17:00:23Z",
    "privacy": "public",
-   "views": 309,
+   "views": 310,
    "likes": 2,
    "comments": 1
   },
@@ -258,20 +258,20 @@
    "comments": 1
   },
   {
+   "id": "g1mgmhJpKUI",
+   "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
+   "published": "2026-12-25T20:15:12Z",
+   "privacy": "public",
+   "views": 176,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "BqJK_JADKGA",
    "title": "Obanyaki: Japans runder Bohnenkuchen erklärt #Shorts",
    "published": "2026-12-04T10:30:39Z",
    "privacy": "public",
    "views": 175,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "g1mgmhJpKUI",
-   "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
-   "published": "2026-12-25T20:15:12Z",
-   "privacy": "public",
-   "views": 174,
    "likes": 0,
    "comments": 1
   },
@@ -366,6 +366,15 @@
    "comments": 1
   },
   {
+   "id": "GSB0Umv5OoQ",
+   "title": "Mythos-Check: Verlängern Multivitamine das Leben? #Shorts",
+   "published": "2026-12-18T19:45:01Z",
+   "privacy": "public",
+   "views": 115,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "KVwlYzEUJ4M",
    "title": "Hyaluronsäure trinken für schönere Haut? Was die Placebo-Studie wirklich zeigt #Shorts",
    "published": "2026-11-26T12:30:05Z",
@@ -425,6 +434,15 @@
    "published": "2026-11-23T12:30:12Z",
    "privacy": "public",
    "views": 106,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "LuMMBQRDeeQ",
+   "title": "Mythos-Check: Macht Kortison-Creme die Haut dünn? #Shorts",
+   "published": "2026-12-30T20:15:32Z",
+   "privacy": "public",
+   "views": 105,
    "likes": 0,
    "comments": 1
   },
@@ -492,12 +510,30 @@
    "comments": 1
   },
   {
+   "id": "-iu-6YEkesg",
+   "title": "Die Woche in der Medizin (KW 52): Höhere Zuzahlungen ab 2027 #Shorts",
+   "published": "2026-12-30T19:15:38Z",
+   "privacy": "public",
+   "views": 95,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "_VzqoIyqFxg",
    "title": "NMN & NR: Jungbrunnen oder nur ein Laborwert? #Shorts",
    "published": "2026-12-26T17:45:13Z",
    "privacy": "public",
    "views": 94,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "BqgHkLWIXsU",
+   "title": "Die Woche in der Medizin (KW 49): Gewalt bremst Ebola-Bekämpfung #Shorts",
+   "published": "2026-12-31T11:00:01Z",
+   "privacy": "public",
+   "views": 88,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -663,6 +699,15 @@
    "comments": 1
   },
   {
+   "id": "F3N8lLmSNWg",
+   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
+   "published": "2026-12-23T17:00:27Z",
+   "privacy": "public",
+   "views": 57,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "JNxxc8zZxSU",
    "title": "Wie sieht die Medizin 2031 aus? #Shorts",
    "published": "2026-10-31T22:04:02Z",
@@ -678,15 +723,6 @@
    "privacy": "public",
    "views": 55,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "F3N8lLmSNWg",
-   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
-   "published": "2026-12-23T17:00:27Z",
-   "privacy": "public",
-   "views": 54,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -739,6 +775,15 @@
    "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
    "published": "2026-11-29T18:30:32Z",
    "privacy": "public",
+   "views": 50,
+   "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "XcGzufP_C5Y",
+   "title": "Laser-Haarentfernung für immer? Laser-Mythen im Check #Shorts",
+   "published": "2026-11-18T11:30:01Z",
+   "privacy": "unlisted",
    "views": 50,
    "likes": 1,
    "comments": 1
@@ -922,6 +967,15 @@
    "views": 35,
    "likes": 1,
    "comments": 0
+  },
+  {
+   "id": "_mktVYUd_No",
+   "title": "Myth Check: Are Expired Medicines Dangerous? #Shorts",
+   "published": "2026-12-30T19:30:37Z",
+   "privacy": "public",
+   "views": 34,
+   "likes": 1,
+   "comments": 1
   },
   {
    "id": "lPKaNqOdtmU",
@@ -1194,6 +1248,15 @@
    "comments": 0
   },
   {
+   "id": "9Jvc-4_Mi0c",
+   "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
+   "published": "2026-12-30T19:45:36Z",
+   "privacy": "public",
+   "views": 18,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "QxwEa9k9jvg",
    "title": "Nur winzige Punkte lasern? So wirkt der fraktionierte Laser #Shorts",
    "published": "2026-12-02T12:30:07Z",
@@ -1266,6 +1329,15 @@
    "comments": 1
   },
   {
+   "id": "hHw6Z1Ar-YI",
+   "title": "Findet KI Brustkrebs früher? Zwei große Studien im Check #Shorts",
+   "published": "2026-11-17T17:00:13Z",
+   "privacy": "unlisted",
+   "views": 16,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "3cvyIXJp6HM",
    "title": "Medikament aus der KI? Wie weit es wirklich ist #Shorts",
    "published": "2026-12-02T15:30:38Z",
@@ -1290,6 +1362,15 @@
    "privacy": "public",
    "views": 13,
    "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "wNSmHkzgLXw",
+   "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
+   "published": "2026-11-17T18:45:30Z",
+   "privacy": "unlisted",
+   "views": 13,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -1371,6 +1452,15 @@
    "privacy": "public",
    "views": 10,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "waTSYVtvsLI",
+   "title": "ChatGPT als Arzt? Was Chatbots bei Gesundheitsfragen können #Shorts",
+   "published": "2026-11-18T17:00:27Z",
+   "privacy": "unlisted",
+   "views": 10,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -1509,18 +1599,27 @@
    "comments": 0
   },
   {
-   "id": "LuMMBQRDeeQ",
-   "title": "Mythos-Check: Macht Kortison-Creme die Haut dünn? #Shorts",
-   "published": "2026-12-30T10:53:43Z",
+   "id": "QHfnlyeBT9Q",
+   "title": "Zukunft der Medizin, Folge 8: Inselzellen, Brustkrebs-KI, Hirnimplantat | Medizin Aktuell",
+   "published": "2026-12-31T12:19:06Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
    "comments": 0
   },
   {
-   "id": "_mktVYUd_No",
-   "title": "Myth Check: Are Expired Medicines Dangerous? #Shorts",
-   "published": "2026-12-30T01:24:24Z",
+   "id": "BJbb7lbI6ik",
+   "title": "Myth Check: Does Chicken Soup Help With a Cold? #Shorts",
+   "published": "2026-12-30T16:12:48Z",
+   "privacy": "private",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "Qmm48HD6ZeI",
+   "title": "Myth Check: Does Stress Turn Your Hair Grey? #Shorts",
+   "published": "2026-12-30T16:12:46Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
@@ -1529,38 +1628,11 @@
   {
    "id": "rsLmtIuPnZY",
    "title": "Myth Check: Is a Glass of Red Wine a Day Good for Your Heart? #Shorts",
-   "published": "2026-12-30T01:24:22Z",
-   "privacy": "private",
+   "published": "2026-12-30T15:30:23Z",
+   "privacy": "public",
    "views": 0,
    "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "BqgHkLWIXsU",
-   "title": "Die Woche in der Medizin (KW 49): Gewalt bremst Ebola-Bekämpfung #Shorts",
-   "published": "2026-12-30T01:17:03Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "-iu-6YEkesg",
-   "title": "Die Woche in der Medizin (KW 52): Höhere Zuzahlungen ab 2027 #Shorts",
-   "published": "2026-12-30T00:52:13Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "9Jvc-4_Mi0c",
-   "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
-   "published": "2026-12-30T00:43:15Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "U1vJ6WeRjpA",
@@ -1665,42 +1737,6 @@
    "id": "ONl8B0ggF84",
    "title": "Daumen gebrochen? Bennett, Rolando, Winterstein #Shorts",
    "published": "2026-11-16T11:50:37Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "1v0s-Oyyl2E",
-   "title": "Pigmentflecken lasern: Vorbereitung, Nachpflege, Vitamin C 30 % #Shorts",
-   "published": "2026-11-16T10:46:52Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "WBW1h33hOcs",
-   "title": "Mythos-Check: Macht Fingerknacken Arthrose? #Shorts",
-   "published": "2026-11-16T10:46:48Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "UP7LjaFlY-o",
-   "title": "Findet KI mehr Polypen? Darmspiegelung und die Kehrseite #Shorts",
-   "published": "2026-11-16T10:46:44Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "6c70rVRek80",
-   "title": "Tattoos komplett weglasern? Laser-Mythen im Check (5) #Shorts",
-   "published": "2026-11-16T10:46:40Z",
    "privacy": "private",
    "views": 0,
    "likes": 0,
