@@ -1196,13 +1196,15 @@
     "video_id": "Qmm48HD6ZeI",
     "uploaded_at": "2026-12-30T16:12:47+00:00",
     "title": "Myth Check: Does Stress Turn Your Hair Grey? #Shorts",
-    "publish_at": "2026-12-31T15:30:00Z"
+    "publish_at": "2026-12-31T15:30:00Z",
+    "comment_done": true
   },
   "en_mythos_chicken_soup": {
     "video_id": "BJbb7lbI6ik",
     "uploaded_at": "2026-12-30T16:12:49+00:00",
     "title": "Myth Check: Does Chicken Soup Help With a Cold? #Shorts",
-    "publish_at": "2026-12-31T19:30:00Z"
+    "publish_at": "2026-12-31T19:30:00Z",
+    "comment_done": true
   },
   "mythos_konterbier_kater": {
     "video_id": "2UAifxFvLlQ",
@@ -1215,6 +1217,7 @@
     "video_id": "QHfnlyeBT9Q",
     "uploaded_at": "2026-12-31T12:19:08+00:00",
     "title": "Zukunft der Medizin, Folge 8: Inselzellen, Brustkrebs-KI, Hirnimplantat | Medizin Aktuell",
-    "publish_at": "2026-12-31T17:30:00Z"
+    "publish_at": "2026-12-31T17:30:00Z",
+    "comment_done": true
   }
 }
