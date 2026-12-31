@@ -1153,14 +1153,16 @@
     "video_id": "9Jvc-4_Mi0c",
     "uploaded_at": "2026-12-30T00:43:17+00:00",
     "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
-    "publish_at": "2026-12-30T19:45:00Z"
+    "publish_at": "2026-12-30T19:45:00Z",
+    "comment_done": true
   },
   "woche_kw52_2026": {
     "last_error": "<HttpError 400 when requesting None returned \"The request metadata specifies an invalid video description.\". Details: \"[{'message': 'The request metadata specifies an invalid video description.', 'domain': 'youtube.video', 'reason': 'invalidDescription', 'location': 'body.snippet.description', 'loca",
     "video_id": "-iu-6YEkesg",
     "uploaded_at": "2026-12-30T00:52:15+00:00",
     "title": "Die Woche in der Medizin (KW 52): Höhere Zuzahlungen ab 2027 #Shorts",
-    "publish_at": "2026-12-30T19:15:00Z"
+    "publish_at": "2026-12-30T19:15:00Z",
+    "comment_done": true
   },
   "woche_kw49_2026": {
     "video_id": "BqgHkLWIXsU",
@@ -1179,13 +1181,15 @@
     "video_id": "_mktVYUd_No",
     "uploaded_at": "2026-12-30T01:24:25+00:00",
     "title": "Myth Check: Are Expired Medicines Dangerous? #Shorts",
-    "publish_at": "2026-12-30T19:30:00Z"
+    "publish_at": "2026-12-30T19:30:00Z",
+    "comment_done": true
   },
   "mythos_kortison_creme": {
     "video_id": "LuMMBQRDeeQ",
     "uploaded_at": "2026-12-30T10:53:45+00:00",
     "title": "Mythos-Check: Macht Kortison-Creme die Haut dünn? #Shorts",
-    "publish_at": "2026-12-30T20:15:00Z"
+    "publish_at": "2026-12-30T20:15:00Z",
+    "comment_done": true
   },
   "en_mythos_stress_grey_hair": {
     "video_id": "Qmm48HD6ZeI",
@@ -1203,6 +1207,7 @@
     "video_id": "2UAifxFvLlQ",
     "uploaded_at": "2026-12-30T16:19:50+00:00",
     "title": "Mythos-Check: Hilft Konterbier gegen den Kater? #Shorts",
-    "publish_at": "2026-12-30T20:45:00Z"
+    "publish_at": "2026-12-30T20:45:00Z",
+    "comment_done": true
   }
 }
