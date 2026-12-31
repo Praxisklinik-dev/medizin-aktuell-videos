@@ -1168,7 +1168,8 @@
     "video_id": "BqgHkLWIXsU",
     "uploaded_at": "2026-12-30T01:17:05+00:00",
     "title": "Die Woche in der Medizin (KW 49): Gewalt bremst Ebola-Bekämpfung #Shorts",
-    "publish_at": "2026-12-31T11:00:00Z"
+    "publish_at": "2026-12-31T11:00:00Z",
+    "comment_done": true
   },
   "en_mythos_red_wine": {
     "video_id": "rsLmtIuPnZY",
@@ -1209,5 +1210,11 @@
     "title": "Mythos-Check: Hilft Konterbier gegen den Kater? #Shorts",
     "publish_at": "2026-12-30T20:45:00Z",
     "comment_done": true
+  },
+  "zukunft_folge_8": {
+    "video_id": "QHfnlyeBT9Q",
+    "uploaded_at": "2026-12-31T12:19:08+00:00",
+    "title": "Zukunft der Medizin, Folge 8: Inselzellen, Brustkrebs-KI, Hirnimplantat | Medizin Aktuell",
+    "publish_at": "2026-12-31T17:30:00Z"
   }
 }
