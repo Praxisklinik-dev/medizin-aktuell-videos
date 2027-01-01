@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-31T14:28Z",
+ "stand": "2027-01-01T14:56Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 9,
- "aufrufe_gesamt": 13133,
- "videos_gesamt": 126,
+ "aufrufe_gesamt": 13986,
+ "videos_gesamt": 129,
  "videos": [
   {
    "id": "ITlorfa4ONE",
@@ -19,7 +19,7 @@
    "title": "Mythos-Check: Hilft Konterbier gegen den Kater? #Shorts",
    "published": "2026-12-30T20:45:18Z",
    "privacy": "public",
-   "views": 534,
+   "views": 600,
    "likes": 2,
    "comments": 1
   },
@@ -55,7 +55,7 @@
    "title": "Mythos-Check: Muss man 2 Liter Wasser am Tag trinken? #Shorts",
    "published": "2026-12-19T08:00:20Z",
    "privacy": "public",
-   "views": 437,
+   "views": 438,
    "likes": 9,
    "comments": 2
   },
@@ -136,7 +136,7 @@
    "title": "Krankheiten erkennen, bevor sie ausbrechen? So könnte Medizin 2036 aussehen #Shorts",
    "published": "2026-12-04T18:30:02Z",
    "privacy": "public",
-   "views": 263,
+   "views": 264,
    "likes": 2,
    "comments": 1
   },
@@ -262,7 +262,16 @@
    "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
    "published": "2026-12-25T20:15:12Z",
    "privacy": "public",
-   "views": 176,
+   "views": 177,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "BqgHkLWIXsU",
+   "title": "Die Woche in der Medizin (KW 49): Gewalt bremst Ebola-Bekämpfung #Shorts",
+   "published": "2026-12-31T11:00:01Z",
+   "privacy": "public",
+   "views": 175,
    "likes": 0,
    "comments": 1
   },
@@ -289,7 +298,7 @@
    "title": "Macht Fingerknacken Arthrose? Was Studien wirklich zeigen #Shorts",
    "published": "2026-11-23T18:30:22Z",
    "privacy": "public",
-   "views": 155,
+   "views": 156,
    "likes": 1,
    "comments": 1
   },
@@ -406,7 +415,7 @@
    "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
    "published": "2026-12-26T19:45:18Z",
    "privacy": "public",
-   "views": 108,
+   "views": 109,
    "likes": 1,
    "comments": 1
   },
@@ -438,21 +447,21 @@
    "comments": 1
   },
   {
-   "id": "LuMMBQRDeeQ",
-   "title": "Mythos-Check: Macht Kortison-Creme die Haut dünn? #Shorts",
-   "published": "2026-12-30T20:15:32Z",
-   "privacy": "public",
-   "views": 105,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "w8YytREQQMs",
    "title": "Mythos-Check: Macht Nasenspray süchtig? #Shorts",
    "published": "2026-12-22T14:00:14Z",
    "privacy": "public",
    "views": 104,
    "likes": 2,
+   "comments": 1
+  },
+  {
+   "id": "LuMMBQRDeeQ",
+   "title": "Mythos-Check: Macht Kortison-Creme die Haut dünn? #Shorts",
+   "published": "2026-12-30T20:15:32Z",
+   "privacy": "public",
+   "views": 103,
+   "likes": 1,
    "comments": 1
   },
   {
@@ -474,47 +483,47 @@
    "comments": 1
   },
   {
-   "id": "h7SFv1Ay0TM",
-   "title": "Mythos-Check: Helfen Antibiotika gegen Erkältung? #Shorts",
-   "published": "2026-11-16T11:30:09Z",
-   "privacy": "unlisted",
-   "views": 97,
-   "likes": 3,
-   "comments": 1
-  },
-  {
-   "id": "h7SFv1Ay0TM",
-   "title": "Mythos-Check: Helfen Antibiotika gegen Erkältung? #Shorts",
-   "published": "2026-11-16T11:30:09Z",
-   "privacy": "unlisted",
-   "views": 97,
-   "likes": 3,
-   "comments": 1
-  },
-  {
-   "id": "87xvSWG6ZmQ",
-   "title": "Mythos-Check: Hat Spinat wirklich so viel Eisen? #Shorts",
-   "published": "2026-11-17T11:30:28Z",
-   "privacy": "unlisted",
-   "views": 96,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "87xvSWG6ZmQ",
-   "title": "Mythos-Check: Hat Spinat wirklich so viel Eisen? #Shorts",
-   "published": "2026-11-17T11:30:28Z",
-   "privacy": "unlisted",
-   "views": 96,
-   "likes": 0,
-   "comments": 1
-  },
-  {
    "id": "-iu-6YEkesg",
    "title": "Die Woche in der Medizin (KW 52): Höhere Zuzahlungen ab 2027 #Shorts",
    "published": "2026-12-30T19:15:38Z",
    "privacy": "public",
-   "views": 95,
+   "views": 97,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "h7SFv1Ay0TM",
+   "title": "Mythos-Check: Helfen Antibiotika gegen Erkältung? #Shorts",
+   "published": "2026-11-16T11:30:09Z",
+   "privacy": "unlisted",
+   "views": 97,
+   "likes": 3,
+   "comments": 1
+  },
+  {
+   "id": "h7SFv1Ay0TM",
+   "title": "Mythos-Check: Helfen Antibiotika gegen Erkältung? #Shorts",
+   "published": "2026-11-16T11:30:09Z",
+   "privacy": "unlisted",
+   "views": 97,
+   "likes": 3,
+   "comments": 1
+  },
+  {
+   "id": "87xvSWG6ZmQ",
+   "title": "Mythos-Check: Hat Spinat wirklich so viel Eisen? #Shorts",
+   "published": "2026-11-17T11:30:28Z",
+   "privacy": "unlisted",
+   "views": 96,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "87xvSWG6ZmQ",
+   "title": "Mythos-Check: Hat Spinat wirklich so viel Eisen? #Shorts",
+   "published": "2026-11-17T11:30:28Z",
+   "privacy": "unlisted",
+   "views": 96,
    "likes": 0,
    "comments": 1
   },
@@ -525,15 +534,6 @@
    "privacy": "public",
    "views": 94,
    "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "BqgHkLWIXsU",
-   "title": "Die Woche in der Medizin (KW 49): Gewalt bremst Ebola-Bekämpfung #Shorts",
-   "published": "2026-12-31T11:00:01Z",
-   "privacy": "public",
-   "views": 88,
-   "likes": 0,
    "comments": 1
   },
   {
@@ -681,6 +681,15 @@
    "comments": 1
   },
   {
+   "id": "_mktVYUd_No",
+   "title": "Myth Check: Are Expired Medicines Dangerous? #Shorts",
+   "published": "2026-12-30T19:30:37Z",
+   "privacy": "public",
+   "views": 60,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "x1P4wh2D3dU",
    "title": "Mythos-Check: Braucht man 10.000 Schritte am Tag? #Shorts",
    "published": "2026-12-21T08:00:36Z",
@@ -690,20 +699,20 @@
    "comments": 1
   },
   {
-   "id": "ZPfencLG988",
-   "title": "Mythos-Check: Hilft ein Antibiotikum gegen Erkältung? #Shorts",
-   "published": "2026-11-22T15:30:34Z",
+   "id": "F3N8lLmSNWg",
+   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
+   "published": "2026-12-23T17:00:27Z",
    "privacy": "public",
    "views": 58,
    "likes": 1,
    "comments": 1
   },
   {
-   "id": "F3N8lLmSNWg",
-   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
-   "published": "2026-12-23T17:00:27Z",
+   "id": "ZPfencLG988",
+   "title": "Mythos-Check: Hilft ein Antibiotikum gegen Erkältung? #Shorts",
+   "published": "2026-11-22T15:30:34Z",
    "privacy": "public",
-   "views": 57,
+   "views": 58,
    "likes": 1,
    "comments": 1
   },
@@ -843,6 +852,15 @@
    "comments": 1
   },
   {
+   "id": "9Jvc-4_Mi0c",
+   "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
+   "published": "2026-12-30T19:45:36Z",
+   "privacy": "public",
+   "views": 46,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "zQo4XoxIOGQ",
    "title": "Erfindet KI neue Medikamente? Nobelpreis und erste Studien #Shorts",
    "published": "2026-11-22T12:30:17Z",
@@ -967,15 +985,6 @@
    "views": 35,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "_mktVYUd_No",
-   "title": "Myth Check: Are Expired Medicines Dangerous? #Shorts",
-   "published": "2026-12-30T19:30:37Z",
-   "privacy": "public",
-   "views": 34,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "lPKaNqOdtmU",
@@ -1212,6 +1221,15 @@
    "comments": 1
   },
   {
+   "id": "vaPjGQy5d1U",
+   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
+   "published": "2026-11-26T09:30:11Z",
+   "privacy": "public",
+   "views": 21,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "iVfDYVimeVE",
    "title": "Was verrät ein EKG mit KI? #Shorts",
    "published": "2026-10-31T22:15:52Z",
@@ -1219,15 +1237,6 @@
    "views": 21,
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "vaPjGQy5d1U",
-   "title": "Plasma tauschen gegen das Altern? Was die erste Placebo-Studie zeigt #Shorts",
-   "published": "2026-11-26T09:30:11Z",
-   "privacy": "public",
-   "views": 20,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "9MfWAF1seOU",
@@ -1246,15 +1255,6 @@
    "views": 19,
    "likes": 0,
    "comments": 0
-  },
-  {
-   "id": "9Jvc-4_Mi0c",
-   "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
-   "published": "2026-12-30T19:45:36Z",
-   "privacy": "public",
-   "views": 18,
-   "likes": 2,
-   "comments": 1
   },
   {
    "id": "QxwEa9k9jvg",
@@ -1527,6 +1527,15 @@
    "comments": 1
   },
   {
+   "id": "-rwQQpmfB3U",
+   "title": "Myth Check: Does Alcohol Keep You Warm in the Cold? #Shorts",
+   "published": "2026-12-24T19:30:36Z",
+   "privacy": "public",
+   "views": 7,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "fCtKfv9Uw6I",
    "title": "Myth Check: Do You Lose Most Body Heat Through Your Head? #Shorts",
    "published": "2026-12-24T15:30:00Z",
@@ -1543,15 +1552,6 @@
    "views": 7,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "-rwQQpmfB3U",
-   "title": "Myth Check: Does Alcohol Keep You Warm in the Cold? #Shorts",
-   "published": "2026-12-24T19:30:36Z",
-   "privacy": "public",
-   "views": 6,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "fOsxYEWW6R0",
@@ -1581,6 +1581,15 @@
    "comments": 1
   },
   {
+   "id": "BJbb7lbI6ik",
+   "title": "Myth Check: Does Chicken Soup Help With a Cold? #Shorts",
+   "published": "2026-12-31T19:30:30Z",
+   "privacy": "public",
+   "views": 3,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "gqLH91Uhkjg",
    "title": "Myth Check: Do You Need 10,000 Steps a Day? #Shorts",
    "published": "2026-12-26T15:30:22Z",
@@ -1601,36 +1610,27 @@
   {
    "id": "QHfnlyeBT9Q",
    "title": "Zukunft der Medizin, Folge 8: Inselzellen, Brustkrebs-KI, Hirnimplantat | Medizin Aktuell",
-   "published": "2026-12-31T12:19:06Z",
-   "privacy": "private",
-   "views": 0,
+   "published": "2026-12-31T17:30:07Z",
+   "privacy": "public",
+   "views": 1,
    "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "BJbb7lbI6ik",
-   "title": "Myth Check: Does Chicken Soup Help With a Cold? #Shorts",
-   "published": "2026-12-30T16:12:48Z",
-   "privacy": "private",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "Qmm48HD6ZeI",
    "title": "Myth Check: Does Stress Turn Your Hair Grey? #Shorts",
-   "published": "2026-12-30T16:12:46Z",
-   "privacy": "private",
-   "views": 0,
+   "published": "2026-12-31T15:30:15Z",
+   "privacy": "public",
+   "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "rsLmtIuPnZY",
    "title": "Myth Check: Is a Glass of Red Wine a Day Good for Your Heart? #Shorts",
    "published": "2026-12-30T15:30:23Z",
    "privacy": "public",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 1
   },
