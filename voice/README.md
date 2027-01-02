@@ -22,3 +22,7 @@ Erzeugen: `python voice/gen_voice.py lines.json out_dir voice/ref.wav`
 - Text nur noch als "text" angeben – prep_de.py schreibt Zahlen aus, löst Abkürzungen auf und setzt die Aussprachehilfen (LEX erweitern!).
 - Cholesterin NICHT umschreiben (Original wird am besten gesprochen). Schwierige Arzneinamen (z. B. Pelacarsen) im Sprechtext möglichst umschreiben („ein neues Medikament“), Name nur in der Einblendung.
 - Zwischen Szenen 0,42 s Stille.
+
+## Einrichtung – Versionshinweis (02.01.2027)
+faster-whisper 1.2.1 läuft nicht mit av 19.x (`open() got an unexpected keyword argument 'metadata_errors'`). Nach der Einrichtung:
+`uv pip install --only-binary :all: av==16.0.1` und (falls faster-whisper aktualisiert wurde) `uv pip install tokenizers==0.22.1`.

@@ -1,0 +1,18 @@
+{
+ "query": "eigene Grafik",
+ "kind": "graphic",
+ "items": [
+  {
+   "file": "01.jpg",
+   "author": "Medizin Aktuell",
+   "license": "eigene Grafik",
+   "source": "eigene Erstellung 02.01.2027"
+  },
+  {
+   "file": "02.jpg",
+   "author": "Medizin Aktuell",
+   "license": "eigene Grafik",
+   "source": "eigene Erstellung 02.01.2027"
+  }
+ ]
+}

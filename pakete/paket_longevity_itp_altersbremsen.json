@@ -1,0 +1,166 @@
+{
+ "key": "longevity_itp_altersbremsen",
+ "de_id": 44932,
+ "en_id": 44934,
+ "featured_media": 44931,
+ "status": "produziert – shorts/longevity_itp_altersbremsen.mp4 (53,0 s), Stimme v5, Stil v5",
+ "voice_scores": {
+  "s1": 0.88,
+  "s2": 0.95,
+  "s3": 1.0,
+  "s4": 1.0,
+  "s5": 0.92,
+  "s6": 0.85
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "text": "Welche Medikamente bremsen das Altern? Ein US-Programm testet das seit über zwanzig Jahren an Mäusen."
+  },
+  {
+   "id": "s2",
+   "text": "Am stärksten wirkte Rapamycin: Weibliche Mäuse lebten im Mittel bis zu 26 Prozent länger, männliche bis zu 23 Prozent."
+  },
+  {
+   "id": "s3",
+   "text": "Auch zwei Diabetesmittel verlängerten das Leben, allerdings fast nur bei männlichen Mäusen."
+  },
+  {
+   "id": "s4",
+   "text": "Metformin, der Liebling der Longevity-Szene, verlängerte das Leben der Mäuse dagegen nicht."
+  },
+  {
+   "id": "s5",
+   "text": "Beim Menschen fehlt der Beweis. Eine Rapamycin-Studie über ein knappes Jahr änderte den Hauptwert nicht, und die große Metformin-Studie hat nie begonnen."
+  },
+  {
+   "id": "s6",
+   "text": "Fazit: Bei Mäusen gibt es echte Altersbremsen, beim Menschen ist keine belegt. Bitte nicht auf eigene Faust einnehmen. Mehr dazu auf medizin-aktuell.eu."
+  }
+ ],
+ "data_json": {
+  "seed": 47,
+  "root": 50,
+  "scenes": [
+   {
+    "id": "s1",
+    "vis": "hook",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/longevity_itp_grafik/01.jpg",
+    "pan": -1,
+    "blur": true,
+    "kicker": "Longevity · Faktencheck",
+    "title": [
+     {
+      "t": "Medikamente"
+     },
+     {
+      "t": "gegen das Altern?",
+      "hl": true
+     }
+    ],
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Welche Medikamente bremsen das Altern? Ein US-Programm testet das seit über zwanzig Jahren an Mäusen.",
+    "audio": "/home/claude/short_itp/out_s1/s1.wav"
+   },
+   {
+    "id": "s2",
+    "vis": "genes",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/mythos_graue_haare_maus/03.jpg",
+    "blur": true,
+    "pan": 1,
+    "big": "+26 %",
+    "lab": "Rapamycin: Lebensdauer weiblicher Mäuse",
+    "card2": "Männchen bis +23 % · 3 Labore, gleiche Ergebnisse",
+    "src": "Miller et al., Aging Cell 2014",
+    "credit": "Irinchek05, CC BY 4.0",
+    "text": "Am stärksten wirkte Rapamycin: Weibliche Mäuse lebten im Mittel bis zu 26 Prozent länger, männliche bis zu 23 Prozent.",
+    "audio": "/home/claude/short_itp/out_s2/s2.wav"
+   },
+   {
+    "id": "s3",
+    "vis": "cups",
+    "n": 2,
+    "icon": "pill",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/seno_kapseln/03.jpg",
+    "blur": true,
+    "pan": -1,
+    "big": "+22 % / +14 %",
+    "lab": "Acarbose / Canagliflozin (Männchen)",
+    "note": "Weibchen: kaum oder kein Effekt",
+    "src": "Harrison 2014; Miller 2020",
+    "credit": "Mx. Granger, CC0",
+    "text": "Auch zwei Diabetesmittel verlängerten das Leben, allerdings fast nur bei männlichen Mäusen.",
+    "audio": "/home/claude/short_itp/out_s3/s3.wav"
+   },
+   {
+    "id": "s4",
+    "vis": "verdict",
+    "verdict": "no",
+    "word": "Kein Effekt",
+    "note": "Metformin allein im Mäusetest",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/er100_labor/02.jpg",
+    "blur": true,
+    "pan": 1,
+    "src": "Strong et al., Aging Cell 2016",
+    "credit": "U.S. FDA, Public Domain",
+    "text": "Metformin, der Liebling der Longevity-Szene, verlängerte das Leben der Mäuse dagegen nicht.",
+    "audio": "/home/claude/short_itp/out_s4/s4.wav"
+   },
+   {
+    "id": "s5",
+    "vis": "verdict",
+    "verdict": "partly",
+    "word": "Unbelegt",
+    "note": "Mensch: PEARL (48 Wo.) Hauptwert unverändert · TAME nie gestartet",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/altern_gehen/04.jpg",
+    "blur": true,
+    "pan": -1,
+    "src": "Moel et al., Aging 2025",
+    "credit": "bluesbby, CC BY 2.0",
+    "text": "Beim Menschen fehlt der Beweis. Eine Rapamycin-Studie über ein knappes Jahr änderte den Hauptwert nicht, und die große Metformin-Studie hat nie begonnen.",
+    "audio": "/home/claude/short_itp/out_s5/s5.wav"
+   },
+   {
+    "id": "s6",
+    "vis": "cta",
+    "photo": "/home/claude/medizin-aktuell-videos/assets/longevity_itp_grafik/02.jpg",
+    "pan": 1,
+    "items": [
+     "Rapamycin (Maus): belegt",
+     "Diabetesmittel: v. a. Männchen",
+     "Metformin (Maus): kein Effekt",
+     "Mensch: unbelegt"
+    ],
+    "sub": "nicht selbst einnehmen",
+    "credit": "Grafik: Medizin Aktuell",
+    "text": "Fazit: Bei Mäusen gibt es echte Altersbremsen, beim Menschen ist keine belegt. Bitte nicht auf eigene Faust einnehmen. Mehr dazu auf medizin-aktuell.eu.",
+    "audio": "/home/claude/short_itp/out_s6/s6.wav"
+   }
+  ]
+ },
+ "upload_queue_entry": {
+  "key": "longevity_itp_altersbremsen",
+  "publish_at": "2027-01-02T17:45:00Z",
+  "video_file": "shorts/longevity_itp_altersbremsen.mp4",
+  "title": "Medikamente gegen das Altern? Was der große Mäusetest zeigt #Shorts",
+  "description": "Seit über 20 Jahren testet das Interventions Testing Program (ITP) des US-amerikanischen National Institute on Aging an drei Instituten, welche Wirkstoffe das Leben genetisch vielfältiger Mäuse verlängern. Am stärksten wirkte Rapamycin: mittlere Lebensdauer bei der höchsten Dosis +26 % (Weibchen) und +23 % (Männchen) (Miller et al., Aging Cell 2014). Acarbose (+22 %) und der SGLT2-Hemmer Canagliflozin (+14 %) verlängerten das Leben fast nur bei männlichen Mäusen (Harrison et al., Aging Cell 2014; Miller et al., JCI Insight 2020). Metformin allein hatte keinen signifikanten Effekt (Strong et al., Aging Cell 2016). Beim Menschen fehlt der Nachweis: In der PEARL-Studie (48 Wochen, Rapamycin 5 oder 10 mg pro Woche) änderte sich der Hauptzielwert nicht (Moel et al., Aging 2025); die Metformin-Studie TAME hat bis heute nicht begonnen.\n\nGanzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/rapamycin-acarbose-metformin-altern-mausstudien/\n\nQuellen:\n- Miller et al., Aging Cell 2014 (Rapamycin, Dosis und Geschlecht): https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4032600/\n- Harrison et al., Aging Cell 2014;13:273–282 (Acarbose): https://pubmed.ncbi.nlm.nih.gov/24245565/\n- Miller et al., JCI Insight 2020;5:e140019 (Canagliflozin): https://pubmed.ncbi.nlm.nih.gov/32990681/\n- Strong et al., Aging Cell 2016;15:872–884 (Metformin): https://pubmed.ncbi.nlm.nih.gov/27312235/\n- Moel et al., Aging 2025;17:908–936 (PEARL): https://aging-us.com/article/206235\n\nFotos (Wikimedia Commons): Irinchek05 (CC BY 4.0), Mx. Granger (CC0), U.S. Food and Drug Administration (Public Domain), bluesbby (CC BY 2.0). Grafiken: Medizin Aktuell.\n\nAllgemeine Information, ersetzt keine ärztliche Beratung. Keine Empfehlung für bestimmte Medikamente, keine Aufforderung zur Selbstbehandlung.\nGrafiken und Musik wurden mit digitaler Unterstützung erstellt. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.\n\nSprechertext zum Nachlesen:\nWelche Medikamente bremsen das Altern? Ein US-Programm testet das seit über zwanzig Jahren an Mäusen. Am stärksten wirkte Rapamycin: Weibliche Mäuse lebten im Mittel bis zu 26 Prozent länger, männliche bis zu 23 Prozent. Auch zwei Diabetesmittel verlängerten das Leben, allerdings fast nur bei männlichen Mäusen. Metformin, der Liebling der Longevity-Szene, verlängerte das Leben der Mäuse dagegen nicht. Beim Menschen fehlt der Beweis. Eine Rapamycin-Studie über ein knappes Jahr änderte den Hauptwert nicht, und die große Metformin-Studie hat nie begonnen. Fazit: Bei Mäusen gibt es echte Altersbremsen, beim Menschen ist keine belegt. Bitte nicht auf eigene Faust einnehmen. Mehr dazu auf medizin-aktuell.eu.\n\n---\nEnglish: In the NIA Interventions Testing Program, rapamycin extended median lifespan in mice by up to 26% (females) and 23% (males); acarbose and canagliflozin worked mainly in males; metformin alone had no significant effect. In humans, no anti-ageing benefit has been shown.\nFull article: https://medizin-aktuell.eu/en/rapamycin-acarbose-metformin-ageing-mouse-studies/\nVoice: AI replica of Dr. Görkem Atalay, authorised.\n\n#Shorts #Longevity #Rapamycin #Altern #Gesundheit #MedizinAktuell",
+  "tags": [
+   "Longevity",
+   "Rapamycin",
+   "Metformin",
+   "Acarbose",
+   "Altern",
+   "Medizin Aktuell"
+  ],
+  "category_id": "27",
+  "first_comment": "Ganzer Beitrag mit allen Quellen: https://medizin-aktuell.eu/rapamycin-acarbose-metformin-altern-mausstudien/ · English: https://medizin-aktuell.eu/en/rapamycin-acarbose-metformin-ageing-mouse-studies/"
+ },
+ "social_queue_entry": {
+  "key": "s_longevity_itp_altersbremsen",
+  "publish_at": "2027-01-02T18:15:00Z",
+  "fb_message": "Medikamente gegen das Altern? Im Testprogramm des US-Alternsinstituts NIA verlängerte Rapamycin das Leben von Mäusen deutlich; zwei Diabetesmittel wirkten fast nur bei männlichen Tieren, Metformin allein gar nicht. Beim Menschen ist keine dieser „Altersbremsen“ belegt – bitte nicht auf eigene Faust einnehmen.\n\nStimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert.",
+  "link": "https://medizin-aktuell.eu/rapamycin-acarbose-metformin-altern-mausstudien/",
+  "video_url": "https://raw.githubusercontent.com/Praxisklinik-dev/medizin-aktuell-videos/main/shorts/longevity_itp_altersbremsen.mp4",
+  "ig_caption": "Medikamente gegen das Altern? Bei Mäusen gibt es echte Altersbremsen – beim Menschen ist keine belegt.\n\nLink in Bio\n\n#Longevity #Rapamycin #Altern #MedizinAktuell\n\nAllgemeine Information, ersetzt keine ärztliche Beratung. Stimme: KI-Nachbildung von Dr. Görkem Atalay, autorisiert."
+ }
+}
