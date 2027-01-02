@@ -1,8 +1,8 @@
 {
- "stand": "2027-01-01T14:56Z",
+ "stand": "2027-01-02T13:38Z",
  "kanal": "Medizin Aktuell ",
  "abonnenten": 9,
- "aufrufe_gesamt": 13986,
+ "aufrufe_gesamt": 14136,
  "videos_gesamt": 129,
  "videos": [
   {
@@ -109,7 +109,7 @@
    "title": "Mythos-Check: Sind abgelaufene Medikamente gefährlich? #Shorts",
    "published": "2026-12-21T17:00:23Z",
    "privacy": "public",
-   "views": 310,
+   "views": 313,
    "likes": 2,
    "comments": 1
   },
@@ -163,7 +163,7 @@
    "title": "Laser, IPL, Haarentfernung: Was vorher weg muss – und was danach auf die Haut darf #Shorts",
    "published": "2026-12-06T17:30:25Z",
    "privacy": "public",
-   "views": 223,
+   "views": 225,
    "likes": 1,
    "comments": 1
   },
@@ -258,20 +258,20 @@
    "comments": 1
   },
   {
+   "id": "BqgHkLWIXsU",
+   "title": "Die Woche in der Medizin (KW 49): Gewalt bremst Ebola-Bekämpfung #Shorts",
+   "published": "2026-12-31T11:00:01Z",
+   "privacy": "public",
+   "views": 187,
+   "likes": 0,
+   "comments": 1
+  },
+  {
    "id": "g1mgmhJpKUI",
    "title": "Mythos-Check: Kommt Akne von mangelnder Hygiene? #Shorts",
    "published": "2026-12-25T20:15:12Z",
    "privacy": "public",
    "views": 177,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "BqgHkLWIXsU",
-   "title": "Die Woche in der Medizin (KW 49): Gewalt bremst Ebola-Bekämpfung #Shorts",
-   "published": "2026-12-31T11:00:01Z",
-   "privacy": "public",
-   "views": 175,
    "likes": 0,
    "comments": 1
   },
@@ -307,7 +307,7 @@
    "title": "Mythos-Check: Hilft ein Verdauungsschnaps nach dem Essen? #Shorts",
    "published": "2026-12-25T19:45:23Z",
    "privacy": "public",
-   "views": 148,
+   "views": 149,
    "likes": 1,
    "comments": 1
   },
@@ -402,6 +402,15 @@
    "comments": 1
   },
   {
+   "id": "XF_gkF_6lz4",
+   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
+   "published": "2026-12-26T19:45:18Z",
+   "privacy": "public",
+   "views": 111,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "YMNMXk_mJ3A",
    "title": "Mythos-Check: Verliert man die meiste Wärme über den Kopf? #Shorts",
    "published": "2026-12-20T11:00:07Z",
@@ -409,15 +418,6 @@
    "views": 110,
    "likes": 0,
    "comments": 2
-  },
-  {
-   "id": "XF_gkF_6lz4",
-   "title": "Mythos-Check: Entgiften Detox-Kuren den Körper? #Shorts",
-   "published": "2026-12-26T19:45:18Z",
-   "privacy": "public",
-   "views": 109,
-   "likes": 1,
-   "comments": 1
   },
   {
    "id": "Hzxqy_fC5MY",
@@ -489,15 +489,6 @@
    "privacy": "public",
    "views": 97,
    "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "h7SFv1Ay0TM",
-   "title": "Mythos-Check: Helfen Antibiotika gegen Erkältung? #Shorts",
-   "published": "2026-11-16T11:30:09Z",
-   "privacy": "unlisted",
-   "views": 97,
-   "likes": 3,
    "comments": 1
   },
   {
@@ -609,20 +600,20 @@
    "comments": 1
   },
   {
+   "id": "p0JaOuVv9hk",
+   "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
+   "published": "2026-11-21T15:30:19Z",
+   "privacy": "public",
+   "views": 76,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "soQgBKySNzw",
    "title": "Lp(a)-Wert: Der unbekannte Herz-Risikofaktor #Shorts",
    "published": "2026-11-19T21:53:33Z",
    "privacy": "public",
    "views": 75,
-   "likes": 1,
-   "comments": 1
-  },
-  {
-   "id": "p0JaOuVv9hk",
-   "title": "Medizin 2041: Genschere, Schweineniere, Hirnimplantat? #Shorts",
-   "published": "2026-11-21T15:30:19Z",
-   "privacy": "public",
-   "views": 74,
    "likes": 1,
    "comments": 1
   },
@@ -654,6 +645,15 @@
    "comments": 0
   },
   {
+   "id": "_mktVYUd_No",
+   "title": "Myth Check: Are Expired Medicines Dangerous? #Shorts",
+   "published": "2026-12-30T19:30:37Z",
+   "privacy": "public",
+   "views": 63,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "xGP_E4xUtB4",
    "title": "Kribbeln nachts in den Fingern? Karpaltunnelsyndrom erklärt #Shorts",
    "published": "2026-11-29T09:30:13Z",
@@ -681,11 +681,11 @@
    "comments": 1
   },
   {
-   "id": "_mktVYUd_No",
-   "title": "Myth Check: Are Expired Medicines Dangerous? #Shorts",
-   "published": "2026-12-30T19:30:37Z",
+   "id": "F3N8lLmSNWg",
+   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
+   "published": "2026-12-23T17:00:27Z",
    "privacy": "public",
-   "views": 60,
+   "views": 59,
    "likes": 1,
    "comments": 1
   },
@@ -696,15 +696,6 @@
    "privacy": "public",
    "views": 59,
    "likes": 2,
-   "comments": 1
-  },
-  {
-   "id": "F3N8lLmSNWg",
-   "title": "Mythos-Check: Schützt Vorbräunen im Solarium? #Shorts",
-   "published": "2026-12-23T17:00:27Z",
-   "privacy": "public",
-   "views": 58,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -780,6 +771,15 @@
    "comments": 0
   },
   {
+   "id": "9Jvc-4_Mi0c",
+   "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
+   "published": "2026-12-30T19:45:36Z",
+   "privacy": "public",
+   "views": 50,
+   "likes": 2,
+   "comments": 1
+  },
+  {
    "id": "UTTA6f29qRE",
    "title": "Notfall nach dem Filler: Diese Warnzeichen müssen Sie kennen #Shorts",
    "published": "2026-11-29T18:30:32Z",
@@ -852,15 +852,6 @@
    "comments": 1
   },
   {
-   "id": "9Jvc-4_Mi0c",
-   "title": "Mythos-Check: Ist Sitzen das neue Rauchen? #Shorts",
-   "published": "2026-12-30T19:45:36Z",
-   "privacy": "public",
-   "views": 46,
-   "likes": 2,
-   "comments": 1
-  },
-  {
    "id": "zQo4XoxIOGQ",
    "title": "Erfindet KI neue Medikamente? Nobelpreis und erste Studien #Shorts",
    "published": "2026-11-22T12:30:17Z",
@@ -876,6 +867,15 @@
    "privacy": "public",
    "views": 44,
    "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "4Oey1JvGgc4",
+   "title": "Verursacht Laser Krebs? Laser-Mythen im Check #Shorts",
+   "published": "2026-11-19T11:30:39Z",
+   "privacy": "unlisted",
+   "views": 44,
+   "likes": 2,
    "comments": 1
   },
   {
@@ -955,7 +955,7 @@
    "title": "Myth Check: Do We Only Use 10% of Our Brains? #Shorts",
    "published": "2026-12-18T19:30:22Z",
    "privacy": "public",
-   "views": 38,
+   "views": 39,
    "likes": 2,
    "comments": 1
   },
@@ -1257,6 +1257,15 @@
    "comments": 0
   },
   {
+   "id": "iQaVoechkyk",
+   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
+   "published": "2026-12-24T17:30:03Z",
+   "privacy": "public",
+   "views": 18,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "QxwEa9k9jvg",
    "title": "Nur winzige Punkte lasern? So wirkt der fraktionierte Laser #Shorts",
    "published": "2026-12-02T12:30:07Z",
@@ -1272,15 +1281,6 @@
    "privacy": "unlisted",
    "views": 18,
    "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "iQaVoechkyk",
-   "title": "Zukunft der Medizin, Folge 7: Gentherapie, Krebs-KI, Querschnittlähmung | Medizin Aktuell",
-   "published": "2026-12-24T17:30:03Z",
-   "privacy": "public",
-   "views": 17,
-   "likes": 1,
    "comments": 1
   },
   {
@@ -1563,6 +1563,15 @@
    "comments": 1
   },
   {
+   "id": "BJbb7lbI6ik",
+   "title": "Myth Check: Does Chicken Soup Help With a Cold? #Shorts",
+   "published": "2026-12-31T19:30:30Z",
+   "privacy": "public",
+   "views": 5,
+   "likes": 1,
+   "comments": 1
+  },
+  {
    "id": "GcCJuGQyb2g",
    "title": "Ebola-Ausbruch in Afrika: Wie groß ist das Risiko für uns? (KW 45) #Shorts",
    "published": "2026-11-11T07:05:28Z",
@@ -1581,21 +1590,39 @@
    "comments": 1
   },
   {
-   "id": "BJbb7lbI6ik",
-   "title": "Myth Check: Does Chicken Soup Help With a Cold? #Shorts",
-   "published": "2026-12-31T19:30:30Z",
-   "privacy": "public",
-   "views": 3,
-   "likes": 1,
-   "comments": 1
-  },
-  {
    "id": "gqLH91Uhkjg",
    "title": "Myth Check: Do You Need 10,000 Steps a Day? #Shorts",
    "published": "2026-12-26T15:30:22Z",
    "privacy": "public",
    "views": 3,
    "likes": 1,
+   "comments": 1
+  },
+  {
+   "id": "QHfnlyeBT9Q",
+   "title": "Zukunft der Medizin, Folge 8: Inselzellen, Brustkrebs-KI, Hirnimplantat | Medizin Aktuell",
+   "published": "2026-12-31T17:30:07Z",
+   "privacy": "public",
+   "views": 2,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "Qmm48HD6ZeI",
+   "title": "Myth Check: Does Stress Turn Your Hair Grey? #Shorts",
+   "published": "2026-12-31T15:30:15Z",
+   "privacy": "public",
+   "views": 2,
+   "likes": 0,
+   "comments": 1
+  },
+  {
+   "id": "rsLmtIuPnZY",
+   "title": "Myth Check: Is a Glass of Red Wine a Day Good for Your Heart? #Shorts",
+   "published": "2026-12-30T15:30:23Z",
+   "privacy": "public",
+   "views": 2,
+   "likes": 0,
    "comments": 1
   },
   {
@@ -1608,31 +1635,13 @@
    "comments": 0
   },
   {
-   "id": "QHfnlyeBT9Q",
-   "title": "Zukunft der Medizin, Folge 8: Inselzellen, Brustkrebs-KI, Hirnimplantat | Medizin Aktuell",
-   "published": "2026-12-31T17:30:07Z",
-   "privacy": "public",
-   "views": 1,
+   "id": "h9Kdv2npEQg",
+   "title": "Medikamente gegen das Altern? Was der große Mäusetest zeigt #Shorts",
+   "published": "2027-01-02T10:13:48Z",
+   "privacy": "private",
+   "views": 0,
    "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "Qmm48HD6ZeI",
-   "title": "Myth Check: Does Stress Turn Your Hair Grey? #Shorts",
-   "published": "2026-12-31T15:30:15Z",
-   "privacy": "public",
-   "views": 1,
-   "likes": 0,
-   "comments": 1
-  },
-  {
-   "id": "rsLmtIuPnZY",
-   "title": "Myth Check: Is a Glass of Red Wine a Day Good for Your Heart? #Shorts",
-   "published": "2026-12-30T15:30:23Z",
-   "privacy": "public",
-   "views": 1,
-   "likes": 0,
-   "comments": 1
+   "comments": 0
   },
   {
    "id": "U1vJ6WeRjpA",
